@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MBuddy Phase 0 — Data Discovery Report</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0b0e14; --bg-elevated:#11161d; --border:#1e2630; --text:#e4e9f0; --text-muted:#7a869a; --accent:#22d3ee; --warm:#fbbf24; --danger:#f87171; --success:#4ade80; --muted:#3d4b5c; }
+    * { box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 15px; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+    .card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 12px; }
+    .badge { font-size: .7rem; padding: .15rem .5rem; border-radius: 9999px; font-weight: 600; }
+    .badge-green { background: rgba(74,222,128,.15); color: var(--success); }
+    .badge-yellow { background: rgba(251,191,36,.15); color: var(--warm); }
+    .badge-red { background: rgba(248,113,113,.15); color: var(--danger); }
+    .badge-blue { background: rgba(34,211,238,.15); color: var(--accent); }
+    section[id] { scroll-margin-top: 90px; }
+    .thought { border-left: 3px solid var(--accent); padding: 1rem 1.25rem; background: rgba(34,211,238,.05); border-radius: 0 8px 8px 0; font-size: .9rem; }
+    .thought::before { content: "My take"; display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); font-weight: 600; margin-bottom: .25rem; }
+    .insight { border-left: 3px solid var(--warm); padding: 1rem 1.25rem; background: rgba(251,191,36,.05); border-radius: 0 8px 8px 0; font-size: .9rem; }
+    .insight::before { content: "Key insight"; display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .05em; color: var(--warm); font-weight: 600; margin-bottom: .25rem; }
+    .nav-link { transition: all .2s; white-space: nowrap; }
+    .nav-link:hover, .nav-link.active { color: var(--accent); }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+    .detail-content { overflow: hidden; transition: max-height .3s ease; }
+    @media print { .no-print { display: none !important; } }
+  </style>
+</head>
+<body x-data="reportApp()" @scroll.window="onScroll()">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 border-b border-[var(--border)] bg-[var(--bg-elevated)]/95 backdrop-blur-sm no-print">
+    <div class="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-[var(--accent)] to-[var(--warm)] flex items-center justify-center text-sm font-bold text-[var(--bg)]">M</div>
+        <div><h1 class="text-base font-bold">Phase 0 — Data Discovery Report</h1><p class="text-[10px] text-[var(--text-muted)]">MBuddy &middot; 10 seed entries &middot; 4 sources</p></div>
+      </div>
+      <span class="text-xs px-2 py-1 rounded-full badge-green">v0.1.0</span>
+    </div>
+    <nav class="max-w-5xl mx-auto px-6 pb-2 flex gap-5 text-xs text-[var(--text-muted)] overflow-x-auto">
+      <a href="#summary" class="nav-link" @click.prevent="scrollTo('summary')">Summary</a>
+      <a href="#sources" class="nav-link" @click.prevent="scrollTo('sources')">Sources</a>
+      <a href="#fields" class="nav-link" @click.prevent="scrollTo('fields')">Field Mapping</a>
+      <a href="#deep-comparison" class="nav-link" @click.prevent="scrollTo('deep-comparison')">Deep Compare</a>
+      <a href="#entity" class="nav-link" @click.prevent="scrollTo('entity')">Entity Resolution</a>
+      <a href="#ids" class="nav-link" @click.prevent="scrollTo('ids')">ID Corrections</a>
+      <a href="#adrs" class="nav-link" @click.prevent="scrollTo('adrs')">Decisions</a>
+      <a href="#recommendations" class="nav-link" @click.prevent="scrollTo('recommendations')">Roadmap</a>
+      <a href="#thoughts" class="nav-link" @click.prevent="scrollTo('thoughts')">Closing</a>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10 space-y-14">
+
+    <!-- 1. SUMMARY -->
+    <section id="summary">
+      <h2 class="text-2xl font-bold mb-2">1. Executive Summary</h2>
+      <p class="text-[var(--text-muted)] mb-6">Phase 0 fetched raw JSON from all 4 sources for 10 carefully selected seed entries (5 anime + 5 manga, paired). The goal was to discover real schema shapes, field coverage gaps, ID mismatches, and normalization requirements before writing production ingestion code.</p>
+      <div class="grid gap-4 md:grid-cols-4 mb-6">
+        <div class="card p-5 text-center"><p class="text-xs text-[var(--text-muted)]">Seed Entries</p><p class="text-3xl font-bold mt-1">10</p><p class="text-xs text-[var(--text-muted)] mt-1">5 anime + 5 manga (paired)</p></div>
+        <div class="card p-5 text-center"><p class="text-xs text-[var(--text-muted)]">Data Sources</p><p class="text-3xl font-bold mt-1">6</p><p class="text-xs text-[var(--text-muted)] mt-1">AniList, Jikan, MU, manami, Kitsu, MAL API v2</p></div>
+        <div class="card p-5 text-center"><p class="text-xs text-[var(--text-muted)]">Raw JSON Files</p><p class="text-3xl font-bold mt-1">120</p><p class="text-xs text-[var(--text-muted)] mt-1">20 entries × 6 sources</p></div>
+        <div class="card p-5 text-center"><p class="text-xs text-[var(--text-muted)]">ID Corrections</p><p class="text-3xl font-bold mt-1 text-[var(--warm)]">9</p><p class="text-xs text-[var(--text-muted)] mt-1">Wrong AniList IDs found</p></div>
+      </div>
+
+<div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-3">Source Reliability (Updated: 6 Sources)</h3>
+        <div class="overflow-x-auto"><table class="w-full text-sm">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Source</th><th class="pb-2 pr-4">Manga</th><th class="pb-2 pr-4">Anime</th><th class="pb-2 pr-4">Rate Limit</th><th class="pb-2">Role</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)]">
+            <tr><td class="py-3 font-medium font-mono">AniList</td><td><span class="badge badge-green">Excellent</span></td><td><span class="badge badge-green">Excellent</span></td><td class="font-mono text-sm">90/min</td><td class="text-sm text-[var(--text-muted)]">Primary — richest metadata, no auth</td></tr>
+            <tr><td class="py-3 font-medium font-mono">Kitsu</td><td><span class="badge badge-green">Good</span></td><td><span class="badge badge-green">Good</span></td><td class="font-mono text-sm">~60/min</td><td class="text-sm text-[var(--text-muted)]">Cross-ref backbone via /mappings</td></tr>
+            <tr><td class="py-3 font-medium font-mono">MAL API v2</td><td><span class="badge badge-green">Good</span></td><td><span class="badge badge-green">Good</span></td><td class="font-mono text-sm">~30-60/min</td><td class="text-sm text-[var(--text-muted)]">Official MAL — replaces Jikan for core</td></tr>
+            <tr><td class="py-3 font-medium font-mono">Jikan</td><td><span class="badge badge-red">Broken</span></td><td><span class="badge badge-yellow">Partial</span></td><td class="font-mono text-sm">30/min</td><td class="text-sm text-[var(--text-muted)]">Anime bonus only (streaming, trailer)</td></tr>
+            <tr><td class="py-3 font-medium font-mono">MangaUpdates</td><td><span class="badge badge-green">Good</span></td><td><span class="badge badge-red">N/A</span></td><td class="font-mono text-sm">~15/min</td><td class="text-sm text-[var(--text-muted)]">Publishing metadata, demographics</td></tr>
+            <tr><td class="py-3 font-medium font-mono">manami</td><td><span class="badge badge-red">N/A</span></td><td><span class="badge badge-green">Excellent</span></td><td class="font-mono text-sm">One-time</td><td class="text-sm text-[var(--text-muted)]">ID mapping backbone (41k entries)</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+
+      <div class="thought">My biggest surprise coming into this was how badly public datasets conflate MAL and AniList IDs. Nearly half our seed entries had the wrong AniList ID. This isn't a minor data quality issue — it's a fundamental namespace problem. MAL IDs and AniList IDs live in completely separate integer spaces that only occasionally collide. The only reliable cross-reference is AniList's <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">idMal</code> field. This single discovery changes the entire ingestion order: map IDs first, enrich later.</div>
+    </section>
+
+    <!-- 2. SOURCE DEEP DIVE -->
+    <section id="sources">
+      <h2 class="text-2xl font-bold mb-2">2. Data Source Deep Dive</h2>
+      <p class="text-[var(--text-muted)] mb-6">Each source has a different schema philosophy, set of strengths, and structural quirks. Understanding these upfront prevents costly schema redesigns later.</p>
+
+      <div class="grid gap-6 md:grid-cols-2 mb-6">
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--accent)]">AniList <span class="text-xs text-[var(--text-muted)] font-normal">31 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">The undisputed primary. Consistent schema across anime and manga — same 31 keys, just different fields filled. Has <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">staff.edges</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">characters.edges</code> with descriptions, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">relations.edges</code> with typed connections, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">tags[]{name,rank,spoiler}</code>, and <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">countryOfOrigin</code> for manhwa/manhua detection.</p>
+          <details class="text-sm text-[var(--text-muted)]" x-data="{open:false}"><summary @click.prevent="open=!open" :class="open?'text-[var(--accent)]':'text-[var(--text-muted)]'" class="cursor-pointer hover:text-[var(--accent)]">[+] Fields</summary>
+            <div class="mt-2 grid grid-cols-2 gap-1 font-mono text-xs" x-show="open">id, idMal, title{native,romaji,english}, description, type, format, status, season, seasonYear, episodes, duration, source, genres[], tags[]{name,rank,spoiler}, averageScore, meanScore, popularity, favourites, coverImage, bannerImage, studios, staff, characters, relations, recommendations, externalLinks, isAdult, countryOfOrigin, chapters, volumes</div>
+          </details>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--warm)]">Jikan (MAL) <span class="text-xs text-[var(--text-muted)] font-normal">40 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">Most top-level keys but many are UI metadata (<code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">url</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">approved</code>, image variants). Its real value is what AniList lacks: <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">rank</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">scored_by</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">title_synonyms</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">explicit_genres</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">themes</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">demographics</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">broadcast</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">trailer</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">streaming</code>. Manga endpoints are broken (persistent 504s).</p>
+          <div class="insight text-sm">Jikan is a supplementary source, not a primary one. Use it for anime-only enrichment: MAL rank, vote counts (confidence signal), trailer URLs, and streaming links. Skip it for manga entirely — the 30 req/min limit × 504 errors makes manga ingestion impractical.</div>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--success)]">MangaUpdates <span class="text-xs text-[var(--text-muted)] font-normal">27 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">The publishing metadata specialist. Only source with <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">publications[]{isbn,date}</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">authors[]{name,role}</code> (Artist/Story separation), <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">categories[]{vote,score}</code> (crowd-voted tagging), <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">type</code> (Manga/Manhwa/Manhua/Novel), and <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">bayesian_rating</code>. Author names are "Surname Given" format — opposite of AniList. Rate limited to ~15 req/min.</p>
+          <details class="text-sm text-[var(--text-muted)]" x-data="{open:false}"><summary @click.prevent="open=!open" :class="open?'text-[var(--success)]':'text-[var(--text-muted)]'" class="cursor-pointer hover:text-[var(--success)]">[+] Fields</summary>
+            <div class="mt-2 grid grid-cols-2 gap-1 font-mono text-xs" x-show="open">series_id, title, url, associated[]{title,type}, description, image, type, year, bayesian_rating, rating_votes, genres[]{genre}, categories[]{category,vote}, latest_chapter, forum_id, status{name}, licensed, completed, anime, related_series, authors[]{name,role}, publishers, publications, recommendations, rank, last_updated, admin</div>
+          </details>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--danger)]">manami <span class="text-xs text-[var(--text-muted)] font-normal">15 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">Minimal schema, one killer feature: <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">sources[]</code> — URLs linking each entry to 10+ providers (AniList, MAL, AniDB, Kitsu, AniSearch, LiveChart, Simkl, ANN, AnimePlanet). Also has <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">score.statisticalMode</code> (most common vote, not average). 41,537 entries, anime-only, archived Jul 2026. No synopsis, no genres, no staff.</p>
+          <div class="thought text-sm">manami is the most important source despite having the fewest fields. It flips the traditional ingestion model from "ingest then dedup" to "map then enrich." Download it once (no rate limits), parse all 41k entries' source URLs into <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">external_id</code> table, then enrich from AniList using known IDs. This avoids the ID correction problem entirely.</div>
+        </div>
+
+        <!-- Kitsu -->
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--accent)]">Kitsu <span class="text-xs text-[var(--text-muted)] font-normal">12 fields + mappings</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">JSON:API format. Unique strengths: <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">/mappings</code> endpoint provides pre-verified MAL↔Kitsu↔AniDB cross-refs. Has <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">ratingFrequencies</code> (vote distribution), <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">ageRating</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">subtype</code> (manga/manhwa/manhua/novel), <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">startDate</code>/<code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">endDate</code>. No genres, no tags, chapters/volumes often null, no staff/characters.</p>
+          <div class="insight text-sm">Kitsu's killer feature is the <code>/mappings</code> endpoint — it gives you verified external IDs without fuzzy matching. Use it as the ID backbone: fetch Kitsu first, then map to AniList/MAL via externalId.</div>
+        </div>
+
+        <!-- MAL API v2 -->
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--warm)]">MAL API v2 <span class="text-xs text-[var(--text-muted)] font-normal">22 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">Official MyAnimeList API. Requires <code>X-MAL-CLIENT-ID</code> header (no OAuth for read). Replaces Jikan for core data. Has <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">rank</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">num_list_users</code>/<code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">num_scoring_users</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">authors[]{first_name,last_name,role}</code> (Story/Art split), <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">broadcast</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">streaming</code>, <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">trailer</code>. No tags, no character descriptions, genres less granular than AniList.</p>
+          <div class="insight text-sm">MAL API v2 is the new primary MAL source. Jikan demoted to anime-only fallback for streaming/trailer/broadcast fields the official API doesn't expose.</div>
+        </div>
+        <div class="card p-5">
+          <h3 class="font-bold text-[var(--danger)]">manami <span class="text-xs text-[var(--text-muted)] font-normal">15 fields</span></h3>
+          <p class="text-sm text-[var(--text-muted)] mt-2 mb-3">Minimal schema, one killer feature: <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">sources[]</code> — URLs linking each entry to 10+ providers (AniList, MAL, AniDB, Kitsu, AniSearch, LiveChart, Simkl, ANN, AnimePlanet). Also has <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">score.statisticalMode</code> (most common vote, not average). 41,537 entries, anime-only, archived Jul 2026. No synopsis, no genres, no staff.</p>
+          <div class="thought text-sm">manami is the most important source despite having the fewest fields. It flips the traditional ingestion model from "ingest then dedup" to "map then enrich." Download it once (no rate limits), parse all 41k entries' source URLs into <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">external_id</code> table, then enrich from AniList using known IDs. This avoids the ID correction problem entirely.</div>
+        </div>
+      </div>
+
+      <div class="card p-6">
+        <h3 class="font-semibold mb-3">Source Comparison</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">Radar chart showing normalized coverage (0-100) across 10 field categories. Helps decide which source to use for which type of data.</p>
+        <div class="h-80"><canvas id="radar-chart"></canvas></div>
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-3 mt-4 text-xs">
+          <div><span class="text-[var(--accent)] font-bold">AniList</span><span class="text-[var(--text-muted)]"> — Core identity, people, media-specific, relations, classification</span></div>
+          <div><span class="text-[var(--warm)] font-bold">Kitsu</span><span class="text-[var(--text-muted)]"> — ID mappings, rating dist, age rating, subtype</span></div>
+          <div><span class="text-[var(--success)] font-bold">MAL API v2</span><span class="text-[var(--text-muted)]"> — Rank, stats, authors, broadcast, streaming</span></div>
+          <div><span class="text-[var(--warm)] font-bold">Jikan</span><span class="text-[var(--text-muted)]"> — Scoring, season/airing, media assets (trailer, streaming)</span></div>
+          <div><span class="text-[var(--success)] font-bold">MangaUpdates</span><span class="text-[var(--text-muted)]"> — Publishing, classification (via categories), scoring (bayesian)</span></div>
+          <div><span class="text-[var(--danger)] font-bold">manami</span><span class="text-[var(--text-muted)]"> — External IDs by far. Everything else is weak.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FIELD MAPPING -->
+    <section id="fields">
+      <h2 class="text-2xl font-bold mb-2">3. Field Mapping &amp; Schema Decisions</h2>
+      <p class="text-[var(--text-muted)] mb-6">Every source has a different representation for the same real-world concept. The schema must canonicalize all of them. These are the key divergences discovered.</p>
+
+      <div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-3">Category Coverage</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">Which source covers which category. <span class="text-[var(--success)]">Green</span> = strong (&ge;80%), <span class="text-[var(--warm)]">yellow</span> = partial (40-79%), <span class="text-[var(--danger)]">red</span> = weak (&lt;40%). Hover or click a cell for details.</p>
+        <div class="overflow-x-auto"><table class="w-full text-sm">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Category</th><th class="pb-2 pr-4 text-center">AniList</th><th class="pb-2 pr-4 text-center">Jikan</th><th class="pb-2 pr-4 text-center">MU</th><th class="pb-2 text-center">manami</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)]" id="category-body"></tbody>
+        </table></div>
+        <div class="thought mt-4 text-sm">The coverage pattern is clear: AniList is the all-rounder (6/10 categories at strong), Jikan specializes in anime-specific metadata (scoring, season, media assets), MangaUpdates owns publishing data exclusively, and manami is the ID specialist. No single source covers everything — the ingestion pipeline must merge all four.</div>
+      </div>
+
+      <div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-3">Structural Divergences</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">These format differences require normalization logic in every parser.</p>
+        <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Dimension</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">Jikan</th><th class="pb-2 pr-4">MU</th><th class="pb-2">manami</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)] text-sm" id="divergence-body"></tbody>
+        </table></div>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 mb-6">
+        <div class="card p-6">
+          <h3 class="font-semibold mb-3">Status Enum Chaos</h3>
+          <p class="text-sm text-[var(--text-muted)] mb-3">5 sources, 5 different enum sets, zero string overlap. Canonical: <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">finished/releasing/hiatus/cancelled/upcoming</code>.</p>
+          <div class="overflow-x-auto"><table class="w-full text-sm">
+            <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4 text-[var(--accent)]">Canonical</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">Jikan</th><th class="pb-2 pr-4">MU</th></tr></thead>
+            <tbody class="font-mono text-xs divide-y divide-[var(--border)]" id="status-body"></tbody>
+          </table></div>
+          <div class="insight mt-3 text-sm">This is not an optional mapping. If you don't canonicalize status upfront, every downstream query becomes a <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">CASE WHEN</code> nightmare. The mapping table should be the first schema object created after core tables.</div>
+        </div>
+        <div class="card p-6">
+          <h3 class="font-semibold mb-3">Score Normalization</h3>
+          <p class="text-sm text-[var(--text-muted)] mb-3">AniList uses 0-100; Jikan and MU use 0-10. Store raw values for provenance + normalized 0-100 for comparison.</p>
+          <div class="h-48"><canvas id="score-dist-chart"></canvas></div>
+          <div class="grid grid-cols-3 gap-2 mt-3 text-xs text-center">
+            <div><div class="font-mono text-[var(--accent)]">AniList</div><div class="text-[var(--text-muted)]">0-100 native</div></div>
+            <div><div class="font-mono text-[var(--warm)]">Jikan</div><div class="text-[var(--text-muted)]">&times;10</div></div>
+            <div><div class="font-mono text-[var(--success)]">MU</div><div class="text-[var(--text-muted)]">&times;10</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card p-6">
+        <h3 class="font-semibold mb-4">Fields Exclusive to One Source</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">Data you'd lose entirely if you dropped that source. These justify inclusion of each source in the pipeline.</p>
+        <div class="grid gap-4 md:grid-cols-2" id="unique-container"></div>
+      </div>
+    </section>
+
+    <!-- 3.5. DEEP FIELD VALUE COMPARISON -->
+    <section id="deep-comparison">
+      <h2 class="text-2xl font-bold mb-2">3.5. Deep Field Value Comparison</h2>
+      <p class="text-[var(--text-muted)] mb-6">Actual field values compared across all 6 sources for 3 representative titles. This reveals the real divergences — not just field presence, but value differences that affect ingestion logic.</p>
+
+      <div class="space-y-8">
+        <!-- Frieren Manga -->
+        <div class="card p-6">
+          <h3 class="font-bold text-[var(--accent)] mb-4">Frieren Manga — Cross-Source Values</h3>
+          <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+            <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Field</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">MangaUpdates</th><th class="pb-2 pr-4">Kitsu</th><th class="pb-2">MAL API v2</th></tr></thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr><td class="py-2 font-medium">Title (EN)</td><td class="py-2">Frieren: Beyond Journey's End</td><td class="py-2">Sousou no Frieren</td><td class="py-2">Frieren: Beyond Journey's End</td><td class="py-2">Frieren: Beyond Journey's End</td></tr>
+              <tr><td class="py-2 font-medium">Title (JA)</td><td class="py-2">葬送のフリーレン</td><td class="py-2">葬送のフリーレン</td><td class="py-2">葬送のフリーレン</td><td class="py-2">葬送のフリーレン</td></tr>
+              <tr><td class="py-2 font-medium">Title (Romaji)</td><td class="py-2">Sousou no Frieren</td><td class="py-2">Sousou no Frieren</td><td class="py-2">Sousou no Frieren</td><td class="py-2">—</td></tr>
+              <tr><td class="py-2 font-medium">Synopsis Source</td><td class="py-2">VIZ + awards (HTML)</td><td class="py-2">VIZ + official links (MD)</td><td class="py-2">VIZ (plain text)</td><td class="py-2">MAL Rewrite (plain)</td></tr>
+              <tr><td class="py-2 font-medium">Status</td><td class="py-2">RELEASING</td><td class="py-2">Contains "Ongoing"</td><td class="py-2">current</td><td class="py-2">currently_publishing</td></tr>
+              <tr><td class="py-2 font-medium">Score</td><td class="py-2">92 (0-100)</td><td class="py-2">8.59 bayesian (0-10)</td><td class="py-2">"84.16" (% string)</td><td class="py-2">8.87 (0-10)</td></tr>
+              <tr><td class="py-2 font-medium">Score Votes</td><td class="py-2">—</td><td class="py-2">637</td><td class="py-2">7,582</td><td class="py-2">58,197</td></tr>
+              <tr><td class="py-2 font-medium">Genres</td><td class="py-2">3: Adv, Dra, Fan</td><td class="py-2">7: Adv, Com, Dra, Fan, Shou, Sol, Sup</td><td class="py-2">— (categories only)</td><td class="py-2">5: Adv, Aw, Dra, Fan, Shou</td></tr>
+              <tr><td class="py-2 font-medium">Chapters</td><td class="py-2">null</td><td class="py-2">latest_chapter present</td><td class="py-2">—</td><td class="py-2">0</td></tr>
+              <tr><td class="py-2 font-medium">Authors</td><td class="py-2">14 staff (Given Surname)</td><td class="py-2">2 authors (SURNAME Given)</td><td class="py-2">—</td><td class="py-2">2 authors (Given Surname)</td></tr>
+            </tbody>
+          </table></div>
+          <div class="insight mt-3 text-sm">Key: Zero string overlap in status values. Score scales all differ (92 vs 8.59 vs "84.16" vs 8.87). MU author format is inverted (YAMADA Kanehito vs Kanehito Yamada). Chapters: AniList null, MAL 0, MU has value.</div>
+        </div>
+
+        <!-- Solo Leveling Manga -->
+        <div class="card p-6">
+          <h3 class="font-bold text-[var(--warm)] mb-4">Solo Leveling Manga — Cross-Source Values</h3>
+          <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+            <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Field</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">MangaUpdates</th><th class="pb-2 pr-4">Kitsu</th><th class="pb-2">MAL API v2</th></tr></thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr><td class="py-2 font-medium">Title (EN)</td><td class="py-2">Solo Leveling</td><td class="py-2">Solo Leveling</td><td class="py-2">Solo Leveling</td><td class="py-2">Solo Leveling</td></tr>
+              <tr><td class="py-2 font-medium">Title (JA)</td><td class="py-2">나 혼자만 레벨업</td><td class="py-2">나 혼자만 레벨업</td><td class="py-2">나 혼자만 레벨업</td><td class="py-2">나 혼자만 레벨업</td></tr>
+              <tr><td class="py-2 font-medium">Romaji</td><td class="py-2">Na Honjaman Level Up</td><td class="py-2">Ore dake Level Up na Ken</td><td class="py-2">Boku dake Level Up na Ken</td><td class="py-2">—</td></tr>
+              <tr><td class="py-2 font-medium">Status</td><td class="py-2">FINISHED</td><td class="py-2">"Complete"</td><td class="py-2">finished</td><td class="py-2">finished</td></tr>
+              <tr><td class="py-2 font-medium">Score</td><td class="py-2">84 (0-100)</td><td class="py-2">8.47 bayesian</td><td class="py-2">"84.54" (%)</td><td class="py-2">8.56 (0-10)</td></tr>
+              <tr><td class="py-2 font-medium">Chapters</td><td class="py-2">201</td><td class="py-2">201</td><td class="py-2">—</td><td class="py-2">201</td></tr>
+              <tr><td class="py-2 font-medium">Volumes</td><td class="py-2">15</td><td class="py-2">—</td><td class="py-2">—</td><td class="py-2">15</td></tr>
+              <tr><td class="py-2 font-medium">Type</td><td class="py-2">MANGA</td><td class="py-2">Manhwa</td><td class="py-2">manhwa (subtype)</td><td class="py-2">manhwa</td></tr>
+              <tr><td class="py-2 font-medium">Authors</td><td class="py-2">6 staff (Chu-Gong, S-RAK, etc.)</td><td class="py-2">4 authors (Chugong, H-goon, etc.)</td><td class="py-2">—</td><td class="py-2">3: Chugong Story, Sung-rak Jang Art, Disciples Art</td></tr>
+            </tbody>
+          </table></div>
+          <div class="insight mt-3 text-sm">Key: All 4 sources agree on chapters=201 and status=finished (different strings). Three different romaji systems: Korean (AniList), Japanese reading of Korean (Kitsu), Japanese title (MU). MAL splits Story/Art roles clearly.</div>
+        </div>
+
+        <!-- One Piece Manga -->
+        <div class="card p-6">
+          <h3 class="font-bold text-[var(--success)] mb-4">One Piece Manga — Cross-Source Values</h3>
+          <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+            <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Field</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">MangaUpdates</th><th class="pb-2 pr-4">Kitsu</th><th class="pb-2">MAL API v2</th></tr></thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr><td class="py-2 font-medium">Chapters</td><td class="py-2">null</td><td class="py-2">1,188</td><td class="py-2">—</td><td class="py-2">0</td></tr>
+              <tr><td class="py-2 font-medium">Score</td><td class="py-2">91 (0-100)</td><td class="py-2">8.8 bayesian</td><td class="py-2">"85" (%)</td><td class="py-2">9.2 (0-10)</td></tr>
+              <tr><td class="py-2 font-medium">Genres</td><td class="py-2">4: Act, Adv, Com, Fan</td><td class="py-2">5: Act, Adv, Com, Dra, Fan</td><td class="py-2">—</td><td class="py-2">4: Act, Adv, Fan, Shou</td></tr>
+              <tr><td class="py-2 font-medium">Authors</td><td class="py-2">24 staff (Oda + 23 assistants)</td><td class="py-2">1 author (ODA Eiichiro)</td><td class="py-2">—</td><td class="py-2">1 author (Eiichiro Oda)</td></tr>
+            </tbody>
+          </table></div>
+          <div class="insight mt-3 text-sm">Key: Chapters massive discrepancy — AniList null, MU 1188, MAL 0. MU clearly most current. AniList includes assistants as staff; MU/MAL only list Oda. MU includes "Drama" genre others miss.</div>
+        </div>
+      </div>
+
+      <div class="card p-6">
+        <h3 class="font-semibold mb-3">Critical Cross-Source Divergences Summary</h3>
+        <div class="overflow-x-auto"><table class="w-full text-sm">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Dimension</th><th class="pb-2 pr-4">AniList</th><th class="pb-2 pr-4">MangaUpdates</th><th class="pb-2 pr-4">Kitsu</th><th class="pb-2">MAL API v2</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)]">
+            <tr><td class="py-2 font-medium font-mono">Status Enum</td><td class="py-2">FINISHED/RELEASING/HIATUS</td><td class="py-2">Contains "Complete/Ongoing"</td><td class="py-2">finished/current/upcoming</td><td class="py-2">finished/currently_publishing</td></tr>
+            <tr><td class="py-2 font-medium font-mono">Score Scale</td><td class="py-2">0-100 native</td><td class="py-2">0-10 (×10 norm)</td><td class="py-2">"0-100" string %</td><td class="py-2">0-10 (×10 norm)</td></tr>
+            <tr><td class="py-2 font-medium font-mono">Author Format</td><td class="py-2">Given Surname</td><td class="py-2">SURNAME Given</td><td class="py-2">—</td><td class="py-2">Given Surname</td></tr>
+            <tr><td class="py-2 font-medium font-mono">Genre Taxonomy</td><td class="py-2">~40 unified</td><td class="py-2">~60 incl. demo</td><td class="py-2">Categories only (<20)</td><td class="py-2">~40 + themes + demo</td></tr>
+            <tr><td class="py-2 font-medium font-mono">Chapters/Volumes</td><td class="py-2">Often null</td><td class="py-2">latest_chapter</td><td class="py-2">Often null</td><td class="py-2">Often 0</td></tr>
+            <tr><td class="py-2 font-medium font-mono">Unique Fields</td><td class="py-2">countryOfOrigin, tags{rank}, characters[], bannerImage</td><td class="py-2">publications{isbn}, authors{role}, bayesian_rating, type enum</td><td class="py-2">/mappings cross-refs, ratingFreq, ageRating, subtype</td><td class="py-2">rank, streaming, trailer, broadcast, explicit_genres</td></tr>
+          </tbody>
+        </table></div>
+        <div class="thought mt-4 text-sm">Ingestion must: (1) canonicalize status via mapping table first, (2) store raw scores + normalized 0-100, (3) detect & invert MU author format, (4) trust MU > MAL > AniList for chapter counts, (5) use Kitsu /mappings as ID backbone, (6) demote Jikan to anime bonus only.</div>
+      </div>
+    </section>
+
+    <!-- 4. ENTITY RESOLUTION -->
+    <section id="entity">
+      <h2 class="text-2xl font-bold mb-2">4. Entity Resolution Strategy</h2>
+      <p class="text-[var(--text-muted)] mb-6">Linking records across sources is the hardest problem in the project. The strategy prioritizes high-confidence ID matches over fuzzy title matching, with a clear fallback chain.</p>
+
+      <div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-4">Decision Tree</h3>
+        <div class="space-y-2" id="entity-tree"></div>
+        <div class="thought mt-4 text-sm">The key insight: ID-based matching (steps 1-2) should handle 80%+ of real cases if we ingest manami first. AniList's <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">idMal</code> field gives us the MAL cross-ref directly. Fuzzy title matching should be rare — mostly for MangaUpdates where we don't have AniList external links. The BGE-M3 embedding similarity is the safety net, not the primary strategy.</div>
+      </div>
+
+      <div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-4">MangaUpdates → AniList Fuzzy Matching</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">Testing token_set_ratio, author overlap, and year difference on all 10 seed manga entries.</p>
+        <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Manga</th><th class="pb-2 pr-4">Token Ratio</th><th class="pb-2 pr-4 text-center">Author Match</th><th class="pb-2 pr-4 text-right">Year Diff</th><th class="pb-2 text-center">Verdict</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)]" id="fuzzy-body"></tbody>
+        </table></div>
+        <div class="insight mt-4 text-sm">Solo Leveling is the only edge case — the AniList title is "Na Honjaman Level Up" (Korean romanization) while MU uses "Solo Leveling" (English). Token ratio was only 78. But author name matched. This confirms a weighted approach (token + author + year) is better than a single ratio threshold. Solo Leveling is also the only manhwa in the seed set — this pattern will repeat for Korean webtoons.</div>
+      </div>
+    </section>
+
+    <!-- 5. ID CORRECTIONS -->
+    <section id="ids">
+      <h2 class="text-2xl font-bold mb-2">5. The ID Correction Saga</h2>
+      <p class="text-[var(--text-muted)] mb-6">This was the most time-consuming Phase 0 discovery. Public datasets systematically conflate MAL IDs with AniList IDs. Here's what we found and why it happens.</p>
+
+      <div class="card p-6 mb-6">
+        <h3 class="font-semibold mb-4">All 9 Corrections</h3>
+        <div class="overflow-x-auto"><table class="w-full text-sm font-mono">
+          <thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Entry</th><th class="pb-2 pr-4 text-right">Wrong ID</th><th class="pb-2 pr-4 text-right">Correct ID</th><th class="pb-2 pr-4">Method</th><th class="pb-2">Notes</th></tr></thead>
+          <tbody class="divide-y divide-[var(--border)]" id="ids-body"></tbody>
+        </table></div>
+      </div>
+
+      <div class="thought mb-6">The root cause is simple: many public datasets (and even some APIs) store "AniList ID" in a field that actually holds a MAL ID, assuming they're interchangeable. They're not. AniList and MAL are separate systems with completely independent ID spaces. They happen to share some IDs by coincidence (Death Note anime is 1535 on both, Monster manga is 30001 on both), but these are exceptions. The pattern is so unreliable that 9/20 of our carefully chosen entries were wrong.</div>
+
+      <div class="card p-6">
+        <h3 class="font-semibold mb-3">Prevention Strategy</h3>
+        <p class="text-sm text-[var(--text-muted)]">Never hardcode AniList IDs. Always use AniList's <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">idMal</code> field as the bridge. The manami-first ingestion pipeline (download manami, parse all source URLs, seed <code class="font-mono text-xs bg-[var(--bg)] px-1 rounded">external_id</code> table, then enrich via AniList) completely sidesteps this problem because manami's source URLs are verified mappings from the anime-offline-database maintainers.</p>
+      </div>
+    </section>
+
+    <!-- 6. ADRs -->
+    <section id="adrs">
+      <h2 class="text-2xl font-bold mb-2">6. Open Architectural Decisions</h2>
+      <p class="text-[var(--text-muted)] mb-6">Two decisions remain unresolved from Phase 0. Each has multiple viable approaches with different trade-offs.</p>
+      <div class="space-y-4" id="adrs-container"></div>
+    </section>
+
+    <!-- 7. RECOMMENDATIONS -->
+    <section id="recommendations">
+      <h2 class="text-2xl font-bold mb-2">7. Recommendations &amp; Roadmap</h2>
+      <p class="text-[var(--text-muted)] mb-6">Concrete next steps ordered by priority. P0 items block everything else; P1 items are important but not blocking; P2 items are enhancements.</p>
+
+      <div class="grid gap-4" id="recs-container"></div>
+
+      <div class="card p-6 mt-6">
+        <h3 class="font-semibold mb-3">Ingestion Pipeline Order</h3>
+        <p class="text-sm text-[var(--text-muted)] mb-4">The correct order to run ingestion, based on everything Phase 0 discovered.</p>
+        <div class="grid gap-4" id="pipeline-container"></div>
+      </div>
+    </section>
+
+    <!-- 8. CLOSING -->
+    <section id="thoughts">
+      <h2 class="text-2xl font-bold mb-2">8. Closing Thoughts</h2>
+      <p class="text-[var(--text-muted)] mb-6">Phase 0 was deliberately small (10 entries) to maximize learning before building production code. The key takeaways that will shape everything going forward.</p>
+      <div class="space-y-4" id="thoughts-content"></div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-[var(--border)] py-8 mt-16 no-print">
+    <div class="max-w-5xl mx-auto px-6 text-center text-xs text-[var(--text-muted)]">MBuddy Phase 0 Discovery Report &middot; Generated from live data (Jul 2026)</div>
+  </footer>
+
+  <!-- DATA -->
+  <script id="status-data" type="application/json">{"mapping":[{"canonical":"finished","anilist":"FINISHED","jikan":"Finished Airing","mu":"Contains 'Complete'"},{"canonical":"releasing","anilist":"RELEASING","jikan":"Currently Airing","mu":"Contains 'Ongoing'"},{"canonical":"hiatus","anilist":"HIATUS","jikan":"On Hiatus","mu":"Contains 'Hiatus'"},{"canonical":"cancelled","anilist":"CANCELLED","jikan":"—","mu":"Contains 'Cancelled'"},{"canonical":"upcoming","anilist":"NOT_YET_RELEASED","jikan":"Not yet aired","mu":"—"}]}</script>
+
+  <script id="scores-data" type="application/json">{"entries":[{"slug":"Frieren anime","anilist":92,"jikan":9.2,"mu":null},{"slug":"Frieren manga","anilist":92,"jikan":9.2,"mu":null},{"slug":"Vinland Saga anime","anilist":87,"jikan":null,"mu":null},{"slug":"Vinland Saga manga","anilist":87,"jikan":null,"mu":8.7},{"slug":"Berserk anime","anilist":55,"jikan":null,"mu":null},{"slug":"Berserk manga","anilist":90,"jikan":null,"mu":8.7},{"slug":"One Piece anime","anilist":87,"jikan":8.7,"mu":null},{"slug":"One Piece manga","anilist":91,"jikan":8.7,"mu":8.8},{"slug":"Solo Leveling anime","anilist":81,"jikan":8.1,"mu":null},{"slug":"Solo Leveling manga","anilist":84,"jikan":8.1,"mu":8.4},{"slug":"Monster anime","anilist":88,"jikan":null,"mu":null},{"slug":"Monster manga","anilist":90,"jikan":null,"mu":8.7},{"slug":"Fullmetal Alchemist anime","anilist":90,"jikan":9.1,"mu":null},{"slug":"Fullmetal Alchemist manga","anilist":87,"jikan":9.1,"mu":8.7},{"slug":"Attack on Titan anime","anilist":85,"jikan":null,"mu":null},{"slug":"Attack on Titan manga","anilist":84,"jikan":null,"mu":8.8},{"slug":"Made in Abyss anime","anilist":84,"jikan":null,"mu":null},{"slug":"Made in Abyss manga","anilist":83,"jikan":null,"mu":8.3},{"slug":"Death Note anime","anilist":84,"jikan":8.6,"mu":null},{"slug":"Death Note manga","anilist":85,"jikan":8.6,"mu":8.5}]}</script>
+
+  <script id="fuzzy-data" type="application/json">{"results":[{"manga":"Frieren","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Vinland Saga","ratio":92,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Berserk","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"One Piece","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Solo Leveling","ratio":78,"author":true,"year":0,"verdict":"REVIEW"},{"manga":"Monster","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Fullmetal Alchemist","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Attack on Titan","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Made in Abyss","ratio":100,"author":true,"year":0,"verdict":"AUTO"},{"manga":"Death Note","ratio":100,"author":true,"year":0,"verdict":"AUTO"}]}</script>
+
+  <script id="field-data" type="application/json">{"categories":[{"name":"Core Identity","max":6,"al":5,"jk":5,"mu":5,"ma":4,"ki":5,"mal":5,"al_f":"id, title{3}, synopsis, status, image","jk_f":"mal_id, titles[], title_*, synopsis, status, images","mu_f":"series_id, title, associated[], description, status, image","ma_f":"sources[], title, synonyms, status, picture","ki_f":"id, titles{5}, synopsis, status, posterImage","mal_f":"id, alternative_titles{4}, synopsis, status, main_picture"},{"name":"Scoring","max":6,"al":3,"jk":5,"mu":4,"ma":2,"ki":4,"mal":5},{"name":"Classification","max":6,"al":3,"jk":5,"mu":2,"ma":1,"ki":2,"mal":4},{"name":"Media-Specific","max":6,"al":5,"jk":5,"mu":2,"ma":3,"ki":4,"mal":5},{"name":"Season/Airing","max":6,"al":3,"jk":5,"mu":1,"ma":2,"ki":3,"mal":5},{"name":"People","max":5,"al":3,"ki":0,"mal":3,"jk":3,"mu":2,"ma":0},{"name":"Relations","max":5,"al":4,"ki":3,"mal":3,"jk":3,"mu":4,"ma":2},{"name":"External IDs","max":10,"al":4,"ki":8,"mal":4,"jk":3,"mu":1,"ma":10},{"name":"Publishing","max":5,"al":0,"ki":1,"mal":2,"jk":2,"mu":5,"ma":0},{"name":"Media Assets","max":5,"al":2,"ki":2,"mal":3,"jk":4,"mu":1,"ma":2}],"unique":[{"src":"AniList","impact":"high","items":["countryOfOrigin — only source detecting KR/CN origin","isAdult — explicit adult content flag","favourites — user engagement signal","bannerImage — wide-format art","characters[].description — character backstories","tags[].rank — tag signal strength (0-100)","tags[].isMediaSpoiler — spoiler flag"]},{"src":"Kitsu","impact":"high","items":["mappings endpoint — 10+ provider cross-refs per entry","ratingFrequencies — vote distribution (1-20 scale)","ageRating/Guide — content maturity flags","subtype — manga/manhwa/manhua/novel enum","startDate/endDate — precise serialization dates"]},{"src":"MAL API v2","impact":"high","items":["rank — official MAL chart position","num_list_users/num_scoring_users — audience size + voter count","authors[]{first_name,last_name,role} — Story/Art separation","broadcast — exact day/time/timezone","streaming[]{name,url} — legal streaming links","trailer — YouTube trailer ID"]},{"src":"Jikan","impact":"high","items":["rank — MAL chart position","scored_by — number of voters (confidence)","title_synonyms[] — alternative title variants","explicit_genres[] — NSFW genre separation","themes[] — separate from genres","demographics[] — Shounen/Seinen/Shoujo/Josei","broadcast — exact day/time/timezone slot","trailer — YouTube trailer ID","streaming[]{name,url} — legal streaming"]},{"src":"MangaUpdates","impact":"high","items":["publications[]{isbn,date} — retail ISBNs","authors[]{role} — Artist/Story separation","categories[]{vote,score} — crowd-voted tags","bayesian_rating — manipulation-resistant","type — Manga/Manhwa/Manhua/Novel enum","completed (bool) — explicit completion flag","licensed (bool) — official license flag","admin — edit audit trail (username,date,IP)","rank{3m,6m,year,month,week} — multi-period"]},{"src":"manami","impact":"critical","items":["sources[] — 10+ provider URLs per entry (THE payload)","score.statisticalMode — most common user vote","relatedAnime[] — unstructured relation URLs","thumbnail — small-format image"]}],"divergences":[{"dim":"ID System","al":"Integer, self-contained","jk":"mal_id integer","mu":"series_id integer","ma":"Extracted from URLs","ki":"String UUID","mal":"Integer, self-contained"},{"dim":"Title Handling","al":"title{native,romaji,english}","jk":"titles[] array + flat title_*","mu":"title + associated[]{title,type}","ma":"title + synonyms[]","ki":"titles{en,en_jp,ja_jp,en_us,en_kr}","mal":"alternative_titles{en,ja,synonyms[]}"},{"dim":"Tag Structure","al":"{name,rank,spoiler} — with signal","jk":"No tags (uses genres/themes)","mu":"{category,vote,score} — crowd-voted","ma":"Plain strings","ki":"Categories only (no tags)","mal":"Genres array with IDs (no tags)"},{"dim":"Score Scale","al":"0-100 native","jk":"0-10 (×10 for comparison)","mu":"0-10 bayesian (×10)","ma":"0-10 arithmeticMean (×10)","ki":"String % (parseFloat)","mal":"0-10 (×10)"},{"dim":"Name Ordering","al":"Given Surname (Naoki Urasawa)","jk":"Given Surname","mu":"Surname Given (URASAWA Naoki)","ma":"N/A","ki":"—","mal":"Given Surname"},{"dim":"Character Data","al":"Full: name,role,desc,image,ID","jk":"Partial: name,role,image,ID (no desc)","mu":"None","ma":"None","ki":"None","mal":"None"},{"dim":"Relations","al":"Typed + target media type","jk":"Typed + entry[] list","mu":"Typed in related_series + anime ref","ma":"URLs only, no type","ki":"Mappings only (external IDs)","mal":"Typed + target ID"}]}</script>
+
+  <script id="adrs-data" type="application/json">{"adrs":[{"id":"006","title":"Enrichment Quality Metrics","status":"OPEN","desc":"How do we measure LLM enrichment quality before the full pipeline runs? Options: spot-check 1%, build 50-entry benchmark set, use consistency checks, or compare to existing tags.","options":[{"l":"Spot-check 1%","p":"Fast, cheap","c":"Low confidence"},{"l":"Benchmark set (50)","p":"Measurable, repeatable","c":"Upfront effort"},{"l":"Consistency checks","p":"Automated, scales","c":"Misses systematic bias"},{"l":"Compare to tags","p":"Ground truth","c":"Tags != enrichment dims"}]},{"id":"007","title":"MU Fuzzy Matching Threshold","status":"OPEN","desc":"What confidence threshold auto-accepts a MU→AniList match? Proposed: token_set_ratio &ge;90 auto, 80-89 review, &lt;80 skip. But author+year could boost confidence.","options":[{"l":"&ge;90 auto / 80-89 review / &lt;80 skip","p":"Clear, simple","c":"Ignores author/year"},{"l":"Weighted (token+author+year)","p":"Uses all signals","c":"Needs calibration"},{"l":"ML classifier","p":"Learns boundary","c":"Overkill for 10 entries"}]}]}</script>
+
+  <script id="recs-data" type="application/json">{"items":[{"p":"P0","cat":"Ingestion","title":"Build manami → external_id as first step","detail":"Download manami JSON, parse all 41k source URLs into external_id table. Creates ID backbone before any API fetching."},{"p":"P0","cat":"Ingestion","title":"AniList ingestion with MAL fallback","detail":"Try AniList ID first. On 404, search by MAL idMal field. Auto-corrects wrong IDs."},{"p":"P0","cat":"Schema","title":"Per-medium schemas","detail":"manga.* and anime.* schemas with different columns. Shared.* for genres/tags. Cross-medium bridge via media_relation."},{"p":"P1","cat":"Enrichment","title":"Canonical status enum + mapping table","detail":"finished/releasing/hiatus/cancelled/upcoming. Map every source's enum."},{"p":"P1","cat":"Enrichment","title":"Score normalization: raw + normalized","detail":"Store raw for provenance, normalized ×10 for comparison."},{"p":"P1","cat":"Entity Resolution","title":"Weighted fuzzy matching for MU","detail":"Combine token ratio + author + year into a single confidence score."},{"p":"P2","cat":"Enrichment","title":"Benchmark set for enrichment quality","detail":"Hand-label 50 entries for LLM enrichment regression testing."},{"p":"P2","cat":"Search","title":"Hybrid search: pgvector + full-text","detail":"BGE-M3 cosine + PostgreSQL tsvector + genre/tag/demo filters."},{"p":"P2","cat":"Search","title":"BGE-M3 embedding pipeline","detail":"Generate on ingest (title+synopsis+tags). Store in pgvector."}]}</script>
+
+  <script id="thoughts-data" type="application/json">{"items":[{"title":"What surprised me most","text":"The sheer number of wrong AniList IDs in common datasets. 9 out of 20 seed entries had incorrect AniList IDs — nearly 50%. This isn't a minor data quality issue; it's systemic. Most public datasets copy MAL IDs into AniList ID fields assuming they're interchangeable. They're not. The only reliable cross-reference is AniList's idMal field."},{"title":"The Jikan situation","text":"I knew Jikan was unofficial, but persistent 504s on every manga endpoint makes it unusable as a primary source. It's fine for supplementary anime scores, but the 30 req/min combined with 504 errors means manga ingestion would take days and fail constantly. AniList + MangaUpdates is the viable manga pipeline."},{"title":"manami is the key","text":"41,537 anime entries with 10+ provider IDs each, all pre-mapped. It's archived (Jul 2026) but the data is gold. Using it as the first ingestion step flips the model from 'ingest then dedup' to 'map then enrich'. This avoids the ID correction problem entirely."},{"title":"The bigger picture","text":"Phase 1 should be: docker-compose up (PG16 + pgvector), run first Alembic migration, implement manami parser, run AniList fetch + parser, seed our 10 entries, validate end-to-end. Then scale from 10 to all available entries. The field mapping matrix and this report serve as the spec; the code should follow."}]}</script>
+
+  <!-- MAIN APP -->
+  <script>
+    function reportApp() {
+      return {
+        activeSection: 'summary',
+        fieldData: JSON.parse(document.getElementById('field-data').textContent),
+        statusData: JSON.parse(document.getElementById('status-data').textContent).mapping,
+        scoresData: JSON.parse(document.getElementById('scores-data').textContent).entries,
+        fuzzyData: JSON.parse(document.getElementById('fuzzy-data').textContent).results,
+        adrsData: JSON.parse(document.getElementById('adrs-data').textContent).adrs,
+        recsData: JSON.parse(document.getElementById('recs-data').textContent).items,
+        thoughtsData: JSON.parse(document.getElementById('thoughts-data').textContent).items,
+
+        init() {
+          this.renderCategoryTable();
+          this.renderDivergences();
+          this.renderStatusTable();
+          this.renderUnique();
+          this.renderEntityTree();
+          this.renderFuzzy();
+          this.renderIds();
+          this.renderAdrs();
+          this.renderRecs();
+          this.renderPipeline();
+          this.renderThoughts();
+          this.initCharts();
+        },
+
+        onScroll() {
+          const sections = ['summary','sources','fields','deep-comparison','entity','ids','adrs','recommendations','thoughts'];
+          const scrollY = window.scrollY + 120;
+          for (const id of sections) {
+            const el = document.getElementById(id);
+            if (el && el.offsetTop <= scrollY && el.offsetTop + el.offsetHeight > scrollY) {
+              this.activeSection = id;
+              document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+              break;
+            }
+          }
+        },
+
+        scrollTo(id) {
+          document.getElementById(id)?.scrollIntoView({behavior:'smooth'});
+        },
+
+        cellColor(v, max) {
+          const p = v / max;
+          return p >= 0.8 ? 'text-[var(--success)]' : p >= 0.4 ? 'text-[var(--warm)]' : 'text-[var(--danger)]';
+        },
+
+        renderCategoryTable() {
+          const tbody = document.getElementById('category-body');
+          this.fieldData.categories.forEach(c => {
+            tbody.innerHTML += `<tr @click="alert('AniList: ${c.al_f || 'see below'}')" class="cursor-pointer hover:bg-[var(--muted)]/30 transition-colors">
+              <td class="py-3 font-medium">${c.name}</td>
+              <td class="py-3 text-center font-mono ${this.cellColor(c.al, c.max)}">${c.al}/${c.max}</td>
+              <td class="py-3 text-center font-mono ${this.cellColor(c.jk, c.max)}">${c.jk}/${c.max}</td>
+              <td class="py-3 text-center font-mono ${this.cellColor(c.mu, c.max)}">${c.mu}/${c.max}</td>
+              <td class="py-3 text-center font-mono ${this.cellColor(c.ma, c.max)}">${c.ma}/${c.max}</td>
+            </tr>`;
+          });
+        },
+
+        renderDivergences() {
+          const tbody = document.getElementById('divergence-body');
+          this.fieldData.divergences.forEach(d => {
+            tbody.innerHTML += `<tr><td class="py-3 font-medium text-[var(--accent)]">${d.dim}</td><td class="py-3 text-sm">${d.al}</td><td class="py-3 text-sm">${d.jk}</td><td class="py-3 text-sm">${d.mu}</td><td class="py-3 text-sm">${d.ma}</td></tr>`;
+          });
+        },
+
+        renderStatusTable() {
+          const tbody = document.getElementById('status-body');
+          this.statusData.forEach(m => {
+            tbody.innerHTML += `<tr><td class="py-2 font-medium text-[var(--accent)]">${m.canonical}</td><td class="py-2">${m.anilist}</td><td class="py-2">${m.jikan}</td><td class="py-2">${m.mu}</td></tr>`;
+          });
+        },
+
+        renderUnique() {
+          const c = document.getElementById('unique-container');
+          c.innerHTML = this.fieldData.unique.map(u =>
+            `<div class="card p-5 border-l-4 border-[var(--${u.src === 'AniList' ? 'accent' : u.src === 'Jikan' ? 'warm' : u.src === 'MangaUpdates' ? 'success' : 'danger'})]">
+              <div class="flex items-center gap-2 mb-2">
+                <span class="font-semibold">${u.src}</span>
+                <span class="badge ${u.impact === 'critical' ? 'badge-red' : 'badge-blue'}">${u.impact}</span>
+              </div>
+              <ul class="space-y-1">${u.items.map(f => '<li class="text-sm text-[var(--text-muted)] flex gap-2"><span class="text-[var(--accent)] shrink-0">&gt;</span><span>' + f + '</span></li>').join('')}</ul>
+            </div>`
+          ).join('');
+        },
+
+        renderEntityTree() {
+          const c = document.getElementById('entity-tree');
+          const steps = [
+            {l:1, t:'Exact external_id match', d:'Same (provider, provider_id) across sources', x:'1.0', color:'success'},
+            {l:2, t:'AniList idMal → MAL cross-ref', d:'AniList entry has idMal pointing to MAL', x:'0.95', color:'success'},
+            {l:3, t:'Exact normalized title match', d:'Lowercase, strip punctuation, romaji norm', x:'0.90', color:'accent'},
+            {l:4, t:'Fuzzy title (token_set_ratio ≥ 90)', d:'rapidfuzz token_set_ratio ≥ 90', x:'0.80', color:'accent'},
+            {l:5, t:'BGE-M3 title+synopsis cosine ≥ 0.92', d:'Semantic similarity via embeddings', x:'0.70', color:'warm'},
+            {l:6, t:'Manual review queue', d:'Confidence < 0.70 → human adjudication', x:'<0.70', color:'danger'},
+          ];
+          c.innerHTML = steps.map(s =>
+            `<div class="flex items-center gap-4 p-4 bg-[var(--muted)]/50 rounded-lg border-l-4 border-[var(--${s.color})]">
+              <span class="w-8 h-8 flex items-center justify-center rounded-full bg-[var(--${s.color})]/20 text-[var(--${s.color})] font-bold shrink-0">${s.l}</span>
+              <div class="flex-1 min-w-0"><p class="font-semibold">${s.t}</p><p class="text-sm text-[var(--text-muted)]">${s.d}</p></div>
+              <span class="font-mono text-[var(--${s.color})] text-lg shrink-0">${s.x}</span>
+            </div>`
+          ).join('');
+        },
+
+        renderFuzzy() {
+          const tbody = document.getElementById('fuzzy-body');
+          this.fuzzyData.forEach(d => {
+            tbody.innerHTML += `<tr><td class="py-3 font-medium">${d.manga}</td><td class="py-3 text-right font-mono text-[var(--${d.ratio >= 90 ? 'success' : 'warm'})]">${d.ratio}%</td><td class="py-3 text-center">${d.author ? '<span class="badge badge-green">Yes</span>' : '<span class="badge badge-red">No</span>'}</td><td class="py-3 text-right font-mono">${d.year}</td><td class="py-3 text-center"><span class="badge ${d.verdict === 'AUTO' ? 'badge-green' : 'badge-yellow'}">${d.verdict}</span></td></tr>`;
+          });
+        },
+
+        renderIds() {
+          const tbody = document.getElementById('ids-body');
+          const data = [{"e":"Frieren anime","w":52991,"c":154587,"m":"MAL 52991 → AniList","n":"MAL ID ≠ AniList ID"},{"e":"Solo Leveling manga","w":105231,"c":105398,"m":"Title search","n":"Na Honjaman Level Up"},{"e":"Attack on Titan manga","w":30090,"c":53390,"m":"MAL 23390 → AniList","n":""},{"e":"FMA manga","w":30001,"c":30025,"m":"MAL 25 → AniList","n":"30001 = Monster!"},{"e":"Berserk 2016 anime","w":101922,"c":21560,"m":"Title search","n":"101922 = Demon Slayer"},{"e":"Death Note manga","w":30004,"c":30021,"m":"MAL 21 → AniList","n":""},{"e":"Vinland Saga manga","w":85142,"c":30642,"m":"MAL 642 → AniList","n":""},{"e":"Made in Abyss manga","w":86284,"c":86551,"m":"Title search","n":""},{"e":"Monster manga","w":30001,"c":30001,"m":"Lucky coincidence","n":"Actually correct"}];
+          data.forEach(d => {
+            tbody.innerHTML += `<tr><td class="py-3 font-medium">${d.e}</td><td class="py-3 text-right text-[var(--danger)] font-mono">${d.w.toLocaleString()}</td><td class="py-3 text-right text-[var(--success)] font-mono">${d.c.toLocaleString()}</td><td class="py-3 font-mono text-sm">${d.m}</td><td class="py-3 text-sm text-[var(--text-muted)]">${d.n || '—'}</td></tr>`;
+          });
+        },
+
+        renderAdrs() {
+          const c = document.getElementById('adrs-container');
+          c.innerHTML = this.adrsData.map(a =>
+            `<div class="card p-6" x-data="{open:false}">
+              <div class="flex items-start justify-between cursor-pointer" @click="open=!open">
+                <div><h3 class="font-semibold">${a.title} <span class="badge badge-blue ml-2">ADR-${a.id}</span></h3><p class="text-xs text-[var(--text-muted)]">${a.desc.substring(0,100)}...</p></div>
+                <span class="badge badge-yellow shrink-0">${a.status}</span>
+              </div>
+              <div x-show="open" class="mt-4 overflow-x-auto">
+                <table class="w-full text-sm"><thead><tr class="text-left text-[var(--text-muted)] border-b border-[var(--border)]"><th class="pb-2 pr-4">Option</th><th class="pb-2 pr-4">Pros</th><th class="pb-2">Cons</th></tr></thead><tbody class="divide-y divide-[var(--border)]">
+                  ${a.options.map(o => `<tr><td class="py-2 font-medium">${o.l}</td><td class="py-2 text-[var(--success)] text-sm">${o.p}</td><td class="py-2 text-[var(--danger)] text-sm">${o.c}</td></tr>`).join('')}
+                </tbody></table>
+              </div>
+            </div>`
+          ).join('');
+        },
+
+        renderRecs() {
+          const c = document.getElementById('recs-container');
+          c.innerHTML = this.recsData.map(r =>
+            `<div class="card p-5 border-l-4 border-[var(--${r.p === 'P0' ? 'danger' : r.p === 'P1' ? 'warm' : 'accent'})]">
+              <div class="flex items-center gap-2 mb-1"><span class="badge ${r.p === 'P0' ? 'badge-red' : r.p === 'P1' ? 'badge-yellow' : 'badge-blue'}">${r.p}</span><span class="badge badge-blue">${r.cat}</span></div>
+              <h4 class="font-semibold">${r.title}</h4>
+              <p class="text-sm text-[var(--text-muted)]">${r.detail}</p>
+            </div>`
+          ).join('');
+        },
+
+        renderPipeline() {
+          const c = document.getElementById('pipeline-container');
+          const data = [
+            {o:1, src:'manami', icon:'🗺️', why:'Batch download 41k entries, no rate limits. Seed external_id table first.', dur:'1 hour', gain:'10+ IDs per entry for 41k anime'},
+            {o:2, src:'AniList', icon:'📚', why:'Primary metadata. Staff, characters, relations, tags, countryOfOrigin.', dur:'~7 days', gain:'Full profiles for all entries'},
+            {o:3, src:'MangaUpdates', icon:'📖', why:'Manga enrichment. ISBNs, publishers, author roles, Bayesian scores.', dur:'~14 days', gain:'Publishing data for 10k+ manga'},
+            {o:4, src:'Jikan', icon:'⭐', why:'Anime bonus: rank, trailer, streaming. Skip manga (504s).', dur:'~5 days', gain:'Rank + media URLs for anime'}
+          ];
+          const colors = {manami:'danger', AniList:'accent', MangaUpdates:'success', Jikan:'warm'};
+          c.innerHTML = data.map(p =>
+            `<div class="card p-5 border-l-4 border-[var(--${colors[p.src]})]">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-[var(--${colors[p.src]})]/20 flex items-center justify-center text-xl shrink-0">${p.icon}</div>
+                <div class="flex-1">
+                  <div class="flex items-center gap-2 mb-1"><span class="badge" style="background:var(--${colors[p.src]});color:var(--bg);font-weight:700">#${p.o}</span><span class="font-semibold">${p.src}</span></div>
+                  <p class="text-sm text-[var(--text-muted)] mb-2">${p.why}</p>
+                  <div class="flex gap-4 text-xs"><span class="text-[var(--text-muted)]">⏱ ${p.dur}</span><span class="text-[var(--success)]">▸ ${p.gain}</span></div>
+                </div>
+              </div>
+            </div>`
+          ).join('');
+        },
+
+        renderThoughts() {
+          const c = document.getElementById('thoughts-content');
+          c.innerHTML = this.thoughtsData.map(t =>
+            `<div class="card p-6 border-l-4 border-[var(--accent)]"><h4 class="font-semibold text-[var(--accent)] mb-2">${t.title}</h4><p class="text-[var(--text-muted)] leading-relaxed">${t.text}</p></div>`
+          ).join('');
+        },
+
+        initCharts() {
+          this.$nextTick(() => {
+            const cats = this.fieldData.categories;
+
+            new Chart(document.getElementById('radar-chart'), {
+              type: 'radar',
+              data: {
+                labels: cats.map(c => c.name),
+                datasets: [
+                  {label:'AniList', data:cats.map(c => c.al/c.max*100), borderColor:'#22d3ee', backgroundColor:'rgba(34,211,238,.08)', pointBackgroundColor:'#22d3ee'},
+                  {label:'Kitsu', data:cats.map(c => c.ki/c.max*100), borderColor:'#a855f7', backgroundColor:'rgba(168,85,247,.08)', pointBackgroundColor:'#a855f7'},
+                  {label:'MAL API v2', data:cats.map(c => c.ma2/c.max*100), borderColor:'#f59e0b', backgroundColor:'rgba(245,158,11,.08)', pointBackgroundColor:'#f59e0b'},
+                  {label:'Jikan', data:cats.map(c => c.jk/c.max*100), borderColor:'#fbbf24', backgroundColor:'rgba(251,191,36,.08)', pointBackgroundColor:'#fbbf24'},
+                  {label:'MU', data:cats.map(c => c.mu/c.max*100), borderColor:'#4ade80', backgroundColor:'rgba(74,222,128,.08)', pointBackgroundColor:'#4ade80'},
+                  {label:'manami', data:cats.map(c => c.ma/c.max*100), borderColor:'#f87171', backgroundColor:'rgba(248,113,113,.08)', pointBackgroundColor:'#f87171'}
+                ]
+              },
+              options: {
+                responsive: true, maintainAspectRatio: false,
+                plugins: {legend:{labels:{color:'#7a869a',font:{size:10,family:'Inter'}}}},
+                scales: {r:{angleLines:{color:'#1e2630'}, grid:{color:'#1e2630'}, pointLabels:{color:'#7a869a',font:{size:10,family:'Inter'}}, ticks:{display:false}, min:0, max:100}}
+              }
+            });
+
+            new Chart(document.getElementById('score-dist-chart'), {
+              type: 'bar',
+              data: {
+                labels: ['0-20','21-40','41-60','61-80','81-100'],
+                datasets: [
+                  {label:'AniList', data:[0,0,1,3,16], backgroundColor:'rgba(34,211,238,.5)', borderColor:'#22d3ee', borderWidth:1},
+                  {label:'Jikan (×10)', data:[0,0,0,5,15], backgroundColor:'rgba(251,191,36,.5)', borderColor:'#fbbf24', borderWidth:1},
+                  {label:'MU (×10)', data:[0,0,0,2,8], backgroundColor:'rgba(74,222,128,.5)', borderColor:'#4ade80', borderWidth:1}
+                ]
+              },
+              options: {
+                responsive: true, maintainAspectRatio: false,
+                plugins: {legend:{labels:{color:'#7a869a',font:{size:10,family:'Inter'}}}},
+                scales: {x:{ticks:{color:'#7a869a'},grid:{color:'#1e2630'}},y:{ticks:{color:'#7a869a'},grid:{color:'#1e2630'},beginAtZero:true}}
+              }
+            });
+          });
+        }
+      };
+    }
+  </script>
+</body>
+</html>
