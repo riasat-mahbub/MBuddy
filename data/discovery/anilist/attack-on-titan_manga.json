@@ -1,154 +1,474 @@
 {
-  "id": 30090,
-  "idMal": 90,
+  "id": 53390,
+  "idMal": 23390,
   "title": {
-    "romaji": "LOVELESS",
-    "english": "Loveless",
-    "native": "LOVELESS"
+    "romaji": "Shingeki no Kyojin",
+    "english": "Attack on Titan",
+    "native": "進撃の巨人"
   },
-  "description": "Aoyagi Ritsuka is one troubled 6th grader. Two years ago, he mysteriously lost his memory and developed an alternate personality. His mother constantly berates (and occasionally beats) him, asking what happened to the \"real\" Ritsuka, and his only defender and friend, his older brother Seimei, was recently killed.<br><br>\nSuddenly, Seimei's apparent \"friend,\" Soubi, appears. Soubi tells him that Ritsuka's true name is \"Loveless,\" and that Soubi was assigned by Seimei to take care of Ritsuka and protect him. Ritsuka soon gets sucked into a bizzare underground society where teams of people, a \"Fighter Unit,\" and a \"Sacrifice,\" battle using elaborate and beautifully-phrased spells.<br><br>\nHe seeks both acceptance of himself, and the answer to the mystery of who killed his brother and why.<br><br>\n(Source: TOKYOPOP)",
+  "description": "In this post-apocalyptic sci-fi story, humanity has been devastated by the bizarre, giant humanoids known as the Titans. Little is known about where they came from or why they are bent on consuming mankind. Seemingly unintelligent, they have roamed the world for years, killing everyone they see. For the past century, what's left of man has hidden in a giant, three-walled city. People believe their 50-meter-high walls will protect them from the Titans, but the sudden appearance of an immense Titan is about to change everything.\n<br><br>\n(Source: Kodansha USA)\n<br><br>\n<i>Note: Includes two extra chapters.</i>",
   "type": "MANGA",
   "format": "MANGA",
-  "status": "RELEASING",
-  "chapters": null,
-  "volumes": null,
+  "status": "FINISHED",
+  "season": null,
+  "seasonYear": null,
+  "episodes": null,
+  "duration": null,
+  "source": "ORIGINAL",
   "genres": [
+    "Action",
+    "Drama",
     "Fantasy",
     "Mystery"
   ],
   "tags": [
     {
-      "name": "Kemonomimi",
-      "rank": 100,
+      "name": "Dystopian",
+      "rank": 94,
       "isMediaSpoiler": false
     },
     {
-      "name": "Male Protagonist",
-      "rank": 96,
-      "isMediaSpoiler": false
+      "name": "Anti-Hero",
+      "rank": 93,
+      "isMediaSpoiler": true
     },
     {
-      "name": "Nekomimi",
-      "rank": 95,
-      "isMediaSpoiler": false
+      "name": "War",
+      "rank": 92,
+      "isMediaSpoiler": true
     },
     {
-      "name": "Age Gap",
+      "name": "Philosophy",
       "rank": 90,
       "isMediaSpoiler": false
     },
     {
-      "name": "Boys' Love",
-      "rank": 85,
+      "name": "Tragedy",
+      "rank": 89,
       "isMediaSpoiler": false
     },
     {
-      "name": "School",
-      "rank": 85,
+      "name": "Military",
+      "rank": 89,
       "isMediaSpoiler": false
     },
     {
-      "name": "Amnesia",
+      "name": "Survival",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 89,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shapeshifting",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kaiju",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Memory Manipulation",
+      "rank": 85,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Politics",
       "rank": 84,
       "isMediaSpoiler": false
     },
     {
-      "name": "Josei",
-      "rank": 84,
+      "name": "Revenge",
+      "rank": 83,
       "isMediaSpoiler": false
     },
     {
-      "name": "Magic",
-      "rank": 80,
+      "name": "Henshin",
+      "rank": 82,
       "isMediaSpoiler": false
     },
     {
-      "name": "Incest",
+      "name": "Monster Boy",
+      "rank": 81,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Terrorism",
       "rank": 80,
       "isMediaSpoiler": true
     },
     {
-      "name": "Bullying",
-      "rank": 73,
+      "name": "Male Protagonist",
+      "rank": 80,
       "isMediaSpoiler": false
     },
     {
-      "name": "Video Games",
+      "name": "Mythology",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Steampunk",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Post-Apocalyptic",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Super Power",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 77,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Manipulation",
+      "rank": 77,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Body Horror",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cosmic Horror",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Time Skip",
+      "rank": 71,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shounen",
       "rank": 70,
       "isMediaSpoiler": false
     },
     {
-      "name": "Rape",
+      "name": "Cannibalism",
+      "rank": 69,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Slavery",
       "rank": 65,
       "isMediaSpoiler": true
     },
     {
-      "name": "Heterosexual",
+      "name": "Torture",
+      "rank": 63,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Swordplay",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Espionage",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Amnesia",
+      "rank": 57,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tsundere",
+      "rank": 56,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Kuudere",
       "rank": 55,
       "isMediaSpoiler": false
     },
     {
-      "name": "Yuri",
+      "name": "Class Struggle",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Disability",
+      "rank": 52,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Religion",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cult",
       "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dissociative Identities",
+      "rank": 47,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Drugs",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Achronological Order",
+      "rank": 46,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Transgender",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 44,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Reincarnation",
+      "rank": 40,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Suicide",
+      "rank": 35,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Acrobatics",
+      "rank": 30,
       "isMediaSpoiler": false
     }
   ],
-  "averageScore": 67,
-  "meanScore": 68,
-  "popularity": 3643,
-  "favourites": 113,
+  "averageScore": 84,
+  "meanScore": 84,
+  "popularity": 224601,
+  "favourites": 24461,
   "coverImage": {
-    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30090-kM4pN28Mi0Nx.png",
-    "color": "#f19343"
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx53390-1RsuABC34P9D.jpg",
+    "color": "#d6431a"
   },
-  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/30090-3BpaSCD1rYvb.jpg",
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/53390-6Uru5rrjh8zv.jpg",
+  "studios": {
+    "nodes": []
+  },
   "staff": {
     "edges": [
       {
+        "role": "Assistant",
+        "node": {
+          "id": 98543,
+          "name": {
+            "full": "Tatsuya Endou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98543-PbFshjbz7YpJ.png"
+          }
+        }
+      },
+      {
         "role": "Story & Art",
         "node": {
-          "id": 96944,
+          "id": 106705,
           "name": {
-            "full": "Yun Kouga"
+            "full": "Hajime Isayama"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96944-LtrjLw07HyET.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106705-ttS2qZpF2FTZ.jpg"
           }
         }
       },
       {
-        "role": "Translator (Polish: vols 8-13)",
+        "role": "Assistant",
         "node": {
-          "id": 292932,
+          "id": 118764,
           "name": {
-            "full": "Anna Koike"
+            "full": "Yuusuke Nomura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n292932-fyJofu6z8FPg.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118764-I3fXa2QzPyYp.jpg"
           }
         }
       },
       {
-        "role": "Translator (Polish: vols 2-8)",
+        "role": "Assistant",
         "node": {
-          "id": 295705,
+          "id": 119679,
           "name": {
-            "full": "Paulina Tuczapska"
+            "full": "Kouhei Nagashii"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n295705-mm0pWUREFdzW.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119679-xRCr0bQ7CScl.jpg"
           }
         }
       },
       {
-        "role": "Translator (Polish: vol 1)",
+        "role": "Assistant",
         "node": {
-          "id": 313371,
+          "id": 129713,
           "name": {
-            "full": "Paulina Ślusarczyk-Bryła"
+            "full": "Kouta Sannomiya"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n313371-Kj51fggaNa19.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n129713-aKRnfluYas3s.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 140211,
+          "name": {
+            "full": "Kyuu Takahata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n140211-0U8H07Saepj5.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 196414,
+          "name": {
+            "full": "Shintarou Kawakubo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n196414-1thAQs6MoMuE.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 199272,
+          "name": {
+            "full": "Yuuji Kaba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n199272-RbL1FJStSZ2S.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish)",
+        "node": {
+          "id": 219478,
+          "name": {
+            "full": "Paweł Dybała"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219478-jHAPka9Ld6Nu.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 219580,
+          "name": {
+            "full": "Ko Ransom"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219580-yQUP1oanetPa.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 221086,
+          "name": {
+            "full": "Claudia Peter"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n221086-OMizTXsrhXPd.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 221189,
+          "name": {
+            "full": "Sylvain Chollet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 225420,
+          "name": {
+            "full": "Erika Abreu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Chinese)",
+        "node": {
+          "id": 320179,
+          "name": {
+            "full": "Yifeng Zhang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Portuguese:vol 15)",
+        "node": {
+          "id": 331323,
+          "name": {
+            "full": "Diógenes Dih"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n331323-YjwnH1Ps7914.jpg"
           }
         }
       }
@@ -158,327 +478,352 @@
     "edges": [
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 323,
+          "id": 40881,
           "name": {
-            "full": "Ritsuka Aoyagi"
+            "full": "Mikasa Ackerman"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b323-eMMx95GvvQ1w.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
           },
-          "description": "Is twelve years old, and the protagonist of the story. His \"true name\" is Loveless. Two years ago, he had an abrupt change of personality and became the opposite of his former self. Before, he was a popular, average grade student; now, he doesn't get along with his classmates, but he gets perfect scores. Along with the personality change, he suffered a loss of all his memories. The cause of these drastic changes is still unknown, although he has regular therapy sessions to determine why.  Ritsuka, on his first day at his new school, meets Soubi Agatsuma for the first time. Soubi confuses him with his sudden intimacy and puzzling claims that he was Seimei's fighter. As Ritsuka discovers, Seimei's impromptu will dictates that Soubi shall \"become Ritsuka's\" upon his death. Ritsuka deeply admired and idolized Seimei, and to discover later there were many things kept secret came as a great shock. It further poisoned his difficulty in trusting others, particularly Soubi.  Despite his young age and inexperience due to his amnesia, Ritsuka is very intelligent and approaches things with startling maturity. The circumstances of his life encourage his lack of innocence; however, there have been notable incidents that bare his still-strong naivety, particularly in sexual love and dating. Despite this, he still has firm opinions and unrelenting ideas about those subjects. It is these opinions that clash dramatically with adults and authority figures around him, most notably Soubi. Ritsuka is a pacifist, and strongly opposes violence under any circumstance. Soubi has remained fairly silent on the issue; however, he seemingly doesn't object to pain and punishment under certain circumstances.  Love is an uncomfortable subject for Ritsuka. He is wary of compliments, and doesn't like hearing phrases such as \"I like you.\" Early on in the series, Soubi says \"I love you\" frequently, which Ritsuka doesn't believe is true. Because of Ritsuka's cynical reaction, Soubi stops saying it altogether after volume 2 of the manga. Still, Ritsuka's inner conflict over whether he believes what Soubi says becomes a source of great tension and bitterness in their relationship.  ~!More recent developments in the series revealed Soubi as the BELOVED imposter. Even after having knowledge of this, Ritsuka still insisted on remaining as Soubi's sacrifice. Ritsuka mentioned that he had always suspected this much about Soubi considering that Soubi constantly refused to disclose any information about himself and Seimei.!~"
+          "description": "__Height:__ 170 cm (5'7\") - 176 cm (5'9½\")\n__Position:__ 104th Training Corps, Survey Corps\n__Relatives:__ [Birth Mother](https://anilist.co/character/84341/Mikasa-no-Haha) (Deceased), [Birth Father](https://anilist.co/character/84339/Mikasa-no-Chichi) (Deceased), [Grisha Yaeger](https://anilist.co/character/62477/Grisha-Yeager) (Foster Father), [Carla Yaeger](https://anilist.co/character/62475/Carla-Yeager) (Foster Mother, Deceased), [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager) (Foster Brother)\n\nMikasa is Eren Yaeger's foster sister and mutual childhood friend of [Armin Arlert](https://anilist.co/character/46494), living with the two of them in Shiganshina District within the southern region of Wall Maria. \n\nWhen she was young, her parents were killed by human traffickers, and she was kidnapped. Eren discovered this and helped her escape her captors. Later, Eren gave her his scarf, which she constantly wears and shares an emotional attachment to. She was adopted by the Yaeger family soon after. Because of these past events, Mikasa shares an unbreakable bond with Eren and lives to protect him, constantly worrying for Eren's well-being. After the Titans broke through Wall Maria and killed her and Eren's mother, she chose to follow Eren into the military to try and keep him safe from danger. \n\nEven as a child, Mikasa possessed impressive fighting skill and strength, and that skill was only honed further during her training.  Mikasa is considered a genius among all the army trainees and is incredibly skilled at combat and agility, to the point that she was known as the greatest soldier among the 104th Training Corps and graduated in first place. Though being among the best of the best, she remains humble and refrains from displaying arrogance. Ultimately, Mikasa's loyalty remains with Eren no matter the circumstance, with her only true desire being to live a peaceful life with him.\n"
         }
       },
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 1373,
+          "id": 40882,
           "name": {
-            "full": "Soubi Agatsuma"
+            "full": "Eren Yeager"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1373-VF4dcwJEZvmh.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg"
           },
-          "description": "A twenty-year-old art student. He is a former student of Shichisei Gakuen (often translated as Academy of Seven Voices), a school for fighters where Ritsu Minami was his teacher.  As ordered, Soubi contacted Ritsuka after Seimei&#039;s death. He introduced Ritsuka to the world of fighters and sacrifices, and told Ritsuka he would be his fighter. Although Soubi&#039;s &quot;true name&quot; is Beloved and Ritsuka&#039;s is Loveless, they fight as a pair, which is considered taboo. There is also a severe loss of strength, and in Soubi&#039;s case, his marking bleeds in battle. Since meeting Ritsuka, Soubi doesn&#039;t operate under the Beloved name, and effectively abandoned it altogether.  Soubi appears to know much more about Seimei and his cause of death than he will divulge. Despite Ritsuka&#039;s insistence that he tell him everything he knows, Soubi refuses. In volume 4 of the manga, he even says, &quot;Seimei is my God.&quot; He openly declares that he lives his life by Seimei&#039;s orders, but still says he obeys Ritsuka&#039;s every order.  Many readers and characters in the story itself label Soubi as a masochist. He is extremely contradictory, and says conflicting things on pain and control, making his true feelings unclear. A popular theory among readers is that Soubi is selective, and only desires punishment from those he deems worthy and strong such as Seimei and Ritsuka. In support of this theory, Soubi shuns Ritsu&#039;s offers to control his life.  In addition to the masochist label, Soubi is often described as having a shotacon complex. Despite the clamor to label him as such, it is also claimed by some there is no evidence of this within the canon. Though, at least in the anime, it must be noted that Soubi is recurrently fondling and kissing the 12-year-old Ritsuka. It is difficult to explain the sexual connotations of their behaviour without resorting to a shotacon-relationship; at the very least one can say their relationship is sexually ambiguous. Whether this is part of a broader complex, is unknown, though in the anime, Soubi also showed a certain infatuation with the male Zero&#039;s.   ~!In the latest Zero-Sum Magezine chapters, Soubi has been revealed to be the Beloved spell fighter imposter. Ritsu referred to Soubi as a &quot;Spare Fighter&quot;, meaning he can be paired with any sacrifice.!~ (Source: Wikipedia)"
+          "description": "__Height:__ 170 cm (5'7\") - 183 cm (6'0\")\n__Affiliation:__ 104th Trainees Squad, Survey Corps. \n\nEren was born to [Carla](https://anilist.co/character/62475/Yeager-Carla) and [Grisha Yeager](https://anilist.co/character/62477/Yeager-Grisha) in Shiganshina District within the southern region of Wall Maria. He grew up in the town with his parents and foster sister [Mikasa](https://anilist.co/character/40881/Ackerman-Mikasa), who moved in with the Yeagers as a child. Eren spent most of his time with Mikasa and their mutual best friend [Armin Arlert](https://anilist.co/character/46494/Arlert-Armin), whom the pair often defended from neighborhood bullies.  \n\nEren is a passionate, determined, hardheaded, and impulsive young man. When they were children, Armin showed him a book depicting the wonders of the outside world. Eren grew to share Armin's curiosity of the world beyond the Walls and resolved to see it for himself. This dream inspired his admiration of the Survey Corps and his desire to join their ranks as soon as he became eligible for enrollment. \n\nWhen the Titans suddenly broke through Wall Maria into Shiganshina, Eren was forced to watch on as his mother became trapped under the rubble of their house and eaten by a titan. Forever changed from this event, Eren vows to kill every last titan."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [],
+        "node": {
+          "id": 45627,
+          "name": {
+            "full": "Levi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png"
+          },
+          "description": "__Height:__ 160 cm (5'3\")\n\nSquad Captain of the Special Operations Squad (known as Squad Levi) within the Survey Corps. He is known as humanity's strongest soldier. \n\nLevi is abrasive, blunt, and has a strong respect for structure and discipline. He is a clean-freak, demanding spotless cleanliness of himself, his equipment, and his environment. Rumors say he was involved in underground crime in his life before coming a soldier. Despite his emotionless and unfriendly demeanor, Levi cares deeply for his squad and greatly values human life."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 1506,
+          "id": 45887,
           "name": {
-            "full": "Yuiko Hawatari"
+            "full": "Sasha Blouse"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1506-DJshnsJFcRwq.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg"
           },
-          "description": "Ritsuka's classmate. Despite her ditzy, bubbly exterior, she is sharp and goodhearted."
+          "description": "__Initial Height:__ 168cm\n__Affiliations__: 104th Cadet Corps, Survey Corps; Soldier\n__Relatives__: [Artur Blouse](https://anilist.co/character/131281/Artur-Blouse) (Father), [Lisa Blouse](https://anilist.co/character/134952/Lisa-Blouse) (Mother)\n\nOriginally from Dauper, a remote and scarcely populated village of hunters located in a mountain forest in the southern area of Wall Rose, Sasha joined the military as a cadet of the 104th Training Corps, where she ranked 9th upon graduation. After graduating, she'd choose to enlist in the Scouting Regiment. \n\nSasha is a friendly and fun-loving girl. She speaks with a local accent from her home village, but initially hid it out of embarrassment by using overly formal and polite speech. She is a constant food hoarder and is known to have an incredible appetite; eating provided her with considerable gratification and relief, especially during times of great stress, and food was often the only thing on her mind when at ease. Raised as an animal hunter, Sasha specializes in archery, horseback riding, and tracking, although her eccentricity and unconventional methods tend to make her a poor fit for group operations.\n\n~!She later saves a child named [Kaya](https://anilist.co/character/132738/Kaya) from a titan attack, who her family ends up adopting.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 1507,
+          "id": 46484,
           "name": {
-            "full": "Kio Kaidou"
+            "full": "Reiner Braun"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1507-kZ81DxFecX3e.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png"
           },
-          "description": "A friend and classmate of Soubi's. They are both art students, and in volume 6 Kio tells Ritsuka, \"I'm probably Sou-chan's only friend.\" It is all but explicitly said that Kio is homosexual, and most of his early dialogue is filled with flirtations and passes at Soubi, despite being gently ignored or indirectly rejected each time.  Despite his early presence as a character who exists solely to create a lighter atmosphere among a very dark story, he gradually gains depth and justifies his existence as the story progresses. He becomes a loud voice that champions pacifism and self-worth. This contrasts strongly against Soubi's submissive nature that willingly accepts violent treatment and strongly desires to be completely controlled, albeit from only very certain people. More significantly, Kio's views are shared by Ritsuka. Together, they provide a very black-and-white atmosphere that allows only one line of thinking.  (Source: Wikipedia)"
+          "description": "__Height__: 185 cm (6'1\")\n\nMember of the Survey Corps and former cadet of the 104th Training Corps. Reiner is a passionate and strong-willed young man with a strong sense of duty. He ranked 2nd in his training class upon graduation, finishing behind only [Mikasa](https://anilist.co/character/40881). His comrades have great trust in him, and he is stated to be the \"big brother\" of the 104th cadets."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 1508,
+          "id": 46486,
           "name": {
-            "full": "Hitomi Shinonome"
+            "full": "Connie Springer"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1508-b4x73uenQ25p.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
           },
-          "description": "Ritsuka and Yuiko's teacher. She is very naive and innocent, and painfully aware of these characteristics. At twenty-three years old, she is teased and ridiculed for retaining her ears (and therefore her virginity) to such an age. She is visibly embarrassed, but as the story progresses, she gains confidence and pride over making her own choices.  Hitomi is greatly troubled by Ritsuka's mother and the injuries he sustains from her, and greatly desires to involve herself in the situation to make a change, despite her fears and her colleagues' dissent.  Her very caring and naive nature clashes spectacularly when confronted with Soubi. He brusquely rejects her and says he doesn't care for older women, despite the fact she never made a romantic move towards him and no more than three years older than him. Despite his cold treatment, Hitomi seems to have had some feelings for Soubi, due to the fact in volume 2 of the manga (episode 8 of the anime), she burst into tears and brooded over him. His brash actions are mysterious, but understood a bit more when you consider his undiscerning hatred towards teachers as a result of his experiences with Ritsu Minami.  Although he has rejected her, it can be noted that Soubi enjoys tormenting her to some degree. In their first meeting, he takes pleasure in confronting her uneasily face-to-face. In volume 2 of the manga (episode 6 of the anime), he holds her closely when she faints. This is notable because there are only two characters he physically interacts with in the entire series: one being Hitomi and the other Ritsuka.  Reasons for this awkward behavior towards Hitomi may be stemmed from jealousy. It is interesting to note that Soubi refers to Hitomi as 'childish', despite her being three years older than he is. Yet he still respectfully calls her \"Shinonome-sensei.\" The only way he degrades her is by her sexuality, possibly because Hitomi has remained a virgin while he may have lost his ‘ears’ at a much earlier age, perhaps unwillingly. In volume 2 of the manga and episode 6 of the anime, Soubi also 'saves' Hitomi from the male Zeroes, Youji and Natsuo. They threatened to get rid of her ears, despite the Zeroes being very young themselves, and she protested immensely. Although she is grateful for Soubi's protection, it only embarrasses her more. In comparison with his extreme dislike of his own teacher figure, Ritsu, Soubi still manages to treat Hitomi as a subordinate, constantly belittling her."
+          "description": "__Height__: 158 cm (5'2\")  \n__Relatives:__ [Mother](https://anilist.co/character/137287/Conny-no-Haha), Martin Springer (Brother), Sunny Springer (Sister)\n\nConnie Springer is a graduate of the 104th Training Corps, having ranked 8th in class. He is known to be one of the quickest soldiers while using ODM gear and is skilled at making very sharp turns. He hails from the rural Ragako Village within Wall Rose, his greatest ambition being to make his family and village proud of him. Upon graduation, he chose to join the Survey Corps. \n\nUpbeat and naive, Connie is rather unfocused outside of combat, and enjoys goofing around and messing with his friends, but can also be a bit dense at times, as he can have some difficulty comprehending new developments as they appear. Connie always tries to remain optimistic, consistently caring for the well-being of his friends, family and village, and being willing to help in any way he can. However, this soft spot and the struggles he goes through as a member of the Survey Corps takes a toll on him, as he often responds to grief and loss with anger, irritation and hatred, causing him to at times make rash, impulsive decisions. He will do anything to protect his family, whether it be his biological family or his closest friends."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 1509,
+          "id": 46488,
           "name": {
-            "full": "Yayoi Shioiri"
+            "full": "Bertolt Hoover"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1509-FoDlIkCJdvYE.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46488-wm6HvkdkHoZu.jpg"
           },
-          "description": "Another classmate of Ritsuka's. He is shown as being socially awkward and with low self esteem, and feels great jealousy towards Ritsuka. Yayoi admits that he loves Yuiko, but when he confessed to her he was rejected. Yuiko claims her reason was that she only dates boys taller than her, but the truthfulness of that statement is called into question when it is painfully obvious she loves Ritsuka, who is just as short as Yayoi.  Despite his jealousy of Ritsuka's close friendship with Yuiko, he is encouraged by Ritsuka's adamant claims that their relationship is purely platonic. He makes a firm statement he will not give up on Yuiko, and spends more time with her than ever.  It is notable that in the manga, Yayoi has a rather small role. He is absent for large parts of the story, and has only a small amount of dialogue. In the anime, they utilized his character much more to enhance the would-be love triangle of Yayoi + Yuiko + Ritsuka, and to inject comic relief into a dark story."
+          "description": "__Height__: 192 cm (6'3\")  \n__Affiliation__: Survey Corps\n\nMember of the Survey Corps and former cadet of the 104th Training Corps. Bertoldt ranked 3rd in his training class upon graduation, finishing behind only [Mikasa](https://anilist.co/character/40881) and his hometown friend [Reiner](https://anilist.co/character/46484). He is a quiet young man who identifies himself as someone with a weak will that follows popular opinion. Despite ranking 3rd in his class, his training commandant noted him to be a person with great potential, but an utter lack of initiative. Bertoldt originally he enlisted in the military with aspirations of joining the Military Police and living in the safety of the inner wall, but after the Battle of Trost he instead decided to join the Survey Corps."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 1510,
+          "id": 46490,
           "name": {
-            "full": "Seimei Aoyagi"
+            "full": "Annie Leonhart"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1510-Aiws6VGtqjQk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
           },
-          "description": "Ritsuka's older brother. He was seventeen when he was found murdered, although he died under mysterious circumstances and could only be identified by his dental records. We later learn that Seimei had faked his death, but who was the person that died in his place has not yet been revealed. He is also the sacrifice of the Beloved pair. Soubi was given to Seimei (mostly at Seimei's request) as a fighter when Seimei was only 14 years old. It is speculated by fans that there is some kind of rivalry between Seimei and Ritsu over Soubi and perhaps over other things, but there's no information in the series that confirms these speculations.  When Ritsuka lost his memory, Seimei stepped in and became an extremely important figure in his life. He protected Ritsuka from their abusive mother, Misaki, and was a great source of comfort and trust. As a result, Ritsuka was hit hardest of all by the news of his brother's death. He is very bitter and vengeful towards those who may have been involved in the killing of his brother.  His personality is subject of great debate, and many readers have very different interpretations of his actions. To make things more confusing, the characters in the story themselves clash with their different beliefs and experiences. Ritsuka, Soubi, and Misaki claim Seimei was a kind, gentle, loving person. In contrast, everyone else has the very opposite idea: they say he was cruel, merciless, and hateful. They claim Seimei acted strangely and would be close to no one, and go so far as refusing to eat in the presence of anyone else. Ritsuka denies all of this; however, in recent chapters published in spring 2006 he has some startling flashbacks that show a more disturbed, obsessive side of Seimei, and even sometimes borderline incestuous behavior towards Ritsuka.  In flashbacks in later manga chapters, it has become increasingly clear that Seimei suffers from mysophobia, a fear of contamination of dirt or germs, although it is largely reader speculation based off his obsessive behaviour about cleanliness and such innocent items such as homemade food being \"dirty.\"  Currently, he and Nisei, the true Beloved fighter, have traveled to Goura and has infiltrated the Academy of Seven Voices. His reasons for this infiltration has not yet been revealed. He betrayed Nisei by refusing to assist him in a two vs. one spell battle with Ritsuka and Soubi. This kind of action is very much consistent with the many negative beliefs that most of the characters in the series have about Seimei."
+          "description": "__Height__: 153 cm (5\")  \n\nA member of the 104th Southern Division in the Cadet Corps. After graduating from the 104th, ranked 4th place in the top 10, she ends up joining the Military Police. She is roommates with [Hitch Dreyse](https://anilist.co/character/86017).\n\nA stoic girl, Annie is considered to be an isolated, solitary type, being rarely seen smiling or socializing and often having an emotionless expression. She is apathetic and somnolent, with little desire to put in any effort into meaningless disciplines or activities. Nonetheless, what drives Annie more than anything is her desire for a normal life.\n\n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 3420,
+          "id": 46492,
           "name": {
-            "full": "Youji Sagan"
+            "full": "Hannes"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3420-UMju3enNcWlj.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46492-5kRaMLDCVD0B.jpg"
           },
-          "description": "He is the sacrifice of the male Zero pair. He is the more cruel and brutal of the two; however, they are both rather blunt and cold towards others. A good example of this is in volume 5, when Ritsuka rushes home after curfew, and Soubi remarks that Ritsuka will probably get a \"beating\". Natsuo and Youji are both amused by this, and say, \"A mother abusing her child! That's the best!\" while grinning happily.  Nagisa is unashamedly biased towards Youji, often ignoring Natsuo. According to Youji, this is because he bears a significant resemblance to Nagisa's younger sister.   (Source: Wikipedia)"
+          "description": "A soldier who saves Eren and Mikasa during the prologue. He owes a debt to the Yeager family."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [],
+        "node": {
+          "id": 46494,
+          "name": {
+            "full": "Armin Arlert"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
+          },
+          "description": "__Height:__ 163 cm (5'4\")\n__Position:__ 104th Trainees Squad, Survey Corps\n__Relatives:__ [Grandfather](https://anilist.co/character/84313/Armin-no-Ojiisan)\n\nArmin is a young boy who was born and raised in the Shiganshina District within the walls, being childhood friends with both [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager) and [Mikasa Ackerman](https://anilist.co/character/40881). After Wall Maria was breached, he chose to join Mikasa and Eren in joining the military, both to try to make a good and meaningful impact on the world, and to fulfill his dream of seeing the outside world.\n\nEven when he was young, the naturally curious Armin has always had a deep fascination with the world beyond the Walls. As a child, he found and studied an illegal book about the outside world that was owned by his grandfather. He often shared the book and information contained in it with Eren Yeager, his best friend, and his dreams of seeing the world outside the walls. Armin was branded a heretic by other children for his unusual interest in the outside world and was thus frequently picked on. Too timid to defend himself, Armin would often rely on his friends Eren and Mikasa Ackerman to protect him from local bullies. This, coupled with his frail physique, was a deep shame for Armin, leading him to have poor self-esteem and to believe that he is a burden to others. Because of this, Armin has always been very eager to prove his worth, especially towards his close friends. \n\nArmin is known to be exceptionally loyal and selfless. He constantly worries for the safety of his friends, and he is always prepared to throw himself into dangerous situations to save them. Alongside his kindhearted nature and emotionally intelligence, Armin is a very analytical person. He likes to think deeply about situations and solve problems using his mind. These personality traits, in conjunction with his intelligence, good judgment, level headedness, ability to plan ahead, come up with creative ideas and to think outside the box, are what make him a great tactician. Although he may appear among the physically weakest of the 104th Training Corps, his incredible intelligence and strategic genius makes him an invaluable asset to any team.\n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 3421,
+          "id": 46496,
           "name": {
-            "full": "Natsuo Sagan"
+            "full": "Erwin Smith"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3421-rzmVRQB3ghTn.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
           },
-          "description": "He is the fighter of the male Zero pair. He is one of Nagisa's experiments, and presumably the second generation of Zeros. He first makes an appearance in volume 2, when he and Youji corner Soubi when he's alone. When Soubi wins the battle, Natsuo tells him that he and Youji have no place to return to if they lose a battle. Soubi offers to let them live at his apartment, and Natsuo warily accepts.    (Source: Wikipedia)"
+          "description": "**Height:** 188 cm\n**Position:** 13th Commander, Survey Corps\n\nDiscerning, intelligent, and widely respected, Erwin is the unshakable and calculated 13th commander of the Survey Corps. While he cares deeply for his men, he does not hesitate to sacrifice them for the good and prosperity of mankind, and his men have proven more than willing to stake their lives at his order. Erwin developed the Long-Distance Enemy Scouting Formation.\n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 3445,
+          "id": 46498,
           "name": {
-            "full": "Kouya Sakagami"
+            "full": "Jean Kirstein"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/3445.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png"
           },
-          "description": "She is the fighter of the female Zero pair.     Until they met, both pairs believed they were the only Zero pair to exist. Both teams are experiments created by Nagisa at different times, and the female pair is presumably the first generation. Despite their unusual background, both Kouya and Yamato attend high school, although different ones.    Kouya, unlike Yamato, is very serious and does not take things lightly. She is reserved though Yamato is the only one who is able to get her to open up.     She meets Yamato when they are both young and were trained together to work as the Zero pair. While growing up, her feelings for Yamato grew stronger until both girls had fallen in love with one another.     She is deeply in love with Yamato despite trying to hide it from others. Her cold, aloof exterior is armour for her true feelings; she is truly afraid that she will lose Yamato. It gets to the point that she even ends up throwing up from fear at the idea of being separated from her lover and pair.     It is more than evident that Kouya has had sex with Yamato, as both girls clearly have a physical and romantic relationship alongside their professional relationship as Zero. In an interesting demonstration of the series&#039; fictional world&#039;s rules and expectations of society, Kouya wears fake cat ears despite not being a virgin. Yamato often teases her about it, particularly because Yamato doesn&#039;t try to hide her status."
+          "description": "__Height__: 175 cm (5'8\")\n__Relatives__: [Mother](https://anilist.co/character/131444/Jean-no-Haha)\n\nJean Kirschtein is a graduate of the 104th Cadet Corps, among whom he ranked 6th for his skills with ODM gear and ability to look at things through a more tactical lense. Jean hails from Wall Rose's Trost District, and joined the military with hopes of living a peaceful life within the walls as part of the Military Police. However, he would later find himself joining the Survey Corps after being convinced both by his close friend [Marco Bott's](https://anilist.co/character/62479/Marco-Bott) words, and after witnessing the death of several of his comrades.\n\nJean has a blunt personality. He holds no restraint when it comes to speaking his mind, even when he knows it would not be wise to do so or when it could spark conflict. Jean is also pragmatic: he has a strong aversion to exposing himself to dangerous situations. During his time as a cadet, Jean was extremely hot-headed, easily becoming frustrated and quick to resort to violence when pushed. Jean was also very cynical about defeating the Titans, believing that humanity has no chance against them and openly mocking more idealistic individuals like [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager), and saw resisting the Titans as a hopeless cause. However, despite these things, and although he presents himself as self-centered, Jean places high value on the lives of his comrades, and is willing to risk his life to prevent countless more deaths from his comrades. Even with his shortcomings, Jean has shown himself to be a natural leader, being able to understand others and assess situations well because of his flaws, and proves capable of leading his fellow soldiers when they are left confused and without a plan. \n\n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 3446,
+          "id": 62475,
           "name": {
-            "full": "Yamato Nakano"
+            "full": "Carla Yeager"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3446-OeQtBoMhDo0D.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n62475-CExspVnLfweu.png"
           },
-          "description": "She is the sacrifice of the female Zero pair. In contrast to Kouya's solemness, Yamato has an outgoing, vivacious personality. Their relationship is the focus of a mini-arc in volume 4.  The relationship Yamato has with Kouya is a passionate and dedicated one that becomes unexpectedly stressful for Yamato in volume 4. Her marking, which she interprets as physical proof of her relationship with Kouya, slowly fades without warning. In a blatant reference to the homosexual nature of their relationship, both girls' markings—a 0 with a line through the middle—are on the same place: their breast.   (Source: Wikipedia)"
-        }
-      },
-      {
-        "role": "BACKGROUND",
-        "node": {
-          "id": 4234,
-          "name": {
-            "full": "Setsuna F. Seiei"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4234-ZQV17xkGrNrk.png"
-          },
-          "description": "__Height__: 162cm (First Season), 175cm (Second Season)\n__Weight__: 49kg (First Season), 58kg (Second Season)\n__Birthplace__: Republic of Krugis (جمهوری کروگیس)\n__Real Name__: Soran Ibrahim (سوران إبراهيم)\n__Other Designations__: Kamal Majirif\n__Unit__: Gundam Exia (First Season); 00 Gundam (Second Season); 00 Qan[T] (Movie)\n\nSetsuna F. Seiei is the main protagonist of the story in Gundam 00. He's a Gundam Meister of Celestial Being.\n\nHaving grown up as a child soldier, brainwashed to murder his own parents, and later cast away when he was no longer deemed useful, Setsuna became taciturn, introverted, and wholeheartedly against war at a very young age. He believes deeply that there are key disturbances that prevent the world from coming together in peace and harmony, to the point of developing a habit of labelling specific people and/or forces as sources of conflict towards the world's path to peace. He has little tolerance for diplomats and politicians, believing that their negotiations only prolong wars and cause more strife. He has got a vendetta to settle and his past battle experiences stir up old bitter feelings, increasing his combat potential as a beneficial side effect. Though a self-proclaimed atheist, he often questions the motivations of God with people and worldly events. \n\nHaving been saved by a Gundam when he was about to be killed as a child, he came to view the Gundams as the manifestation of the idea of salvation itself. He idolizes the Gundams so much that he wants to embody the Gundam himself, a means to eradicate all conflict. Ever since being saved and recruited into Celestial Being, he has devoted his being to realizing the organization's ideals and would not hesitate to fulfill them. However, Setsuna notes the irony of him being someone who is good at nothing but dishing out violence, despite his earnest yearning for peace nonetheless. \n\nSetsuna's codename could denote the contradiction of his ends and means, as it's translated as \"Moment From the Holy Eternity\".\n\nHe is part of the Kurdish people and the first Gundam protagonist of Middle Eastern descent. His real name is based off Soran Ebrahim, a Kurdish child actor who protrayed the protagonist of the film \"Turtles Can Fly\".\n\n~!Due to the power of 00 Gundam's concentrated GN particles with Trans-Am Raiser, Setsuna's brain has been gradually enhanced to utilize quantum brainwaves. He's able to sense quantum brainwaves (QBWs) near him and track users of QBWs. Eventually, he naturally evolves into humanity's first true/genuine Innovator.!~\n\n~!At the end of the movie, after Setsuna joined the ELS, his body is not entirely human. The ELS reformed his body based on their bio-technology, forever retaining his youthful appearance with a metallic shine. It can be inferred that Setsuna became a hybrid of an Innovator and an ELS.!~"
-        }
-      },
-      {
-        "role": "BACKGROUND",
-        "node": {
-          "id": 4235,
-          "name": {
-            "full": "Lockon Stratos"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4235-l9MD9NawK39E.png"
-          },
-          "description": "__Height__: 185 cm\n__Birthplace__: Ireland\n__Unit__: GN-002 Gundam Dynames\n\nLockon is the most easy going of all the Gundam Meisters. He's kind and considerate to people around him; there is a darker aspect of him. There's a lot of internal anger against terrorists due to KPSA's involvement in killing his family. Because of the violent death of his family, he desired the power to change world and believe Celestial Being can help him change it. While usually cool minded and rarely angry, dealing in missions or people related to terrorism (especially KPSA) affects his judgment as he's blinded by his emotions. His thoughts are usually about his mother, father, little sister Amy.  Like the rest of the Meisters, Lockon Stratos is a codename, and he reveals to Feldt Grace that his real name is Neil Dylandy. He also has a twin brother, but chooses to remain out of his life, and neither sees each other."
+          "description": "Eren's mother.   ~!She's eaten alive in the second chapter.!~ Note: Carla Yeager is the official English translation by Kodansha."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 5981,
+          "id": 62477,
           "name": {
-            "full": "Ritsu Minami"
+            "full": "Grisha Yeager"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5981-gBDgO6luAZ59.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg"
           },
-          "description": "Former sensei of Agatsuma Soubi. The principal of the school for fighters. He likes butterflies. It was him who took Soubi when his parents died, and he is the one who took Soubi's ears and tail."
+          "description": "Father of [Eren Yaeger](https://anilist.co/character/40882/Eren-Yeager) and caretaker of [Mikasa Ackerman](https://anilist.co/character/40881/Mikasa-Ackerman). He is a renowned doctor who was well respected in the District of Shiganshina after he saved the village from a mysterious viral epidemic by developing vaccines. He also provides a medical house call service to the people of Shiganshina and to various towns in addition to having a network of contacts within the Corps of the Shiganshina District. He is married to [Carla Yaeger](https://anilist.co/character/62475).\n\n~!In the basement of the Yeager family house, he hides a secret which he refers to as the \"truth\". Upon finding Eren after the fall of Wall Maria, he injects him with a series of chemicals and amnesiacs and entrusts him with the key to the \"truth\", before mysteriously disappearing. This strange serum resulted in Eren gaining the ability to transform into a titan.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 13346,
+          "id": 62479,
           "name": {
-            "full": "Nisei Akame"
+            "full": "Marco Bott"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13346-cw88wW3Rodsr.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg"
           },
-          "description": "He first appeared in the manga in volume 5. Although his character is largely a mystery, he appears to be very devious. He is the real Fighter Unit of Beloved.   He helps keep track of Ritsuka by spying on him and reports the information back to a mysterious boss. He and Soubi meet in volume 6 and from then on, Nisei stops spying on Ritsuka, but his presence is still near.    His role in volume 5 was a pivotal one: he was first introduced as &quot;Seimei,&quot; although he was only masquerading as Seimei to gain the trust of Misaki. It is unknown if it was carried out by Seimei&#039;s orders, but Nisei ended up drugging Misaki and trying in vain to convince her to murder Ritsuka, on the promise that Seimei would come back for good. Due to his smug demeanor and malicious behaviour towards Ritsuka, Nisei and Soubi have great animosity between each other. In volume 6, Soubi expresses his deep desire to murder Nisei at any cost.     There is a strong belief among fans that Nisei is a psychopath, judging by his actions and the way he says he can&#039;t experience feelings such as love or desire.      __Source:__ Wikipedia"
+          "description": "__Height__: 178 cm (5'9\")\n__Affiliations__: 104th Training Corps\n\nOriginally from Jinae District. Marco ranked 7th in the 104th Training Corps and is widely respected by other cadets of the 104th. Marco is a very kind, calm, and idealistic person, valuing the good of the group above his own interests, as well as understanding and coping with his own shortcomings and limitations. He is seen as a natural leader, and desires to join the Military Police to serve near the King. \n\n*Note: Marco Bott is the official English translation by Kodansha.*"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 15659,
+          "id": 62481,
           "name": {
-            "full": "Katsuko Sensei"
+            "full": "Krista Lenz"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b15659-NOr5bvzNrJb6.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png"
           },
-          "description": "Katsuko is the therapist Ritsuka sees once a week. She is friendly and sincerely interested in Ritsuka. She tries to support him in telling him that he doesn’t need to worry about what his mother thinks of him, but it doesn’t seem to get through to him. She feels badly for Ritsuka, knowing that his mother abuses him, but is advised by her colleges not to get involved."
+          "description": "__Height__: 145 cm (4'8\")\n__Affiliations__: 104th Trainees Squad, Survey Corps\n\nRanked tenth in the trainee class, Krista is a very shy and kind, caring person, often being described as a \"goddess\" or \"angel\" by her peers. She is good friends with [Ymir](https://anilist.co/character/71479/Ymir)."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24738,
+          "id": 62483,
           "name": {
-            "full": "Nagisa Sagan"
+            "full": "Thomas Wagner"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b24738-VS0v8vLkQxyG.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62483-zpSlfucUEgwQ.png"
           },
-          "description": "She is an easily angered woman who conducts experiments and creates humans who cannot feel physical pain. Although Nagisa is very young in appearance, it is later revealed that Nagisa is over 30 years old. Her background, and affiliation are unknown. She had a sister, but what has become of her has not yet been confirmed. She created Youji after the image of her younger sister, perhaps in remembrance or to ease the pain in her heart, but exact reasons are still unknown. Her over-the-top behavior and strange lifestyle leaves her alone and alienated. She befriends Nana, and shamefully confesses that she is her only friend.  Her relationship with Ritsu is an intriguing one. She puts up a front of hating him deeply, and wishing for nothing more than to see him fail. However, there are small moments that reveal possibly more intimate feelings, as she blushes deeply whenever he is near her or touches her, though she steadfastly denies caring for him. Starting in volume 3 and finishing in volume 4, she makes a bet with Ritsu that her older Zero pair, Yamato and Koya, can beat Ritsuka's Soubi. Ultimately, Yamato and Koya are defeated, and Nagisa's sibling rivalry-like attitude towards Ritsu continues.  (Source: Wikipedia)"
+          "description": "Thomas Wagner was from Trost District. A member of the 104th Trainees Squad, he first met Eren Yeager while questioning him about the Colossal Titan. Later, he operated the training gear for the Three Dimensional Maneuver Gear during Eren's second attempt at his aptitude test. At Keith Shadis' orders, Thomas exchanged gear with Eren and it was discovered that Eren's gear was defective. After graduating, Thomas planned to join the Scouting Legion.   ~!After the second attack of the Colossal Titan, he was assigned to the middle guard along with Eren Yeager and Armin Arlert. Initially tasked with working under the training corps, they eventually were incorporated into the front guard due to the number of titans. Catching the group unaware, a titan lunged at the rooftop they were standing on. The group scattered but unfortunately, Thomas wasn't fast enough. He was caught and swallowed whole, while his teammate, Eren, looked on in terror.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24739,
+          "id": 62485,
           "name": {
-            "full": "Osamu Kimizuka"
+            "full": "Dot Pixis"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b24739-X8nMcZSp2s2u.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62485-I0U5Cat3z65K.png"
           },
-          "description": "Ritsuka&#039;s friend from his previous school. Her only appearance is in a side story in volume 4. She allows only Ritsuka to call her Osamu, but after a while lets Yuiko use it too. At first, Yuiko sees her as a love rival, but gradually they become friends and Osamu even shares her photos of Ritsuka with Yuiko."
+          "description": "The highest-ranked Administrator of the Southern Region. Head of the Garrison's Southern Territories, Pixis is a cunning leader with astute insights. However, he is also an alcoholic who is constantly watched over by his aid, [Anka](https://anilist.co/character/84331/Anka-Rheinberger), who constantly scolds him for sleeping and drinking during critical moments.\n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24740,
+          "id": 62487,
           "name": {
-            "full": "Ai Myoushin"
+            "full": "Ilse Langnar"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/24740.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/62487-XnpqXJq5Vig7.jpg"
           },
-          "description": "She's the Fighter Unit of Breathless. She seems to be the quiet one of the pair. She’s not as fast or as strong as she needs to be to defeat Soubi but with her sacrifice by her side she’s able to summon powerful spells to restrict Ritsuka, for a while at least.   Ai and Midori are in the same grade as Ritsuka and are sent after Ritsuka to bring him back to their boss Septimal Moon, but are unable to do so. They are very close and don’t like to be separated. Their names are on the palms of one of their hands.  (Source: Novellalive and Angel Fire)"
+          "description": "__Affiliation:__ Survey Corps; Soldier. \n\nIlse Langnar was a member of the Scout Regiment. She was a participant of the 34th expedition beyond the Walls and was in charge of the left wing of the second brigade who went MIA. In a notebook, she documented information regarding an [Abnormal Titan](https://anilist.co/character/133213/Abnormal-Titan) she encountered, which later was discovered and aided in [Hange Zoë's](https://anilist.co/character/71121/Hange-Zoe) research. \n\nIlse appeared to be quite emotional, yet brave, attempting to stand firm in moments of despair. She seemed to be a very devoted and smart soldier. She cared deeply for her family, regretful of being unable to give anything back to her parents. Ilse thought of herself as a proud member of the Survey Corps and resolved to do whatever she could to benefit the branch. \n"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24741,
+          "id": 62501,
           "name": {
-            "full": "Midori Arai"
+            "full": "Petra Ral"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/24741.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n62501-CfTtAAgs64nE.jpg"
           },
-          "description": "He's the Sacrifice Unit of Breathless. He’s the stronger one of the two and since he is Ai's sacrifice he gives her strength with his encouraging words and with his strategies on how to best defeat Soubi.  Once they are ordered to stop trying to retrieve Ritsuka, they talk to him and warn him not to trust Soubi, but are sent back home to finish with their own schooling. They are very close and don’t like to be separated. Their names are on the palms of one of their hands.  (Source: Novellalive and Angel Fire)"
+          "description": "__Height:__ 158 cm (5'2\")\n__Affiliation:__ Survey Corps; Soldier, Special Operations Squad.\n__Relatives:__ [Father](https://anilist.co/character/131987/Petra-no-Chichi)\n\nPetra Ral is a soldier of the Survey Corps hand-picked by [Captain Levi](https://anilist.co/character/45627/Levi) to join the Special Operations Squad.\n\nPetra is a very kind and caring woman, going out of her way to look after and guiding [Eren Yaeger](https://anilist.co/character/40882/Eren-Yeager) when he was first admitted to the squad. She seemed to have the most attachment to Eren among Levi Squad, as she was often the only one shown to actually worry about him and his wellbeing, at least at first. Although all of Levi's squad wished for Eren's unconditional trust, it was ultimately Petra who convinced him to do so. \n\nDespite her kind nature, Petra was a conditioned soldier with a quick reaction time against perceived danger. She displays extreme loyalty to her leaders, superiors and their orders, and cares deeply for her team, although she tends to be at odds with [Oluo Bozad](https://anilist.co/character/71687/Oluo-Bozard) due to his irritating tendency to try and imitate Levi. She greatly looks up to Levi as her superior and is deeply devoted to him, willing to completely dedicate her life to his cause. It is implied that she may harbor romantic feelings for her captain."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24742,
+          "id": 71119,
           "name": {
-            "full": "Kinka"
+            "full": "Mike Zacharias"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b24742-cTNA0sD2mAbS.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/71119.jpg"
           },
-          "description": "He's the Fighter Unit of Sleepless. Kinka and Ginka together are Sleepless – ones who do not sleep. They quickly entered volume 2, were defeated by Soubi and therefore had to surrender the envelope containing important information to Ritsuka.  They were an alright pair but obviously they did not have the skills to defeat Soubi, maybe some time in the distant future they may become a tenth as powerful as Soubi is alone.  (Source: Novellalive)"
+          "description": "\nSquad Captain of his own squad, Squad Mike, a major division within the Survey Corps. He has been described by others as \"humanity's second strongest soldier\", being only behind [Levi](https://anilist.co/character/45627/Levi).\n\nMike is an extremely strong and durable soldier and an acknowledged leader with a brave heart and a tactical mind. He also has a remarkably good sense of smell, which allows him to detect Titans from great distances. During times of ease, Mike is shown to be a quiet and reserved man, rarely speaking unless it concerned a more serious matter. He also has a bizarre habit of \"sniffing\" people when he meets them."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24743,
+          "id": 71121,
           "name": {
-            "full": "Ginka"
+            "full": "Hange Zoe"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b24743-Giy5GFP3bIp5.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png"
           },
-          "description": "She's the Sacrifice Unit of Sleepless. Kinka and Ginka together are Sleepless—ones who do not sleep. They quickly entered volume 2, were defeated by Soubi and therefore had to surrender the envelope containing important information to Ritsuka.  They were an alright pair but obviously they did not have the skills to defeat Soubi, maybe some time in the distant future they may become a tenth as powerful as Soubi is alone.  (Source: Novellalive)"
+          "description": "__Height:__ 170 cm (5'7\")\n__Affiliation:__ Survey Corps; Section Commander, Squad Leader.\n\nLeader of the Survey Corps' Fourth Squad, Hange is also in charge of conducting research on Titans, and pursues this knowledge so passionately that they have become obsessed with Titans as a result. After originally holding a deep hatred for the creatures, Hange decided to take on a new outside-the-box approach to their research by letting go of their resentment towards Titans and approaching the test subjects with compassion. \n\nHange is an energetic, freethinking and quirky scientist, with a unique way of conducting both themselves and their work. Hange is a genius outside of just Titan research too, using their brain to create weapons, tactical plans, and inventions for the benefit of humanity. As a leader, Hange is thoughtful of their comrades, and can easily figure out complex problems in order to create plans for their teammates to carry out."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 24744,
+          "id": 71123,
           "name": {
-            "full": "Mei Hotarubi"
+            "full": "Nile Dok"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b24744-lg2agKvTsMZj.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71123-FswK9rrdbR9h.png"
           },
-          "description": "__Fighter Unit of Fearless__    First appeared in the manga in volume 5. Mei is looks to be a grade schooler about the same age as Ritsuka. She is actually a girl despite her boyish appearance and is very new to being a fighter unit so her word spells are weak. When she &ldquo;tries&rdquo; to fight Soubi it&#039;s really too cute.    She has a crush on Mimuro and hates the way Nisei treats him. She wears her long hair under a cap, because she thinks that Mimuro is attracted to boys and would like her better that way. Mimuro wants their style of fighting to focus on the offensive, rather than defense. But Mei uses defense spells, because she doesn&#039;t want Mimuro to be hurt. Fearless has their names on the backs of one of their hands.      __Source:__ Angel Fire and Novellalive"
+          "description": "Chief of the Military Police."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 27896,
+          "id": 71125,
           "name": {
-            "full": "Mimuro"
+            "full": "Darius Zackly"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b27896-EA2r8maxKswM.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71125-XXymqijVoYzV.png"
           },
-          "description": "__Sacrifice Unit of Fearless__    First appeared in the manga in volume 5. Fearless was sent by Nisei to fight Soubi and Ritsuka as a distraction while Nisei went to talk to Ritsuka&#039;s mother. Mimuro is at least 18 and does what Nisei asks of him. He seems friendly enough, especially towards Mei.     He doesn&rsquo;t want to use any defensive tactics while fighting (they are Fearless after all) He tries to guide Mei into the next attack but she doesn&rsquo;t listen to him. She prefers to defend (but she&rsquo;s still a work in progress). Fearless has their names on the backs of one of their hands.      __Source:__ Angel Fire and Novellalive"
+          "description": "The head of all three divisions of the army.   \n\n__ _Note:___ Darius Zackly is the official English translation by Kodansha."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 28615,
+          "id": 71453,
           "name": {
-            "full": "Misaki Aoyagi"
+            "full": "Nick"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/28615.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n71453-IxgKWV5eR1pw.jpg"
           },
-          "description": "She is the mother of Seimei and Ritsuka. She has an important influence over her sons. Being emotionally and mentally weak, Misaki has very little grip on reality, and often hallucinates, particularly after certain events in volume 5. She is abusive and violent and blames Ritsuka's personality change for the reason Seimei \"left\", demanding that she wants her former Ritsuka back when she beats him. To many, she is seen as a cruel villain, but in volume 5, she has inner dialogues of her own, allowing the reader to witness a more human, fragile side to her behavior which she cannot control.  (Source: Wikipedia)"
+          "description": "Pastor Nick is a member of a religion that worships the Walls as holy.  He claims that he lost his family as a result of addiction to Vine.   As a religious leader, Pastor Nick used his influence to oppose any modification of the walls, be it permanently sealing the gates or even mounting cannons on the top. Though he claimed it was blasphemy for humans to \"maim\" the wall,  ~!the real reason was to reduce the risk of workers discovering the Titans within during renovations.!~ (Source: Shingeki no Kyojin Wikia)  Note: Minister Nick is the official English translation by Kodansha."
         }
       }
     ]
@@ -488,9 +833,86 @@
       {
         "relationType": "ADAPTATION",
         "node": {
-          "id": 149,
+          "id": 16498,
           "title": {
-            "romaji": "LOVELESS"
+            "romaji": "Shingeki no Kyojin"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 85199,
+          "title": {
+            "romaji": "Shingeki no Kyojin Gaiden: Kuinaki Sentaku"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20691,
+          "title": {
+            "romaji": "Shingeki no Kyojin Zenpen: Guren no Yumiya"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20692,
+          "title": {
+            "romaji": "Shingeki no Kyojin Kouhen: Jiyuu no Tsubasa"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 66535,
+          "title": {
+            "romaji": "Shingeki! Kyojin Chuugakkou"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 93313,
+          "title": {
+            "romaji": "Shingeki no Kyojin: LOST GIRLS"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 100465,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 2: Kakusei no Houkou"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20958,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 2"
           },
           "type": "ANIME",
           "format": "TV"
@@ -499,23 +921,144 @@
       {
         "relationType": "ADAPTATION",
         "node": {
-          "id": 43005,
+          "id": 99147,
           "title": {
-            "romaji": "LOVELESS"
+            "romaji": "Shingeki no Kyojin Season 3"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 100232,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Kakuzetsu Toshi no Joou"
           },
           "type": "MANGA",
           "format": "NOVEL"
         }
       },
       {
-        "relationType": "SIDE_STORY",
+        "relationType": "ALTERNATIVE",
         "node": {
-          "id": 206685,
+          "id": 85420,
           "title": {
-            "romaji": "Loveless"
+            "romaji": "Shingeki no Kyojin Volume 0"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 89879,
+          "title": {
+            "romaji": "Sungeki no Kyojin"
           },
           "type": "MANGA",
           "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 104578,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 3 Part 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 106489,
+          "title": {
+            "romaji": "Shingeki! Kyojin Chuugakkou: Seishun! Tonari no Marley Gakuen"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 18397,
+          "title": {
+            "romaji": "Shingeki no Kyojin OVA"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 110277,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 73999,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Before the fall"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 131681,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season Part 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 119113,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Chronicle"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 146984,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 162314,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
         }
       }
     ]
@@ -525,31 +1068,53 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 41147,
+            "id": 63327,
             "title": {
-              "romaji": "Boku x Neko?"
+              "romaji": "Tokyo Ghoul"
             }
           },
-          "rating": 1
+          "rating": 19
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 42145,
+            "id": 87423,
             "title": {
-              "romaji": "Lamento: Beyond the Void"
+              "romaji": "Yakusoku no Neverland"
             }
           },
-          "rating": 3
+          "rating": 266
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 32091,
+            "id": 30025,
             "title": {
-              "romaji": "Toritsu Mahou Gakuen"
+              "romaji": "Hagane no Renkinjutsushi"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30002,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 129
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 56857,
+            "title": {
+              "romaji": "Hakaijuu"
             }
           },
           "rating": 2
@@ -558,53 +1123,97 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 133180,
+            "id": 85506,
             "title": {
-              "romaji": "Suzu to Shiro to Koi no Mahou"
+              "romaji": "Dolly Kill Kill"
             }
           },
-          "rating": 2
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31723,
+            "id": 30642,
             "title": {
-              "romaji": "Choujuu Densetsu Gestalt"
+              "romaji": "Vinland Saga"
             }
           },
-          "rating": 1
+          "rating": 55
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 47706,
+            "id": 74489,
             "title": {
-              "romaji": "SUPER LOVERS"
+              "romaji": "Houseki no Kuni"
             }
           },
-          "rating": 4
+          "rating": 105
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 49266,
+            "id": 73661,
             "title": {
-              "romaji": "Ameiro Paradox"
+              "romaji": "Owari no Seraph"
             }
           },
-          "rating": 4
+          "rating": 24
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 135251,
+            "id": 104517,
             "title": {
-              "romaji": "Shota Oni"
+              "romaji": "Koutetsujou no Kabaneri"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30656,
+            "title": {
+              "romaji": "Vagabond"
+            }
+          },
+          "rating": -2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30583,
+            "title": {
+              "romaji": "CLAYMORE"
+            }
+          },
+          "rating": 121
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30564,
+            "title": {
+              "romaji": "GANTZ"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110605,
+            "title": {
+              "romaji": "Simhaesu"
             }
           },
           "rating": 0
@@ -613,53 +1222,20 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 48222,
+            "id": 113510,
             "title": {
-              "romaji": "Hana no Kishi"
+              "romaji": "Semelparous"
             }
           },
-          "rating": 4
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 35676,
+            "id": 43723,
             "title": {
-              "romaji": "Mimi to Boku"
-            }
-          },
-          "rating": 4
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30108,
-            "title": {
-              "romaji": "Gohou Drug"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30133,
-            "title": {
-              "romaji": "Tokyo BABYLON"
-            }
-          },
-          "rating": 4
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30332,
-            "title": {
-              "romaji": "Gravitation"
+              "romaji": "Sidonia no Kishi"
             }
           },
           "rating": 3
@@ -668,108 +1244,9 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 34024,
+            "id": 110937,
             "title": {
-              "romaji": "Suki na Mono wa Suki dakara Shouganai!!"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30246,
-            "title": {
-              "romaji": "Princess Princess"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 57187,
-            "title": {
-              "romaji": "Gakuen Heaven Revolution"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30666,
-            "title": {
-              "romaji": "Gakuen Heaven"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 31048,
-            "title": {
-              "romaji": "Kyou Kara Ma no Tsuku Jiyuugyou!"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 31299,
-            "title": {
-              "romaji": "Amatsuki"
-            }
-          },
-          "rating": 0
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 38751,
-            "title": {
-              "romaji": "Landreaall"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 35072,
-            "title": {
-              "romaji": "Togainu no Chi"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 42194,
-            "title": {
-              "romaji": "Togainu no Chi"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 31951,
-            "title": {
-              "romaji": "Uragiri wa Boku no Namae wo Shitteiru"
+              "romaji": "Tokyo Dragon Night"
             }
           },
           "rating": 2
@@ -778,60 +1255,158 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 105102,
+            "id": 31474,
             "title": {
-              "romaji": "Vampire Dormitory"
+              "romaji": "Devilman"
             }
           },
-          "rating": 1
+          "rating": 22
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 121073,
+            "id": 120760,
             "title": {
-              "romaji": "Yakimochi wa Kitsuneiro"
+              "romaji": "Kaijuu 8-gou"
             }
           },
-          "rating": 1
+          "rating": 175
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97764,
+            "title": {
+              "romaji": "Shokuryou Jinrui: Starving Anonymous"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31605,
+            "title": {
+              "romaji": "Shoukoku no Altair"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 47365,
+            "title": {
+              "romaji": "Muv-Luv Alternative"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30698,
+            "title": {
+              "romaji": "Shin Seiki Evangelion"
+            }
+          },
+          "rating": 40
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31528,
+            "title": {
+              "romaji": "Code Geass: Hangyaku no Lelouch"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 112410,
+            "title": {
+              "romaji": "Galia Senki"
+            }
+          },
+          "rating": 2
         }
       }
     ]
   },
   "externalLinks": [
     {
-      "site": "VIZ",
-      "url": "https://www.viz.com/loveless",
-      "id": 18989
+      "site": "Pocket Magazine",
+      "url": "https://pocket.shonenmagazine.com/episode/13932016480029113127",
+      "id": 12905
     },
     {
-      "site": "Official Site",
-      "url": "https://data.ichijinsha.co.jp/series/LOVELESS",
-      "id": 73072
-    },
-    {
-      "site": "Ichijin Plus",
-      "url": "https://ichicomi.com/episode/2550912965923202630",
-      "id": 158150
+      "site": "MangaPlaza",
+      "url": "https://mangaplaza.com/title/0303001570/?content_id=103030015700001",
+      "id": 44825
     },
     {
       "site": "Kodansha USA",
-      "url": "https://kodansha.us/series/loveless/",
-      "id": 163055
-    },
-    {
-      "site": "Official Site",
-      "url": "https://www.editions-soleil.fr/mangas/series/serie-loveless/album-loveless-t01",
-      "id": 163056
+      "url": "https://kodansha.us/series/attack-on-titan/",
+      "id": 50565
     },
     {
       "site": "INKR",
-      "url": "https://comics.inkr.com/title/3549-loveless",
-      "id": 163057
+      "url": "https://comics.inkr.com/title/409-attack-on-titan",
+      "id": 60345
+    },
+    {
+      "site": "Coolmic",
+      "url": "https://coolmic.me/titles/5069",
+      "id": 75391
+    },
+    {
+      "site": "Omoi",
+      "url": "https://www.azuki.co/series/attack-on-titan",
+      "id": 82257
+    },
+    {
+      "site": "K MANGA",
+      "url": "https://kmanga.kodansha.com/title/10136/episode/312468",
+      "id": 82258
+    },
+    {
+      "site": "KakaoPage",
+      "url": "https://page.kakao.com/content/46321870",
+      "id": 137297
+    },
+    {
+      "site": "Naver Series",
+      "url": "https://series.naver.com/comic/detail.series?productNo=487862",
+      "id": 137298
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.kodansha.co.jp/titles/1000004974",
+      "id": 137299
+    },
+    {
+      "site": "Shonen Jump",
+      "url": "https://shonenmagazine.com/special_page/shingeki/",
+      "id": 137300
+    },
+    {
+      "site": "Carlsen Manga!",
+      "url": "https://www.carlsen.de/reihe/attack-titan",
+      "id": 149536
     }
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784302038
+  "updatedAt": 1784427224,
+  "chapters": 141,
+  "volumes": 34
 }

@@ -1,18 +1,18 @@
 {
-  "id": 101922,
-  "idMal": 38000,
+  "id": 21560,
+  "idMal": 32379,
   "title": {
-    "romaji": "Kimetsu no Yaiba",
-    "english": "Demon Slayer: Kimetsu no Yaiba",
-    "native": "鬼滅の刃"
+    "romaji": "Berserk",
+    "english": "Berserk (2016)",
+    "native": "ベルセルク"
   },
-  "description": "It is the Taisho Period in Japan. Tanjiro, a kindhearted boy who sells charcoal for a living, finds his family slaughtered by a demon. To make matters worse, his younger sister Nezuko, the sole survivor, has been transformed into a demon herself. Though devastated by this grim reality, Tanjiro resolves to become a “demon slayer” so that he can turn his sister back into a human, and kill the demon that massacred his family.<br>\n<br>\n(Source: Crunchyroll)",
+  "description": "Spurred by the flame raging in his heart, the Black Swordsman Guts continues his seemingly endless quest for revenge. Standing in his path are heinous outlaws, delusional evil spirits, and a devout child of god. Even as it chips away at his life, Guts continues to fight his enemies, who wield repulsive and inhumane power, with nary but his body and sword—his strength as a human. What lies at the end of his travels? The answer is shrouded in the \"night.\" Strain your eyes and stare into the dark! \n<br><br>\n(Source: Crunchyroll)",
   "type": "ANIME",
   "format": "TV",
   "status": "FINISHED",
-  "season": "SPRING",
-  "seasonYear": 2019,
-  "episodes": 26,
+  "season": "SUMMER",
+  "seasonYear": 2016,
+  "episodes": 12,
   "duration": 24,
   "source": "MANGA",
   "genres": [
@@ -20,467 +20,488 @@
     "Adventure",
     "Drama",
     "Fantasy",
+    "Horror",
     "Supernatural"
   ],
   "tags": [
     {
-      "name": "Demons",
-      "rank": 96,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Shounen",
-      "rank": 92,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Swordplay",
-      "rank": 88,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Male Protagonist",
-      "rank": 82,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Vampire",
-      "rank": 79,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Tragedy",
-      "rank": 78,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Travel",
-      "rank": 76,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Primarily Teen Cast",
-      "rank": 76,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Monster Girl",
-      "rank": 74,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Revenge",
-      "rank": 74,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Orphan",
-      "rank": 70,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Gore",
-      "rank": 67,
+      "name": "Full CGI",
+      "rank": 97,
       "isMediaSpoiler": false
     },
     {
       "name": "CGI",
-      "rank": 66,
+      "rank": 95,
       "isMediaSpoiler": false
     },
     {
-      "name": "Primarily Male Cast",
+      "name": "Revenge",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Torture",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rape",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Disability",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Reincarnation",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Gods",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Religion",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
       "rank": 65,
       "isMediaSpoiler": false
     },
     {
-      "name": "Mythology",
+      "name": "Sadism",
+      "rank": 65,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Nudity",
       "rank": 65,
       "isMediaSpoiler": false
     },
     {
-      "name": "Rural",
+      "name": "Ghost",
       "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Historical",
-      "rank": 58,
+      "name": "Fugitive",
+      "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Rotoscoping",
+      "name": "Elf",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Skeleton",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Military",
       "rank": 56,
       "isMediaSpoiler": false
     },
     {
-      "name": "Body Horror",
-      "rank": 55,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Super Power",
-      "rank": 54,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Curses",
-      "rank": 50,
+      "name": "Goblin",
+      "rank": 46,
       "isMediaSpoiler": false
     },
     {
       "name": "Chibi",
-      "rank": 49,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Time Skip",
-      "rank": 41,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Animals",
-      "rank": 20,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Food",
       "rank": 10,
       "isMediaSpoiler": false
     }
   ],
-  "averageScore": 83,
-  "meanScore": 83,
-  "popularity": 972946,
-  "favourites": 59229,
+  "averageScore": 55,
+  "meanScore": 55,
+  "popularity": 75093,
+  "favourites": 1052,
   "coverImage": {
-    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101922-WBsBl0ClmgYL.jpg",
-    "color": "#f1c9ae"
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21560-6iifjdssfebJ.jpg",
+    "color": "#e4a15d"
   },
-  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101922-33MtJGsUSxga.jpg",
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21560-YHMcjOm7YkbG.jpg",
   "studios": {
     "nodes": [
       {
-        "name": "ufotable",
+        "name": "Millepensee",
         "isAnimationStudio": true
       },
       {
-        "name": "Aniplex",
-        "isAnimationStudio": false
-      },
-      {
-        "name": "Shueisha",
-        "isAnimationStudio": false
-      },
-      {
-        "name": "Aniplex of America",
-        "isAnimationStudio": false
-      },
-      {
-        "name": "ufotable",
+        "name": "LIDENFILMS",
         "isAnimationStudio": true
+      },
+      {
+        "name": "GEMBA",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Koei",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Ultra Super Pictures",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Docomo Anime Store",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Mainichi Broadcasting System",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "WOWOW",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Hakusensha",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "NBCUniversal Entertainment Japan",
+        "isAnimationStudio": false
       }
     ]
   },
   "staff": {
     "edges": [
       {
-        "role": "ADR Director (English)",
+        "role": "Supervisor",
         "node": {
-          "id": 95281,
+          "id": 96868,
           "name": {
-            "full": "Steve Staley"
+            "full": "Kentarou Miura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95281-pM54mfq6s7F8.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96868-R5aBOYlTExZR.jpg"
           }
         }
       },
       {
-        "role": "Script (Italian)",
+        "role": "Original Creator",
         "node": {
-          "id": 96285,
+          "id": 96868,
           "name": {
-            "full": "Felice Invernici"
+            "full": "Kentarou Miura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1285.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96868-R5aBOYlTExZR.jpg"
           }
         }
       },
       {
-        "role": "ADR Script (Italian)",
+        "role": "Series Composition",
         "node": {
-          "id": 96285,
+          "id": 99169,
           "name": {
-            "full": "Felice Invernici"
+            "full": "Makoto Fukami"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1285.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/99169-eJ1PYYDb8zlm.jpg"
           }
         }
       },
       {
-        "role": "Storyboard (OP, eps 1-3, 8, 9, 13, 14, 16, 17, 24, 26)",
+        "role": "Script (eps 1-5, 7, 8, 11, 12)",
         "node": {
-          "id": 99006,
+          "id": 99169,
           "name": {
-            "full": "Haruo Sotozaki"
+            "full": "Makoto Fukami"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
-          }
-        }
-      },
-      {
-        "role": "Director",
-        "node": {
-          "id": 99006,
-          "name": {
-            "full": "Haruo Sotozaki"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
-          }
-        }
-      },
-      {
-        "role": "Episode Director (OP, eps 1, 2, 14, 26)",
-        "node": {
-          "id": 99006,
-          "name": {
-            "full": "Haruo Sotozaki"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
-          }
-        }
-      },
-      {
-        "role": "Key Animation (eps 7, 24)",
-        "node": {
-          "id": 99006,
-          "name": {
-            "full": "Haruo Sotozaki"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
-          }
-        }
-      },
-      {
-        "role": "Animation Director (eps 17, 24, 26)",
-        "node": {
-          "id": 99006,
-          "name": {
-            "full": "Haruo Sotozaki"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/99169-eJ1PYYDb8zlm.jpg"
           }
         }
       },
       {
         "role": "Music",
         "node": {
-          "id": 100077,
+          "id": 100147,
           "name": {
-            "full": "Yuki Kajiura"
+            "full": "Shirou Sagisu"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100077-EQO5m2lkmUQk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100147-JKc7Wxo7C58o.jpg"
           }
         }
       },
       {
-        "role": "Theme Song Lyrics (ED1)",
+        "role": "Storyboard (eps 1-3, 5-12)",
         "node": {
-          "id": 100077,
+          "id": 100652,
           "name": {
-            "full": "Yuki Kajiura"
+            "full": "Shin Itagaki"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100077-EQO5m2lkmUQk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100652-RRre8aSZhdF6.png"
           }
         }
       },
       {
-        "role": "Theme Song Arrangement (ED1)",
+        "role": "Director",
         "node": {
-          "id": 100077,
+          "id": 100652,
           "name": {
-            "full": "Yuki Kajiura"
+            "full": "Shin Itagaki"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100077-EQO5m2lkmUQk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100652-RRre8aSZhdF6.png"
           }
         }
       },
       {
-        "role": "Theme Song Composition (ED1)",
+        "role": "Insert Song Composition (\"Hai yo\")",
         "node": {
-          "id": 100077,
+          "id": 100750,
           "name": {
-            "full": "Yuki Kajiura"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100077-EQO5m2lkmUQk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
           }
         }
       },
       {
-        "role": "ADR Director (Brazilian Portuguese)",
+        "role": "Theme Song Composition (ED3)",
         "node": {
-          "id": 100605,
+          "id": 100750,
           "name": {
-            "full": "Cassius Romero"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100605-XpGFNh5FO9w6.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
           }
         }
       },
       {
-        "role": "Storyboard (eps 10, 18)",
+        "role": "Theme Song Arrangement (ED3)",
         "node": {
-          "id": 100812,
+          "id": 100750,
           "name": {
-            "full": "Yoshiaki Kawajiri"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100812-1ZrgDInanSvE.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
           }
         }
       },
       {
-        "role": "3DCG (eps 15, 17)",
+        "role": "Insert Song Performance (\"Hai yo\")",
         "node": {
-          "id": 101133,
+          "id": 100750,
           "name": {
-            "full": "Koujirou Shishido"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101133-mXDZwNJXx8sq.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
           }
         }
       },
       {
-        "role": "Production Generalization",
+        "role": "Theme Song Performance (ED3)",
         "node": {
-          "id": 103076,
+          "id": 100750,
           "name": {
-            "full": "Hikaru Kondou"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103076-2DE794RafWLy.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
           }
         }
       },
       {
-        "role": "Planning",
+        "role": "Insert Song Arrangement (\"Hai yo\")",
         "node": {
-          "id": 103076,
+          "id": 100750,
           "name": {
-            "full": "Hikaru Kondou"
+            "full": "Susumu Hirasawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103076-2DE794RafWLy.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Sound Director",
+        "node": {
+          "id": 101016,
+          "name": {
+            "full": "Yoshikazu Iwanami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101016-H7RaX55ooWr0.png"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer",
+        "node": {
+          "id": 101385,
+          "name": {
+            "full": "Eiichi Kamagata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/6385.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 2, 11)",
+        "node": {
+          "id": 101757,
+          "name": {
+            "full": "Kazuya Ichikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101757-uZJ8jRFHMD8p.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant Director",
+        "node": {
+          "id": 101757,
+          "name": {
+            "full": "Kazuya Ichikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101757-uZJ8jRFHMD8p.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 107384,
+          "name": {
+            "full": "Yuri Tamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
         "role": "Producer",
         "node": {
-          "id": 103076,
+          "id": 107606,
           "name": {
-            "full": "Hikaru Kondou"
+            "full": "Hiroaki Takeuchi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103076-2DE794RafWLy.png"
-          }
-        }
-      },
-      {
-        "role": "2nd Key Animation (ep 17)",
-        "node": {
-          "id": 103077,
-          "name": {
-            "full": "Mitsuru Obunai"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103077-hXOYAOfWlJXO.png"
-          }
-        }
-      },
-      {
-        "role": "Key Animation (OP, eps 2, 3, 6, 7, 18, 20)",
-        "node": {
-          "id": 103077,
-          "name": {
-            "full": "Mitsuru Obunai"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103077-hXOYAOfWlJXO.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/12606.jpg"
           }
         }
       },
       {
         "role": "Theme Song Performance (ED1)",
         "node": {
-          "id": 103691,
+          "id": 109637,
           "name": {
-            "full": "FictionJunction"
+            "full": "yanaginagi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/8691.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n109637-ZNM3LkbZ0leD.png"
           }
         }
       },
       {
-        "role": "Finishing (eps 12, 18)",
+        "role": "Sound Effects",
         "node": {
-          "id": 104313,
+          "id": 111053,
           "name": {
-            "full": "Makiko Kojima"
+            "full": "Yasumasa Koyama"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n111053-JqHbuORNk3e5.png"
           }
         }
       },
       {
-        "role": "Finishing (ep 12)",
+        "role": "Storyboard (ep 4)",
         "node": {
-          "id": 104354,
+          "id": 118442,
           "name": {
-            "full": "Makiko Yamanaka"
+            "full": "Kenichi Kawamura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118442-o1LwDJCrrZMM.jpg"
           }
         }
       },
       {
-        "role": "Key Animation (eps 16, 22)",
+        "role": "Character Design",
         "node": {
-          "id": 104457,
+          "id": 120045,
           "name": {
-            "full": "Toshiya Washida"
+            "full": "Hisashi Abe"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104457-2IKwEQWGcwLm.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120045-6EC0lrERPXKq.png"
           }
         }
       },
       {
-        "role": "Theme Song Performance (OP, ED1)",
+        "role": "Main Animator",
         "node": {
-          "id": 105561,
+          "id": 120045,
           "name": {
-            "full": "LiSA"
+            "full": "Hisashi Abe"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105561-bluE1C2NqCrV.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120045-6EC0lrERPXKq.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP)",
+        "node": {
+          "id": 126805,
+          "name": {
+            "full": "9mm Parabellum Bullet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n126805-FRPtR3HrL3eY.jpg"
           }
         }
       }
@@ -492,444 +513,42 @@
         "role": "MAIN",
         "voiceActors": [
           {
-            "id": 111635,
+            "id": 108553,
             "name": {
-              "full": "Natsuki Hanae"
-            }
-          },
-          {
-            "id": 129181,
-            "name": {
-              "full": "Zach Aguilar"
-            }
-          },
-          {
-            "id": 96163,
-            "name": {
-              "full": "Renato Novara"
-            }
-          },
-          {
-            "id": 101560,
-            "name": {
-              "full": "Satomi Satou"
-            }
-          },
-          {
-            "id": 102453,
-            "name": {
-              "full": "Constantin von Jascheroff"
-            }
-          },
-          {
-            "id": 202569,
-            "name": {
-              "full": "Iván Bastidas"
-            }
-          },
-          {
-            "id": 179914,
-            "name": {
-              "full": "Daniel Figueira"
-            }
-          },
-          {
-            "id": 198880,
-            "name": {
-              "full": "João Vitor Mafra"
-            }
-          },
-          {
-            "id": 216163,
-            "name": {
-              "full": "Enzo Ratsito"
-            }
-          },
-          {
-            "id": 190700,
-            "name": {
-              "full": "Rosalinda Márquez"
-            }
-          },
-          {
-            "id": 188420,
-            "name": {
-              "full": "Chao Xing"
-            }
-          },
-          {
-            "id": 175033,
-            "name": {
-              "full": "Youwu Yueshan"
-            }
-          },
-          {
-            "id": 164991,
-            "name": {
-              "full": "Sabrina Bonfitto"
-            }
-          },
-          {
-            "id": 235421,
-            "name": {
-              "full": "Gyeong-Tae Lee"
+              "full": "Hiroaki Iwanaga"
             }
           }
         ],
         "node": {
-          "id": 126071,
+          "id": 422,
           "name": {
-            "full": "Tanjirou Kamado"
+            "full": "Guts"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126071-BTNEc1nRIv68.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b422-XTaiTuvRohsV.png"
           },
-          "description": "__Height:__ 165 cm (5'5\")\n__Combat Style:__ Water Breathing & ~!Sun Breathing!~\n\nTanjirou is kind by nature and has been described by others as having very gentle eyes. He has a great deal of determination and will not give up once he has a goal to achieve, an example being finding a cure for [Nezuko](https://anilist.co/character/127518). Even though he is relatively strong on his own, he isn't opposed to asking others for help when he needs it. He is very protective of his friends and even more so of his younger sister. His biggest attribute is his ability to empathize with anyone, even demons.\n\n~!Eventually, he discovers that he is a legendary Sun Breathing user.!~"
+          "description": "Guts is the protagonist of Berserk. He is a tall, muscular man that swings a huge sword called the Dragon Slayer, he has a prosthetic left forearm that has a magnetic grip that also conceals a cannon. Renowned as the \"Black Swordsman\", he is a former mercenary and branded wanderer who travels the world in a constant internal struggle between pursuing his own ends and protecting those dear to him."
         }
       },
       {
         "role": "MAIN",
         "voiceActors": [
           {
-            "id": 119722,
+            "id": 108551,
             "name": {
-              "full": "Akari Kitou"
-            }
-          },
-          {
-            "id": 128719,
-            "name": {
-              "full": "Abby Trott"
-            }
-          },
-          {
-            "id": 157477,
-            "name": {
-              "full": "Laura  Cherubelli"
-            }
-          },
-          {
-            "id": 96653,
-            "name": {
-              "full": "Julia Meynen"
-            }
-          },
-          {
-            "id": 195617,
-            "name": {
-              "full": "Annie Rojas"
-            }
-          },
-          {
-            "id": 180908,
-            "name": {
-              "full": "Isabella Guarnieri"
-            }
-          },
-          {
-            "id": 216162,
-            "name": {
-              "full": "Margaux Maillet"
-            }
-          },
-          {
-            "id": 188833,
-            "name": {
-              "full": "Nianru Shen"
-            }
-          },
-          {
-            "id": 371807,
-            "name": {
-              "full": "Iro Lee"
+              "full": "Toa Yukinari"
             }
           }
         ],
         "node": {
-          "id": 127518,
+          "id": 423,
           "name": {
-            "full": "Nezuko Kamado"
+            "full": "Casca"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b127518-NRlq1CQ1v1ro.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b423-AmVFCaJJOBsc.png"
           },
-          "description": "__Height:__ 153 cm (5'0\")\n\nTransformed into a demon and left mute, Nezuko travels with her older brother [Tanjirou](https://anilist.co/character/126071/Kamado-Tanjirou) in a box on his back. She can change her size at will, and is a capable fighter when she needs to be, but has never killed or eaten any humans. Instead of gaining nourishment from humans, it seems that she recovers her energy by sleeping for long periods of time."
-        }
-      },
-      {
-        "role": "MAIN",
-        "voiceActors": [
-          {
-            "id": 106817,
-            "name": {
-              "full": "Yoshitsugu Matsuoka"
-            }
-          },
-          {
-            "id": 95732,
-            "name": {
-              "full": "Bryce Papenbrook"
-            }
-          },
-          {
-            "id": 156244,
-            "name": {
-              "full": "Matteo De Mojana"
-            }
-          },
-          {
-            "id": 101107,
-            "name": {
-              "full": "Dennis Schmidt-Foß"
-            }
-          },
-          {
-            "id": 105550,
-            "name": {
-              "full": "Uraz Huerta"
-            }
-          },
-          {
-            "id": 185360,
-            "name": {
-              "full": "Dláigelles Silva"
-            }
-          },
-          {
-            "id": 96626,
-            "name": {
-              "full": "Christophe Lemoine"
-            }
-          },
-          {
-            "id": 217579,
-            "name": {
-              "full": "Zhenji Huang"
-            }
-          },
-          {
-            "id": 371806,
-            "name": {
-              "full": "Seung-U Min"
-            }
-          }
-        ],
-        "node": {
-          "id": 129130,
-          "name": {
-            "full": "Inosuke Hashibira"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n129130-SJC0Kn1DU39E.jpg"
-          },
-          "description": "**Height:** 164 cm (5'4\")\n__Combat Style:__ Beast Breathing\n\nInosuke is usually seen wearing a grey boar mask, with a shirtless version of the Demon hunter uniform. Without the mask he has messy shoulder length black hair and large green eyes with long eyelashes. He is described as having a girly looking face which greatly contrasts with his muscular body.\n\nInosuke is extremely short-tempered and proud, and makes a big deal out of fighting opponents stronger than him claiming that's his only hobby. He is a sore loser and is always trying to compete with Tanjiro and provoke him into fighting him, and usually failing. Due to growing up in the mountains by himself Inosuke has trouble interacting with others and only cares about himself most of the time. Though he's often seen with 2 swords in hand, Inosuke is left-handed."
-        }
-      },
-      {
-        "role": "MAIN",
-        "voiceActors": [
-          {
-            "id": 95356,
-            "name": {
-              "full": "Hiro Shimono"
-            }
-          },
-          {
-            "id": 147792,
-            "name": {
-              "full": "Aleks Le"
-            }
-          },
-          {
-            "id": 157476,
-            "name": {
-              "full": "Mosè  Singh"
-            }
-          },
-          {
-            "id": 105706,
-            "name": {
-              "full": "Dirk Petrick"
-            }
-          },
-          {
-            "id": 184136,
-            "name": {
-              "full": "José Luis Piedra"
-            }
-          },
-          {
-            "id": 181960,
-            "name": {
-              "full": "Adrian Tatini"
-            }
-          },
-          {
-            "id": 216173,
-            "name": {
-              "full": "Maxime Baudoin"
-            }
-          },
-          {
-            "id": 188374,
-            "name": {
-              "full": "Lanling Li"
-            }
-          },
-          {
-            "id": 264409,
-            "name": {
-              "full": "Seung-Hun Seok"
-            }
-          }
-        ],
-        "node": {
-          "id": 129131,
-          "name": {
-            "full": "Zenitsu Agatsuma"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129131-FZrQ7lSlxmEr.png"
-          },
-          "description": "__Height:__ 164 cm (5'4\")\n__Combat Style:__ Thunder Breathing\n__Affiliation:__ Demon Slayer Corps\n__Occupation:__ Demon Slayer\n\nZenitsu Agatsuma is one of the main protagonists of Demon Slayer: Kimetsu no Yaiba and along with [Inosuke Hashibira](https://anilist.co/character/129130/Inosuke-Hashibira), a traveling companion of [Tanjiro Kamado](https://anilist.co/character/126071/Tanjirou-Kamado) and [Nezuko Kamado](https://anilist.co/character/127518/Nezuko-Kamado)."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95129,
-            "name": {
-              "full": "Toshihiko Seki"
-            }
-          },
-          {
-            "id": 129683,
-            "name": {
-              "full": "Greg Chun"
-            }
-          },
-          {
-            "id": 96289,
-            "name": {
-              "full": "Claudio Moneta"
-            }
-          },
-          {
-            "id": 131937,
-            "name": {
-              "full": "Norman Matt"
-            }
-          },
-          {
-            "id": 182235,
-            "name": {
-              "full": "Luis Leonardo Suárez"
-            }
-          },
-          {
-            "id": 175197,
-            "name": {
-              "full": "Glauco Marques"
-            }
-          },
-          {
-            "id": 216168,
-            "name": {
-              "full": "Lionel Tua"
-            }
-          },
-          {
-            "id": 174200,
-            "name": {
-              "full": "Lei Xia"
-            }
-          },
-          {
-            "id": 109819,
-            "name": {
-              "full": "Seung-Jun Kim"
-            }
-          }
-        ],
-        "node": {
-          "id": 129132,
-          "name": {
-            "full": "Muzan Kibutsuji"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129132-4nIZakUZ1o8W.jpg"
-          },
-          "description": "__Height:__ 179 cm (5'10\")\n\nHe is the Demon King, the first of his kind, and the progenitor of all other demons in existence. Muzan is also the leader of the Twelve Kizuki, an organization of the twelve strongest demons in existence that serve directly under him.\n\n~!A millennium ago, during the Heian Era, Muzan was turned into a demon during an experimental treatment trying to cure his terminal illness, and his goal since then was to live without the fear of death and become truly eternal. He believes that Sun Breathing users are his only threat. He has a grand total of seven hearts and five brains.!~\n"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95245,
-            "name": {
-              "full": "Satoshi Hino"
-            }
-          },
-          {
-            "id": 135912,
-            "name": {
-              "full": "Mark Whitten "
-            }
-          },
-          {
-            "id": 102680,
-            "name": {
-              "full": "Tommy Morgenstern"
-            }
-          },
-          {
-            "id": 96462,
-            "name": {
-              "full": "Irwin Daayán"
-            }
-          },
-          {
-            "id": 182673,
-            "name": {
-              "full": "Philippe Maia"
-            }
-          },
-          {
-            "id": 163981,
-            "name": {
-              "full": "Adrien Antoine"
-            }
-          },
-          {
-            "id": 188375,
-            "name": {
-              "full": "Sijia Qi"
-            }
-          },
-          {
-            "id": 234816,
-            "name": {
-              "full": "Andrea La Greca"
-            }
-          },
-          {
-            "id": 371808,
-            "name": {
-              "full": "Jun-Hyeong Park"
-            }
-          }
-        ],
-        "node": {
-          "id": 129133,
-          "name": {
-            "full": "Kyoujurou Rengoku"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129133-VlTPowwt68rJ.png"
-          },
-          "description": "__Height:__ 177 cm (5'10\")\n__Combat Style:__ Flame Breathing\n\nHe is greatly enthusiastic in regard to his duties as Flame Pillar and often cheerfully eccentric. He is amiable, kind and boasts extraordinary flame techniques and swordsmanship stemming from strict practice and discipline. \n\nHe is an honourable warrior who adheres to his code of morals and principles that was instilled into him by his mother at a young age - the most significant being that those who were born strong have a duty to protect the weak."
+          "description": "Casca was the only female soldier in the original Band of the Hawk and is behind only to [Guts](https://anilist.co/character/422/Guts) and [Griffith](https://anilist.co/character/424/Griffith) in swordsmanship. Her ambivalent relationship to both of them makes her moody and capricious. Casca joins the Band of the Hawk after Griffith saves her from a sexual assault by a nobleman. \n\n~!After Griffith is imprisoned, she becomes the leader of the Band of the Hawk and, along with Guts, leads the mission to rescue Griffith.!~\n\n~!Upon arriving in Elfheim, Schierke and Farnese take it upon themselves to dive into Casca's mind and restore her mental state. They manage to get the old Casca back but at a price of her still not being able to see Guts, without reliving the Eclipse!~"
         }
       },
       {
@@ -940,1265 +559,402 @@
             "name": {
               "full": "Takahiro Sakurai"
             }
-          },
-          {
-            "id": 95010,
-            "name": {
-              "full": "Johnny Yong Bosch"
-            }
-          },
-          {
-            "id": 157475,
-            "name": {
-              "full": "Ezio  Vivolo"
-            }
-          },
-          {
-            "id": 101124,
-            "name": {
-              "full": "Nico Sablik"
-            }
-          },
-          {
-            "id": 184288,
-            "name": {
-              "full": "Marc Winslow"
-            }
-          },
-          {
-            "id": 184978,
-            "name": {
-              "full": "André Sauer"
-            }
-          },
-          {
-            "id": 216167,
-            "name": {
-              "full": "Juan Llorca"
-            }
-          },
-          {
-            "id": 188806,
-            "name": {
-              "full": "Yi Zhao"
-            }
-          },
-          {
-            "id": 109759,
-            "name": {
-              "full": "Jae-Heon Jeong"
-            }
           }
         ],
         "node": {
-          "id": 130050,
+          "id": 424,
           "name": {
-            "full": "Giyuu Tomioka"
+            "full": "Griffith"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b130050-qsLThJs5VIbz.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b424-Jfrsf8I7zBps.png"
           },
-          "description": "__Height:__ 176 cm (5'9½\")\n__Combat Style:__ Water Breathing\n\nWater pillar in the Demon Killing Corps. Giyuu is reserved and displays little emotion, instead giving off a calm feeling most of the time. As a water breath user, Giyuu has created his own style. The eleventh style, Lull, gives him the ability to nullify any oncoming attacks, though rapid attacks can pierce through it. Though Giyuu is reserved, he does have a few friends, such as Tanjirou and, in the past, [Sabito](https://anilist.co/character/137809/Sabito). Shinobu often pokes fun at Giyuu and is merciless when doing so, such as saying he has no friends and that others don't like him.\n\n~!He is one of the only Pillar, aside from [Sanemi](https://anilist.co/character/137774/Sanemi-Shinazugawa), who survived during the final fight against [Muzan](https://anilist.co/character/129132/Muzan-Kibutsuji).!~"
+          "description": "Griffith was the founder and leader of the mercenary unit known as the Band of the Hawk, named for his helmet which was forged in the shape of a Hawk's head. \n\nExtraordinarily charismatic, intelligent, and handsome, his skill with his sabre and tactics gives him and his band the reputation of invincibility, making him the favored choice of the Midland King, who was locked in a century long war with the Empire of Chuder. Believing that he is destined for greater things than the average man, Griffith is willing to sacrifice everything for the dream of his own kingdom and only values others so far as they are useful to him. The one exception seems to be [Guts](https://anilist.co/character/422/Guts) and [Casca](https://anilist.co/character/423/Casca), both of whom he confides to in private moments. The source of his ambition is a Behelit given to him by a fortune teller she claimed was \"The Egg of the King,\" which could lead an average person to becoming King himself. \n\n~! Griffith eventually used the Behelit during the Eclipse, and sacrificed nearly the entire Band of the Hawk to become Femto, the fifth member of the God Hand !~"
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 110877,
+            "id": 101634,
             "name": {
-              "full": "Kengo Kawanishi"
-            }
-          },
-          {
-            "id": 127645,
-            "name": {
-              "full": "Griffin Burns"
-            }
-          },
-          {
-            "id": 140228,
-            "name": {
-              "full": "Amadeus Strobl"
-            }
-          },
-          {
-            "id": 206332,
-            "name": {
-              "full": "Armando Corona"
-            }
-          },
-          {
-            "id": 207965,
-            "name": {
-              "full": "Rodrigo Horta"
-            }
-          },
-          {
-            "id": 212445,
-            "name": {
-              "full": "Clément Moreau"
-            }
-          },
-          {
-            "id": 188297,
-            "name": {
-              "full": "Zhengyang Ma"
-            }
-          },
-          {
-            "id": 167062,
-            "name": {
-              "full": "Dario Sansalone"
-            }
-          },
-          {
-            "id": 371813,
-            "name": {
-              "full": "Chae-Bin Im"
+              "full": "Minako Kotobuki"
             }
           }
         ],
         "node": {
-          "id": 136069,
+          "id": 598,
           "name": {
-            "full": "Muichirou Tokitou"
+            "full": "Rickert"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b136069-6PLglx4tETUX.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b598-2r2X1nQmr3qP.jpg"
           },
-          "description": "__Height:__ 160 cm (5'3\")\n__Combat Style:__ Mist Breathing\n\nMuichiro is an air-headed individual who seems to constantly wander off in thought and never focus on one thing. Impassive and, at times, obtuse, he tends to think only for himself and operates on logic alone, never letting emotion guide him. Despite this, he has been shown to get serious when it is required and is devoted to his position as the Demon Slayer Corps' Mist Hashira. Alternatively, he seems to display a cold and arrogant side as well. ~!He later died at Kokushibo's hand.!~\n"
+          "description": "Rickert was the youngest in the Band of the Hawk, being merely a child. \n\n~!Now, he is one of the few surviving members of the original Band of the Hawk. After the Eclipse (which he wasn't present at), he lived with Godo, the smith who created Guts' Dragon Slayer, and became his smith apprentice. After Godo's death he takes care of Erica.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 600,
+          "name": {
+            "full": "Zodd"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b600-nLLiWsK0GcVI.png"
+          },
+          "description": "Also known as Nosferatu Zodd, or Zodd the Immortal, an apostle who has lived for three centuries fighting countless battles in search of worthy opponents. Zodd has the ability to transform from his human-like form into a more menacing creature, resembling that of a minotaur with the face and tail of a tiger along with a pair of bat-like wings that he can retract and grow at will. Zodd first encountered and defeated Guts and Griffith during a castle raid, ultimately deciding to spare them upon realizing Griffith's crimson behelit and Guts' inevitable fate. Zodd has had a long standing rivalry with Skull Knight, along with Guts as he increasingly became a more capable opponent.   ~!Zodd eventually found the \"Ultimate Strong One\" in Griffith, instantly being defeated by the Hawk of Light within a dream and costing him his left horn. Afterwards, his search for his ultimate opponent was over, he swore his servitude to Griffith in the new Band of the Hawk. He serves the new Band in many of the same roles that Guts served in the old one, including being Griffith's right hand man, most trusted confidant, and strongest warrior. Zodd's ability to fly made possible both Griffith's rescue of Charlotte and Guts' attack on Ganishka at Vritannis. As both a reminder of his defeat and to make the fact he is a replacement of Guts in this new band of Hawk very clear, his left horn has never regrown like Guts' missing right eye. His reason for joining the band of Hawk is much like Guts' also mainly because he was defeated by Griffith.!~"
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95869,
+            "id": 102288,
             "name": {
-              "full": "Saori Hayami"
-            }
-          },
-          {
-            "id": 116785,
-            "name": {
-              "full": "Erika Harlacher"
-            }
-          },
-          {
-            "id": 101108,
-            "name": {
-              "full": "Maria Koschny"
-            }
-          },
-          {
-            "id": 96846,
-            "name": {
-              "full": "Cristina Hernández"
-            }
-          },
-          {
-            "id": 96442,
-            "name": {
-              "full": "Tatiane Keplmair"
-            }
-          },
-          {
-            "id": 221273,
-            "name": {
-              "full": "Nadine Girard"
-            }
-          },
-          {
-            "id": 188836,
-            "name": {
-              "full": "Niang Gui"
-            }
-          },
-          {
-            "id": 225967,
-            "name": {
-              "full": "Federica Simonelli"
-            }
-          },
-          {
-            "id": 371814,
-            "name": {
-              "full": "Ha-Ru Kim"
+              "full": "Kazuyuki Okitsu"
             }
           }
         ],
         "node": {
-          "id": 136070,
+          "id": 5059,
           "name": {
-            "full": "Shinobu Kochou"
+            "full": "Serpico"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b136070-MC9LLxJsHyHE.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5059-wWVkoasyfJNk.png"
           },
-          "description": "__Height:__ 151 cm (4'11\")\n__Combat Style:__ Insect Breathing\n\nShinobu is a demon slayer and the Insect Pillar of the Demon Killing Corps. She is 18 years old and one of two female pillars. \n\nShinobu appears rather laid back, and always has a smile on her face regardless of the situation. Despite her relaxed exterior and her initial claim of wanting to get along with demons, she can be rather cruel and harbors a great deal of anger towards them. She is generally kind to other humans, but is rather sadistic in her treatment of demons. As a pillar, she is a top-class fighter despite her small stature. She is also well-versed in medical knowledge, and can concoct poisons and medicines alike. \n\n~!During the Infinity Castle Arc, she encounters the Upper 2 demon [Douma](https://anilist.co/character/144591) and is slain by him in a fight. However, since she poisoned herself before the fight, Douma is severely incapacitated after eating her.!~"
+          "description": "Serpico is Farnese's companion and unbeknownst to her, her paternal half-brother. During his time with the Holy See, Serpico was Herald for the Holy Iron Chain Knights.   When aggressive, Serpico belies his meek appearance and is comparable to a fox due to his shrewd observation and speed with a rapier.   Despite Farnese's childhood abuse and her forcing him to burn his own mother at the stake, he cares deeply for his half-sister. Serpico was her servant since she found him beaten on a snowy street over a decade ago.   Serpico's relationship with Guts has forever been plagued with animosity, due in large part to the dangers that inevitably surround Guts and anyone he takes into his Band. After a duel with Guts in the underground pillars of Vritannis, Guts spared his life. Their bond rekindled, and Serpico has since learned to trust Guts to protect Farnese when he can not.   Serpico uses two items blessed by the wind spirit Sylph in order to battle with tolerance alongside Guts: a rapier that can generate razor sharp gusts of wind; and a cloak that constantly generates a swirling vortex around its wearer which can deflect projectiles, assist in jumping, and slow falls from great heights."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95579,
+            "name": {
+              "full": "Kaoru Mizuhara"
+            }
+          }
+        ],
+        "node": {
+          "id": 5060,
+          "name": {
+            "full": "Puck"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5060-PWn2hc2nBy9J.jpg"
+          },
+          "description": "A wind spirit from Elfhelm, a utopia on the island Skellig in the Western Sea. Elves in Berserk can only be seen by the open-minded; the devoutly religious cannot see Puck at all, though he can play with their face unbeknownst to them.\n\nPuck can secrete a powder from his wings to quickly heal wounds and can emit a bright flash to blind enemies. On occasion, he also resorts to his \"Bloody Needle\" attack, tossing a spiny object resembling a seed pod at someone. It deals no injury, but is painful enough to prompt most victims to cry out. Puck was the first to join [Guts](https://anilist.co/character/422/Guts)'s journey, and is starting to show a strange attachment to the Behelit Guts took upon his battle with the Count.\n\nPuck often serves as comic relief along with [Isidro](https://anilist.co/character/7859/Isidro). The two are frequently drawn in an exaggerated manner. He is very angry when he ever is mixed up with a Pixie or Fairy quick to state the difference. He also seems to have a brother-sister relationship with the newest comic relief character the female elf [Evarella](https://anilist.co/character/7866/Evarella)."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95020,
+            "id": 104224,
             "name": {
-              "full": "Katsuyuki Konishi"
-            }
-          },
-          {
-            "id": 128717,
-            "name": {
-              "full": "Ray Chase"
-            }
-          },
-          {
-            "id": 100120,
-            "name": {
-              "full": "Tim Knauer"
-            }
-          },
-          {
-            "id": 182237,
-            "name": {
-              "full": "Alfredo Gabriel Basurto"
-            }
-          },
-          {
-            "id": 175612,
-            "name": {
-              "full": "Clécio Souto"
-            }
-          },
-          {
-            "id": 188400,
-            "name": {
-              "full": "Tianxiang Yang"
-            }
-          },
-          {
-            "id": 102728,
-            "name": {
-              "full": "Maurizio Merluzzo"
-            }
-          },
-          {
-            "id": 109867,
-            "name": {
-              "full": "Jang Kim"
+              "full": "Takashi Inagaki"
             }
           }
         ],
         "node": {
-          "id": 136071,
+          "id": 6848,
           "name": {
-            "full": "Tengen Uzui"
+            "full": "Godot"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b136071-99Kexnnn2PiV.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6848-dRqp8RccRLZN.png"
           },
-          "description": "__Height:__ 198 cm (6'6\")\n__Combat Style:__ Sound Breathing\n\nA Demon Slayer, and the Sound Pillar of the Demon Slayer Corps.\n\nTengen is a very eccentric person, always wanting to complete actions as flashy as possible. Although he has displayed an uncaring and forceful attitude towards some people, he also has a caring side that is mainly only shown towards his most treasured ones, most notably his three wives, [Makio](https://anilist.co/character/250554), [Suma](https://anilist.co/character/250555), and [Hinatsuru](https://anilist.co/character/250556). He also shows a somewhat nicer side towards [Tanjiro](https://anilist.co/character/126071) after their mission and starts to accept him more as the series goes on."
+          "description": "The blacksmith who makes and repairs Guts' sword."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95185,
+            "id": 102263,
             "name": {
-              "full": "Kana Hanazawa"
-            }
-          },
-          {
-            "id": 102359,
-            "name": {
-              "full": "Kira Buckland"
-            }
-          },
-          {
-            "id": 136687,
-            "name": {
-              "full": "Moira May"
-            }
-          },
-          {
-            "id": 202450,
-            "name": {
-              "full": "Melissa Gedeón"
-            }
-          },
-          {
-            "id": 184113,
-            "name": {
-              "full": "Patt Souza"
-            }
-          },
-          {
-            "id": 188833,
-            "name": {
-              "full": "Nianru Shen"
-            }
-          },
-          {
-            "id": 234129,
-            "name": {
-              "full": "Stefania Rusconi"
-            }
-          },
-          {
-            "id": 371815,
-            "name": {
-              "full": "Ha-Ri Choi"
+              "full": "Youko Hikasa"
             }
           }
         ],
         "node": {
-          "id": 136072,
+          "id": 7857,
           "name": {
-            "full": "Mitsuri Kanroji"
+            "full": "Farnese de Vandimion"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b136072-xVwyRUKdpybi.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7857-W7WpcGlw2aeH.png"
           },
-          "description": "__Height:__ 167 cm (5'5\")\n__Combat Style:__ Love Breathing\n\nDemon Hunter and the Love Pillar of the Demon Killing Corps. Mitsuri is a soft and kind person. She is very emotional and passionate, constantly complimenting people in her head, which probably contributes to her nickname of \"the Hashira of Love\". Although she is rather shy and is easily flustered, she is always kind to others, most notably towards [Obanai](https://anilist.co/character/137777), whom she appears to share a strong bond with. Besides her rather emotional personality, she can also come off as somewhat childish at times.\n\n~!She was taught by Rengoku to use the flame breathing. However, although Mitsuri has learnt it, she was not as skillful with it and cannot fight to her fullest using it, leading her to solely develop the Love Breathing.!~"
+          "description": "Farnese is a noblewoman who led the Holy See's ceremonial guard, the Holy Iron Chain Knights. Since this position has been traditionally held by a woman, Farnese was appointed during her stay at the convent she was sent to by her father, Federico Vandimion.   A bit of a pyromaniac (and possibly a pyrophiliac), Farnese's habit of maniacally burning things she didn't like, along with her lack of empathy due to her poor upbringing provoked her to hunt down and burn supposed witches and pagans at the stake. This fueled a secret sadistic pleasure that she constantly tried to deny.   She and Serpico left their Holy See positions after her faith was shattered during the devastation of Albion and the events surrounding Griffith's reincarnation. She then chose to follow Guts in hopes of learning more about the world and has changed into a more sympathetic human being. Since then, Farnese has begun to study witchcraft under Schierke's tutelage. Farnese also seems to have developed a crush on Guts which becomes evident in chapter 287 and 288 of the manga.  Farnese is primarily Casca's care taker and thus rarely involves herself in battles. She and Casca both received enchanted chainmail shirts made of silver as well as a silver short sword for protection against creatures from the astral plane. During Ganishka's raid on Vritanis, she also received a trio of snake-like homonculi created by Schierke from thorn vines which Farnese remote controls with a vine ring."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95356,
+            "name": {
+              "full": "Hiro Shimono"
+            }
+          }
+        ],
+        "node": {
+          "id": 7859,
+          "name": {
+            "full": "Isidro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7859-ThWoSQUjRlKU.png"
+          },
+          "description": "A runaway brat turned thief, Isidro dreams of becoming a great swordsman, which made him tag along with Guts. Despite his lack of strength and skill, he utilizes his small size and agility to his advantage, along with various tricks and tools. He has a great ego and plans to become the very best; he initially planned to \"observe\" Guts and steal his \"techniques\" to surpass him. But he slowly starts to realize the inconceivable difference in strength between him and Guts, but that there may even be ways for him to become a formidable warrior...  His most important role however, is probably to serve as a comic relief along with Puck."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95337,
+            "id": 95061,
             "name": {
-              "full": "Houchuu Ootsuka"
-            }
-          },
-          {
-            "id": 153222,
-            "name": {
-              "full": "Brook Chalmers"
-            }
-          },
-          {
-            "id": 96089,
-            "name": {
-              "full": "Mario Zucca"
-            }
-          },
-          {
-            "id": 95389,
-            "name": {
-              "full": "Klaus-Dieter Klebsch"
-            }
-          },
-          {
-            "id": 190005,
-            "name": {
-              "full": "Alejandro Villeli"
-            }
-          },
-          {
-            "id": 100605,
-            "name": {
-              "full": "Cassius Romero"
-            }
-          },
-          {
-            "id": 216166,
-            "name": {
-              "full": "Eric Herson-Macarel"
-            }
-          },
-          {
-            "id": 190667,
-            "name": {
-              "full": "Lu Li"
-            }
-          },
-          {
-            "id": 109831,
-            "name": {
-              "full": "Jun-Seok Song"
+              "full": "Chiwa Saitou"
             }
           }
         ],
         "node": {
-          "id": 137773,
+          "id": 7864,
           "name": {
-            "full": "Sakonji Urokodaki"
+            "full": "Schierke"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137773-N4O52f73dJKZ.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7864-GYAwPktajKmt.png"
           },
-          "description": "Retired member of the Demon Slayer Corps, previously holding the title of Water Hashira. He is the main cultivator of the Water Breathing style, having trained Makomo, Sabito, Giyu Tomioka, and Tanjiro Kamado."
+          "description": "Schierke is a young witch-in-training, a disciple of the witch Flora. She is accompanied by an elf, Evarella. She aided Guts's group with a troll infestation in the nearby village Enoch, where she showed how powerful magic can be in Berserk.   After a series of events, Schierke was forced to leave her home and Flora behind forever when they faced an attack Griffith ordered. Schierke, having lived a sheltered life, doesn't like the Human world or the Holy See's religion, but she finds life outside bearable due to her companions.   Her magic skills and knowledge of the world are impressive for a child her age. One of her most used and handiest spells is the ability to hypnotize or temporarily desensitize others. But due to her youth, she tends to exhibit dangerous overzealousness. Her ability to sense \"Od\" (life force or spirit energy) means she can sense the power, intent, and alignment of all creatures and artifacts.  As she sees Isidro as an incompetent monkey, there is some friction between the two, which frequently lends itself to comic situations. Though she initially couldn't stand Guts, Schierke has developed a slight infatuation with him and both now share a father-daughter relationship. When Sonia gave her an offer to join the Band of the Hawk, Schierke thought of Guts before declining. Their journey together constantly brings them into even deeper understanding."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95001,
+            "id": 95513,
             "name": {
-              "full": "Tomokazu Seki"
-            }
-          },
-          {
-            "id": 103491,
-            "name": {
-              "full": "Kaiji Tang"
-            }
-          },
-          {
-            "id": 96656,
-            "name": {
-              "full": "Sebastian Schulz"
-            }
-          },
-          {
-            "id": 153458,
-            "name": {
-              "full": "Heitor Assali"
-            }
-          },
-          {
-            "id": 201275,
-            "name": {
-              "full": "Galo Balcázar"
-            }
-          },
-          {
-            "id": 163167,
-            "name": {
-              "full": "Slayerboom"
-            }
-          },
-          {
-            "id": 240255,
-            "name": {
-              "full": "Alessandro Fattori"
-            }
-          },
-          {
-            "id": 109919,
-            "name": {
-              "full": "Seong-Tae Park"
+              "full": "Yuuichi Nakamura"
             }
           }
         ],
         "node": {
-          "id": 137774,
+          "id": 7879,
           "name": {
-            "full": "Sanemi Shinazugawa"
+            "full": "Silat"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137774-O1iYrnGLB71l.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7879-nleONLu3YqUL.png"
           },
-          "description": "__Height:__ 179cm (5'10½\")\n\nDemon Hunter and the Wind Pillar of the Demon Killing Corps. He is the older brother of [Genya Shinazugawa](https://anilist.co/character/137776).\n\nSanemi specializes in Wind Breathing, which has 9 forms. The technique consists of drawing the air from around the user to create whirlwind attacks that follow the user's movements. Form names include Dust Whirlwind Cutter, Claws-Purifying Wind, Clean Storm Wind Tree, Rising Dust Storm, Cold Mountain Wind, Black Wind Mountain Mist, Gale - Sudden Gusts, Primary Gale Slash, and Idaten Typhoon."
+          "description": "The Prince of the exiled Bākiraka Clan, Silat serves Emperor Ganishka, hoping to restore the honor of his exiled clan. While only a human, Silat is still a powerful fighter and employs agility and acrobatic skills as well as various exotic weapons. However, after witnessing the Emperor's cruel and demonic nature, he seems to ponder his allegiance."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95255,
+            "id": 95146,
             "name": {
-              "full": "Shigeru Chiba"
-            }
-          },
-          {
-            "id": 95956,
-            "name": {
-              "full": "John Demita"
-            }
-          },
-          {
-            "id": 106908,
-            "name": {
-              "full": "Michael Pan"
-            }
-          },
-          {
-            "id": 185361,
-            "name": {
-              "full": "Carlos Silveira"
-            }
-          },
-          {
-            "id": 191529,
-            "name": {
-              "full": "Jaime Vega"
-            }
-          },
-          {
-            "id": 144773,
-            "name": {
-              "full": "Jean Barney"
-            }
-          },
-          {
-            "id": 214164,
-            "name": {
-              "full": "Xiaotan"
-            }
-          },
-          {
-            "id": 152875,
-            "name": {
-              "full": "Sergio Romanò"
-            }
-          },
-          {
-            "id": 371842,
-            "name": {
-              "full": "Hae-Mu Yu"
+              "full": "Akio Ootsuka"
             }
           }
         ],
         "node": {
-          "id": 137775,
+          "id": 7881,
           "name": {
-            "full": "Jigorou Kuwajima"
+            "full": "The Skull Knight"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137775-WVj9nyVaYo45.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7881-I6JM88ItFsnS.png"
           },
-          "description": "Retired member of the Demon Slayer Corps, having previously held the title of Thunder Hashira. He trained Zenitsu Agatsuma and Kaigaku."
+          "description": "The Skull Knight is one of the most mysterious and prolific characters introduced in Berserk, a towering warrior dressed in full armor whose ornaments, especially his helmet, are shaped as parts of a human skeleton, hence his moniker, who rides a massive, ghostly black horse. Though ominous and macabre, he is an enemy of the Godhand and its acolytes, hunting down Apostles and devouring their Behelits; especially bitter is his rivalry with Zodd the Immortal, whom he was often showed to overwhelm with ease.   He wields a powerful sword that, when stuck down his throat, becomes a terrible, Behelit-coated blade capable of slashing rifts through reality itself, thus allowing the Skull Knight to move freely around the world or even between different dimensions.   This enigmatic knight saved Guts in more than one occasion, notably during the infamous Eclipse which saw Griffith become a member of the Hand of God or when Slan almost slaughtered him, though he never explained why, simply declaring that the Struggler (the way he calls Guts) has to keep following his fate. He was the wearer of the Berserker's Armor, and knew the witch Flora. During the duel between Griffith and Ganishka he suddenly appeared out of thin air through a dimensional rift, trying to land a fatal blow on the Hawk, only to see it diverted on the writhing body of the Kushan Emperor.\n\n~!It is heavily speculated that, during his life as a mortal, the Skull Knight was in fact Gaiseric, the warlord that unified the Midland and became its first Emperor, notorious for his helmet whose shape was that of a human skull and whose ambitions 'prompted God to send four Angels' (most likely the four members of the Hand of God) to punish him.!~"
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95270,
+            "id": 95025,
             "name": {
-              "full": "Nobuhiko Okamoto"
-            }
-          },
-          {
-            "id": 153221,
-            "name": {
-              "full": "Zeno Robinson"
-            }
-          },
-          {
-            "id": 157480,
-            "name": {
-              "full": "Mattia Bressan"
-            }
-          },
-          {
-            "id": 101923,
-            "name": {
-              "full": "Julius Jellinek"
-            }
-          },
-          {
-            "id": 100084,
-            "name": {
-              "full": "Rodrigo Andreatto"
-            }
-          },
-          {
-            "id": 195312,
-            "name": {
-              "full": "Osvaldo Trejo"
-            }
-          },
-          {
-            "id": 216174,
-            "name": {
-              "full": "Antoine Schoumsky"
-            }
-          },
-          {
-            "id": 163265,
-            "name": {
-              "full": "Mingyue Liu"
-            }
-          },
-          {
-            "id": 362187,
-            "name": {
-              "full": "Min-Gi Park"
+              "full": "Hiroki Yasumoto"
             }
           }
         ],
         "node": {
-          "id": 137776,
+          "id": 7882,
           "name": {
-            "full": "Genya Shinazugawa"
+            "full": "Azan"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137776-E0QuFD7y19OQ.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7882-pTZRwQA6onyf.png"
           },
-          "description": "__Height:__ 180 cm (5'11\")\n\nGenya Is a Demon Hunter of the Demon Killing Corps. He is also the younger brother of the Wind Pillar [Sanemi Shinazugawa](https://anilist.co/character/137774).\n\n~! Due to his lack of breath forms he is dependent on using his shotgun and demon form. His shotgun pelts are made from sun steel to be effective against demons. His demon form is active when he digests anything from a demon to gain demon like strength and abilities. He is the only demon hunter to have this ability given that it is drastically rare !~"
+          "description": "Once a member of the Holy Iron Chain Knights, Azan is a chivalrous and religious knight, but eventually left the Holy Knights and became a wandering Knight. After ending up on the same ship as Guts and company, he have even helped Isidro in his training."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95005,
+            "id": 95099,
             "name": {
-              "full": "Kenichi Suzumura"
-            }
-          },
-          {
-            "id": 116481,
-            "name": {
-              "full": "Erik Scott Kimerer"
-            }
-          },
-          {
-            "id": 107227,
-            "name": {
-              "full": "Tim Sander"
-            }
-          },
-          {
-            "id": 176918,
-            "name": {
-              "full": "Marcelo Garcia"
-            }
-          },
-          {
-            "id": 184290,
-            "name": {
-              "full": "Arturo Cataño"
-            }
-          },
-          {
-            "id": 188395,
-            "name": {
-              "full": "Taikang Chenzhang"
-            }
-          },
-          {
-            "id": 115242,
-            "name": {
-              "full": "Stefano Pozzi"
-            }
-          },
-          {
-            "id": 264411,
-            "name": {
-              "full": "Ban-Seok Seo"
+              "full": "Miyuki Sawashiro"
             }
           }
         ],
         "node": {
-          "id": 137777,
+          "id": 26394,
           "name": {
-            "full": "Obanai Iguro"
+            "full": "Luca"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137777-kGViiNyx0wa7.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b26394-jH9uzZ3ViryM.jpg"
           },
-          "description": "__Height:__ 162 cm (5'3\")\n\nObanai is a Demon Slayer and the Snake Pillar of the Demon Slayer Corps.\n\nA young man of short stature and a pale complexion. He has straight-edged black hair of varying lengths, the longest reaching down to his shoulders and the shortest stopping at his cheekbones, which he wears down with two shorter strands hanging between his eyes. He wears a navy blue version of the standard Demon Slayer uniform, along with a black and white pinstriped haori, the hem and cuffs of which are striped lengthways rather than vertically, which covers his hands. Obanai also sports bandages in place of the leg-wraps around his calves, as well as another set of bandages that cover his mouth, and blue-strapped zori on his feet.\n\nHe is also always seen with his white snake, Kaburamaru, wrapped around his shoulders."
+          "description": "Luca is the leader of a band of prostitutes at Albion. Red-haired and fiercely loyal to her charges, she is romantically linked to the Holy Iron Chain Knight Jerome. When Jerome gave her a necklace of pearls, she divided them evenly among her girls, believing that they could only survive the hysteria of the heretic hunts by eliminating any cause for jealousy.   Luca took in the wayward Casca, calling the mute former Hawk commander Elaine. She covered Casca's face in bandages, pretending that Casca had contracted syphilis.    ~!When the cowardly prostitute Nina visited the nearby goat worshiping cult, and she threatened to turn Luca over to the worshipers, Luca smacked and then spanked the blond haired girl, causing her to submit. When Pepe, one of her prostitutes, was accused of heresy, Luca came to her defense. Luca and Pepe were saved from arrest by a timely appearance by Guts. When Guts discovered that Luca had seen Casca, Luca attempted to reunite him with Casca, but she could not since Nina had taken the mute girl to the cult. When Casca and Nina were taken to Mozgus, Luca bribed a guard to allow her to enter the monastery. While Guts was looking for Casca, Luca released Nina from her imprisonment. After Isidro challenged Mozgus to release Casca, one of the priest's torturers attacked, causing Luca to fall. Nina grabbed Luca and tried to hold her, but Luca let go. Luca was spared injury because she was caught by the Skull Knight. She then met the Egg of the Perfect World, who explained his purpose to her. When Albion was being overrun by monsters, Luca hid Nina in a barrel and herself in as well. As a result, Luca and Nina survived the carnage.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 29388,
+          "name": {
+            "full": "Flora"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b29388-QmxbfQlqCXMx.jpg"
+          },
+          "description": "Flora is Schierke&#039;s mistress, who taught her in the arts of magic and Od (spirit energy, life force, etc). In addition to being a powerful witch of indeterminate age, she is an old friend of the Skull Knight, whom she sees as &quot;still having a human heart.&quot; This would imply that Flora knew the Skull Knight before he took on his current ghoulish form.     Prior to her living in the woods outside Enoch village, she wandered the land, helping people with her magic until the Holy See&#039;s influence drove her into seclusion.    Flora helped Guts&#039; company, at the request of the Skull Knight, by putting magical seals on Guts&#039; and Casca&#039;s brands, stopping evil spirits from being attracted to them. She also provided them with much needed magical equipments in their fight with the trolls. Flora told Schierke that Guts is the man with whom her destiny is bound, though Schierke did not believe at first.     ~!She dies willingly in a fire when Griffith sends apostles to hunt down any witches powerful enough to oppose him, but not before securing an escape route for Schierke and Guts&#039; companions to flee the destruction of her home.!~"
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95002,
+            "id": 95113,
             "name": {
-              "full": "Tomokazu Sugita"
-            }
-          },
-          {
-            "id": 95019,
-            "name": {
-              "full": "Crispin Freeman"
-            }
-          },
-          {
-            "id": 106913,
-            "name": {
-              "full": "Alexander Doering"
-            }
-          },
-          {
-            "id": 105024,
-            "name": {
-              "full": "Gerardo Reyero"
-            }
-          },
-          {
-            "id": 177125,
-            "name": {
-              "full": "Francisco Junior"
-            }
-          },
-          {
-            "id": 163272,
-            "name": {
-              "full": "Hameng Tute"
-            }
-          },
-          {
-            "id": 224061,
-            "name": {
-              "full": "Matteo Brusamonti"
-            }
-          },
-          {
-            "id": 109781,
-            "name": {
-              "full": "Ja-Hyeong Koo"
+              "full": "Rikiya Koyama"
             }
           }
         ],
         "node": {
-          "id": 137778,
+          "id": 32488,
           "name": {
-            "full": "Gyoumei Himejima"
+            "full": "Mozgus"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137778-H4Uzb9cSCvZ6.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32488-hvSdwbROg4qc.jpg"
           },
-          "description": "__Height:__ 220cm (7'2½\")\n\nHe is a Demon Slayer and the Stone Hashira of the Demon Slayer Corps. Gyomei also serves as the mentor of Genya Shinazugawa."
+          "description": "Mozgus is one of the chief Inquisitors of the Holy See, traveling the world with his group of torturers, sent to root out a violent cult of heretics in the city of St. Albion. He&#039;s the main antagonist in the Tower of Conviction, hindering with his excessive religious zeal Guts&#039; efforts in saving Casca. His symbol are four torture wheels, embodying his willingness to use torture as a way to cleanse people from evil.  \n\n"
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 95357,
+            "name": {
+              "full": "Unshou Ishizuka"
+            }
+          }
+        ],
+        "node": {
+          "id": 36309,
+          "name": {
+            "full": "Narrator"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+          },
+          "description": "This character page is set to represent and list all narrators, which haven't been given a visual representation of themselves in their respective work. \n\nPlease add other narrator characters, which were given a visual representation of themselves, separately from this narrator page."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 113511,
+            "id": 106659,
             "name": {
-              "full": "Ai Kakuma"
-            }
-          },
-          {
-            "id": 129224,
-            "name": {
-              "full": "Ryan Bartley"
-            }
-          },
-          {
-            "id": 157481,
-            "name": {
-              "full": "Giulia Maniglio"
-            }
-          },
-          {
-            "id": 141337,
-            "name": {
-              "full": "Sarah Tkotsch"
-            }
-          },
-          {
-            "id": 190549,
-            "name": {
-              "full": "Sicília Vidal"
-            }
-          },
-          {
-            "id": 189425,
-            "name": {
-              "full": "Pamela Mendoza"
-            }
-          },
-          {
-            "id": 216172,
-            "name": {
-              "full": "Lola Krellenstein"
-            }
-          },
-          {
-            "id": 190664,
-            "name": {
-              "full": "Yeqiao Yan"
-            }
-          },
-          {
-            "id": 371846,
-            "name": {
-              "full": "Sae-Bom Kang"
+              "full": "Natsumi Takamori"
             }
           }
         ],
         "node": {
-          "id": 137806,
+          "id": 55205,
           "name": {
-            "full": "Makomo"
+            "full": "Nina"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137806-43Lqae34Vzqu.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b55205-sdqY1n1LSyqZ.jpg"
           },
-          "description": "A cute and mysterious girl who wears a floral pattern kimono. Her fox mask has two flowers on its right cheek.\n~!She is a former apprentice of Urokodaki Sakonji.!~\n\n"
+          "description": "A young, reckless prostitute. Nina is a member of Luca's group of travelling prostitutes. During her time at Albion, she dated Joachim, a young refugee. At one time she was a member of a heretic cult group, who held orgies in a cave, worshipping the Goddess of Fire. During her ordeal in the cave, Nina contracted a disease similar to tuberculosis.  Soon after the Tower of Conviction was destroyed, she apologised to Luca for all the trouble she had caused, but soon left afterwards with Joachim, who survived the fall from the cliffs."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95006,
+            "id": 101996,
             "name": {
-              "full": "Toshiyuki Morikawa"
-            }
-          },
-          {
-            "id": 109213,
-            "name": {
-              "full": "Matthew Mercer"
-            }
-          },
-          {
-            "id": 139860,
-            "name": {
-              "full": "Oliver Feld"
-            }
-          },
-          {
-            "id": 108299,
-            "name": {
-              "full": "Idzi Dutkiewicz"
-            }
-          },
-          {
-            "id": 202446,
-            "name": {
-              "full": "Wilken Mazzei"
-            }
-          },
-          {
-            "id": 216169,
-            "name": {
-              "full": "Bruno Choël"
-            }
-          },
-          {
-            "id": 175032,
-            "name": {
-              "full": "Guangtao Jiang"
-            }
-          },
-          {
-            "id": 157484,
-            "name": {
-              "full": "Jacopo Calatroni"
-            }
-          },
-          {
-            "id": 109853,
-            "name": {
-              "full": "Yong-U Sin"
+              "full": "Ayana Taketatsu"
             }
           }
         ],
         "node": {
-          "id": 137808,
+          "id": 73441,
           "name": {
-            "full": "Kagaya Ubuyashiki"
+            "full": "Erica"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137808-4yA8XQUDrAho.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b73441-wRNZJLhF4tCB.png"
           },
-          "description": "He is the head of the Ubuyashiki Family and 97th leader of the Demon Slayer Corps known mainly as \"Oyakata-sama\" (\"Master\") by his subordinates and peers."
+          "description": "Adopted daughter of Godo. She was in a wagon being chased by trolls when the Band of the Hawk and Irvine saved her."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95672,
+            "id": 95183,
             "name": {
-              "full": "Yuuki Kaji"
-            }
-          },
-          {
-            "id": 120213,
-            "name": {
-              "full": "Max Mittelman"
-            }
-          },
-          {
-            "id": 96283,
-            "name": {
-              "full": "Federico Zanandrea"
-            }
-          },
-          {
-            "id": 106332,
-            "name": {
-              "full": "Ricardo Richter"
-            }
-          },
-          {
-            "id": 116195,
-            "name": {
-              "full": "Caio Guarnieri"
-            }
-          },
-          {
-            "id": 206475,
-            "name": {
-              "full": "Dalí González"
-            }
-          },
-          {
-            "id": 174943,
-            "name": {
-              "full": "Jim Redler"
-            }
-          },
-          {
-            "id": 188395,
-            "name": {
-              "full": "Taikang Chenzhang"
-            }
-          },
-          {
-            "id": 216934,
-            "name": {
-              "full": "Hyun-Wook Kim"
+              "full": "Daisuke Hirakawa"
             }
           }
         ],
         "node": {
-          "id": 137809,
+          "id": 250403,
           "name": {
-            "full": "Sabito"
+            "full": "Jerome"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137809-6Tkle99lCBl8.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
           },
-          "description": "He is a former apprentice of [Urokodaki Sakonji](https://anilist.co/character/137773/Urokodaki-Sakonji).\n\n~!He dies saving the participators in the final selection, including [Giyuu](https://anilist.co/character/130050/Tomioka-Giyuu).!~"
+          "description": null
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95346,
+            "id": 95045,
             "name": {
-              "full": "Takumi Yamazaki"
-            }
-          },
-          {
-            "id": 96547,
-            "name": {
-              "full": "Doug Erholtz"
-            }
-          },
-          {
-            "id": 157483,
-            "name": {
-              "full": "Alessandro Pili"
-            }
-          },
-          {
-            "id": 96216,
-            "name": {
-              "full": "Gerald Schaale"
-            }
-          },
-          {
-            "id": 189454,
-            "name": {
-              "full": "Óscar Flores"
-            }
-          },
-          {
-            "id": 163270,
-            "name": {
-              "full": "Dingdang"
-            }
-          },
-          {
-            "id": 286815,
-            "name": {
-              "full": "Ian Luz"
-            }
-          },
-          {
-            "id": 371857,
-            "name": {
-              "full": "So-Hyeong Kim"
+              "full": "Kouji Ishii"
             }
           }
         ],
         "node": {
-          "id": 137810,
+          "id": 250404,
           "name": {
-            "full": "Matsuemon Tennouji"
+            "full": "Tapasa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b137810-x5JEOQTuxd86.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
           },
-          "description": "Kasugai Crow assigned to Tanjirou Kamado. Very intelligent and seems to have a large ego."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 105071,
-            "name": {
-              "full": "Mikako Komatsu"
-            }
-          },
-          {
-            "id": 109285,
-            "name": {
-              "full": "Sarah Williams"
-            }
-          },
-          {
-            "id": 157479,
-            "name": {
-              "full": "Chiara Francese"
-            }
-          },
-          {
-            "id": 105701,
-            "name": {
-              "full": "Nicole Hannak"
-            }
-          },
-          {
-            "id": 182187,
-            "name": {
-              "full": "Ileana Escalante"
-            }
-          },
-          {
-            "id": 175194,
-            "name": {
-              "full": "Vii Zedek"
-            }
-          },
-          {
-            "id": 216164,
-            "name": {
-              "full": "Claire Baradat"
-            }
-          },
-          {
-            "id": 217497,
-            "name": {
-              "full": "Zhiqiu Ye"
-            }
-          },
-          {
-            "id": 371856,
-            "name": {
-              "full": "Da-Hye Seo"
-            }
-          }
-        ],
-        "node": {
-          "id": 138810,
-          "name": {
-            "full": "Susamaru"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b138810-1d6mUy8lzr8K.png"
-          },
-          "description": "~!Susamaru was a Demon that aspired to join Kibutsuji Muzan's Twelve Demon Moons group.!~"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95086,
-            "name": {
-              "full": "Jun Fukuyama"
-            }
-          },
-          {
-            "id": 129501,
-            "name": {
-              "full": "Xander Mobus"
-            }
-          },
-          {
-            "id": 107321,
-            "name": {
-              "full": "Tobias Nath"
-            }
-          },
-          {
-            "id": 116355,
-            "name": {
-              "full": "Carlo Vázquez"
-            }
-          },
-          {
-            "id": 155420,
-            "name": {
-              "full": "Marco Aurélio Campos"
-            }
-          },
-          {
-            "id": 184660,
-            "name": {
-              "full": "Thomas Sagols"
-            }
-          },
-          {
-            "id": 219468,
-            "name": {
-              "full": "Maomao Lin"
-            }
-          },
-          {
-            "id": 234183,
-            "name": {
-              "full": "Fabrizio Valezano"
-            }
-          },
-          {
-            "id": 235426,
-            "name": {
-              "full": "Ju-Won Jeong"
-            }
-          }
-        ],
-        "node": {
-          "id": 138811,
-          "name": {
-            "full": "Yahaba"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b138811-V9NNgNp9dAjq.png"
-          },
-          "description": "~!was a Demon that aspired to join Kibutsuji Muzan's Twelve Demon Moons group.!~"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 96762,
-            "name": {
-              "full": "Ryouhei Kimura"
-            }
-          },
-          {
-            "id": 129668,
-            "name": {
-              "full": "Sean Chiplock"
-            }
-          },
-          {
-            "id": 142228,
-            "name": {
-              "full": "Ozan Ünal"
-            }
-          },
-          {
-            "id": 100140,
-            "name": {
-              "full": "Sérgio Corcetti"
-            }
-          },
-          {
-            "id": 111673,
-            "name": {
-              "full": "Manuel Campuzano"
-            }
-          },
-          {
-            "id": 188390,
-            "name": {
-              "full": "Haoran Guo"
-            }
-          },
-          {
-            "id": 96092,
-            "name": {
-              "full": "Claudio Ridolfo"
-            }
-          },
-          {
-            "id": 371855,
-            "name": {
-              "full": "Seo-Hwa Jang"
-            }
-          }
-        ],
-        "node": {
-          "id": 138812,
-          "name": {
-            "full": "Numa Oni"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b138812-Imqj3sSfpcso.jpg"
-          },
-          "description": "~!was a Demon that went on a rash of kidnappings during Kamado Tanjirou's first mission for the Demon Killing Corps.!~\n\n"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 116971,
-            "name": {
-              "full": "Daiki Yamashita"
-            }
-          },
-          {
-            "id": 128718,
-            "name": {
-              "full": "Kyle McCarley"
-            }
-          },
-          {
-            "id": 157484,
-            "name": {
-              "full": "Jacopo Calatroni"
-            }
-          },
-          {
-            "id": 140003,
-            "name": {
-              "full": "Patrick Baehr"
-            }
-          },
-          {
-            "id": 206473,
-            "name": {
-              "full": "Humberto Vélez Jr."
-            }
-          },
-          {
-            "id": 185552,
-            "name": {
-              "full": "Marcus Pejon"
-            }
-          },
-          {
-            "id": 216171,
-            "name": {
-              "full": "Jérémy Prévost"
-            }
-          },
-          {
-            "id": 229154,
-            "name": {
-              "full": "Lin Hu"
-            }
-          },
-          {
-            "id": 235415,
-            "name": {
-              "full": "Gyu-Hyeok Sim"
-            }
-          }
-        ],
-        "node": {
-          "id": 138846,
-          "name": {
-            "full": "Yushirou"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b138846-i8frJEl8baly.jpg"
-          },
-          "description": "__Height:__ 157 cm (5'2\")\n\nYushiro is a traveling companion of Tamayo and close ally of Kamado Tanjirou. He was turned into a Demon by Tamayo. Yushiro was a human who was under the care of Tamayo as she was practicing as a medical practitioner. He was in the frail state fighting disease when Tamayo gave him the choice of succumbing to his illness or to live longer as a Demon. He agreed to become a Demon and has since stayed by Tamayo's side serving as an assistant as well as her guard.\n~!Yushiro would become the last known survivor of the Demon race. In time he would dedicate himself to a life of art and become a world famous painter in the present day under the name of Yushiro Yamamoto, known for his paintings of Tamayo to wide critical acclaim!~"
+          "description": null
         }
       }
     ]
@@ -2208,9 +964,9 @@
       {
         "relationType": "ADAPTATION",
         "node": {
-          "id": 87216,
+          "id": 30002,
           "title": {
-            "romaji": "Kimetsu no Yaiba"
+            "romaji": "Berserk"
           },
           "type": "MANGA",
           "format": "MANGA"
@@ -2219,56 +975,34 @@
       {
         "relationType": "SEQUEL",
         "node": {
-          "id": 112151,
+          "id": 97643,
           "title": {
-            "romaji": "Kimetsu no Yaiba: Mugen Ressha-hen"
-          },
-          "type": "ANIME",
-          "format": "MOVIE"
-        }
-      },
-      {
-        "relationType": "CHARACTER",
-        "node": {
-          "id": 129627,
-          "title": {
-            "romaji": "Chuukou Ikkan!! Kimetsu Gakuen Monogatari: Valentine-hen"
-          },
-          "type": "ANIME",
-          "format": "ONA"
-        }
-      },
-      {
-        "relationType": "SEQUEL",
-        "node": {
-          "id": 129874,
-          "title": {
-            "romaji": "Kimetsu no Yaiba: Mugen Ressha-hen (TV)"
+            "romaji": "Berserk 2"
           },
           "type": "ANIME",
           "format": "TV"
         }
       },
       {
-        "relationType": "CHARACTER",
+        "relationType": "PREQUEL",
         "node": {
-          "id": 154541,
+          "id": 12115,
           "title": {
-            "romaji": "Chuukou Ikkan!! Kimetsu Gakuen Monogatari: Kimetsu no Utage Tokubetsu-hen"
+            "romaji": "Berserk: Ougon Jidai-hen III - Kourin"
           },
           "type": "ANIME",
-          "format": "SPECIAL"
+          "format": "MOVIE"
         }
       },
       {
-        "relationType": "CHARACTER",
+        "relationType": "PREQUEL",
         "node": {
-          "id": 187383,
+          "id": 155011,
           "title": {
-            "romaji": "Kimetsu no Yaiba x MLB Tokyo Series presented by Guggenheim"
+            "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION"
           },
           "type": "ANIME",
-          "format": "ONA"
+          "format": "TV"
         }
       }
     ]
@@ -2278,12 +1012,111 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20829,
+            "id": 101348,
             "title": {
-              "romaji": "Owari no Seraph"
+              "romaji": "VINLAND SAGA"
             }
           },
-          "rating": 82
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101165,
+            "title": {
+              "romaji": "Goblin Slayer"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20605,
+            "title": {
+              "romaji": "Tokyo Ghoul"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5355,
+            "title": {
+              "romaji": "Sengoku BASARA"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110446,
+            "title": {
+              "romaji": "Gibiate"
+            }
+          },
+          "rating": 49
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5041,
+            "title": {
+              "romaji": "Guin Saga"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102351,
+            "title": {
+              "romaji": "Tokyo Ghoul:re 2"
+            }
+          },
+          "rating": 35
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108356,
+            "title": {
+              "romaji": "Dragon’s Dogma"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100408,
+            "title": {
+              "romaji": "Souten no Ken: REGENESIS"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 106503,
+            "title": {
+              "romaji": "EX-ARM"
+            }
+          },
+          "rating": 144
         }
       },
       {
@@ -2294,224 +1127,92 @@
               "romaji": "Dororo"
             }
           },
-          "rating": 1928
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 9919,
+            "id": 132071,
             "title": {
-              "romaji": "Ao no Exorcist"
+              "romaji": "Tesla Note"
             }
           },
-          "rating": 22
+          "rating": 26
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 21459,
+            "id": 109820,
             "title": {
-              "romaji": "Boku no Hero Academia"
+              "romaji": "Sabiiro no Armor: Reimei"
             }
           },
-          "rating": 24
+          "rating": 4
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 2418,
+            "id": 12031,
             "title": {
-              "romaji": "Stranger: Mukou Hadan"
+              "romaji": "Kingdom"
             }
           },
-          "rating": 13
+          "rating": 4
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20791,
+            "id": 131118,
             "title": {
-              "romaji": "Fate/stay night [Heaven's Feel] I. presage flower"
+              "romaji": "Powerful Pro Yakyuu: Powerful Koukou-hen"
             }
           },
-          "rating": 1
+          "rating": 2
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 104276,
+            "id": 153845,
             "title": {
-              "romaji": "Boku no Hero Academia 4"
+              "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
             }
           },
-          "rating": 335
+          "rating": 3
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 97940,
+            "id": 146472,
             "title": {
-              "romaji": "Black Clover"
+              "romaji": "FLCL: Grunge"
             }
           },
-          "rating": 155
+          "rating": 4
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 11061,
+            "id": 7257,
             "title": {
-              "romaji": "HUNTER×HUNTER (2011)"
+              "romaji": "Shijin no Shougai"
             }
           },
-          "rating": 100
+          "rating": 0
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 14719,
+            "id": 153800,
             "title": {
-              "romaji": "JoJo no Kimyou na Bouken (TV)"
-            }
-          },
-          "rating": 27
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 249,
-            "title": {
-              "romaji": "Inuyasha"
-            }
-          },
-          "rating": 79
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 20447,
-            "title": {
-              "romaji": "Noragami"
-            }
-          },
-          "rating": 49
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 269,
-            "title": {
-              "romaji": "BLEACH"
-            }
-          },
-          "rating": 378
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 6594,
-            "title": {
-              "romaji": "Katanagatari"
-            }
-          },
-          "rating": 50
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 67,
-            "title": {
-              "romaji": "Basilisk: Kouga Ninpouchou"
-            }
-          },
-          "rating": 21
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 617,
-            "title": {
-              "romaji": "Juubee Ninpuuchou"
-            }
-          },
-          "rating": 14
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 20,
-            "title": {
-              "romaji": "NARUTO"
-            }
-          },
-          "rating": 80
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 45,
-            "title": {
-              "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan"
-            }
-          },
-          "rating": 24
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 5114,
-            "title": {
-              "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST"
-            }
-          },
-          "rating": 101
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 7592,
-            "title": {
-              "romaji": "Nurarihyon no Mago"
-            }
-          },
-          "rating": 37
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 1735,
-            "title": {
-              "romaji": "NARUTO: Shippuuden"
-            }
-          },
-          "rating": -2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 169,
-            "title": {
-              "romaji": "Shingetsutan Tsukihime"
+              "romaji": "One Punch Man 3"
             }
           },
           "rating": 1
@@ -2520,81 +1221,80 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20613,
+            "id": 187062,
             "title": {
-              "romaji": "Akame ga Kill!"
+              "romaji": "Hikuidori"
             }
           },
-          "rating": 98
+          "rating": 4
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 154,
+            "id": 167152,
             "title": {
-              "romaji": "Shaman King"
+              "romaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku"
             }
           },
-          "rating": 13
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": null,
+          "rating": 10
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 5760,
+            "id": 169228,
             "title": {
-              "romaji": "Dororo to Hyakkimaru"
+              "romaji": "Hokuto no Ken: FIST OF THE NORTH STAR"
             }
           },
-          "rating": 8
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113813,
+            "title": {
+              "romaji": "Kanojo, Okarishimasu"
+            }
+          },
+          "rating": 0
         }
       }
     ]
   },
   "externalLinks": [
     {
+      "site": "Official Site",
+      "url": "http://berserk-anime.com/",
+      "id": 2554
+    },
+    {
       "site": "Twitter",
-      "url": "https://twitter.com/kimetsu_off",
-      "id": 5814
+      "url": "https://twitter.com/berserk_anime",
+      "id": 2555
     },
     {
       "site": "Crunchyroll",
-      "url": "https://www.crunchyroll.com/demon-slayer-kimetsu-no-yaiba",
-      "id": 9277
-    },
-    {
-      "site": "Hulu",
-      "url": "https://www.hulu.com/demon-slayer-kimetsu-no-yaiba",
-      "id": 9303
-    },
-    {
-      "site": "Twitter",
-      "url": "https://twitter.com/DemonSlayerUSA",
-      "id": 15243
+      "url": "http://www.crunchyroll.com/berserk",
+      "id": 3160
     },
     {
       "site": "Netflix",
-      "url": "https://www.netflix.com/title/81091393",
-      "id": 21673
-    },
-    {
-      "site": "Official Site",
-      "url": "https://kimetsu.com/anime/risshihen/",
-      "id": 28564
-    },
-    {
-      "site": "Twitter",
-      "url": "https://twitter.com/kimetsu_fr",
-      "id": 45307
-    },
-    {
-      "site": "Facebook",
-      "url": "https://www.facebook.com/DemonSlayer.anime",
-      "id": 108093
+      "url": "https://www.netflix.com/title/80146743",
+      "id": 25338
     }
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427167
+  "updatedAt": 1784427211,
+  "chapters": null,
+  "volumes": null
 }

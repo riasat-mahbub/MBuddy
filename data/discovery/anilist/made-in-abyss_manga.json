@@ -1,126 +1,251 @@
 {
-  "id": 86284,
-  "idMal": 90334,
+  "id": 86551,
+  "idMal": 91941,
   "title": {
-    "romaji": "Queen's Quality",
-    "english": "Queen's Quality",
-    "native": "クイーンズ・クオリティ"
+    "romaji": "Made in Abyss",
+    "english": "Made in Abyss",
+    "native": "メイドインアビス"
   },
-  "description": "Fumi Nishioka lives with Kyutaro Horikita and his family of “Sweepers,” people who specialize in cleaning the minds of those overcome by negative energy and harmful spirits. Fumi has always displayed mysterious abilities, but will those powers be used for evil when she begins to truly awaken as a Queen?\n<br><br>\n(Source: VIZ Media)",
+  "description": "In an age when the corners of the world have been scoured for their secrets, only one place remains unexplored–a massive cave system known as the Abyss. Those who traverse its endless pits and labyrinth-like tunnels are known as Cave Raiders. A young orphan named Riko dreams of following in her mother’s footsteps as a Cave Raider, and when she meets a strange robot when exploring the Abyss, she’s one step closer to achieving her goal!<br><br>\n(Source: Seven Seas Entertainment)<br><br>\n<i>Notes:<br>\n- Includes the 5-chapter \"How Are You? Somewhere\" side story.<br>\n- Nominated for the 11th Manga Taishou Awards (2018).</i>",
   "type": "MANGA",
   "format": "MANGA",
-  "status": "FINISHED",
-  "chapters": 108,
-  "volumes": 25,
+  "status": "RELEASING",
+  "season": null,
+  "seasonYear": null,
+  "episodes": null,
+  "duration": null,
+  "source": "ORIGINAL",
   "genres": [
+    "Adventure",
     "Drama",
-    "Romance",
-    "Supernatural"
+    "Fantasy",
+    "Horror",
+    "Sci-Fi"
   ],
   "tags": [
     {
-      "name": "Shoujo",
-      "rank": 100,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Amnesia",
-      "rank": 80,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Female Protagonist",
-      "rank": 73,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Dissociative Identities",
-      "rank": 70,
-      "isMediaSpoiler": true
-    },
-    {
-      "name": "Urban Fantasy",
-      "rank": 70,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Magic",
-      "rank": 66,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Heterosexual",
-      "rank": 60,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Philosophy",
-      "rank": 60,
+      "name": "Survival",
+      "rank": 97,
       "isMediaSpoiler": false
     },
     {
       "name": "Tragedy",
+      "rank": 91,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Child Cast",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 87,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Lost Civilization",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Body Horror",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Chibi",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Wilderness",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 76,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 68,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Robots",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Twins",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Seinen",
       "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "School",
-      "rank": 50,
+      "name": "Steampunk",
+      "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Denpa",
-      "rank": 50,
+      "name": "Food",
+      "rank": 58,
       "isMediaSpoiler": false
     },
     {
-      "name": "Henshin",
+      "name": "Monster Girl",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Curses",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
       "rank": 40,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Found Family",
-      "rank": 33,
       "isMediaSpoiler": true
     },
     {
-      "name": "Orphan",
-      "rank": 20,
+      "name": "LGBTQ+ Themes",
+      "rank": 40,
       "isMediaSpoiler": false
     }
   ],
-  "averageScore": 79,
-  "meanScore": 81,
-  "popularity": 6270,
-  "favourites": 220,
+  "averageScore": 85,
+  "meanScore": 85,
+  "popularity": 56906,
+  "favourites": 4279,
   "coverImage": {
-    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86284-NYFc0pOjoQkn.png",
-    "color": null
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86551-0EzmsMZiPSu9.jpg",
+    "color": "#e4a15d"
   },
-  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/86284-ATCZ3Y1qkWsq.jpg",
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/86551-oHju7E1ze0Ob.jpg",
+  "studios": {
+    "nodes": []
+  },
   "staff": {
     "edges": [
       {
         "role": "Story & Art",
         "node": {
-          "id": 98218,
+          "id": 119410,
           "name": {
-            "full": "Kyousuke Motomi"
+            "full": "Akihito Tsukushi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98218-R4hkVzDynts9.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119410-XfZAhhyoeluS.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 219451,
+          "name": {
+            "full": "Beni Axia Conrad"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 220670,
+          "name": {
+            "full": "Karen Hayashida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220670-NAwxSbCv7y6a.png"
           }
         }
       },
       {
         "role": "Translator (French)",
         "node": {
-          "id": 282310,
+          "id": 226084,
           "name": {
-            "full": "Sonia Verschueren"
+            "full": "Vincent Zouzoulkovsky"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n282310-7BPem6mow5pl.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n226084-EpI63rFFkh94.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 227612,
+          "name": {
+            "full": "James Gaubatz"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 245491,
+          "name": {
+            "full": "Damián Gaggero"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Vietnamese, vols 3-)",
+        "node": {
+          "id": 267598,
+          "name": {
+            "full": "Miro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Vietnamese, vols 1-2)",
+        "node": {
+          "id": 269477,
+          "name": {
+            "full": "Đan Ngô"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       }
@@ -130,54 +255,352 @@
     "edges": [
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 213734,
+          "id": 122443,
           "name": {
-            "full": "Kyuutarou Horikita"
+            "full": "Riko"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b213734-6Ipa5AMShjxq.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122443-Md7TtolADEJh.png"
           },
-          "description": "He is currently a second year high school student in Kurakado High School and is also a cleaning member. He is known by his classmates as a little weird, but really excellent at cleaning, in which they describe him as someone who does not leave even a speck of dust. Also, he often comes to the high school's old campus, which is dubbed as a \"haunted house.\""
+          "description": "**Occupation**: Delver\n**Relatives**: [Lyza](https://anilist.co/character/122465/Lyza) (mother), [Torka](https://anilist.co/character/161856/Torka) (father)\n\nRiko is the only child of the legendary White Whistle [Lyza](https://anilist.co/character/122465/Lyza), the Annihilator. When she was two, her mother began her last dive to the bottom of the abyss. She was left under the care of the Belchero Orphanage. Her dream is to become a White Whistle, a legendary type of  Delver, and explore the depths of the abyss to learn its many secrets and find her mother.\n\nRiko is a good-natured, joyful, and energetic child. She has a quick and inquisitive mind, gathering and properly organizing all the information available on subjects that interest her. Growing up, she diligently studied to become a Delver like her mother was, enchanted by its mysteries and secrets. By the age of twelve, she had become an Apprentice Delver with the right to explore the shallowest level of the abyss on her own. Compared to [Reg](https://anilist.co/character/122444/Reg), she is fragile and lacking in physical prowess. However, her ability to keep a cool head under pressure to make rational decisions allows her to tackle the abyss."
         }
       },
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 213735,
+          "id": 122444,
           "name": {
-            "full": "Fumi Nishioka"
+            "full": "Reg"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b213735-1vXGWdEBuJyz.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122444-9rGUpcjwygHD.png"
           },
-          "description": "Fumi is a second year student at Kurokado Private High School and a Sweeper apprentice for the Horikita Clan. She's a very determined, headstrong girl, who despite being in uncomfortable situations, keeps a positive mindset. She also possesses the powers of a Queen."
+          "description": "Reg is a robotic being who appears to be a little boy. His actual age, origins, and even name are unknown because he cannot recall anything about his life before his encounter with [Riko](https://anilist.co/character/122443/Riko). He is named after a dog Riko used to have. Having a seemingly artificial body, Reg might be the only being completely immune to the Curse of the Abyss. Because of this, he is sometimes referred to as \"The Treasure of the Deep.\"\n\nReg’s body is extremely durable, even to the point that [Ozen the Immovable](https://anilist.co/character/122464/Ouzen) couldn’t break him even when slamming him into the floor with all her strength. Despite his high durability, Reg is agile and weighs little. His wounds heal at a faster rate than a human’s, and has a very high pain tolerance. His senses of smell and hearing are strong, one comparable to a dog. His arms can extend up to 40 meters each and can shoot them to the top of cliffs or grab things very far away. The cords attached are very durable. He is also equipped with an incinerator, which is a powerful incendiary cannon built into his hands and feet, emitting a beam of light, indicating the area to eliminate, penetrating through objects. Objects within the range of the light break apart and are absorbed into the spinning axes. The incinerator is connected to the Abyss in an unknown way, having the power to rewrite the rules of the Abyss. Reg passes out for 2 hours upon use, but it can be fired multiple times in the 10-minute deadline, and can also be set to not affect living beings.\n\nDespite being a formidable fighter, Reg is rather shy, naive, and unassertive. He blushes easily and often cries when in distress. However, when forced into danger or an unpleasant situation, he is shown to be hot-tempered and sharp, compared to Riko's analytic, noncombatant role. Regardless of his skittishness, Reg has made it his sworn duty to protect Riko and doesn't hesitate to put up a fight when she is in harm's way. According to Ozen, the way he speaks and handles his body is similar to [Lyza](https://anilist.co/character/122465/Lyza). One of his favorite words to say is \"irredeemable,\" which was a word that Lyza often said."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [],
+        "node": {
+          "id": 122445,
+          "name": {
+            "full": "Nanachi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122445-5uDu8wMy8Jxi.png"
+          },
+          "description": "**Species**: Narehate\n\nNanachi is a Narehate — a person who’s survived the 6th layer’s Curse of the  Abyss and has been left deformed as a result. Unlike other Narehates, Nanachi has retained a sound mind, possessing vast knowledge of the Abyss — its ecosystem, vegetation and even the use of the medicines. Their gender is ambiguous, often using the gender-neutral pronoun \"oira.\" when referring to themself.\n\nMost of the time, Nanachi is cool and reserved, keeping their distance emotionally and physically. Their attitude often borders on being sarcastic and even cynical. However, behind this mask, Nanachi hides a kind and gentle soul, capable of deep compassion and selfless devotion. They are also quite bashful when complimented, seen in their reaction to being called \"fluffy\". They also express discomfort at being petted, especially by  [Reg](https://anilist.co/character/122444/Reg)."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 350808,
+          "id": 122463,
           "name": {
-            "full": "Ataru Shikata"
+            "full": "Bondrewd"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b350808-8mCq0SNpXc6K.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122463-p4o7qOTJ2Lba.jpg"
           },
-          "description": "A former bug handler who uses bugs to manipulate people. \n\n~!After being saved Fumi and Kyutaro, he joined the Genbu Clan.!~"
+          "description": "Bondrewd is a legendary white whistle delver who has made many great discoveries about the secrets of the Abyss. A researcher fascinated by the Abyss, he has often resorted to illegal and morally questionable means to get funds for and conduct his research, including selling artifacts illicitly, developing dangerous drugs, and even experimenting on living humans. Though how cruel, he still cared for the kids and people he brutally experimented on.\n\nHis methods went against all the ethical principles of delvers, but he was allowed to continue due to his outstanding results. Ten years ago, he did the unthinkable by establishing a large base named the Idofront in the deepest area within the 5th Layer of the Abyss, as well as securing a route to the then-inviolable 6th layer.\n\n~!During one of his experiments researching the Curse of the Abyss, Bondrewd offered children who wanted to unravel the secrets of the Abyss to come with him to the Ido Front. However, he never told them openly that they were going to be used as test subjects. Among the children were Nanachi and Mitty. As Bondrewd continued testing, more and more children were used up in his experiments until only Nanachi and Mitty were left. On his final test, he used both of them, resulting in Mitty being hit with the Curse of the Abyss, while Nanachi received the Blessing.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 350809,
+          "id": 122464,
           "name": {
-            "full": "Takaya Kitahara"
+            "full": "Ouzen"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b350809-utHnJRB2dHzk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122464-xnYajKbuEa29.jpg"
           },
-          "description": "One of the Genbu Clan, he was originally a member of the main Byakko Clan. He's na expert with suggestive therapy. \n\n~!He's Fumi's uncle.!~"
+          "description": "Ouzen the Immovable is an elite White Whistle who lives at the Observation Base on the second level of the Abyss where she commands a small team of cave raiders known as \"The Layabouts.\" Ouzen was a mentor and a close friend of [Riko](https://anilist.co/character/122443/Riko)'s mother [Lyza](https://anilist.co/character/122465/Lyza).\n\nOuzen is a peerless fighter—her unique relic \"Thousand Pins\" grants her superhuman strength, speed and longevity (even though Ouzen appears to be young, she's attained the rank of a white whistle more than 50 years back). She's over 2 meters tall and has a peculiar hairstyle which conceals the scalp deformations caused by the extended exposure to the Curse of the Abyss.\n\nOuzen has absolute control over her facial expressions and her actual feelings (or lack thereof) cannot be guessed with any certainty. The reasons behind her actions are unknowable as well—Ouzen rarely bothers to explain herself and even when she does it's impossible to know whether she's telling the truth or just toying with the audience."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 122465,
+          "name": {
+            "full": "Lyza"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122465-YHQVVPnVZZX1.png"
+          },
+          "description": "Lyza the Annihilator is a legendary White Whistle who accomplished many great discoveries about the secrets of the Abyss. She is [Ozen](https://anilist.co/character/122464/Ouzen)'s apprentice and [Riko](https://anilist.co/character/122443/Riko)'s mother."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [],
+        "node": {
+          "id": 122466,
+          "name": {
+            "full": "Prushka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b122466-RnolgKgexYDl.png"
+          },
+          "description": "__Species__: Human\n\nPrushka is the adoptive daughter of the White Whistle Delver [Bondrewd](https://anilist.co/character/122463/Bondrewd). She lives with him at the Forward Operation Base.\n\nPrushka is a cheerful and amiable girl who loves her adoptive father very much. She is incredibly devoted to him and would do anything to help him, holding him in higher regard than anyone else. Having lived the majority of her life in the 5th layer, she developed a strong curiosity for exploring and was fascinated by tales of others' travels through the Abyss. She is adventurous and quite brave, going on her own adventures through the 5th layer behind her father's back.\n\nDue to her horrible past and the influence of her father, she developed an amazing mental fortitude, and became very obstinate, to the point of being willing to challenge the curse of the 5th layer multiple times just to learn more about it."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 122748,
+          "name": {
+            "full": "Nat"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/122748-UQiYQ5OjzkGT.jpg"
+          },
+          "description": "**Gender**: Male\n**Species**: Human\n**Occupation**: Delver\n**Class**: Red Whistle\n**Relatives**: Unnamed sister\n\nNat is an orphan from the Belchero Orphanage in the town at the edge of the Abyss, Orth. Like all the children of the orphanage, he's studied to become a Delver since a young age and attained the rank of Red Whistle Delver after his first descent. He wants to become a Moon Whistle Delver like [Jiruo](https://anilist.co/character/123188/Jiruo) and someday build an orphanage somewhere in Orth.\n\nNat has short brown hair with bright blue eyes and wears, like his peers, a red whistle around his neck. He is often seen in his plain white sailor collar shirt, green pants, and track shoes.\n\nNat cares about the people around him, especially [Riko](https://anilist.co/character/122443/Riko). He was against Riko descending into the Abyss with [Reg](https://anilist.co/character/122444/Reg); he spoke of the difficulties of dealing with the Abyss alone and that she wouldn't be able to see anyone in Orth again. Although he was helping Riko and Reg descend into the Abyss, before the departure, he struggled to express he would miss Riko.\n\nNat used to live in the Wharf, where he lived in the slums. He didn't have any family besides his older sister. When his sister died, he was alone in the streets, but the orphanage took him in and he becoming a Delver."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 122749,
+          "name": {
+            "full": "Shiggy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/122749-moyrPEkfL7gv.jpg"
+          },
+          "description": "**Gender**: Male\n**Species**: Human\n**Occupation**: Delver\n**Class**: Red Whistle\n\nShiggy is an orphan from the Belchero Orphanage in the town at the edge of the Abyss, Orth. Like all the children of the orphanage, he has studied to become a Delver since a young age and attained the rank of Red Whistle Delver after his first descent.\n\nShiggy has short ashy black hair and bright-red eyes, wears rounded glasses, and bears a red whistle around his neck. He is often seen in his plain white sailor collar shirt and khaki green or black pants and track shoes.\n\nShiggy has a great inquisitiveness, especially when it comes to the maps of the Abyss. He gives [Riko](https://anilist.co/character/122443/Riko) plenty of advice.\n\nWhen Riko tells her friends that she will delve into the Abyss to find [Lyza](https://anilist.co/character/122465/Lyza), Shiggy is skeptical and explains each layer via a depth chart. He decides to aid [Reg](https://anilist.co/character/122444/Reg) and Riko anyways and the three meet up the next morning in the South District. Shiggy advises them to enter the Abyss through the entry point at the wharf slums, which are not monitored as closely.\n\n(Source: Made in Abyss Wiki, edited)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 123145,
+          "name": {
+            "full": "Marulk"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/123145-wWYcJ3SOF426.png"
+          },
+          "description": "Ozen's assistant and a Blue Whistle Diver."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 123185,
+          "name": {
+            "full": "Hablog"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b123185-lOJJvAS0tqF0.jpg"
+          },
+          "description": "Hablog (called Habo-san by Riko and the other children) is a well-known Black Whistle Delver and was the person who delivered Lyza's White Whistle and final notes to the surface.\n\nHablog is a very bright and kind person with a rather high level of curiosity, as is seen when he first meets Reg."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 123186,
+          "name": {
+            "full": "Kiwi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/123186-lgKM1zM7SB1F.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 123188,
+          "name": {
+            "full": "Jiruo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b123188-9yVeXsmPmtAY.png"
+          },
+          "description": "**Gender**: Male\n**Species**: Human\n**Occupation**: Delver, Delving Instructor\n**Class**: Moon Whistle\n\nJiruo is a Moon Whistle Delver who serves as a teacher for Apprentice Delvers from the Belchero Orphanage in the town of Orth. While he works as an instructor for the children, he is also largely responsible for their upbringing and well-being.\n\nJiruo is serious and stern and tends to come off as cold at times but takes his job as a teacher and instructor seriously and prioritizes the childrens' safety. At times he is very insightful and gives good advice, and does his best to support Riko after her mother's whistle was brought back to the surface.\n\nJiruo was the apprentice of the legendary White Whistle Delver Lyza. Though he was only a red whistle at the time, before she made her last dive, Lyza entrusted him with watching over Riko and protecting her identity as a child of a White Whistle Delver.\n\n(Source: Made in Abyss Wiki, edited)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 125877,
+          "name": {
+            "full": "Mitty"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b125877-nFoMWC2T67Tx.jpg"
+          },
+          "description": "**Species**: Narehate\n\nMitty is an amorphous Narehate who lived with Nanachi on the 4th layer of the Abyss. Mitty had been a regular human girl in the past and her appearance changed due to the result of the ascension from the 6th layer.\n\n~!In Ilblu, it is revealed that Belaf paid compensation to have an exact replica of Mitty born into the village from the time a \"masked man\" brought her along to the village. This reproduction even has an exact copy of Mitty's soul from that moment in time.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 127655,
+          "name": {
+            "full": "Vueroeruko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b127655-XwilRvsl5lBf.jpg"
+          },
+          "description": "Vueko, whose full name is Vueroeruko, is a mysterious woman who was chained by her neck in a deep pit of sludge beneath Ilblu before [Riko](https://anilist.co/character/122443/Riko) set her free.\n\n~!Vueko, an orphan, who was raised by Juroimoh, a cruel man who physically and verbally abused her continually. He had illusions of grandeur, believing he was \"playing the leading part\" and that he had been \"entrusted\" with the Golden City, which he constantly boasted to Vueko.\n\nOne day while fishing at sea, Juroimoh and a few fishermen spotted a smoldering, wrecked ship. All that remained of the crew were their mutilated corpses and a single man, barely alive, cowering in the stateroom. This man babbled wildly about a monstrous, man-eating hole and a Golden City at the bottom. Before succumbing to his injuries, the injured sailor gave Juroimoh the Star Compass that points at the location of the Abyss.\n\nAs she grew older, Vueko inherited the compass, and trained to be a Delver, so that she could flee her life and find the city herself. As an adult she joined the Ganja suicide corps, led by Wazukyan, whose goal was the same as hers. Despite her lack of self-confidence, she eventually became one of the Ganja's Three Sages. They then followed the compass, reached the Abyss, and started their descent.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 153051,
+          "name": {
+            "full": "Simred"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b153051-oZj2GhZmROrK.jpg"
+          },
+          "description": "Black Whistle and a member of Ozen's expedition team. He is currently stationed at the Seeker Camp in the 2nd layer."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 158387,
+          "name": {
+            "full": "Mio"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158387-RVQ6H9f5UAB5.jpg"
+          },
+          "description": "Mio is a nurse that visits Orth on a merchant caravan.\n~!She helps Kiwi get better from the Birthday-Death Disease.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 158388,
+          "name": {
+            "full": "Laffi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158388-R8wUwY1L7f6M.jpg"
+          },
+          "description": "Laffi is Hablog's wife and owner of a shop in Orth. She is well-liked by Riko and the other orphans, who frequent her shop. Riko often using her telescope to observe Abyssal wildlife."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 158390,
+          "name": {
+            "full": "Zapo-jii"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158390-noLe1BQtJaar.jpg"
+          },
+          "description": "Blue Whistle and a member of Ozen's expedition team. He is currently stationed at the Seeker Camp in the 2nd layer."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 158391,
+          "name": {
+            "full": "Yelme"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158391-YBTEHKJjbDpJ.jpg"
+          },
+          "description": "Moon Whistle and a member of Ozen's expedition team. He is currently stationed at the Seeker Camp in the 2nd layer."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 158393,
+          "name": {
+            "full": "Beruchero"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158393-qppg4MLksXWk.jpg"
+          },
+          "description": "**Gender**: Female\n**Race**: Human\n\nBelchero is the director of the Belchero Orphanage. She imposed strict rules within the Academy and the orphanage.\n\nBelchero has black hair with white strains in it, which ends in a topknot, and two long curls down each ear. She has a gaunt face and sharp eyes with a monocle on her right eye. She wears a black robe with black clothes beneath and black gloves.\n\nBelchero is very strict and enforces her rules strongly, but also only has the best interest of the orphans in mind.\n\nBelchero was once an active Delver but retired due to knee injuries. Belchero, together with Jiruo, teaches the orphans about the Abyss and other academic subjects.\n\n(Source: Made in Abyss Wiki, edited)"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [],
+        "node": {
+          "id": 160733,
+          "name": {
+            "full": "Faputa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b160733-86kSKUGyAczO.jpg"
+          },
+          "description": "**Race**: Narehate\n**Relatives**:~![Irumyuui](https://anilist.co/character/183025/Irumyuui) (mother)!~\n\nFaputa is referred to as \"Princess of the Narehate\" by the inhabitants of the Narehate Village Ilblu within the inviolable 6th layer of the Abyss. She is described by Majikaja as \"the embodiment of value\", and is incredibly highly regarded by all the Narehate in the village.\n\nFaputa appears to be unstable and unreasonable, displaying a wild behavior that makes her comparable to a beast. She speaks in a simplistic and primitive manner, referring to herself in third person, and communicating only with short sentences that are sometimes hard to understand. She is very possessive and seemingly quite jealous, claiming [Reg](https://anilist.co/character/122444/Reg) to be of her property entirely, and feels entitled to examine him thoroughly without any indication of shame or restraint. She seemed a bit shaken when Reg failed to remember her and grew upset when Reg said he wanted to spend time with [Riko](https://anilist.co/character/122443/Riko) and [Nanachi](https://anilist.co/character/122445/Nanachi) rather than her.\n\nFaputa is beloved by the Narehate of the village, but she is often irritated or angry according to Majikaja, and she seems to greatly dislike being observed. The Narehate in Ilblu freaks her out a bit, especially the ones with lots of eyes."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 161856,
+          "name": {
+            "full": "Torka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b161856-dGUiQzIWBDgd.png"
+          },
+          "description": "Torka is Lyza's husband and Riko's father. He was one of the members of a survey team ordered from the government, with a special mission to retrieve the Greater Artifact Unheard Bell from the 4th layer of the Abyss. Lyza married Torka when she was a White Whistle Delver, while Torka was a Black Whistle Delver."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 169306,
+          "name": {
+            "full": "Belaf"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b169306-VcBvBV4ewm9G.png"
+          },
+          "description": "Belaf is one of the Three Sages of Ilblu."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 171661,
+          "name": {
+            "full": "Wazukyan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b171661-D21pZSHDXUam.jpg"
+          },
+          "description": "Wazukyan is one of the Three Sages of the Village of Ilblu."
         }
       }
     ]
@@ -185,14 +608,80 @@
   "relations": {
     "edges": [
       {
-        "relationType": "PREQUEL",
+        "relationType": "ADAPTATION",
         "node": {
-          "id": 85303,
+          "id": 101343,
           "title": {
-            "romaji": "QQ Sweeper"
+            "romaji": "Made in Abyss: Tabidachi no Yoake"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 101344,
+          "title": {
+            "romaji": "Made in Abyss: Hourou Suru Tasogare"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 100643,
+          "title": {
+            "romaji": "Made in Abyss: Fukaki Tamashii no Reimei"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 97986,
+          "title": {
+            "romaji": "Made in Abyss"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 113956,
+          "title": {
+            "romaji": "Made in Abyss: Koushiki Anthology"
           },
           "type": "MANGA",
           "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 114745,
+          "title": {
+            "romaji": "Made in Abyss: Retsujitsu no Ougonkyou"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 160275,
+          "title": {
+            "romaji": "Made in Abyss: Mezameru Shinpi"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
         }
       }
     ]
@@ -202,20 +691,152 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 101517,
+            "id": 30889,
             "title": {
-              "romaji": "Jujutsu Kaisen"
+              "romaji": "Alien 9"
             }
           },
-          "rating": 9
+          "rating": 21
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30012,
+            "id": 30002,
             "title": {
-              "romaji": "BLEACH"
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86770,
+            "title": {
+              "romaji": "Totsukuni no Shoujo"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87423,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 207
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30026,
+            "title": {
+              "romaji": "HUNTER×HUNTER"
+            }
+          },
+          "rating": 21
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113426,
+            "title": {
+              "romaji": "Yoru wo Higashi ni"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86788,
+            "title": {
+              "romaji": "Somali to Mori no Kamisama"
+            }
+          },
+          "rating": 45
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108199,
+            "title": {
+              "romaji": "Tate no Kuni"
+            }
+          },
+          "rating": 25
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30038,
+            "title": {
+              "romaji": "+Anima"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31075,
+            "title": {
+              "romaji": "7SEEDS"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102853,
+            "title": {
+              "romaji": "Star Strings yori"
+            }
+          },
+          "rating": 61
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 107798,
+            "title": {
+              "romaji": "Mother Cosmos"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85412,
+            "title": {
+              "romaji": "Shoujo Shuumatsu Ryokou"
+            }
+          },
+          "rating": 161
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30418,
+            "title": {
+              "romaji": "Mushishi"
             }
           },
           "rating": 7
@@ -224,75 +845,42 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 35255,
+            "id": 86082,
             "title": {
-              "romaji": "Dengeki Daisy"
+              "romaji": "Dungeon Meshi"
             }
           },
-          "rating": 15
+          "rating": 22
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30077,
+            "id": 126135,
             "title": {
-              "romaji": "Alice 19th"
+              "romaji": "Bibliomania"
             }
           },
-          "rating": 5
+          "rating": 62
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30094,
+            "id": 30651,
             "title": {
-              "romaji": "D・N・ANGEL"
+              "romaji": "Kaze no Tani no Nausicaä"
             }
           },
-          "rating": 9
+          "rating": 14
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 33636,
+            "id": 120707,
             "title": {
-              "romaji": "Rasetsu no Hana"
-            }
-          },
-          "rating": 6
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 86568,
-            "title": {
-              "romaji": "Vanitas no Carte"
-            }
-          },
-          "rating": 6
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 33031,
-            "title": {
-              "romaji": "Pandora Hearts"
-            }
-          },
-          "rating": 12
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30027,
-            "title": {
-              "romaji": "X"
+              "romaji": "Dai-9 Sabaku"
             }
           },
           "rating": 3
@@ -301,108 +889,9 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 33633,
+            "id": 54457,
             "title": {
-              "romaji": "Beast Master"
-            }
-          },
-          "rating": 3
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30158,
-            "title": {
-              "romaji": "Ghost Hunt"
-            }
-          },
-          "rating": 3
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 87384,
-            "title": {
-              "romaji": "Niehime to Kemono no Ou"
-            }
-          },
-          "rating": 6
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30106,
-            "title": {
-              "romaji": "Cardcaptor Sakura"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 87296,
-            "title": {
-              "romaji": "Cardcaptor Sakura: Clear Card-hen"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30036,
-            "title": {
-              "romaji": "Kamikaze Kaitou Jeanne"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30092,
-            "title": {
-              "romaji": "Bishoujo Senshi Sailor Moon"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 85307,
-            "title": {
-              "romaji": "Bungou Stray Dogs"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 40270,
-            "title": {
-              "romaji": "Karneval"
-            }
-          },
-          "rating": 5
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 51525,
-            "title": {
-              "romaji": "Akatsuki no Yona"
+              "romaji": "Mahou Shoujo Madoka☆Magica"
             }
           },
           "rating": 7
@@ -411,67 +900,67 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 54692,
+            "id": 104063,
             "title": {
-              "romaji": "Noragami"
+              "romaji": "Shadows House"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 132665,
+            "title": {
+              "romaji": "Gears' Maiden Nokogiri Kaijyu to Shoujo"
+            }
+          },
+          "rating": 16
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30149,
+            "title": {
+              "romaji": "BLAME!"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100702,
+            "title": {
+              "romaji": "Wakusei Closet"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 115464,
+            "title": {
+              "romaji": "Sekai wa Owattemo Ikirutte Tanoshii"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 132109,
+            "title": {
+              "romaji": "MOKURI Manga"
             }
           },
           "rating": 5
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30025,
-            "title": {
-              "romaji": "Hagane no Renkinjutsushi"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 59887,
-            "title": {
-              "romaji": "SERVAMP"
-            }
-          },
-          "rating": 4
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30101,
-            "title": {
-              "romaji": "Shugo Chara!"
-            }
-          },
-          "rating": 2
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 178887,
-            "title": {
-              "romaji": "Shugo Chara! Jewel Joker"
-            }
-          },
-          "rating": 1
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30824,
-            "title": {
-              "romaji": "Kemono-tachi no Yoru"
-            }
-          },
-          "rating": 2
         }
       }
     ]
@@ -479,21 +968,23 @@
   "externalLinks": [
     {
       "site": "Official Site",
-      "url": "https://betsucomi.shogakukan.co.jp/work/67/",
-      "id": 36105
+      "url": "https://webcomicgamma.takeshobo.co.jp/manga/madeinabyss/",
+      "id": 39496
     },
     {
-      "site": "VIZ",
-      "url": "https://www.viz.com/queen-s-quality",
-      "id": 104352
+      "site": "Seven Seas Entertainment",
+      "url": "https://sevenseasentertainment.com/series/made-in-abyss/",
+      "id": 39497
     },
     {
-      "site": "VIZ",
-      "url": "https://www.viz.com/vizmanga/chapters/queens-quality",
-      "id": 111832
+      "site": "Official Site",
+      "url": "http://www.ototo.fr/Serie-68-MadeInAbyss",
+      "id": 81257
     }
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427260
+  "updatedAt": 1784426525,
+  "chapters": null,
+  "volumes": null
 }

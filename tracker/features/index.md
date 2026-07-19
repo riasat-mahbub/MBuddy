@@ -3,8 +3,8 @@
 | ID | Name | Status | Tags |
 |----|------|--------|------|
 | 001 | [Discovery: Seed data retrieval](001-discovery-seed-data-retrieval.md) | CLOSED | phase-0,discovery,scripts |
-| 002 | [Discovery: Parsing scripts](002-discovery-parsing-scripts.md) | OPEN | phase-0,discovery,scripts |
-| 003 | [Discovery: Field mapping + schema derivation](003-discovery-field-mapping-schema-derivation.md) | OPEN | phase-0,discovery,schema |
+| 002 | [Discovery: Parsing scripts](002-discovery-parsing-scripts.md) | CLOSED | phase-0,discovery,scripts |
+| 003 | [Discovery: Field mapping + schema derivation](003-discovery-field-mapping-schema-derivation.md) | CLOSED | phase-0,discovery,schema |
 | 004 | [Project scaffold + Docker Compose](004-project-scaffold-docker-compose.md) | OPEN | infrastructure,phase-1 |
 | 005 | [Manga schema + Alembic migrations](005-manga-schema-alembic-migrations.md) | OPEN | schema,phase-1,postgresql |
 | 006 | [AniList manga ingestion](006-anilist-manga-ingestion.md) | OPEN | ingestion,phase-1,anilist |
@@ -23,4 +23,4 @@
 | 019 | [Unified search API](019-unified-search-api.md) | OPEN | api,phase-3,search |
 | 020 | [Simple WebUI](020-simple-webui.md) | OPEN | webui,phase-4,frontend |
 
-**OPEN:** 19  **CLOSED:** 1  **Total:** 20
+**OPEN:** 17  **CLOSED:** 3  **Total:** 20

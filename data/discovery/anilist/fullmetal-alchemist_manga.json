@@ -1,250 +1,325 @@
 {
-  "id": 30001,
-  "idMal": 1,
+  "id": 30025,
+  "idMal": 25,
   "title": {
-    "romaji": "MONSTER",
-    "english": "Monster",
-    "native": "MONSTER"
+    "romaji": "Hagane no Renkinjutsushi",
+    "english": "Fullmetal Alchemist",
+    "native": "鋼の錬金術師"
   },
-  "description": "Everyone faces uncertainty at some point in their lives. Even a brilliant surgeon like Kenzo Tenma is no exception. But there’s no way he could have known that his decision to stop chasing professional success and instead concentrate on his oath to save peoples’ lives would result in the birth of an abomination. The questions of good and evil now take on a terrifyingly real dimension.\n<br><br>\nYears later, in Germany during the tumultuous post-reunification period, middle-aged childless couples are being killed one after another. The serial killer’s identity is known. The reasons why he kills are not. Dr. Tenma sets out on a journey to find the killer’s twin sister, who may hold some clues to solving the enigma of the “Monster.”\n<br><br>\n(Source: VIZ Media)",
+  "description": "Alchemy tore the Elric brothers’ bodies apart. Can their bond make them whole again?<br>\nIn this world, alchemists are those who study and perform the art of alchemical transmutation—the science of manipulating and transforming matter. They are bounded by the Law of Equivalent Exchange: in order to gain something, one must sacrifice something of equal value.<br>\nIn an alchemical ritual gone wrong, Edward Elric lost his arm and his leg, and his brother Alphonse became nothing but a soul in a suit of armor. Equipped with mechanical “auto-mail” limbs, Edward becomes a state alchemist, seeking the one thing that can restore his and his brother’s bodies...the legendary Philosopher’s Stone.\n<br><br>\n(Source: VIZ Media)\n<br><br>\n<i>Note: Includes eight extra chapters.</i>",
   "type": "MANGA",
   "format": "MANGA",
   "status": "FINISHED",
-  "chapters": 162,
-  "volumes": 18,
+  "season": null,
+  "seasonYear": null,
+  "episodes": null,
+  "duration": null,
+  "source": "ORIGINAL",
   "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
     "Drama",
-    "Mystery",
-    "Psychological",
-    "Thriller"
+    "Fantasy"
   ],
   "tags": [
     {
-      "name": "Seinen",
+      "name": "Alchemy",
       "rank": 96,
       "isMediaSpoiler": false
     },
     {
       "name": "Conspiracy",
-      "rank": 92,
+      "rank": 93,
       "isMediaSpoiler": true
+    },
+    {
+      "name": "Politics",
+      "rank": 90,
+      "isMediaSpoiler": false
     },
     {
       "name": "Philosophy",
-      "rank": 92,
+      "rank": 89,
       "isMediaSpoiler": false
     },
     {
-      "name": "Crime",
-      "rank": 92,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Tragedy",
-      "rank": 89,
-      "isMediaSpoiler": true
-    },
-    {
-      "name": "Amnesia",
-      "rank": 89,
-      "isMediaSpoiler": true
-    },
-    {
-      "name": "Twins",
+      "name": "Military",
       "rank": 88,
       "isMediaSpoiler": false
     },
     {
-      "name": "Noir",
-      "rank": 87,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Fugitive",
-      "rank": 87,
-      "isMediaSpoiler": true
-    },
-    {
-      "name": "Foreign",
+      "name": "War",
       "rank": 85,
       "isMediaSpoiler": false
     },
     {
-      "name": "Memory Manipulation",
-      "rank": 84,
-      "isMediaSpoiler": true
+      "name": "Tragedy",
+      "rank": 85,
+      "isMediaSpoiler": false
     },
     {
-      "name": "Historical",
-      "rank": 84,
+      "name": "Shounen",
+      "rank": 80,
       "isMediaSpoiler": false
     },
     {
       "name": "Male Protagonist",
-      "rank": 83,
+      "rank": 80,
       "isMediaSpoiler": false
     },
     {
-      "name": "Detective",
-      "rank": 82,
+      "name": "Travel",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Disability",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Steampunk",
+      "rank": 71,
       "isMediaSpoiler": false
     },
     {
       "name": "Ensemble Cast",
-      "rank": 82,
+      "rank": 70,
       "isMediaSpoiler": false
     },
     {
-      "name": "Primarily Adult Cast",
-      "rank": 81,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Police",
-      "rank": 75,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Medicine",
+      "name": "Body Horror",
       "rank": 68,
       "isMediaSpoiler": false
     },
     {
-      "name": "Time Skip",
-      "rank": 66,
-      "isMediaSpoiler": true
+      "name": "Super Power",
+      "rank": 68,
+      "isMediaSpoiler": false
     },
     {
-      "name": "Crossdressing",
+      "name": "Magic",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Lost Civilization",
       "rank": 62,
       "isMediaSpoiler": true
     },
     {
-      "name": "Suicide",
-      "rank": 54,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Orphan",
-      "rank": 50,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Adoption",
-      "rank": 45,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Torture",
-      "rank": 42,
+      "name": "Chimera",
+      "rank": 61,
       "isMediaSpoiler": true
     },
     {
-      "name": "Assassins",
-      "rank": 40,
+      "name": "Primarily Male Cast",
+      "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Achronological Order",
-      "rank": 40,
+      "name": "Primarily Adult Cast",
+      "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Episodic",
-      "rank": 40,
+      "name": "Shapeshifting",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Guns",
+      "rank": 56,
       "isMediaSpoiler": false
     },
     {
       "name": "Gore",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Historical",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cars",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tsundere",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kuudere",
       "rank": 37,
       "isMediaSpoiler": false
+    },
+    {
+      "name": "Tomboy",
+      "rank": 34,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Trains",
+      "rank": 30,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Human Experimentation",
+      "rank": 20,
+      "isMediaSpoiler": true
     }
   ],
-  "averageScore": 90,
-  "meanScore": 90,
-  "popularity": 105242,
-  "favourites": 11389,
+  "averageScore": 89,
+  "meanScore": 89,
+  "popularity": 78782,
+  "favourites": 8050,
   "coverImage": {
-    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30001-Knby7l1jevE7.jpg",
-    "color": "#50a1e4"
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30025-mpPVpCKFTowt.png",
+    "color": "#f1ae5d"
   },
-  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/1-x9ksIvb9cKK2.jpg",
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/30025-IaxAxX9hIGx0.jpg",
+  "studios": {
+    "nodes": []
+  },
   "staff": {
     "edges": [
       {
         "role": "Story & Art",
         "node": {
-          "id": 96867,
+          "id": 96874,
           "name": {
-            "full": "Naoki Urasawa"
+            "full": "Hiromu Arakawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96867-fKcOe2X1Phki.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96874-afKcZQmOlrJL.png"
           }
         }
       },
       {
         "role": "Assistant",
         "node": {
-          "id": 106245,
+          "id": 110487,
           "name": {
-            "full": "Yasushi Hoshino"
+            "full": "Kyu Aiya"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106245-vKqHk9ANRfdc.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n110487-DyIPlFM69ZH4.jpg"
           }
         }
       },
       {
-        "role": "Supervisor",
+        "role": "Assistant",
         "node": {
-          "id": 112205,
+          "id": 114551,
           "name": {
-            "full": "Takashi Nagasaki"
+            "full": "Hikaru Miyoshi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/17205.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n114551-DXFXU2Ugb0iZ.png"
           }
         }
       },
       {
-        "role": "Translator (Spanish)",
+        "role": "Assistant",
         "node": {
-          "id": 214718,
+          "id": 116701,
           "name": {
-            "full": "Marc Bernabé"
+            "full": "Jun Tokou"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214718-EZfh6IyUJaQx.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n116701-KtLhRPBzNIKS.jpg"
           }
         }
       },
       {
-        "role": "Translator (French)",
+        "role": "Assistant",
         "node": {
-          "id": 216220,
+          "id": 118863,
           "name": {
-            "full": "Thibaud Desbief"
+            "full": "Manatsu Suzuki"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n216220-OOqgptgeY2IE.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118863-w2OiitMxmbJb.jpg"
           }
         }
       },
       {
-        "role": "Translator (English)",
+        "role": "Assistant",
         "node": {
-          "id": 219098,
+          "id": 156763,
           "name": {
-            "full": "Camellia Nieh"
+            "full": "Sankichi Hinodeya"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219098-eqi3PrKrXJnw.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n156763-FjfhBXSza2XO.png"
           }
         }
       },
       {
-        "role": "Lettering (English)",
+        "role": "Assistant",
+        "node": {
+          "id": 160373,
+          "name": {
+            "full": "Masanari Yuzuka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n160373-mANXjfBN613O.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 180406,
+          "name": {
+            "full": "Asashi Mizutani"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 196856,
+          "name": {
+            "full": "Keisui Takaeda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n196856-CHrKTgVczlw4.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Norwegian: vol 1-5)",
+        "node": {
+          "id": 215415,
+          "name": {
+            "full": "Annette Nordheim"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n215415-eK8Q9a7NgjGl.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English, Viz Media)",
         "node": {
           "id": 219136,
           "name": {
@@ -256,35 +331,35 @@
         }
       },
       {
-        "role": "Translator (Portuguese)",
+        "role": "Translator (Polish)",
         "node": {
-          "id": 226082,
+          "id": 219478,
           "name": {
-            "full": "Dirce Miyamura"
+            "full": "Paweł Dybała"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n226082-wPCNnLz38gee.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219478-jHAPka9Ld6Nu.jpg"
           }
         }
       },
       {
-        "role": "Translator (Spanish)",
+        "role": "Translator (Portuguese: vols 5-27)",
         "node": {
-          "id": 230886,
+          "id": 220670,
           "name": {
-            "full": "Verónica Calafell"
+            "full": "Karen Hayashida"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n230886-QRVqQXZfWl3V.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220670-NAwxSbCv7y6a.png"
           }
         }
       },
       {
-        "role": "Touch-up Art (French)",
+        "role": "Translator (Portuguese: vols 1-4)",
         "node": {
-          "id": 266727,
+          "id": 221087,
           "name": {
-            "full": "Les Travaux d'Hercule"
+            "full": "Luiz Kobayashi"
           },
           "image": {
             "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
@@ -292,14 +367,110 @@
         }
       },
       {
-        "role": "Lettering (French)",
+        "role": "Editing (English, Viz Media)",
         "node": {
-          "id": 266728,
+          "id": 225343,
           "name": {
-            "full": "Anne Bidault"
+            "full": "Hope Donovan"
           },
           "image": {
             "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing Assitant (Portuguese)",
+        "node": {
+          "id": 227107,
+          "name": {
+            "full": "Thiago Nojiri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n227107-mshIN8RLAAKJ.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English, Yen Press)",
+        "node": {
+          "id": 230712,
+          "name": {
+            "full": "Wayne Truman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Swedish)",
+        "node": {
+          "id": 281706,
+          "name": {
+            "full": "Simon Hammar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n281706-WwAKBpwxneQA.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Vietnamese)",
+        "node": {
+          "id": 289076,
+          "name": {
+            "full": "Giang Huong"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 295703,
+          "name": {
+            "full": "Akira Watanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Chinese)",
+        "node": {
+          "id": 319882,
+          "name": {
+            "full": "Yuren Fang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese)",
+        "node": {
+          "id": 342376,
+          "name": {
+            "full": "Cassius Medaur"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n342376-zWSA4zMhTJF9.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese)",
+        "node": {
+          "id": 342411,
+          "name": {
+            "full": "Marcelo Del Greco"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n342411-OiYEODfVOpuC.jpg"
           }
         }
       }
@@ -309,327 +480,352 @@
     "edges": [
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 718,
+          "id": 11,
           "name": {
-            "full": "Kenzou Tenma"
+            "full": "Edward Elric"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b718-b6ZZVp822lw0.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg"
           },
-          "description": "Doctor Kenzo Tenma is a Japanese neurosurgeon working at the Eisler Memorial Hospital in D&uuml;sseldorf. At the beginning of Monster he is favored by the department director for his prodigious surgical skill. After a crisis of conscience, he chooses to save the life of a young boy instead of the city&#039;s mayor, and is unjustly demoted as a result; he then becomes suspect for murder when the department director and several prominent doctors are killed weeks later. It is only after nine years that Dr. Tenma learns the perpetrator of the hospital murders is none other than the boy he saved years before, [Johan Liebert](https://anilist.co/character/719). Plagued by guilt, he resolves to find Johan and end the life of this &quot;monster&quot; he feels responsible for creating. Despite his mission, Dr. Tenma is a humanitarian who genuinely cares about the lives of others. These acts of kindness make him very influential with the people he meets."
+          "description": "__Birthplace:__ Resembool, Amestris\n__Height:__ 1,65m\n__Family:__ [Alphonse Elric](https://anilist.co/character/12/Alphonse-Elric) (brother), [Van Hohenheim](https://anilist.co/character/9792/Van-Hohenheim) (father), [Trisha Elric](https://anilist.co/character/10085/Trisha-Elric) (mother, deceased)\n__Affiliations:__ State Military, [Pinako Rockbell](https://anilist.co/character/65/Pinako-Rockbell), [Izumi Curtis (teacher)](https://anilist.co/character/67/Izumi-Curtis), [Roy Mustang (Commander)](https://anilist.co/character/68/Roy-Mustang)\n__Occupation:__ State Alchemist\n\nEdward \"Fullmetal Alchemist\" Elric is a young alchemical prodigy. He is the youngest State Alchemist ever to be recognized by the Amestris State Military, having received the title at the age of 12. Ed's primary motivation throughout the series is to return his younger brother, Alphonse, to his original body, which was lost in a failed human transmutation. Edward, despite his occasional bouts of immaturity, is a selfless boy who gains a reputation as a \"hero of the people\" throughout his youth. Notably, he doesn't seem concerned about returning his own arm and leg, instead focusing entirely on Al's suffering.\n\nEdward is small for his age, standing at only 149 cm (4'11\"), however his body is that of an experienced martial artist, with noticeable muscles and a wealth of agility. Although he lacks both his right arm and left leg, Ed's ability to fight is not impaired, and is in fact improved, as he will often use alchemy to cause his metal arm to partly transform into a blade or shield. His heavy automail limbs are considered by him to be the very best in Amestris. They were made by his childhood friend, Winry Rockbell, and she is constantly working on them. He is able to think quickly, even in desperate situations, though can still be frightened into paralysis. These qualities, combined with his alchemical powers and physical strength, make him a formidable fighter."
         }
       },
       {
         "role": "MAIN",
+        "voiceActors": [],
         "node": {
-          "id": 719,
+          "id": 12,
           "name": {
-            "full": "Johan Liebert"
+            "full": "Alphonse Elric"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b719-y984mDWyGf5n.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg"
           },
-          "description": "Johan Liebert is the older twin son of the Lieberts, whose father Michael was an East German trade advisor who defected to the West. He is the titular \"monster\" and the main antagonist of the series. The mystery of his past is the focus of the plot. He is called a monster, the next Adolf Hitler and the devil himself.\n\nJohan was shot in the head as a child when his parents were killed in their home, but saved from death by [Dr. Tenma](https://anilist.co/character/718). Because of this, he regards Dr. Tenma almost as though he was his father. He claims to love his twin sister [Anna](https://anilist.co/character/720), and has some loyalty to her. Johan has spent parts of his life in different places under different names. He possesses charisma and intelligence but is also cunning, manipulative and deceitful; while he is seemingly kind, compassionate and loving to children, he is actually cold, cruel and fundamentally incapable of empathy. He uses his talents to manipulate and corrupt others, often with no apparent end than to cause suffering and destruction.\n\nHis goal, as he stated when he was young, is to kill everyone that knows of his existence, and be the last one standing at the end of the world. He identifies with other killers, discovering their secrets. One of the themes of Monster is how individuals are capable of transforming into monsters; Johan often acts as both a direct and indirect catalyst for this transformation.\n~! During his \"perfect suicide\" he was shot in the head by a bystander and seemingly died, but was later saved by Kenzo Tenma. !~"
-        }
-      },
-      {
-        "role": "MAIN",
-        "node": {
-          "id": 720,
-          "name": {
-            "full": "Anna Liebert"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b720-VFo5SzZsVfzl.png"
-          },
-          "description": "[Johan](https://anilist.co/character/719/Liebert-Johan)'s twin sister and the only unharmed survivor of the night when both her parents and her brother were shot in what appeared to be a botched burglary. At first she showed signs of amnesia due to the psychological trauma of the incident. After she and her brother disappeared, she was adopted by the Fortner family from Heidelberg, who were unaware of her previous identity as Anna Liebert. \n\nAs Nina Fortner, she was a hardworking law student at an unnamed university (likely the University of Heidelberg), as well as an adept practitioner of Aikido. She lived her life in peace until Johan made contact with her on her twentieth birthday. She comes to pursue Johan, albeit by different methods and for a different reason than [Tenma](https://anilist.co/character/718/Tenma-Kenzou)."
-        }
-      },
-      {
-        "role": "MAIN",
-        "node": {
-          "id": 721,
-          "name": {
-            "full": "Heinrich Runge"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b721-VSOxZHBedxtD.png"
-          },
-          "description": "Inspector Runge is a dedicated detective belonging to the BKA, which is like the FBI of Germany. When [Dr. Tenma](https://anilist.co/character/718/Tenma-Kenzou) is accused of murder in Düsseldorf, Inspector Runge is assigned to Tenma's case. Runge moves his hand to \"store\" information from his cases. He has such a successful track record for solving his cases that he believes that he can't be wrong."
+          "description": "__Birthplace:__ Resembool\n__Family:__ [Edward Elric](https://anilist.co/character/11) (brother), [Trisha Elric](https://anilist.co/character/10085) (mother, deceased)\n__Occupation:__ Alchemist\n\nAlphonse Elric is a human child who lost his body during a forbidden alchemical transmutation to bring his deceased mother back to life, and had his soul transmuted into a suit of armor by his brother, Edward Elric. \n\nAl's blood seal lies just below the base of the neck at the back of the suit, on the inside. It is drawn with Ed's blood. According to Edward, he needs to be careful whenever he reconstructs Alphonse's body because he must keep the blood seal intact during the transmutation. If the blood seal is removed, Al's soul will be lost."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 3096,
+          "id": 63,
           "name": {
-            "full": "Wolfgang Grimmer"
+            "full": "Winry Rockbell"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3096-qCXXA8G0J8rk.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg"
           },
-          "description": "A freelance journalist who is researching Kinderheim 511; he is also soon drawn into the search for [Johan](https://anilist.co/character/719), as he decides to help [Tenma](https://anilist.co/character/718).\n\n~!As a former subject in 511 Kinderheim, he had developed another personality: an aggressive fighter that comes out and protects him whenever he is under dire stress, inspired by his childhood adoration for an Incredible Hulk-type TV character whom he refers to as the Magnificent Steiner. He also received training as a spy after his time in Kinderheim 511.!~"
-        }
-      },
-      {
-        "role": "MAIN",
-        "node": {
-          "id": 6123,
-          "name": {
-            "full": "Eva Heinemann"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6123-kLLVgdI8Elv4.jpg"
-          },
-          "description": "Eva Heinemann is Doctor Tenma's fiancée and the daughter of the Director of Eisler Memorial Hospital. She leaves Doctor Tenma after he is demoted by the Director for disobeying his orders. After Director Heinemann is murdered by Johan, she tries to return to Tenma, then recently promoted Chief of Surgery due to holes created in the staff by the murder. After being rejected by Doctor Tenma, she later becomes an extremely embittered alcoholic, a three time divorcee who uses the money from divorce settlements to finance her lavish lifestyle. After burning her house down in a drunken rage, she wanders throughout Germany and is also caught up in the investigation of the Monster. Although she does not personally suspect Dr. Tenma as having caused her father's death, one of the things she lives for is to see him suffer in prison in retribution for his rejection of her, as she had previously turned over evidence incriminating Dr. Tenma to Inspector Runge. Her relationship with Tenma can be characterized as obsessive. During the series, she becomes a main target of Roberto.\n\n(Source: Wikipedia)"
+          "description": "__Birthplace:__ Resembool\n__Occupation:__ Automail Mechanic \n__Family:__ [Pinako Rockbell](https://anilist.co/character/65/Rockbell-Pinako) (grandmother), Urey Rockbell (father, deceased), Sara Rockbell (mother, deceased)\n__Affiliations:__ Rockbell Automail  Atelier Garfiel\n\nA childhood friend of the central characters, the Elric brothers, she is often seen in their company throughout the series. She is evidently [Edward](https://anilist.co/character/11/Elric-Edward)'s love interest. Specializing in mechanical repair, specifically with automail, Winry services Edward's arm and leg whenever it is in need of repair or replacement."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 6329,
+          "id": 65,
           "name": {
-            "full": "Dieter"
+            "full": "Pinako Rockbell"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6329-1EP0t4paLi3y.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b65-Yw7j20Y9uewh.png"
           },
-          "description": "Dieter is a young boy when found by Tenma to be under the care of a man named Hartmann. Upon meeting Dieter, Tenma notices that the young boy is covered in bruises. It turns out that Hartmann was trying to make Dieter into another Johan, a kind of leader that had not been produced from 511 Kinderheim before. Dieter later becomes more optimistic after being saved by Doctor Tenma from Hartmann's physical and mental abuse. He follows Doctor Tenma in his search for Johan, partially to prevent Tenma from becoming a murderer, but also because he is fond of Tenma. He later teams up with Nina, to give her moral support whenever her traumatic memories resurface as he was also subjected to similar abuse."
+          "description": "__Occupation:__ Surgeon, Automail Technician\n\nGrandmother of Winry, and old resident of Risembool. Also, a parent like figure to both Edward and Alphonse, after they lost their mother. It is shown that Pinako was Hohenheim&#039;s drinking buddy, and that she was the one to introduce Hohenheim with his future wife, Trisha."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8611,
+          "id": 66,
           "name": {
-            "full": "Roberto"
+            "full": "Scar"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8611.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b66-bLbGWXrmDqfV.png"
           },
-          "description": "A big, burly man and one of the many people from the orphanage 511 Kinderheim that Johan controls. He admires Johan very much, and often acts as Johan&#039;s bodyguard and henchman. He is also a professional hitman with substantial proficiency.     ~!His true name, already forgotten by himself, is Adolf Reinhart. Wolfgang Grimmer is the only person who remembered him and also considered him as a friend in the their childhood at the orphanage. He was shot by Tenma in chapter 73 and seemed to fall into a sea of flames, but he comes back in chapter 108 as an attorney for Tenma under the name of &#039;Baul&#039;, still faithful to Johan. He appears the most out of any of Johan&#039;s henchmen in the series and is a recurring enemy. He later appears in the final gunfight in the series as second-in-command of the operation. He enters a fight with Lunge and is shot in the gut, he escapes and kills Franz Bonaparte and dies of his earlier wound. First seen in Chapter 37.!~\n\n(Source: Wikipedia)"
+          "description": "Scar is a disturbed loner. His right arm does not belong to him, but his brother. His brother was obsessed with finding the Philosopher's Stone and tattooed his whole body.   During the Ishval civil war...  ~!an alchemist, Solf J. Kimblee, killed his brother, blew off Scar's arm, and gave him the \"X\" scar on his forehead. Scar's brother then transmuted his own arm onto Scar's shoulder, giving the maimed warrior priest the powers of alchemic deconstruction that he then uses in his quest for vengeance.!~ Scar seeks his revenge against the state alchemists, all of whom he blames for the destruction of Ishval. His wrath does not extend, however, to non-state alchemists, which is why he does not seek to kill [Alphonse Elric](https://anilist.co/character/12/Elric-Alphonse) during their frequent confrontations."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8612,
+          "id": 67,
           "name": {
-            "full": "Akanbou"
+            "full": "Izumi Curtis"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8612-3k0OoEaDXzQI.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67-ggB3aC6DzQqB.png"
           },
-          "description": "First mentioned in Chapter 25, the \"Baby\" is a short, elderly man, and an infamous Neo-Nazi leader. He worships Johan as an ideal Aryan leader who would be able to become the next Hitler to lead Germany into prominence. He also works for the four individuals who would gladly welcome Johan as a political leader. To this end, he hoped to use Nina as bait to coerce Johan, but also as a precautionary measure to protect him (and the other group members) from Johan. ~! This fails as Johan kills one of the first of four members in the organization.<br>\nIn the second half of the series he grows depressed and confides in a prostitute, he is later killed by this prostitute in a scheme engineered by Johann.!~\n\nThe characteristics of the \"Baby\" is heavily influenced by the character \"[The Man from Another Place](https://en.wikipedia.org/wiki/The_Man_from_Another_Place)\" from [Twin Peaks](https://en.wikipedia.org/wiki/Twin_Peaks). His first appearance, in Chapter 26/Episode 15, is also nearly identical, appearing to Nina Fortner from behind a red curtain (akin to the Black Lodge's waiting room) while dancing to the tune \"Be My Baby\".\n\n(Source: Wikipedia)"
+          "description": "__Nationality:__ Amestrian\n\nIzumi Curtis, born Izumi Harnet, the teacher of Ed and Alphonse Elric, agreed to train the brothers to hone their alchemical abilities after their mother died. She expands their training with a regimen of philosophy, martial arts, and living off the land. Her methods are derived from her own alchemy training: in the manga and second anime, she was forced to survive in the northern region surrounding Briggs Fortress for a month (although it turns out she succeeded by stealing supplies from the northern fortress), whereas in the first anime she was taught by Dante. She thinks of the Elrics as her own sons, and although she severs her student-teacher ties with them after learning of their attempts with human transmutation (and similarly Ed's joining the State Military), she continues to do all she can to help them. She can be quite violent when punishing or sparring with the Elric brothers, so they tend to be deathly afraid of her. Her claim of \"I'm a housewife!\" while confronting Greed was a favorite scene of Arakawa's to draw.  Izumi and her husband Sig Curtis (シグ・カーティス, Shigu Kātisu) were expecting a child years before the start of the series; however, their son was stillborn. Izumi tried and failed to revive the child through human transmutation (an act that created Wrath in the first anime). The failed attempt took some of her internal organs, resulting in infertility, and causing her to periodically cough up blood. Izumi gained the ability to use alchemy without a transmutation circle after seeing the \"truth.\"  In the manga, Izumi attracts the attention of the State Military for surviving the failed human transmutation. As she and her husband travel around Amestris in order to avoid the military, they eventually meet Ed and Al's father Hohenheim. He rearranges her insides to ease the blood flow, and persuades her to help collaborate in bringing down the State Military."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8613,
+          "id": 68,
           "name": {
-            "full": "Helmut Wolf"
+            "full": "Roy Mustang"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8613.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png"
           },
-          "description": "A very old soldier who was the first one to find the twins, he is the second of the four individuals behind the organization. He gave Johan his name, the name from the boy in the picture book called &quot;The Monster without a Name&quot;. General Wolf is actually the only one of four individuals that did not want to make Johan a new Fuhrer. Wolf&#039;s family and acquaintances have all been killed by Johan, thus teaching him true loneliness as seen through Johan&#039;s eyes. He dies of natural causes, before he dies he begs Dr. Tenma to yell out his name as proof that he existed. First mentioned in Chapter 27, first seen in Chapter 29.    *Wikipedia"
+          "description": "Roy Mustang is a state alchemist and officer in the Amestrian state military. A hero of the Ishval Civil War and [Edward Elric’s](https://anilist.co/character/11/Edward-Elric) superior officer, Mustang is a remarkably capable commander who plans to become the next Führer of Amestris.\n\nOn the surface, Mustang is presented as a shallow, self-absorbed, and incorrigible womanizer who is infamous among many of his colleagues and subordinates alike for the selfish and narcissistic aura he gives off. Easily as arrogant as Edward Elric, Mustang is one to act ostentatiously and appears to act mostly out of self-interest rather than any sort of philanthropy. He comes off to most as a sort of cocky layabout, shirking most of his duties and delegating his paperwork to subordinates while sitting idly at his desk with an amused smile on his face as he procrastinates, but is quick to take action when it appears that there is glory and military notoriety to be gained. Mustang is expertly manipulative and prone to think several steps ahead of those around him, giving him a remarkable talent for making subordinates act exactly as he wishes despite appearing not to have had a hand in their decisions - all traits which make the fact that he has managed to attain the lofty rank of colonel at such a young age a matter of public gossip.\n\nAt the core, Mustang is a remarkably devoted commander whose primary focus and personal duty is to his friends and subordinates. Though he hides it well behind a veil of cynicism and self-importance, Mustang is a man who cares deeply about the people who trust and support him and goes to great lengths to ensure their safety and well-being, even at the risk of his own. As a man with considerable power, Mustang considers himself a protector to those without and acts accordingly, earning the staunch loyalty of his most trusted compatriots."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8614,
+          "id": 69,
           "name": {
-            "full": "Christof Sievernich"
+            "full": "Maes Hughes"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8614-muRUQIkXjl6A.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b69-MRetSG8Qevvu.png"
           },
-          "description": "Johan's disciple and another survivor of 511 Kinderheim. He and Johan decided to meet each other again in 10 years after they escaped the orphanage, and in the end they meet at a party with the guidance of Eva Heinemann, who was hired to point Johan out. His deceased stepfather was one of the four individuals of Neo-Nazi, and he was likely to succeed the post. He possesses qualities similar to Johan's and intimidated Martin, Eva Heinemann's bodyguard, by reminding him of what happened to his mother and wife. Nothing else is known about Christoph, other than that either Johan or the organization of the four individuals tried to change him into the second monster. He first appears in chapter 124.  (Source: Wikipedia)"
+          "description": "__Nationality:__ Amestrian\n__Occupation:__ Intelligence Agent\n\nMaes Hughes is an Amestrian State Military officer stationed in the Investigations Office in Central City and Colonel Roy Mustang's best friend, as well as the closest supporter of Mustang's secret bid for the position of Führer. A devoted family man and exemplary soldier, Hughes is generally well-liked by the other characters.     ~!He is killed by Envy upon his discovery of Father&#039;s plans, and is posthumously promoted to Brigadier General!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8615,
+          "id": 70,
           "name": {
-            "full": "Franz Bonaparta"
+            "full": "Riza Hawkeye"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8615-8eOPwbeu9jZh.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png"
           },
-          "description": "~!Relatives: Johan Liebert (Half nephew), Anna Liebert (Half Niece), Viera Černá (Sister in law)!~\n\nFranz Bonaparta is considered to be the one responsible for the eugenics experiment that led to the birth of the Liebert twins and is also attributed as the author of the storybooks used to indoctrinate the children of Rose Mansion. Most notable of them was The Nameless Monster, from which Johan took both is name and his mode of operation. Other famous books of his included The Big Eyed Man and the Big Mouthed Man, The God of Peace, and The Quiet Village. His storybooks deal very heavily in metaphor and symbolism, often with monsters as important characters in them. Most also deal with the idea that human nature contains the ability to become good or evil, though his works tend to denounce humanity rather than uplift it. ~!He repents for all his actions after witnessing the death of Grimmer, he confronts Johan with the intention of killing him but he is in turn killed by Roberto before he can go through with it. !~ ~!While his real name is Klaus Poppe, other names that he has used include Emil Scherbe and Jakov Vyrobek.!~ \n\n(Source: Wikipedia)"
+          "description": "\nRiza Hawkeye is Roy Mustang's most trusted subordinate. She carries out many of the tasks he is too lazy to do, acts as his personal assistant, and protects him from danger. She also doubles as his voice of reason, keeping cool in heated situations and scolding him when he allows his emotions to get in the way. Riza and Roy seem to share a close relationship in both adaptations of Fullmetal Alchemist; in the anime she identifies him as her most precious person, whereas in the manga she loses her resolve to live when believing he has been killed. Riza specializes in firearms, particularly sniper rifles, and can hit nearly any target with lethal accuracy. She adopts a dog, called Black Hayate in both the anime and the manga, which she raises with stern discipline; when Hayate goes to the bathroom inside, she shoots at the wall behind him to reinforce that doing so is bad."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8616,
+          "id": 351,
           "name": {
-            "full": "Petr Čapek"
+            "full": "Greed"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8616-pAuphO7Cla8o.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
           },
-          "description": "The last individual of the organization is the mysterious man with glasses who is responsible for a large amount of incidents during Monster. He is the highest in the organization, and tried to control the devil by letting him meet with Christoph Sievernich.  ~!In his youth Peter was actually Franz Bonaparta's apprentice who took part in the experiment on the Liebert twins. Peter thinks that everything is going the right way according to his plan, but Johan tells him clearly later that everything is going the right way according to his own plan. In his paranoia he kills his bodyguard when he goes for his lighter thinking he was trying to kill him, in retribution Čapek is executed by his other bodyguards. He first appeared in chapter 121, but his face isn't shown until the end of chapter 123. He was a childhood friend with Milan Kolacsh. Peter killed the loved ones that live with Milan and he tried to kill Peter at the convention but police shot Milan before he was able to take revenge. !~  Source: Wikipedia"
+          "description": "\nGreed is a greedy Homunculus, nicknamed the &quot;Ultimate Shield&quot;. He is able to rearrange the carbon in his body to make his skin as hard as diamond, thus making himself almost impossible to injure. As his name implies he is a very avaricious character, who likes living in luxury, surrounded by powerful minions and beautiful women. Despite his generally greedy nature, he’s shown to honestly care for his subordinates. He also has a habit of flipping people off in the manga.    \n\n __In the 2003 anime series:__  Greed is the second oldest of the Homunculi created by Dante. However, due to his avarice, Greed rebelled and was eventually captured and imprisoned in lab 5. He was imprisoned for 130 years until an explosion broke his seal. He then freed the caged chimera at Lab 5 in exchange for helping him get his revenge on the other homunculi and their master.    \n\n __In the manga and 2009 anime series:__  He is the third Homunculus created by Father. Greed apparently abandoned the other Homunculi over 100 years before the start of the series and claims to be around two centuries old. He first appears hiding in the Devil&#039;s Nest in Dublith, with his gang of chimeras all of whom he apparently rescued from military experimentation.      ~!After Greed is punished by Father, he later returns as Father removes his son&#039;s Philosopher&#039;s Stone core from his own body and inserts it directly into the body of Ling Yao to create a second Human-based Homunculus. This second Greed maintains all the same personality and powers as the first (his Ouroboros tattoo is even in the same spot), but appears to have none of his previous memories, not recognizing Envy, Gluttony, or the Elric Brothers. As such, he becomes a faithful servant of his Father, as the first Greed was presumed to have been initially, and refers to all actions prior to his rebirth as having been done by &quot;the other Greed&quot;.    After killing a past comrade and follower of his, memories from Greed&#039;s previous life returned, including his time in the Devil&#039;s Nest and the feelings he had for his followers. Remembering this, along with how Bradley killed most of his followers, leads Greed to betray Father once again. He also stops referring to his &quot;previous self&quot; as &quot;the other Greed&quot; upon regaining his memories.  !~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8617,
+          "id": 650,
           "name": {
-            "full": "Rudy-Ulrich Gillen"
+            "full": "Lust"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8617.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b650-viEy6bOIcGiU.png"
           },
-          "description": "A criminologist, and one of Tenma's former classmates; he helped Tenma by saving him from arrest and also acquiring information about Johan from all the criminals that Johan had met. He also helped Nina to recall her past, to the point of endangering his life. Rudy is able to get into some insight about Johan and how he works but despite all that he knows, he is still baffled by Johan's actions. Dr. Gillen is also a former student of Dr. Reichwein. First seen in Chapter 33.    *Wikipedia"
+          "description": "Lust is a Homunculus, nicknamed the &quot;Ultimate Spear&quot;, and one of the first antagonists in the Fullmetal Alchemist series. She is the first Homunculus to appear in the series and plays a significant role in the plot of both the manga and 2003 anime series. Lust is also usually partnered with Gluttony to whom she appears to have a particular almost motherly closeness. Her Ouroboros mark is located on her collarbone, just above her breasts.     \n\n __In the 2003 anime series;__  She is largely the same as her manga counterpart, highly intelligent, manipulative, devoted to her own ideals, however she begins to crave becoming a human as the series progresses. Her main purpose amongst the Homunculi is gathering information and traveling abroad, manipulating alchemists into creating Philosopher&#039;s Stones. Gaining true humanity is the focal point of her ambition, arguably much more so than the rest of the Homunculi.     \n\n~!Lust was created by Scar&#039;s brother, when he attempted to use alchemy to bring his lover back from the dead. After he was cast out from Ishbalan society as a heretic, Envy visited the wretched creature and fed it red stones, giving her human shape, and her new name. She was not the first Homunculus to bear the name of Lust, and is the third youngest Homunculus.!~\n\n __In the manga and 2009 anime series;__  Lust is the only female Homunculus and the second to be created by Father. Due to her high intelligence and devotion to Father&#039;s plan, Lust appears to have a great deal of free reign and authority within the organization, seeming to have a position second only to Pride and on par with Wrath. Lust also has a great disdain for humans, thinking them frail, predictable and generally stupid. Moreover, she appears to take pleasure in using and throwing them away. Lust is the first to introduce the idea of Homunculi as superhuman, the next wave of evolution of humanity, and takes pride in her nature.    -Taken in part from Wikia."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8618,
+          "id": 651,
           "name": {
-            "full": "Jan Suk"
+            "full": "Envy"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8618.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b651-S4mzVOTMzej6.png"
           },
-          "description": "A detective with the Prague police, he tries to find the mystery involving the death of his superior, Filip Zeman. Zeman was investigating the death of a former headmaster of 511 Kinderheim with Grimmer as a possible suspect, when Suk discovered that Zeman was working with the former Czechoslovakian secret police. When three more officers are murdered, he too is cast under suspicion, and when police attempt to monitor Suk&#039;s movements, two more are killed. Suk manages to obtain a tape made by the former headmaster of 511 Kinderheim, but is badly wounded by those seeking the tape. While all this is happening, he confides to someone who he believes is Anna Liebert, a beautiful blonde woman he meets at a bar.    *Wikipedia"
+          "description": "__Occupation:__ Instigator for Father\n__Ability:__ Shapeshifting\n__Goal:__ Cause discord among humans\n\nEnvy is a homunculus who has the ability to shapeshift. They use this power to assume the form of any person and even copy their voice. They usually serve as a spy, but their abilities are also extremely useful for assassinations. Envy may not be as smart as some of the other homunculi, but they are by no means an idiot. In fact, they can be just as good a puppet master as Lust, but this is overshadowed by their cockiness and bad temper. This temper can easily be set off by insulting their large and delicate ego, causing them to make mistakes.  \n\n__In the 2003 anime series:__ As the oldest Homunculus, Envy claimed that they had forgotten what they originally looked like. Envy also greatly hates all humans and followed Dante mostly for the opportunity of killing as many people as they could. This is what drove Envy in all that they did and unlike other Homunculi, Envy does not care about the Philosopher's Stone, nor about becoming human. ~!Towards the very end of the series it is revealed that Envy was created four hundred years ago by Hohenheim in an attempt to resurrect the son he and Dante had, who later died from mercury poisoning when he was eighteen years old. Envy held a great hatred toward Hohenheim for never being acknowledged as his son and for abandoning them and Dante.!~  \n\n__In the manga and 2009 anime series:__ Envy was the fourth Homunculus created by Father. Though often referred to as a 'he' Envy is apparently genderless and can take almost any form it chooses. Referred to by Lust as the most cruel or sadistic of the Homunculi, Envy shows the most open disdain of humans and relishes in any opportunity to hurt, humiliate, or insult them. They are also quite vain and short tempered and dislikes anyone insulting their appearance. ~!Beneath this cruel exterior, however, Envy is secretly envious of humans' inner strength and the mutually beneficial friendships that they share, since most of the Homunculi show little real concern or emotional support for each other.!~  \n\n(Source: Fullmetal Alchemist Wikia)"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8619,
+          "id": 2079,
           "name": {
-            "full": "Fritz Vardemann"
+            "full": "Alex Louis Armstrong"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8619-TU1dqO0CFOoH.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2079-RnhPS44vyqpJ.jpg"
           },
-          "description": "A lawyer hired by residents in Dusseldorf after Tenma was arrested in Prague at one point. Vardemann has made a name for himself proving the innocence of his clients, including his father, who died in prison before being exonerated. He is married and during the series his wife gives birth to a daughter. He enjoys listening to Over the Rainbow from The Wizard of Oz. However, it is revealed later on that Vardemann found notes written by his father which may indicate that he was guilty in the first place. He then teams up with Suk in order to find out the truth regarding an author named Franz Bonaparta in the hopes of discovering the truth about his father&#039;s past as well.    *Wikipedia"
+          "description": "__Birthplace:__ Amestris\n__Occupation:__ State Alchemist\n\nMajor Alex Louis Armstrong, the Strong Arm Alchemist, was born into an elite family of alchemists and has mastered his family's techniques. Members of his family have, in the past, filled the highest military and political positions in the state. He acquired his alchemy titles for his skill of using arm strength in his alchemy. All though he may look intimidating, he is really friendly and (overly)affectionate, and often stays behind or risks his life for the safety of others. He also has a tendency to show off techniques passed down to him to his enemies, and make them feel somewhat awkward during a battle."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8620,
+          "id": 2439,
           "name": {
-            "full": "Hans Georg Schuwald"
+            "full": "Grand Basque"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8620.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2439-ETW3tuNekJ1w.jpg"
           },
-          "description": "Known as the &quot;Bayern Vampire&quot;, Schuwald is a recluse. He is also a successful businessman, and his success allows him to donate his book collection to the University of Munich. He also has several students from the university in his employ, reading him Latin. However, he does have a past, namely, he fathered a son with a prostitute named Margot Langer. Incidentally, Margot Langer had a friend in Prague who mothered twins. While his book dedication ceremony was targeted by Johan in a scheme to unleash terror and pandemonium, authorities believe that Schuwald is the real target and that Dr. Tenma is indeed responsible. Schuwald is first seen in Chapter 47.    *Wikipedia"
+          "description": "Brigadier General Basque Grand (the Iron Blood Alchemist) is an ambitious alchemist known for going to any lengths to complete an assignment. His alchemy title refers to Grand's ability to transmute the iron in his blood to an assortment of guns and other weapons. Grand was also in charge of the &quot;defunct&quot; Laboratory 5 in Central, which he ran in hope of creating a philosopher's stone for his own purposes."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8622,
+          "id": 3292,
           "name": {
-            "full": "Karl Neumann"
+            "full": "Lan Fan"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8622.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3292-aK72k3syf1qP.png"
           },
-          "description": "A male college student at the University of Munich, who is the son of Schuwald and Langer. He is trying to get close to his father without actually letting him know that he is his son. At the same time, he is also caught up in the mystery of a dead student, and the disappearance of Johan Liebert after his father&#039;s book collection is burned in a massive inferno during a ceremony at the University Library. After he reconciles with his father, he stays on as Schuwald&#039;s personal assistant."
+          "description": "Lan Fan is one of two bodyguards of Ling Yao and the granddaughter of Ling's other bodyguard, Fu. She is very quiet and cares deeply for Ling. As a result, she is constantly thinking of his safety and often forgets her own. Lan Fan is a very skilled fighter and is able to sense the presence of a soul (referred to as chi); thus she can quickly identify Homunculi like Envy that have more than one soul in their Philosopher's Stones (meaning she can easily see through Envy's disguises). Although we are never told her age Ling refers to her as a \"girl\" so we can assume that she and Ling are around the same age.   ~!After being heavily injured by the Führer himself, Lan Fan sacrifices her arm to help Ling and herself escape. Later, She leaves with Fu to have an automail arm made for her. Lan Fan comes back six months later with an automail left arm. The automail is equipped with retractable blade starting from her elbow and ending around her shoulder. She uses it in a fight against Gluttony and in the siege of Central.!~ (Source: Wikipedia)"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8623,
+          "id": 3293,
           "name": {
-            "full": "Lotte Frank"
+            "full": "Ling Yao"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/8623.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
           },
-          "description": "A female college student also at the University of Munich who is trying to go after Karl Neumann's heart and thus aids his investigation into his father and late mother. When Karl rejects her by getting a proxy to go on a date with her, she is immensely crushed and is comforted by Nina. Given that moment, Nina and Lotte become fast friends. She too wants to know about the mysteries behind Johan Liebert as well as the death of the student who worked with them for Schuwald. First seen in Chapter 47. (Source: Wikipedia)"
+          "description": "__Occupation:__ Prince\n__Goal:__ To find the secret of immortality and become Xingese Emperor\n\nLing Yao is a Xingese character exclusive to the manga and the 2009 anime series. Due to his father, the Emperor's, declining health, Ling left his country to find the Philosopher's Stone to stabilize Xing, as well as grant him the key to immortality. Although he is the 12th son of the Emperor, Ling hopes the Philosopher's Stone will help him rise in the order of succession and achieve the throne thereby securing his clan's welfare. Though he is often laid back and hungry, he's very noble and will do whatever it takes to help his clan. He is also a skilled fighter and has had many incidents involving assassination attempts at his life. He has formed a strong rivalry with [Ed](https://anilist.co/character/11/Elric-Edward), by doing things such as use Ed's money to annoy him.   ~!After the 1st Greed is punished by Father, he gives Ling the secret to immortality by transforming him into the succeeding Greed. Ed tries to help, but Ling denies his help as it is the only way to help his clan in the land of Xing. Even while his body is taken over by Greed his mind and soul are kept intact and can come to the surface. Since Greed understands his strong points their relationship is on some kind of symbiotic level.!~\n\n(Source: Fullmetal Alchemist wiki)"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 8624,
+          "id": 3696,
           "name": {
-            "full": "Otto Heckel"
+            "full": "Shou Tucker"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8624-Ui2NPXiWXV3B.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3696-FXnbdWQXziOr.jpg"
           },
-          "description": "A common thief who runs into Tenma in Chapter 17 when he breaks into a murder victim's house where Tenma is investigating. Heckel is not interested in solving the mystery surrounding the monster, he is more preoccupied in making quick cash by any means necessary. Nonetheless, both Tenma and Heckel must rely on each other in order to survive.\n\n(Source: Wikipedia)"
+          "description": "__Birthplace:__ Amestris\n__Occupation:__ State Alchemist\n\nThe \"Sewing-Life\" Alchemist who created a talking chimera. Later on it is realized that the first speaking chimera he created was made from lab animals and his wife who he transmuted into a chimera out of a fit of anger.    ~!He also created a second \"talking chimera\" by transmuting his daughter Nina and his dog.!~  In the 2003 Series:   ~!Later on he makes another appearance at the abandoned lab. He is first thought to be a chimera by Ed, when he can see Shou's twisted body wrapped around the creature's upper body due to a failed alchemy experiment. Shou then wishes Ed to complete the philosopher's stone so he can then resurrect Nina whom he killed in the first place.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 11080,
+          "id": 3934,
           "name": {
-            "full": "Julius Reichwein"
+            "full": "Olivier Mira Armstrong"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/11080-QZxwmy36GaQH.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3934-MKTV6tQeP8T3.png"
           },
-          "description": "A psychologist who deals in counseling as well as assisting recovering alcoholics. He is caught up in the mystery surrounding the Monster after one of his patients, Richard Braun, supposedly dies in a drunken accident while investigating Johan Liebert. Later on, he becomes guardian to Dieter and aids Tenma in any way he can while defending Tenma&#039;s character. He also provides psychological care to Nina, Eva, and others. The Character of Dr. Reichwein bears a physical resemblance to the American Actor Wilford Brimley and Shunsaku Ban from Astroboy. Naoki Urasawa has also used the physical appearance of Brimley in the Pluto manga as well. First seen in Chapter 49."
+          "description": "__Species:__ Human\n__Occupation:__ Military Officer, Briggs General\n__Weapon:__ A family heirloom sword\n__Known relatives:__ Philip Gargantos Armstrong (father), Alex Louis Armstrong (younger brother), Catherine Elle Armstrong (youngest sister), Amue Armstrong (younger sister), Strongine Armstrong (younger sister)\n\nMajor General Olivier Mira Armstrong is Alex Louis Armstrong&#039;s older sister. She is in charge of Briggs, the northern military border. She scoffs at the concept of &quot;equivalent exchange&quot; and believes &quot;survival of the fittest&quot; is the only law in life. Her subordinates are loyal, but if it ensured the survival of Briggs (or for the sake of the greater good), they are instructed to leave her to die if ever the need arose, and she wouldn&#039;t hold it against them.    One of her closest subordinates is Major Miles, a soldier whose grandfather was Ishvalan; he is of many bloods due to several inter-racial unions, beginning with his grandparents. It is possible that he is also part Xingese, but his Ishvalan blood is the most prominent.     Being the General of Briggs, Olivier has full command of the Fortress. She is also very skilled with her family heirloom sword which she uses unhesitatingly. She also seems to have some proficiency with tanks and artillery."
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 12117,
+          "id": 4159,
           "name": {
-            "full": "Martin Reest"
+            "full": "Nina Tucker"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12117-bIHpLFAb9fiD.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4159-g0Q6tQ9SCq6R.jpg"
           },
-          "description": "Martin Reest works for Baby and has worked for him for three years. He says he'll do any job as long as it doesn't involve women. He went to prison for eight years, charged for killing his girlfriend and her lover.\n\nPeter Čapek calls Martin up for a job; to look after and protect Eva Heinemann as her bodyguard after she was being targeted by Roberto.\n\nVery reluctantly Martin accepts the job and spends time looking after Eva, during which he becomes closer to her.\n\n~!When ordered to kill her, he refuses and escapes with her.!~"
+          "description": "__Nationality:__ Amestrian\n\nNina's father is [Shou Tucker](https://anilist.co/character/3696/), the Sowing Life Alchemist.  \n\n~! When her father became desperate in forming another talking chimera he transmuted her and [her dog](https://anilist.co/character/404360/) into a chimera that was able to speak the human language.  Shortly after, she is killed by Scar to put her out of her misery. Later on in the first anime, with the philosopher's stone, the disfigured Chimeric Shou Tucker is able to resurrect his fallen daughter into the form of a chimera homunculus, an artificial human being. However, she never speaks and little is known about what happens after that.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 23328,
+          "id": 4685,
           "name": {
-            "full": "Jaromír Lipský"
+            "full": "Jean Havoc"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/23328.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n4685-9uloq4hxlcTw.png"
           },
-          "description": "Lispky appears in episode 56.  He lives in Czechoslovakia and is a puppeteer, although nobody watches his performance. To earn money, he works in a restaurant to clean dishes in the evening.      ~! When Anna collapses at the Mansion of Red Roses, he finds her and takes her and Dieter at his place. He cares for her for three months and after having made a puppet that looks like Anna, she and Dieter leaves to continue their journey.   Lipsky is the son of Franz Bonaparta. He was a student at the Mansion of Red Roses where his father would give children reading sessions Roses, but Lipsky was considered as useless. !~"
+          "description": "Second Lieutenant Jean Havoc likes to smoke, and is almost always pictured with a cigarette in his mouth. He is a fair shot with a gun, and one of Roy Mustang's loyal followers; he gives Edward a stern talking-to when Ed bad-mouths Mustang for only caring about promotions. Havoc is a strict man of duty, a very by-the-book soldier, even if he doesn't always agree with the orders.\n\n~!He becomes paralysed from the legs down due to a wound given to him by Lust.!~"
         }
       },
       {
         "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 28692,
+          "id": 5103,
           "name": {
-            "full": "Gunther Milch"
+            "full": "King Bradley"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/28692.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5103-jnflrjKevO3z.png"
           },
-          "description": null
+          "description": "King Bradley is the Führer of the Amestris state military and has all state alchemist under his direct command. King Bradley almost always maintains a kind and calm demeanor even when issuing orders to engage in battle. This trait often confuses his subordinates, and Roy Mustang admits that he \"can't figure the guy out.\" King Bradley has a son, Selim, and an unnamed wife.  In both iterations of Bradley, he is shown to be highly skilled with a saber. He can move and attack with incredible speed and dismember with ease."
         }
       },
       {
-        "role": "BACKGROUND",
+        "role": "SUPPORTING",
+        "voiceActors": [],
         "node": {
-          "id": 32430,
+          "id": 5411,
           "name": {
-            "full": "Gustav Milch"
+            "full": "Gluttony"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/32430.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/5411.jpg"
           },
-          "description": null
+          "description": "Gluttony is the second homunculus to appear in the series, typically being in the company of Lust. He is a large, simple-minded homunculus whose thoughts rarely stray far from eating. He has powerful jaws, acidic saliva, and can and will eat almost anything. He particularly likes eating people, and the only way he can find enjoyment in a battle is if he believes he can eat his opponent afterwards. A running gag in the manga and anime is asking Lust (or any other Homunculi) if he can eat someone. He apparently prefers girls (as in to eat) and also seems to share a bond with his partner Lust.     There is no significant information pertaining to his role in the 2003 anime series.     __In the manga and 2009 anime series;__  Gluttony is the sixth Homunculus created by Father...   ~!and the failed product of Father&#039;s attempts to create a Gate of Truth. When activating this gate, Gluttony&#039;s stomach opens up, revealing a large eye at its center. His ribs spread out to act as a border for the gate, and then double as large extendable teeth. With these teeth Gluttony can consume everything in his eye&#039;s field of vision in an instant, which is then transported to a realm within himself. Artifacts from centuries before the start of the series can be found there, indicating Gluttony&#039;s age. Gluttony and his philosopher&#039;s stone was eaten by Pride when they&#039;re battling with Edward Elric, Lan Fan, Ling Yao, Fu,and the chimeras.!~    (Taken in part from Wikia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 5428,
+          "name": {
+            "full": "Barry the Chopper"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5428-ZIjtbA5UxvSB.png"
+          },
+          "description": "A butcher who uses the disguise of a female so he can abduct women.   \n\nBarry is a wanted serial killer and later an experiment in 5th laboratory."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 5705,
+          "name": {
+            "full": "Kain Fuery"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5705-Aoe00iZYSbS1.jpg"
+          },
+          "description": "__Nationality:__ Amestrian\n__Occupation:__ Mechanics and Communication Specialist\n__Goal:__ Support Roy Mustang's goal to become Führer\n\nMaster Sergeant Kain Fuery is a kind man who cares for animals and everyone else. He was the one who brought Black Hayate into the eastern Headquarters, though he freaked out about Riza's methods of training. He is part of Roy Mustang's group and is the youngest member, the only non-commissioned officer in the group.  Fuery is extremely talented with radio signals. Fuery is the soft-spoken technical wizard under Mustang's command. He isn't used to much hand to hand fighting, but is handy enough in a pinch."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 5706,
+          "name": {
+            "full": "Vato Falman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5706-Hh6Su6NIGGT0.jpg"
+          },
+          "description": "Warrant Officer Vato Falman escorts General Hakuro back from his vacation and works in the investigation department under Lieutenant Hughes, as well as aiding Roy Mustang at Eastern Headquarters. Later on, Falman begs Mustang to let him join the team, and after thinking it through Mustang allows him to transfer with him back to Central. Falman is particularly known for his precision and data. Falman is overly formal, causing some of his comrades to wish he would lighten up."
         }
       }
     ]
@@ -639,23 +835,67 @@
       {
         "relationType": "ADAPTATION",
         "node": {
-          "id": 19,
+          "id": 5114,
           "title": {
-            "romaji": "MONSTER"
+            "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST"
           },
           "type": "ANIME",
           "format": "TV"
         }
       },
       {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 121,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 62409,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi: Prototype"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
         "relationType": "SIDE_STORY",
         "node": {
-          "id": 40968,
+          "id": 104680,
           "title": {
-            "romaji": "Mou Hitotsu no MONSTER"
+            "romaji": "Hagane no Renkinjutsushi 0"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 34658,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi"
           },
           "type": "MANGA",
           "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 166142,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi 11.5: Tabidachi no Mae ni"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
         }
       }
     ]
@@ -665,152 +905,75 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31695,
+            "id": 30024,
             "title": {
-              "romaji": "Adolf ni Tsugu"
+              "romaji": "D.Gray-man"
             }
           },
-          "rating": 49
+          "rating": 131
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30003,
+            "id": 53390,
             "title": {
-              "romaji": "20 Seiki Shounen"
+              "romaji": "Shingeki no Kyojin"
             }
           },
-          "rating": 363
+          "rating": 33
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30745,
+            "id": 30026,
             "title": {
-              "romaji": "PLUTO"
+              "romaji": "HUNTER×HUNTER"
             }
           },
-          "rating": 247
+          "rating": 169
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31344,
+            "id": 44790,
             "title": {
-              "romaji": "Kirihito Sanka"
+              "romaji": "Magi"
             }
           },
-          "rating": 18
+          "rating": 14
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31408,
+            "id": 30426,
             "title": {
-              "romaji": "The World Is Mine"
+              "romaji": "Pumpkin Scissors"
             }
           },
-          "rating": 27
+          "rating": 7
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31677,
+            "id": 31709,
             "title": {
-              "romaji": "MW"
+              "romaji": "Tegami Bachi"
             }
           },
-          "rating": 46
+          "rating": 11
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 74933,
+            "id": 30105,
             "title": {
-              "romaji": "Kanshikan Tsunemori Akane"
-            }
-          },
-          "rating": 5
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 104487,
-            "title": {
-              "romaji": "Asadora!"
-            }
-          },
-          "rating": 49
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 37166,
-            "title": {
-              "romaji": "SOIL"
-            }
-          },
-          "rating": 13
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 41054,
-            "title": {
-              "romaji": "Billy Bat"
-            }
-          },
-          "rating": 195
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30344,
-            "title": {
-              "romaji": "ES: Eternal Sabbath"
-            }
-          },
-          "rating": 5
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30021,
-            "title": {
-              "romaji": "DEATH NOTE"
-            }
-          },
-          "rating": 123
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30743,
-            "title": {
-              "romaji": "21 Seiki Shounen"
-            }
-          },
-          "rating": 36
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 98835,
-            "title": {
-              "romaji": "NeuN"
+              "romaji": "Kekkaishi"
             }
           },
           "rating": 2
@@ -819,53 +982,9 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31600,
+            "id": 30868,
             "title": {
-              "romaji": "Black Jack"
-            }
-          },
-          "rating": 34
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 108196,
-            "title": {
-              "romaji": "My Home Hero"
-            }
-          },
-          "rating": 10
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 30936,
-            "title": {
-              "romaji": "Homunculus"
-            }
-          },
-          "rating": 113
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 41327,
-            "title": {
-              "romaji": "One Outs"
-            }
-          },
-          "rating": 3
-        }
-      },
-      {
-        "node": {
-          "mediaRecommendation": {
-            "id": 34018,
-            "title": {
-              "romaji": "Himitsu: Top Secret"
+              "romaji": "Karakuri Circus"
             }
           },
           "rating": 4
@@ -874,31 +993,31 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30229,
+            "id": 30704,
             "title": {
-              "romaji": "Dragon Head"
+              "romaji": "Trigun Maximum"
             }
           },
-          "rating": 2
+          "rating": 19
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30756,
+            "id": 40552,
             "title": {
-              "romaji": "BANANA FISH"
+              "romaji": "Hoshi no Samidare"
             }
           },
-          "rating": 21
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 31437,
+            "id": 38070,
             "title": {
-              "romaji": "Strain"
+              "romaji": "Sengoku Youko"
             }
           },
           "rating": 1
@@ -907,9 +1026,9 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 30848,
+            "id": 87216,
             "title": {
-              "romaji": "Master Keaton"
+              "romaji": "Kimetsu no Yaiba"
             }
           },
           "rating": 17
@@ -918,23 +1037,144 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 71709,
+            "id": 33031,
             "title": {
-              "romaji": "Yuureitou"
+              "romaji": "Pandora Hearts"
             }
           },
-          "rating": 4
+          "rating": 105
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 42713,
+            "id": 30013,
             "title": {
-              "romaji": "Red"
+              "romaji": "ONE PIECE"
             }
           },
-          "rating": 4
+          "rating": 59
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30338,
+            "title": {
+              "romaji": "Chrno Crusade"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102088,
+            "title": {
+              "romaji": "Yoru no Kagi"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30009,
+            "title": {
+              "romaji": "Tsubasa: RESERVoir CHRoNiCLE"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86559,
+            "title": {
+              "romaji": "Golden Kamuy"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30012,
+            "title": {
+              "romaji": "BLEACH"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 81233,
+            "title": {
+              "romaji": "Arslan Senki"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 117902,
+            "title": {
+              "romaji": "Hexenhammer"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30039,
+            "title": {
+              "romaji": "ZOMBIE POWDER."
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86409,
+            "title": {
+              "romaji": "Baccano!"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 125628,
+            "title": {
+              "romaji": "Aragane no Ko"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87423,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 13
         }
       }
     ]
@@ -942,21 +1182,68 @@
   "externalLinks": [
     {
       "site": "VIZ",
-      "url": "https://www.viz.com/monster",
-      "id": 16022
+      "url": "https://www.viz.com/fullmetal-alchemist",
+      "id": 17968
+    },
+    {
+      "site": "Gangan Online",
+      "url": "https://www.ganganonline.com/title/586",
+      "id": 82536
     },
     {
       "site": "Official Site",
-      "url": "https://www.shogakukan.co.jp/books/volume/16927",
-      "id": 141813
+      "url": "https://www.tongli.com.tw/BooksDetail.aspx?Bd=IC04401",
+      "id": 82537
+    },
+    {
+      "site": "Yen Press",
+      "url": "https://yenpress.com/series/fullmetal-alchemist",
+      "id": 87713
+    },
+    {
+      "site": "Manga UP!",
+      "url": "https://global.manga-up.com/manga/126",
+      "id": 92540
+    },
+    {
+      "site": "Manga UP!",
+      "url": "https://www.manga-up.com/titles/35",
+      "id": 96644
+    },
+    {
+      "site": "WEBTOON",
+      "url": "https://www.webtoons.com/th/fantasy/fullmetal-alchemist/list?title_no=6701",
+      "id": 98007
+    },
+    {
+      "site": "WEBTOON",
+      "url": "https://www.webtoons.com/en/graphic-novel/fullmetal-alchemist/list?title_no=7862",
+      "id": 117400
+    },
+    {
+      "site": "KakaoPage",
+      "url": "https://page.kakao.com/content/55479899",
+      "id": 133930
+    },
+    {
+      "site": "Piccoma",
+      "url": "https://piccoma.com/web/product/29849?etype=episode",
+      "id": 139643
     },
     {
       "site": "Official Site",
-      "url": "https://www.kana.fr/series/monster-integrale-deluxe/",
-      "id": 141814
+      "url": "https://www.ivrea.com.ar/titulo/fullmetal-alchemist-franquicia/",
+      "id": 139644
+    },
+    {
+      "site": "Naver Webtoon",
+      "url": "https://comic.naver.com/webtoon/list?titleId=849352",
+      "id": 154810
     }
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427239
+  "updatedAt": 1784426481,
+  "chapters": 116,
+  "volumes": 27
 }

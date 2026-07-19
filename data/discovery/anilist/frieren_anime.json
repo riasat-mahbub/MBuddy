@@ -1,50 +1,44 @@
 {
-  "id": 1,
-  "idMal": 1,
+  "id": 154587,
+  "idMal": 52991,
   "title": {
-    "romaji": "Cowboy Bebop",
-    "english": "Cowboy Bebop",
-    "native": "カウボーイビバップ"
+    "romaji": "Sousou no Frieren",
+    "english": "Frieren: Beyond Journey’s End",
+    "native": "葬送のフリーレン"
   },
-  "description": "Enter a world in the distant future, where Bounty Hunters roam the solar system. Spike and Jet, bounty hunting partners, set out on journeys in an ever struggling effort to win bounty rewards to survive.<br><br>\nWhile traveling, they meet up with other very interesting people. Could Faye, the beautiful and ridiculously poor gambler, Edward, the computer genius, and Ein, the engineered dog be a good addition to the group?",
+  "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…\n<br><br>\n(Source: Crunchyroll)",
   "type": "ANIME",
   "format": "TV",
   "status": "FINISHED",
-  "season": "SPRING",
-  "seasonYear": 1998,
-  "episodes": 26,
+  "season": "FALL",
+  "seasonYear": 2023,
+  "episodes": 28,
   "duration": 24,
-  "source": "ORIGINAL",
+  "source": "MANGA",
   "genres": [
-    "Action",
     "Adventure",
     "Drama",
-    "Sci-Fi"
+    "Fantasy"
   ],
   "tags": [
     {
-      "name": "Space",
-      "rank": 94,
+      "name": "Travel",
+      "rank": 96,
       "isMediaSpoiler": false
     },
     {
-      "name": "Crime",
-      "rank": 92,
+      "name": "Magic",
+      "rank": 95,
       "isMediaSpoiler": false
     },
     {
-      "name": "Episodic",
-      "rank": 89,
+      "name": "Elf",
+      "rank": 91,
       "isMediaSpoiler": false
     },
     {
-      "name": "Ensemble Cast",
+      "name": "Female Protagonist",
       "rank": 86,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Primarily Adult Cast",
-      "rank": 85,
       "isMediaSpoiler": false
     },
     {
@@ -53,162 +47,158 @@
       "isMediaSpoiler": false
     },
     {
-      "name": "Tragedy",
+      "name": "Time Skip",
       "rank": 83,
       "isMediaSpoiler": true
     },
     {
-      "name": "Travel",
-      "rank": 82,
+      "name": "Medieval",
+      "rank": 83,
       "isMediaSpoiler": false
     },
     {
       "name": "Found Family",
-      "rank": 82,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Noir",
-      "rank": 80,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Anti-Hero",
-      "rank": 79,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Male Protagonist",
       "rank": 78,
       "isMediaSpoiler": false
     },
     {
-      "name": "Cyberpunk",
-      "rank": 78,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Guns",
-      "rank": 78,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Female Protagonist",
+      "name": "Kuudere",
       "rank": 75,
       "isMediaSpoiler": false
     },
     {
-      "name": "Heterosexual",
-      "rank": 72,
-      "isMediaSpoiler": true
-    },
-    {
-      "name": "Terrorism",
-      "rank": 69,
+      "name": "Iyashikei",
+      "rank": 74,
       "isMediaSpoiler": false
     },
     {
-      "name": "Cyborg",
-      "rank": 66,
+      "name": "Demons",
+      "rank": 71,
       "isMediaSpoiler": false
     },
     {
-      "name": "Tomboy",
-      "rank": 66,
+      "name": "Shounen",
+      "rank": 70,
       "isMediaSpoiler": false
     },
     {
-      "name": "Martial Arts",
-      "rank": 66,
+      "name": "Foreign",
+      "rank": 68,
       "isMediaSpoiler": false
     },
     {
-      "name": "Cowboys",
-      "rank": 65,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Amnesia",
+      "name": "Asexual",
       "rank": 62,
-      "isMediaSpoiler": true
+      "isMediaSpoiler": false
     },
     {
-      "name": "Work",
+      "name": "Adoption",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rural",
       "rank": 60,
       "isMediaSpoiler": false
     },
     {
-      "name": "Gambling",
-      "rank": 59,
+      "name": "Heterosexual",
+      "rank": 58,
       "isMediaSpoiler": false
     },
     {
-      "name": "Police",
-      "rank": 52,
+      "name": "Aromantic",
+      "rank": 57,
       "isMediaSpoiler": false
     },
     {
-      "name": "Yakuza",
-      "rank": 51,
+      "name": "Dungeon",
+      "rank": 56,
       "isMediaSpoiler": false
     },
     {
-      "name": "Drugs",
+      "name": "Episodic",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rotoscoping",
       "rank": 50,
       "isMediaSpoiler": false
     },
     {
-      "name": "Nudity",
+      "name": "Religion",
       "rank": 49,
       "isMediaSpoiler": false
     },
     {
-      "name": "Cult",
-      "rank": 47,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Tanned Skin",
-      "rank": 42,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Circus",
-      "rank": 36,
+      "name": "Snowscape",
+      "rank": 45,
       "isMediaSpoiler": false
     },
     {
       "name": "CGI",
-      "rank": 20,
+      "rank": 45,
       "isMediaSpoiler": false
     },
     {
-      "name": "LGBTQ+ Themes",
-      "rank": 20,
+      "name": "Spearplay",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Food",
+      "rank": 41,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dragons",
+      "rank": 38,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Horticulture",
+      "rank": 36,
       "isMediaSpoiler": false
     }
   ],
-  "averageScore": 86,
-  "meanScore": 86,
-  "popularity": 458612,
-  "favourites": 32948,
+  "averageScore": 91,
+  "meanScore": 91,
+  "popularity": 459746,
+  "favourites": 54324,
   "coverImage": {
-    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1-GCsPm7waJ4kS.png",
-    "color": "#f16b50"
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
+    "color": "#bbf1a1"
   },
-  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/1-OquNCNB6srGe.jpg",
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
   "studios": {
     "nodes": [
       {
-        "name": "Sunrise",
-        "isAnimationStudio": true
-      },
-      {
-        "name": "Bandai Visual",
+        "name": "Toho",
         "isAnimationStudio": false
       },
       {
-        "name": "Bandai Entertainment",
+        "name": "MADHOUSE",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Shogakukan",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Nippon Television Network",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Shogakukan-Shueisha Productions",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Aniplex",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Dentsu",
         "isAnimationStudio": false
       }
     ]
@@ -216,302 +206,302 @@
   "staff": {
     "edges": [
       {
+        "role": "ADR Producer (English)",
+        "node": {
+          "id": 95472,
+          "name": {
+            "full": "Colleen Clinkenbeard"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95472-fznpewUW95vm.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (French)",
+        "node": {
+          "id": 96613,
+          "name": {
+            "full": "Brigitte Lecordier"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96613-IaW0mZBRchVu.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 4, 13, 17)",
+        "node": {
+          "id": 100812,
+          "name": {
+            "full": "Yoshiaki Kawajiri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100812-1ZrgDInanSvE.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 15)",
+        "node": {
+          "id": 100921,
+          "name": {
+            "full": "Morio Asaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100921-Sd0rSsSxxzpW.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 25)",
+        "node": {
+          "id": 101187,
+          "name": {
+            "full": "Takahiro Yoshimatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101187-r707iYOUsA1n.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 13, 18, 22)",
+        "node": {
+          "id": 101548,
+          "name": {
+            "full": "Tetsuya Kumagai"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
         "role": "ADR Director (English)",
         "node": {
-          "id": 95269,
+          "id": 101729,
           "name": {
-            "full": "Mary Elizabeth McGlynn"
+            "full": "Jad Saxton"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95269-PhQ87wkVzLBb.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101729-tga5Umgm17Mj.jpg"
           }
         }
       },
       {
-        "role": "Music",
+        "role": "Key Animation (ep 6)",
         "node": {
-          "id": 95508,
+          "id": 101801,
           "name": {
-            "full": "Youko Kanno"
+            "full": "Yutaka Nakamura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95508-CRYonC3sfc4S.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101801-416ksCeKNeKY.png"
           }
         }
       },
       {
-        "role": "Theme Song Composition (OP, ED1-ED3)",
+        "role": "Animation (ED1)",
         "node": {
-          "id": 95508,
+          "id": 102136,
           "name": {
-            "full": "Youko Kanno"
+            "full": "Kou Yoshinari"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95508-CRYonC3sfc4S.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102136-UJ0xV3z3dgOp.jpg"
           }
         }
       },
       {
-        "role": "Theme Song Arrangement (OP, ED1-ED3)",
+        "role": "Key Animation (OP1, OP2, eps 1, 3)",
         "node": {
-          "id": 95508,
+          "id": 102136,
           "name": {
-            "full": "Youko Kanno"
+            "full": "Kou Yoshinari"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95508-CRYonC3sfc4S.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102136-UJ0xV3z3dgOp.jpg"
           }
         }
       },
       {
-        "role": "ADR Director (Brazilian Portuguese; Netflix)",
+        "role": "Production Committee",
         "node": {
-          "id": 96108,
+          "id": 102500,
           "name": {
-            "full": "Fábio Lucindo"
+            "full": "Toshio Nakatani"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96108-MuX1nYAfR6za.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102500-iT6NooUatisY.png"
           }
         }
       },
       {
-        "role": "ADR Director (Brazilian Portuguese; Funimation)",
+        "role": "Key Animation (ep 16)",
         "node": {
-          "id": 96423,
+          "id": 103251,
           "name": {
-            "full": "Marcelo Campos"
+            "full": "Kyouko Yufu"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96423-YaAvwaxG5fNk.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103251-NtyK9PjWSfJg.jpg"
           }
         }
       },
       {
-        "role": "ADR Director (Brazilian Portuguese; Netflix)",
+        "role": "Key Animation (eps 4, 6)",
         "node": {
-          "id": 96445,
+          "id": 103979,
           "name": {
-            "full": "Fernanda Bullara"
+            "full": "Hironori Tanaka"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96445-M15Q0veGp9M1.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
           }
         }
       },
       {
-        "role": "ADR Director (German)",
+        "role": "ADR Mixing (English)",
         "node": {
-          "id": 96483,
+          "id": 104093,
           "name": {
-            "full": "Björn Schalla"
+            "full": "Gino Palencia"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1483.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
-        "role": "Script (German)",
+        "role": "In-Between Animation (ep 7)",
         "node": {
-          "id": 96483,
+          "id": 104448,
           "name": {
-            "full": "Björn Schalla"
+            "full": "Takeshi Ookoshi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1483.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
-        "role": "ADR Director (Latin American Spanish; Funimation, Netflix)",
+        "role": "Key Animation (ep 20)",
         "node": {
-          "id": 96846,
+          "id": 104500,
           "name": {
-            "full": "Cristina Hernández"
+            "full": "Kenichi Umemoto"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96846-1tJ46kl7SBgd.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
-        "role": "Script (eps 17, 21)",
+        "role": "Key Animation (OP1, OP2, eps 1, 2, 4-6, 9, 15, 21, 25, 27)",
         "node": {
-          "id": 97009,
+          "id": 107357,
           "name": {
-            "full": "Shinichirou Watanabe"
+            "full": "Toshiyuki Satou"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107357-96PgjYcdwBFt.png"
           }
         }
       },
       {
-        "role": "Director",
+        "role": "Key Animation (ep 19)",
         "node": {
-          "id": 97009,
+          "id": 107845,
           "name": {
-            "full": "Shinichirou Watanabe"
+            "full": "Kazuo Takigawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
-        "role": "Episode Director (OP, ED)",
+        "role": "Key Animation (eps 6, 9)",
         "node": {
-          "id": 97009,
+          "id": 112047,
           "name": {
-            "full": "Shinichirou Watanabe"
+            "full": "Tatsuya Yoshihara"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n112047-9NkVYZai62wg.png"
           }
         }
       },
       {
-        "role": "Storyboard (eps 1, 2, 5, 9, 17, 25, 26)",
+        "role": "Art Director",
         "node": {
-          "id": 97009,
+          "id": 112991,
           "name": {
-            "full": "Shinichirou Watanabe"
+            "full": "Sawako Takagi"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
           }
         }
       },
       {
-        "role": "Script (eps 2, 5, 7, 8, 11, 16, 17, 24)",
+        "role": "Key Animation (OP1)",
         "node": {
-          "id": 97096,
+          "id": 112999,
           "name": {
-            "full": "Michiko Yokote"
+            "full": "Yuu Yamashita"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97096-j44QglsuY3kx.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n112999-3wodDW9REZlG.png"
           }
         }
       },
       {
-        "role": "Original Creator",
+        "role": "Key Animation (eps 6, 9, 20, 27)",
         "node": {
-          "id": 97197,
+          "id": 114902,
           "name": {
-            "full": "Hajime Yatate"
+            "full": "Tsutomu Miyazawa"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97197-6NsKNt4EPoul.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/114902-85DTt5nX6upp.jpg"
           }
         }
       },
       {
-        "role": "Script (eps 1, 3, 6, 12, 13, 15, 22, 25, 26)",
+        "role": "Key Animation (ep 6)",
         "node": {
-          "id": 97334,
+          "id": 114914,
           "name": {
-            "full": "Keiko Nobumoto"
+            "full": "Shingo Yamashita"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97334-ewqQWYWhU3wm.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n114914-aZHfx54YFvVl.png"
           }
         }
       },
       {
-        "role": "Series Composition",
+        "role": "Key Animation (ep 3)",
         "node": {
-          "id": 97334,
+          "id": 118415,
           "name": {
-            "full": "Keiko Nobumoto"
+            "full": "Mai Toda"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97334-ewqQWYWhU3wm.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118415-iHxJPiVPsAez.jpg"
           }
         }
       },
       {
-        "role": "Script Assistance (ep 18)",
+        "role": "Design Works",
         "node": {
-          "id": 97501,
+          "id": 118415,
           "name": {
-            "full": "Shouji Kawamori"
+            "full": "Mai Toda"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/97501-fy8TgOjYJwIi.jpg"
-          }
-        }
-      },
-      {
-        "role": "Setting Design Assistance",
-        "node": {
-          "id": 97501,
-          "name": {
-            "full": "Shouji Kawamori"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/97501-fy8TgOjYJwIi.jpg"
-          }
-        }
-      },
-      {
-        "role": "Storyboard (eps 6, 7, 12, 13, 15, 22, 24)",
-        "node": {
-          "id": 97762,
-          "name": {
-            "full": "Tensai Okamura"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97762-v2ZiOuaBQuMZ.png"
-          }
-        }
-      },
-      {
-        "role": "Storyboard (ep 18)",
-        "node": {
-          "id": 99002,
-          "name": {
-            "full": "Junichi Satou"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99002-OQBPLNU1ZcoV.png"
-          }
-        }
-      },
-      {
-        "role": "Script (ep 3)",
-        "node": {
-          "id": 100165,
-          "name": {
-            "full": "Ryouta Yamaguchi"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100165-fjyEWHG6kzmn.png"
-          }
-        }
-      },
-      {
-        "role": "Script (eps 9, 14, 23)",
-        "node": {
-          "id": 100245,
-          "name": {
-            "full": "Dai Satou"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100245-5IiemeCT9AHa.png"
-          }
-        }
-      },
-      {
-        "role": "Setting Design Assistance",
-        "node": {
-          "id": 100245,
-          "name": {
-            "full": "Dai Satou"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100245-5IiemeCT9AHa.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118415-iHxJPiVPsAez.jpg"
           }
         }
       }
@@ -523,15 +513,189 @@
         "role": "MAIN",
         "voiceActors": [
           {
-            "id": 95011,
+            "id": 112215,
             "name": {
-              "full": "Kouichi Yamadera"
+              "full": "Atsumi Tanezaki"
             }
           },
           {
-            "id": 95012,
+            "id": 119697,
             "name": {
-              "full": "Steven Blum"
+              "full": "Mallorie Rodak"
+            }
+          },
+          {
+            "id": 116893,
+            "name": {
+              "full": "Marie Nonnenmacher"
+            }
+          },
+          {
+            "id": 185758,
+            "name": {
+              "full": "Jacque Souza"
+            }
+          },
+          {
+            "id": 182231,
+            "name": {
+              "full": "Erika Ugalde"
+            }
+          },
+          {
+            "id": 140688,
+            "name": {
+              "full": "Julia Casper"
+            }
+          },
+          {
+            "id": 153465,
+            "name": {
+              "full": "Martina Felli"
+            }
+          },
+          {
+            "id": 324686,
+            "name": {
+              "full": "Sansanee Tinkeeradit"
+            }
+          },
+          {
+            "id": 335253,
+            "name": {
+              "full": "Haniya Raisha"
+            }
+          },
+          {
+            "id": 165900,
+            "name": {
+              "full": "Ji-Hyun Lee"
+            }
+          }
+        ],
+        "node": {
+          "id": 176754,
+          "name": {
+            "full": "Frieren"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png"
+          },
+          "description": "Frieren is the protagonist of _Sousou no Frieren_ and [Fern](https://anilist.co/character/183965)'s master. She was the Mage of the Hero Party and traveled alongside Hero [Himmel](https://anilist.co/character/184311/Himmel), Warrior [Eisen](https://anilist.co/character/184312/Eisen), and Priest [Heiter](https://anilist.co/character/184310/Heiter) in a 10-year journey to defeat the Demon King. \n\nShe was a magic prodigy at a young age, with an impressive quantity of mana, which caught the interest of [Flamme](https://anilist.co/character/219733/Flamme), a human wizard who taught her everything there is to know about magic and mana control until she passed away. Frieren persists in collecting magic knowledge no matter how trivial it may be."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 124390,
+            "name": {
+              "full": "Kana Ichinose"
+            }
+          },
+          {
+            "id": 120733,
+            "name": {
+              "full": "Jill Harris"
+            }
+          },
+          {
+            "id": 317908,
+            "name": {
+              "full": "Jehanne Thellier"
+            }
+          },
+          {
+            "id": 251138,
+            "name": {
+              "full": "Maria Clara Rosis"
+            }
+          },
+          {
+            "id": 234058,
+            "name": {
+              "full": "Azucena Estrada"
+            }
+          },
+          {
+            "id": 136572,
+            "name": {
+              "full": "Linda Fölster"
+            }
+          },
+          {
+            "id": 172670,
+            "name": {
+              "full": "Agnese Marteddu"
+            }
+          },
+          {
+            "id": 324682,
+            "name": {
+              "full": "Chutikan Bangdaeng"
+            }
+          },
+          {
+            "id": 334181,
+            "name": {
+              "full": "Hana Triana"
+            }
+          },
+          {
+            "id": 350481,
+            "name": {
+              "full": "Yeong Yu"
+            }
+          }
+        ],
+        "node": {
+          "id": 183965,
+          "name": {
+            "full": "Fern"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b183965-uGFohBjlFoTp.png"
+          },
+          "description": "Fern is the young mage apprentice of [Frieren](https://anilist.co/character/176754/Frieren) and accompanies her as a member of her party. She is an orphaned war refugee originally from the Southern Lands, later adopted by  [Heiter](https://anilist.co/character/184310/Heiter) and placed under Frieren's care."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95236,
+            "name": {
+              "full": "Hiroki Touchi"
+            }
+          },
+          {
+            "id": 95039,
+            "name": {
+              "full": "Jason Douglas"
+            }
+          },
+          {
+            "id": 155419,
+            "name": {
+              "full": "Bruno Méyère"
+            }
+          },
+          {
+            "id": 188188,
+            "name": {
+              "full": "Ettore Zuim"
+            }
+          },
+          {
+            "id": 116355,
+            "name": {
+              "full": "Carlo Vázquez"
+            }
+          },
+          {
+            "id": 136567,
+            "name": {
+              "full": "Jens Wendland"
             }
           },
           {
@@ -541,693 +705,471 @@
             }
           },
           {
-            "id": 96638,
+            "id": 324684,
             "name": {
-              "full": "Viktor Neumann"
+              "full": "Rujira Khajeecharoen"
             }
           },
           {
-            "id": 102787,
+            "id": 334178,
             "name": {
-              "full": "Zoltán Juhász"
+              "full": "Agathon Hafi"
             }
           },
           {
-            "id": 104237,
+            "id": 109777,
             "name": {
-              "full": "Yann Pichon"
-            }
-          },
-          {
-            "id": 109781,
-            "name": {
-              "full": "Ja-Hyeong Koo"
-            }
-          },
-          {
-            "id": 96099,
-            "name": {
-              "full": "Guilherme Briggs"
-            }
-          },
-          {
-            "id": 105028,
-            "name": {
-              "full": "Yamil Atala"
-            }
-          },
-          {
-            "id": 206333,
-            "name": {
-              "full": "Genaro Vásquez"
-            }
-          },
-          {
-            "id": 105021,
-            "name": {
-              "full": "José Gilberto Vilchis"
+              "full": "Sang-Hyeon Eom"
             }
           }
         ],
         "node": {
-          "id": 1,
+          "id": 184310,
           "name": {
-            "full": "Spike Spiegel"
+            "full": "Heiter"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1-ChxaldmieFlQ.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184310-tiXvrq4FINXP.jpg"
           },
-          "description": "__Height:__ 185 cm   \n\nSpike Spiegel is a tall and lean 27-year-old bounty hunter born on Mars."
+          "description": "A priest who is a part of the Hero's party. He later took care of [Fern](https://anilist.co/character/183965/Fern) until [Frieren](https://anilist.co/character/176754/Frieren) arrived."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95270,
+            "name": {
+              "full": "Nobuhiko Okamoto"
+            }
+          },
+          {
+            "id": 119609,
+            "name": {
+              "full": "Clifford Chapin"
+            }
+          },
+          {
+            "id": 313017,
+            "name": {
+              "full": "Philippe Ariotti"
+            }
+          },
+          {
+            "id": 312169,
+            "name": {
+              "full": "Yoann Borg"
+            }
+          },
+          {
+            "id": 102351,
+            "name": {
+              "full": "Gilberto Baroli"
+            }
+          },
+          {
+            "id": 141356,
+            "name": {
+              "full": "Alexander Vestri"
+            }
+          },
+          {
+            "id": 182216,
+            "name": {
+              "full": "Miguel Ángel Leal "
+            }
+          },
+          {
+            "id": 175310,
+            "name": {
+              "full": "Alexander Merbeth"
+            }
+          },
+          {
+            "id": 115092,
+            "name": {
+              "full": "Manuel Meli"
+            }
+          },
+          {
+            "id": 324685,
+            "name": {
+              "full": "Kittitorn Pankokgruad"
+            }
+          },
+          {
+            "id": 331783,
+            "name": {
+              "full": "Amar Saifullah"
+            }
+          },
+          {
+            "id": 174634,
+            "name": {
+              "full": "Gianni Giuliano"
+            }
+          },
+          {
+            "id": 109853,
+            "name": {
+              "full": "Yong-U Sin"
+            }
+          }
+        ],
+        "node": {
+          "id": 184311,
+          "name": {
+            "full": "Himmel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
+          },
+          "description": "Hero and Leader of the party that defeated the Demon King, and a self-proclaimed handsome narcissist. He cares about his friends and can't help but help those in need. He had a great influence on [Frieren](https://anilist.co/character/176754/Frieren), with whom he had adventures for 10 years.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95926,
+            "name": {
+              "full": "Youji Ueda"
+            }
+          },
+          {
+            "id": 116333,
+            "name": {
+              "full": "Chris Guerrero"
+            }
+          },
+          {
+            "id": 272261,
+            "name": {
+              "full": "Laurent Blanpain"
+            }
+          },
+          {
+            "id": 285932,
+            "name": {
+              "full": "Sérgio Fortuna"
+            }
+          },
+          {
+            "id": 184299,
+            "name": {
+              "full": "Raúl Solo"
+            }
+          },
+          {
+            "id": 262963,
+            "name": {
+              "full": "Bojan Havic"
+            }
+          },
+          {
+            "id": 157834,
+            "name": {
+              "full": "Dario Oppido"
+            }
+          },
+          {
+            "id": 324683,
+            "name": {
+              "full": "Ekachai Pongsamai"
+            }
+          },
+          {
+            "id": 331785,
+            "name": {
+              "full": "Toto Warsito"
+            }
+          },
+          {
+            "id": 109863,
+            "name": {
+              "full": "Beom-Gi Hong"
+            }
+          }
+        ],
+        "node": {
+          "id": 184312,
+          "name": {
+            "full": "Eisen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184312-kxd5H6iOHIq4.png"
+          },
+          "description": "Dwarf warrior who was a part of the Hero's party, later became a mentor to [Stark](https://anilist.co/character/184313/Stark)."
         }
       },
       {
         "role": "MAIN",
         "voiceActors": [
           {
-            "id": 95014,
+            "id": 133507,
             "name": {
-              "full": "Megumi Hayashibara"
+              "full": "Chiaki Kobayashi"
             }
           },
           {
-            "id": 95036,
+            "id": 148764,
             "name": {
-              "full": "Wendee Lee"
+              "full": "Jordan Dash Cruz"
             }
           },
           {
-            "id": 95763,
+            "id": 284906,
             "name": {
-              "full": "Barbara De Bortoli"
+              "full": "Lucas Miagusuku"
             }
           },
           {
-            "id": 102828,
+            "id": 184117,
             "name": {
-              "full": "Barbara Szitás"
+              "full": "Eduardo Martínez"
             }
           },
           {
-            "id": 103549,
+            "id": 139165,
             "name": {
-              "full": "Antje von der Ahe"
+              "full": "Janek Schächter"
             }
           },
           {
-            "id": 103812,
+            "id": 186719,
             "name": {
-              "full": "Mi-Sook Jeong"
+              "full": "Kelyan Blanc"
             }
           },
           {
-            "id": 115494,
+            "id": 259702,
             "name": {
-              "full": "Carmen Ambrós"
+              "full": "Tito Marteddu"
             }
           },
           {
-            "id": 163357,
+            "id": 115100,
             "name": {
-              "full": "Bérangère Jean"
+              "full": "Arisa Kiyoto"
             }
           },
           {
-            "id": 95540,
+            "id": 320413,
             "name": {
-              "full": "Miriam Ficher"
+              "full": "Pipat Boonsittilers"
             }
           },
           {
-            "id": 153194,
+            "id": 95414,
             "name": {
-              "full": "Elsa Covián"
+              "full": "Brittney Karbowski"
             }
           },
           {
-            "id": 181977,
+            "id": 335254,
             "name": {
-              "full": "Karla Falcón"
+              "full": "Emir Bayhaqi"
             }
           },
           {
-            "id": 95163,
+            "id": 391018,
             "name": {
-              "full": "Sherry Lynn"
+              "full": "Sin-U Kim"
+            }
+          },
+          {
+            "id": 139151,
+            "name": {
+              "full": "Sae-Byeok Lee"
             }
           }
         ],
         "node": {
-          "id": 2,
+          "id": 184313,
           "name": {
-            "full": "Faye Valentine"
+            "full": "Stark"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2-0Iszg6Izgt4p.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg"
           },
-          "description": "One of the members of the bounty hunting crew in the anime series Cowboy Bebop. Although appearing to be no more than her 23 years alive suggests, Faye is actually upwards of 74-years-old, having been put into cryogenic freeze after a space shuttle accident. During the course of the series (set in 2071), Faye manages to cross paths with [Spike](https://anilist.co/character/1) and [Jet](https://anilist.co/character/3) twice before she finally makes herself at home aboard their ship the second time, much to the consternation and disapproval of the two men, both of whom have their own reservations about women in general. Faye herself is brash, egotistical, and quite lazy, despite taking plenty of time to pamper and care for her own appearance. Faye has also been placed under arrest several times in the series and spends much time in handcuffs on the ship. She, at times, expects the boys to take care of bounties for her, while she sits by idly to reap the benefits and eat all their food, another source of conflict.  \n\nSeemingly little more than a thorn in her partners’ sides, Faye is actually a well-rounded member of the team. She can handle herself exceptionally well for a woman of her slight appearance, displaying at least once in the series that she packs quite a mean punch. Adept at flying, Faye has stood her ground just as well as Spike has in an aerial dogfight in her ship Red Tail, at times even against Spike in an aerial dogfight. She also excels with guns, and is first seen in the series completely disabling a ship with a Heckler &amp; Koch MP5, though she is immediately apprehended afterward. In the movie, she is seen with the same gun, in addition to her normal companion: a Glock 30. Where Faye really shines, however, is with her mouth. She has an almost unstoppable attitude, and even her sometimes innocent smile can be seen as dangerous. Sarcastic and presumptuous, she rarely appears weak or in need of support. She brags and takes care of herself, never trusting others, cheating and lying her way from one day to the next."
-        }
-      },
-      {
-        "role": "MAIN",
-        "voiceActors": [
-          {
-            "id": 95357,
-            "name": {
-              "full": "Unshou Ishizuka"
-            }
-          },
-          {
-            "id": 95358,
-            "name": {
-              "full": "Beau Billingslea"
-            }
-          },
-          {
-            "id": 104256,
-            "name": {
-              "full": "Philippe Roullier"
-            }
-          },
-          {
-            "id": 105030,
-            "name": {
-              "full": "Alfonso Ramírez"
-            }
-          },
-          {
-            "id": 109779,
-            "name": {
-              "full": "Ki-Hyun Kim"
-            }
-          },
-          {
-            "id": 139110,
-            "name": {
-              "full": "Karl Schulz"
-            }
-          },
-          {
-            "id": 174947,
-            "name": {
-              "full": "Nino Prester"
-            }
-          },
-          {
-            "id": 180569,
-            "name": {
-              "full": "Mauro Ramos"
-            }
-          },
-          {
-            "id": 182551,
-            "name": {
-              "full": "Ricardo Tejedo"
-            }
-          }
-        ],
-        "node": {
-          "id": 3,
-          "name": {
-            "full": "Jet Black"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3-JjH9Si9UM1NZ.png"
-          },
-          "description": "Jet, known on his home satellite as the \"Black Dog\" for his tenacity, is a 36-year-old former cop from Ganymede (a Jovian satellite) and acts as [Spike](https://anilist.co/character/1/Spiegel-Spike)'s foil during the series.\n\nPhysically, Jet is very tall with a muscular build. He wears a beard with no mustache, and is completely bald save for the back of his head. Spike acts lazy and uninterested, whereas Jet is hard working and a jack-of-all-trades. Jet was once an investigator in the Inter Solar System Police (ISSP) for many years until he lost his arm in an investigation that went awry when his corrupt partner (and friend at the time) betrayed him. His arm was replaced with a cybernetic limb (later revealed to be by choice, as biological replacements were possible, he wanted the fake arm as a reminder of what happened), yet his loss of limb coupled with the general corruption of the police force prompted Jet to quit the ISSP in disgust and become a freelance bounty hunter.\n\nJet also considers himself something of a renaissance man: he cultivates bonsai trees, cooks, enjoys jazz/blues music (he named his ship the Bebop, referring to a type of jazz), especially Charlie Parker, and even has interest in Goethe. As a character, Jet is the quintessential oyaji or \"dad\" even though he often wishes people would view him as a more brotherly figure (so as not to seem old).\n\nJet is skilled with handguns, typically carrying a pre-2004 Walther P99, as well as the use of the netgun. He is good with hand to hand combat as well. Unlike Spike, Jet tends to use more raw muscle than technique. He is also a great mechanic and pilot. Aside from the converted interplanetary fishing trawler vessel Bebop, Jet flies a smaller ship called Hammerhead. The Hammerhead appears to be a modified (Jet added larger engines and fuel tanks) salvage-craft that uses a mechanical arm equipped with a harpoon as its main weapon, which is somewhat analogous to his own mechanical arm. Both the Hammerhead and the Bebop are able to land on water, and have a fishing theme, most likely because Ganymede's surface is mostly covered with water (it is later revealed that the Bebop was originally a fishing ship that Jet \"customized\" with larger engines).\n\n~!During the series, it is revealed that Jet once lived with a woman named [Alisa](https://anilist.co/character/213076/Alisa), who left him because he was too controlling. Later they meet up again when Alisa's new boyfriend [Rhint](https://anilist.co/character/23687/Celonias-Rhint) is wanted for murder. Jet then ends up in a situation somewhat similar to that of [Vicious](https://anilist.co/character/2734/Vicious), where he must hunt down a woman who broke his heart, and her lover.\n\nIn a later episode, another Vicious/Spike parallel is set up when Jet finds out that it was his old partner [Fad](https://anilist.co/character/42425/Fad) who betrayed him (though in Jet's case, there was no love affair involved). Fad arranged for Jet's death in a setup, but he survived with only a missing arm and a scar on his face. It is worth noting that Jet managed to face the demons of his past and let them go, in contrast to Spike, who was killed when he confronted his. This is likely due to the contrast in the two approaches to the past. While Spike hid and fled from his past, Jet tracked it down and confronted it.!~"
+          "description": "Stark is a warrior who fights alongside [Frieren](https://anilist.co/character/176754/Frieren) and [Fern](https://anilist.co/character/183965/Fern). After his village was attacked by demons, he fled and became [Eisen](https://anilist.co/character/184312/Eisen)'s apprentice. At Eisen's instruction, he joined Frieren's party as their vanguard."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95011,
+            "id": 95513,
             "name": {
-              "full": "Kouichi Yamadera"
+              "full": "Yuuichi Nakamura"
             }
           },
           {
-            "id": 231351,
+            "id": 182622,
             "name": {
-              "full": "Jonatas Carmona"
+              "full": "Mauro Horta"
+            }
+          },
+          {
+            "id": 151445,
+            "name": {
+              "full": "Natsumi Kawaida"
+            }
+          },
+          {
+            "id": 319621,
+            "name": {
+              "full": "Malte Meibauer"
+            }
+          },
+          {
+            "id": 117629,
+            "name": {
+              "full": "Christopher Wehkamp"
+            }
+          },
+          {
+            "id": 184128,
+            "name": {
+              "full": "Enzo Dannemann"
+            }
+          },
+          {
+            "id": 339822,
+            "name": {
+              "full": "Hardi Dian Anto"
+            }
+          },
+          {
+            "id": 175399,
+            "name": {
+              "full": "Emanuele Ruzza"
+            }
+          },
+          {
+            "id": 294693,
+            "name": {
+              "full": "Emanuele Suarez"
+            }
+          },
+          {
+            "id": 109919,
+            "name": {
+              "full": "Seong-Tae Park"
             }
           }
         ],
         "node": {
-          "id": 4,
+          "id": 205177,
           "name": {
-            "full": "Ein"
+            "full": "Sein"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/4.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b205177-hLV4nVQjoBIC.png"
           },
-          "description": "Ein is a Pembroke Welsh Corgi brought aboard the Bebop by Spike after a failed attempt to capture a bounty. Ein is a \"data dog\": while the televised series only briefly hints on the fact that this means Ein's brain was somehow enhanced drastically, the manga shows Ed accessing data stored in Ein's brain via a virtual reality-type interface with which she has a conversation with a human proprietor. It is obvious that Ein is abnormally intelligent, as he is able to answer the telephone, drive a car (just the wheel), use the SSW, play shōgi, and generally do a number of other things that an average canine should not be able to do, but he never talks in a human language during the show. He does, however, speak in Session 18 \"Speak Like A Child\" after the credits Ein tells Spike \"Next Episode: Wild Horses\". He is able to \"speak\" to other species, as demonstrated in Session 17, \"Mushroom Samba\" (he spoke to a cow with a subtitled bark of \"Thanks\", to which the cow has a subtitled moo back of \"No problem\"). It is likely that Ed is the only crew member with any idea of Ein's capabilities, as the other crew members are quick to dismiss Ein, and never seem to acknowledge him as more than a pet. Ein initially takes a shine to Jet, but when Ed joins the crew, he comes around to her as well. Frequently the two trade roles, with Ein expressing very human sentiments via facial expression and Ed regressing to a feral state. He went with Ed after she left the crew, probably because of his attachment to her. His name is a pun on the Japanese word for \"dog\" (犬 inu) but is also German for \"one\". \"Ein\" may also be short for \"Einstein\", after Albert Einstein, because of the extraordinary intelligence he possesses."
-        }
-      },
-      {
-        "role": "MAIN",
-        "voiceActors": [
-          {
-            "id": 95452,
-            "name": {
-              "full": "Melissa Fahn"
-            }
-          },
-          {
-            "id": 95658,
-            "name": {
-              "full": "Aoi Tada"
-            }
-          },
-          {
-            "id": 96686,
-            "name": {
-              "full": "Isabel Martiñón"
-            }
-          },
-          {
-            "id": 101138,
-            "name": {
-              "full": "Ilona Brokowski"
-            }
-          },
-          {
-            "id": 102223,
-            "name": {
-              "full": "Patricia Legrand"
-            }
-          },
-          {
-            "id": 109755,
-            "name": {
-              "full": "Jeong-Hwa Yang"
-            }
-          },
-          {
-            "id": 156992,
-            "name": {
-              "full": "Gemma Donati"
-            }
-          },
-          {
-            "id": 180473,
-            "name": {
-              "full": "Leticia Celini"
-            }
-          }
-        ],
-        "node": {
-          "id": 16,
-          "name": {
-            "full": "Edward Wong Hau Pepelu Tivrusky IV"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16-80wd87nl1Rue.png"
-          },
-          "description": "Ed is an eccentric, resourceful, childlike, tomboyish, and intelligent teenager. Ed first encounters the Bebop and its crew when she hacks the ship on its way to Earth. After Ed helps the Bebop crew cash in the Earth hacker bounty, she insists on joining the crew. When [Faye](https://anilist.co/character/2/Valentine-Faye) tries to leave Earth without her, Ed hacks the Bebop and holds it hostage until she is permitted to join.\n\n~!Later in the story when the Bebop is back on Earth, the crew stumbles across an orphanage that Ed used to live in. After seeing some old friends there, Ed is informed that her father has come looking for her recently. Ed decides to make up a bounty on her father to convince [Spike](https://anilist.co/character/1/Spiegel-Spike) to find him. When Spike finds him, Ed decides to leave the Bebop with [Ein](https://anilist.co/character/4/Ein) to live with her father on Earth.!~"
+          "description": "Sein is a Priest from a small village in the Alt Woods. After [Frieren](https://anilist.co/character/176754/Frieren) spotted his talent, he joined her group for a period of time with the goal of reuniting with his childhood friend Gorilla."
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95084,
+            "id": 101996,
             "name": {
-              "full": "Norio Wakamoto"
+              "full": "Ayana Taketatsu"
             }
           },
           {
-            "id": 95384,
+            "id": 210371,
             "name": {
-              "full": "Skip Stellrecht"
+              "full": "Corey Pettit"
             }
           },
           {
-            "id": 96266,
+            "id": 193984,
             "name": {
-              "full": "Roberto Chevalier"
+              "full": "Luísa Horta"
             }
           },
           {
-            "id": 102814,
+            "id": 104886,
             "name": {
-              "full": "Szabolcs Pálmai"
+              "full": "Nathalie Bienaimé"
             }
           },
           {
-            "id": 105020,
+            "id": 277265,
             "name": {
-              "full": "Marcos Patiño"
+              "full": "Federica Russello"
             }
           },
           {
-            "id": 156039,
+            "id": 335258,
             "name": {
-              "full": "Andreas Hosang"
+              "full": "Viola Athaya"
             }
           },
           {
-            "id": 113869,
+            "id": 371899,
             "name": {
-              "full": "Jacques Albaret"
-            }
-          },
-          {
-            "id": 153462,
-            "name": {
-              "full": "William Viana"
-            }
-          },
-          {
-            "id": 182222,
-            "name": {
-              "full": "Rafael Pacheco"
-            }
-          },
-          {
-            "id": 108301,
-            "name": {
-              "full": "Andrés Gutiérrez Coto"
+              "full": "Mi Jang"
             }
           }
         ],
         "node": {
-          "id": 2734,
+          "id": 219110,
           "name": {
-            "full": "Vicious"
+            "full": "Aura"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2734-aglO8RKNVxnn.jpg"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219110-LEB5T4oG0gel.png"
           },
-          "description": "It's all in the name with Vicious: he is ruthless, bloodthirsty, cunning and ambitious, willing to do anything in order to secure a position of power. He is a member of the Red Dragon Crime Syndicate in Tharsis, and is often referred to or depicted as a venomous snake. His weapon of choice is not a firearm, but a katana which he wields skillfully, even against gun-wielders. \n\n~!After [Spike](https://anilist.co/character/1/Spiegel-Spike)'s supposed death, Vicious also leaves the Red Dragons briefly to fight in the Titan War of 2068 although his precise motivations for enlisting are debated.!~"
+          "description": "Aura is one of the Seven Sages of Destruction directly serving the Demon King. \n\n~!She later was killed by [Frieren](https://anilist.co/character/176754/Frieren) after being commanded to kill herself using her own Auserlese.!~"
         }
       },
       {
         "role": "SUPPORTING",
         "voiceActors": [
           {
-            "id": 95269,
+            "id": 95160,
             "name": {
-              "full": "Mary Elizabeth McGlynn"
+              "full": "Takehito Koyasu"
             }
           },
           {
-            "id": 95497,
+            "id": 100069,
             "name": {
-              "full": "Gara Takashima"
+              "full": "Hermes Baroli"
             }
           },
           {
-            "id": 102811,
+            "id": 175397,
             "name": {
-              "full": "Orsolya Oláh"
+              "full": "Stefano Broccoletti"
             }
           },
           {
-            "id": 104747,
+            "id": 143814,
             "name": {
-              "full": "Susan Sindberg"
+              "full": "Stefan Brönneke"
             }
           },
           {
-            "id": 106424,
+            "id": 100361,
             "name": {
-              "full": "Dulce Guerrero"
-            }
-          },
-          {
-            "id": 156040,
-            "name": {
-              "full": "Anke Reitzenstein"
-            }
-          },
-          {
-            "id": 157374,
-            "name": {
-              "full": "Eleonora De Angelis"
-            }
-          },
-          {
-            "id": 100136,
-            "name": {
-              "full": "Letícia Quinto"
+              "full": "Orion Pitts"
             }
           }
         ],
         "node": {
-          "id": 2735,
+          "id": 219732,
           "name": {
-            "full": "Julia"
+            "full": "Kraft"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2735-0NRiXHK4PSWs.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219732-GKmSY9oTm6cR.jpg"
           },
-          "description": "Julia is a beautiful and mysterious woman from both Spike and Vicious&#039; pasts. A love triangle among the three caused Spike to leave the syndicate rather than challenge Vicious. Spike had wanted to take her with him when he left the syndicate, but she was blackmailed by Vicious into almost shooting Spike. Vicious found out they were planning to run away together and confronted Julia, telling her that she would have to kill Spike, or both of them would be killed. To protect not only herself but also the man she loved, she ran away, never meeting Spike at the cemetery as both of them had planned. (from Wikipedia)"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95262,
-            "name": {
-              "full": "Kenyuu Horiuchi"
-            }
-          },
-          {
-            "id": 95668,
-            "name": {
-              "full": "Michael Gregory"
-            }
-          },
-          {
-            "id": 109819,
-            "name": {
-              "full": "Seung-Jun Kim"
-            }
-          },
-          {
-            "id": 156036,
-            "name": {
-              "full": "Charles Rettinghaus"
-            }
-          },
-          {
-            "id": 96423,
-            "name": {
-              "full": "Marcelo Campos"
-            }
-          },
-          {
-            "id": 182235,
-            "name": {
-              "full": "Luis Leonardo Suárez"
-            }
-          },
-          {
-            "id": 198310,
-            "name": {
-              "full": "Roberto Mendiola"
-            }
-          },
-          {
-            "id": 158538,
-            "name": {
-              "full": "Vittorio De Angelis"
-            }
-          }
-        ],
-        "node": {
-          "id": 2736,
-          "name": {
-            "full": "Grencia Mars Elijah Guo Eckener"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2736-0Eoluq9UxXu4.png"
-          },
-          "description": "Gren was once a soldier for the war on Titan, and appears in the two-part episodes of &#039;Jupiter Jazz&#039;. On Titan he fought beside Vicious, who he admired and found encouragement in, during the war. After the war, Gren came back hoping to be a jazz musician, but that plan was cut short when he was arrested on the pretense of being a spy. In prison, Gren heard that Vicious testified against him; this and the isolation drove him mad. The prison used prisoners for drug experiments, and he was forced to become a test subject. (from Wikipedia)    Height: 6ft 2 inches  Age : 29  Weight : 172 pounds"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 102035,
-            "name": {
-              "full": "Jean-Claude Vandeville"
-            }
-          },
-          {
-            "id": 107112,
-            "name": {
-              "full": "Tsutomu Tareki"
-            }
-          },
-          {
-            "id": 96562,
-            "name": {
-              "full": "Paul St. Peter"
-            }
-          },
-          {
-            "id": 156037,
-            "name": {
-              "full": "Hans-Jürgen Dittberner"
-            }
-          },
-          {
-            "id": 182675,
-            "name": {
-              "full": "Márcio Simões"
-            }
-          },
-          {
-            "id": 139014,
-            "name": {
-              "full": "Abraham Vega"
-            }
-          },
-          {
-            "id": 196338,
-            "name": {
-              "full": "Eduardo Fonseca"
-            }
-          },
-          {
-            "id": 155489,
-            "name": {
-              "full": "Gaetano Varcasia"
-            }
-          },
-          {
-            "id": 113875,
-            "name": {
-              "full": "Thierry Kazazian"
-            }
-          }
-        ],
-        "node": {
-          "id": 6693,
-          "name": {
-            "full": "Punch"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6693-g9dxF2QkMkUZ.png"
-          },
-          "description": "Co-hosts the TV show Big Shot along with Judy. The show features the duo in western attire and provides information on popular Bounty Heads throughout the star system. Punch speaks with a faked western/Mexican accent, and tends to spout out various old-West sayings."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95209,
-            "name": {
-              "full": "Miki Nagasawa"
-            }
-          },
-          {
-            "id": 95835,
-            "name": {
-              "full": "Lia Sargent"
-            }
-          },
-          {
-            "id": 96677,
-            "name": {
-              "full": "Rossella Acerbo"
-            }
-          },
-          {
-            "id": 153697,
-            "name": {
-              "full": "Angela Ringer"
-            }
-          },
-          {
-            "id": 104747,
-            "name": {
-              "full": "Susan Sindberg"
-            }
-          },
-          {
-            "id": 107095,
-            "name": {
-              "full": "Cecília Lemes"
-            }
-          },
-          {
-            "id": 182221,
-            "name": {
-              "full": "Alicia Barragán"
-            }
-          },
-          {
-            "id": 139011,
-            "name": {
-              "full": "Monserrat Mendoza"
-            }
-          }
-        ],
-        "node": {
-          "id": 6694,
-          "name": {
-            "full": "Judy"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6694-y0PmKzrcVa7A.png"
-          },
-          "description": "Co-hosts the TV show Big Shot along with Punch. The show features the duo in western attire and provides information on popular Bounty Heads throughout the star system. Judy acts like a stereotypical dumb-blonde, and wears a very revealing outfit. After Punch announces that the show has been cancelled, Judy reacts violently and exclaims that &quot;The station will hear from her agent about this!&quot;  Later, it is revealed that she is engaged to be married to her agent."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95138,
-            "name": {
-              "full": "Kenji Utsumi"
-            }
-          },
-          {
-            "id": 104906,
-            "name": {
-              "full": "Barry Stigler"
-            }
-          },
-          {
-            "id": 104613,
-            "name": {
-              "full": "Tatá Guarnieri"
-            }
-          },
-          {
-            "id": 203263,
-            "name": {
-              "full": "Miguel Ángel Ghigliazza"
-            }
-          },
-          {
-            "id": 96461,
-            "name": {
-              "full": "Mario Castañeda"
-            }
-          },
-          {
-            "id": 96025,
-            "name": {
-              "full": "Bruno Magne"
-            }
-          }
-        ],
-        "node": {
-          "id": 13249,
-          "name": {
-            "full": "Appledelhi Siniz Hesap Lütfen"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13249-cRGVNX7B9RRY.png"
-          },
-          "description": "__Height:__ 6'0\"\n__Birthplace:__ Earth\n\nAfedersiniz Hesap Lutfen (which means &quot;excuse me, check please&quot; in Turkish), is Ed&#039;s father. He is a cartographer on Earth (a questionable occupation on a planet which undergoes changes to its landscape daily due to asteroid impacts). In episode 24 of Cowboy Bebop, Ed put a 50.000 000 Oolong bounty on him, which Jet and Spike saw as 50 million Oolongs (it is in fact only 50) and decided to collect his bounty. This allowed Edward to find her father, who asked her if she wanted to come along with her, but left without hearing her answer because a meteor struck."
+          "description": "He is an elf that Frieren's group meets in a cabin in the mountains. He's a monk and believed to be the last elf alive until meeting Frieren."
         }
       },
       {
@@ -1240,792 +1182,702 @@
             }
           },
           {
-            "id": 132011,
+            "id": 100999,
             "name": {
-              "full": "Nicole Edward"
+              "full": "Pascale Chemin"
             }
           },
           {
-            "id": 195050,
+            "id": 195618,
             "name": {
-              "full": "Carol Crespo"
+              "full": "Alexandra Vicencio"
             }
           },
           {
-            "id": 199502,
+            "id": 143795,
             "name": {
-              "full": "Mónica Manjarrez"
+              "full": "Jennifer Böttcher"
             }
           },
           {
-            "id": 182444,
+            "id": 265401,
             "name": {
-              "full": "Erica Edwards"
+              "full": "Erica Kou"
             }
           },
           {
-            "id": 174952,
+            "id": 175398,
             "name": {
-              "full": "Isabella Pasanisi"
+              "full": "Serena Sigismondo"
             }
           },
           {
-            "id": 104747,
+            "id": 95511,
             "name": {
-              "full": "Susan Sindberg"
+              "full": "Lydia Mackay"
+            }
+          },
+          {
+            "id": 331792,
+            "name": {
+              "full": "Prinka Ashilla"
+            }
+          },
+          {
+            "id": 391138,
+            "name": {
+              "full": "Hyeon-Jeong Jo"
             }
           }
         ],
         "node": {
-          "id": 15713,
+          "id": 219733,
           "name": {
-            "full": "Coffee"
+            "full": "Flamme"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b15713-UBG3R1CYJkYG.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219733-FgXseEhMdDE9.png"
+          },
+          "description": "She lived a millennium before the story and was [Frieren](https://anilist.co/character/176754/Frieren)'s teacher."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95655,
+            "name": {
+              "full": "Mariya Ise"
+            }
+          },
+          {
+            "id": 199394,
+            "name": {
+              "full": "Paola Molinari"
+            }
+          },
+          {
+            "id": 331777,
+            "name": {
+              "full": "Anissa Anggraeni"
+            }
+          },
+          {
+            "id": 138554,
+            "name": {
+              "full": "Jenny Maria Meyer"
+            }
+          },
+          {
+            "id": 105292,
+            "name": {
+              "full": "Anastasia Muñoz"
+            }
+          },
+          {
+            "id": 232593,
+            "name": {
+              "full": "Mattea Serpelloni"
+            }
+          },
+          {
+            "id": 139040,
+            "name": {
+              "full": "Hye-Won Jeong"
+            }
+          }
+        ],
+        "node": {
+          "id": 219734,
+          "name": {
+            "full": "Serie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219734-aS4UMAb16DGd.jpg"
+          },
+          "description": "An elven mage who is said to possess knowledge about nearly every magic that exists. She was Flamme's master. She founded the Continental Magic Association around 20 years before Himmel's death. First-class mages get the privilege of meeting her and can ask for any magic they desire."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118602,
+            "name": {
+              "full": "Reina Ueda"
+            }
+          },
+          {
+            "id": 321364,
+            "name": {
+              "full": "Fernanda Ferrer"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 95313,
+            "name": {
+              "full": "Caitlin Glass"
+            }
+          },
+          {
+            "id": 233513,
+            "name": {
+              "full": "Valentina De Marchi"
+            }
+          },
+          {
+            "id": 139152,
+            "name": {
+              "full": "Ga-Ryeong Kim"
+            }
+          }
+        ],
+        "node": {
+          "id": 246054,
+          "name": {
+            "full": "Methode"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246054-TKwFFWVGISUd.png"
+          },
+          "description": "A mage that can use restraint and mental manipulation magic. Good at detecting mana and can use simple recovery magic."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102242,
+            "name": {
+              "full": "Tarusuke Shingaki"
+            }
+          },
+          {
+            "id": 179920,
+            "name": {
+              "full": "Rodolfo Novaes"
+            }
+          },
+          {
+            "id": 114283,
+            "name": {
+              "full": "Aaron Roberts"
+            }
+          },
+          {
+            "id": 154419,
+            "name": {
+              "full": "Andrea Lavagnino"
+            }
+          },
+          {
+            "id": 235419,
+            "name": {
+              "full": "Seung-Gon Ryu"
+            }
+          }
+        ],
+        "node": {
+          "id": 246055,
+          "name": {
+            "full": "Genau"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246055-3eoVNiZu3bTy.png"
+          },
+          "description": "First-class mage who was a proctor for the first examination."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118738,
+            "name": {
+              "full": "Shizuka Ishigami"
+            }
+          },
+          {
+            "id": 254216,
+            "name": {
+              "full": "Colombina Rivas"
+            }
+          },
+          {
+            "id": 207067,
+            "name": {
+              "full": "Marisa Duran"
+            }
+          },
+          {
+            "id": 300500,
+            "name": {
+              "full": "Sara Giacopello"
+            }
+          },
+          {
+            "id": 371846,
+            "name": {
+              "full": "Sae-Bom Kang"
+            }
+          }
+        ],
+        "node": {
+          "id": 246056,
+          "name": {
+            "full": "Laufen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246056-erQexxLtGHVU.png"
+          },
+          "description": "A third-class mage. Specializes in magic that makes her move at high speed. Treats Denken as her grandfather."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 132768,
+            "name": {
+              "full": "Ikumi Hasegawa"
+            }
+          },
+          {
+            "id": 120246,
+            "name": {
+              "full": "Morgan Berry"
+            }
+          },
+          {
+            "id": 190504,
+            "name": {
+              "full": "Thay Marciano"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 183876,
+            "name": {
+              "full": "Sara Labidi"
+            }
+          },
+          {
+            "id": 216931,
+            "name": {
+              "full": "Ye-Na Jang"
+            }
+          }
+        ],
+        "node": {
+          "id": 246057,
+          "name": {
+            "full": "Übel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246057-ixvDfpng6I1S.png"
+          },
+          "description": "Übel is a third-class mage. Was disqualified in an earlier examination due to killing a first-class wizard. Specializes in magic that allows her to copy the spells of people she can empathize with. Relies mostly on her intuition and is not bound by logical reasoning. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102914,
+            "name": {
+              "full": "Jirou Saitou"
+            }
+          },
+          {
+            "id": 185362,
+            "name": {
+              "full": "Mauro Castro"
+            }
+          },
+          {
+            "id": 127810,
+            "name": {
+              "full": "Ben Phillips"
+            }
+          },
+          {
+            "id": 152325,
+            "name": {
+              "full": "Rodolfo Bianchi"
+            }
+          },
+          {
+            "id": 250070,
+            "name": {
+              "full": "Jang-Hyeok An"
+            }
+          }
+        ],
+        "node": {
+          "id": 246058,
+          "name": {
+            "full": "Denken"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246058-FOtuSIUBQ4WJ.png"
+          },
+          "description": "Denken is an imperial mage of the second-class. In his youth he belonged to an army but became an imperial mage after winning a power struggle. Often calm and calculating, however he still has a fire burning within despite his old age. He saw Frieren as his motivation to become a mage. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 126963,
+            "name": {
+              "full": "Sayumi Suzushiro"
+            }
+          },
+          {
+            "id": 302997,
+            "name": {
+              "full": "Bruna Martins"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 318612,
+            "name": {
+              "full": "Rebecca Danae"
+            }
+          },
+          {
+            "id": 137987,
+            "name": {
+              "full": "Lucrezia Marricchi"
+            }
+          },
+          {
+            "id": 371846,
+            "name": {
+              "full": "Sae-Bom Kang"
+            }
+          }
+        ],
+        "node": {
+          "id": 293727,
+          "name": {
+            "full": "Lawine"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293727-Jaf2eiNfINWx.png"
+          },
+          "description": "Lawine is a third-class mage in the Second Party of the First Class Mage Examinations. She specializes in manipulating ice."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 119517,
+            "name": {
+              "full": "Azumi Waki"
+            }
+          },
+          {
+            "id": 262679,
+            "name": {
+              "full": "Nina Medeiros"
+            }
+          },
+          {
+            "id": 331792,
+            "name": {
+              "full": "Prinka Ashilla"
+            }
+          },
+          {
+            "id": 127741,
+            "name": {
+              "full": "Madeleine Morris"
+            }
+          },
+          {
+            "id": 176758,
+            "name": {
+              "full": "Vittoria Bartolomei"
+            }
+          },
+          {
+            "id": 391137,
+            "name": {
+              "full": "Si-U Bang"
+            }
+          }
+        ],
+        "node": {
+          "id": 293728,
+          "name": {
+            "full": "Kanne"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293728-0ylNRoIOORcD.png"
+          },
+          "description": "Kanne is a third-class mage who graduated from the Academy of Magic. She is childhood friends and classmates with [Lawine](https://anilist.co/character/293727), and the two entered the first-class mage exam together. In the first stage of the exam, she was paired with Lawine and [Frieren](https://anilist.co/character/176754)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95025,
+            "name": {
+              "full": "Hiroki Yasumoto"
+            }
+          },
+          {
+            "id": 200008,
+            "name": {
+              "full": "Vanderlan Mendes"
+            }
+          },
+          {
+            "id": 198310,
+            "name": {
+              "full": "Roberto Mendiola"
+            }
+          },
+          {
+            "id": 140007,
+            "name": {
+              "full": "Martin Sabel"
+            }
+          },
+          {
+            "id": 96179,
+            "name": {
+              "full": "Antoine Tomé"
+            }
+          },
+          {
+            "id": 296094,
+            "name": {
+              "full": "Carlo Petruccetti"
+            }
+          },
+          {
+            "id": 138011,
+            "name": {
+              "full": "Major Attaway"
+            }
+          },
+          {
+            "id": 109827,
+            "name": {
+              "full": "Wan-Gyeong Seong"
+            }
+          }
+        ],
+        "node": {
+          "id": 315278,
+          "name": {
+            "full": "Qual"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315278-PKRDf4IJJ1GK.png"
+          },
+          "description": "A feared and powerful demon who served the Demon King."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 203133,
+            "name": {
+              "full": "Kento Shiraishi"
+            }
+          }
+        ],
+        "node": {
+          "id": 315628,
+          "name": {
+            "full": "Sanretsu-sha C"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
           },
           "description": null
         }
       },
       {
-        "role": "SUPPORTING",
+        "role": "BACKGROUND",
         "voiceActors": [
           {
-            "id": 95974,
+            "id": 315633,
             "name": {
-              "full": "Chikao Ootsuka"
-            }
-          },
-          {
-            "id": 101918,
-            "name": {
-              "full": "Robert Axelrod"
-            }
-          },
-          {
-            "id": 95389,
-            "name": {
-              "full": "Klaus-Dieter Klebsch"
-            }
-          },
-          {
-            "id": 175188,
-            "name": {
-              "full": "Carlos Gesteira"
-            }
-          },
-          {
-            "id": 105024,
-            "name": {
-              "full": "Gerardo Reyero"
-            }
-          },
-          {
-            "id": 190005,
-            "name": {
-              "full": "Alejandro Villeli"
-            }
-          },
-          {
-            "id": 96587,
-            "name": {
-              "full": "Sandro Iovino"
-            }
-          },
-          {
-            "id": 186519,
-            "name": {
-              "full": "Bernard Demory"
+              "full": "Yoshimi Mitsui"
             }
           }
         ],
         "node": {
-          "id": 18441,
+          "id": 315629,
           "name": {
-            "full": "Dr. Londez"
+            "full": "Sarentsu-sha A"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b18441-o4hphgnOerjz.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
           },
           "description": null
         }
       },
       {
-        "role": "SUPPORTING",
+        "role": "BACKGROUND",
         "voiceActors": [
           {
-            "id": 102095,
+            "id": 163674,
             "name": {
-              "full": "John Snyder"
+              "full": "Kenta Sasa"
             }
           },
           {
-            "id": 102260,
+            "id": 167016,
             "name": {
-              "full": "Yutaka Nakano"
+              "full": "Manfred Liptow"
             }
           },
           {
-            "id": 156038,
+            "id": 200008,
             "name": {
-              "full": "Martin Schmitz"
-            }
-          },
-          {
-            "id": 222238,
-            "name": {
-              "full": "César Soto"
-            }
-          },
-          {
-            "id": 105004,
-            "name": {
-              "full": "Jorge Vasconcellos"
-            }
-          },
-          {
-            "id": 182226,
-            "name": {
-              "full": "José Luis Orozco"
-            }
-          },
-          {
-            "id": 199294,
-            "name": {
-              "full": "Ricardo Brust"
-            }
-          },
-          {
-            "id": 96189,
-            "name": {
-              "full": "Dario Penne"
-            }
-          },
-          {
-            "id": 113875,
-            "name": {
-              "full": "Thierry Kazazian"
+              "full": "Vanderlan Mendes"
             }
           }
         ],
         "node": {
-          "id": 19117,
+          "id": 315630,
           "name": {
-            "full": "Bob"
+            "full": "Ou-sama"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19117-h2JeUQavQxfz.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315630-8KezkCJX7RoK.png"
           },
-          "description": "&quot;Bob&quot; is an ISSP policeman based on Ganymede to whom Jet frequently goes to for inside information when looking for bounty heads. Throughout the series, and especially in the film, Bob provides (sometimes reluctantly) crucial information.    (wikipedia)"
+          "description": "The King resides in the Royal Capital in the Central Lands. The King's influence reaches across the Central and Northern Lands. When the Hero Party first set out on their journey to defeat the Demon King, he provided them with ten copper coins."
         }
       },
       {
-        "role": "SUPPORTING",
+        "role": "BACKGROUND",
         "voiceActors": [
           {
-            "id": 95668,
+            "id": 254486,
             "name": {
-              "full": "Michael Gregory"
+              "full": "Masafumi Kobatake"
             }
           },
           {
-            "id": 106923,
+            "id": 184122,
             "name": {
-              "full": "Takehiro Koyama"
+              "full": "Alberto Castillo"
             }
           },
           {
-            "id": 179087,
+            "id": 319146,
             "name": {
-              "full": "Antônio Moreno"
-            }
-          },
-          {
-            "id": 194141,
-            "name": {
-              "full": "Leonardo Jose"
-            }
-          },
-          {
-            "id": 196338,
-            "name": {
-              "full": "Eduardo Fonseca"
-            }
-          },
-          {
-            "id": 153195,
-            "name": {
-              "full": "Herman López"
-            }
-          },
-          {
-            "id": 181526,
-            "name": {
-              "full": "Mario Milita"
-            }
-          },
-          {
-            "id": 113875,
-            "name": {
-              "full": "Thierry Kazazian"
+              "full": "Eduardo Nogueira"
             }
           }
         ],
         "node": {
-          "id": 19118,
+          "id": 315631,
           "name": {
-            "full": "Bull"
+            "full": "Mahou-ten Tenshu"
           },
           "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19118-5xDFbLvjIeLp.png"
-          },
-          "description": "A kind old shaman, apparently of Native American descent. Laughing Bull lives on Mars, and figures prominently in a number of Cowboy Bebop sessions. Spike goes to Laughing Bull for advice in Session 1 while looking for bounty head Asimov; in &quot;The Real Folk Blues, Part 2&quot;, Jet goes to him for information on Spike&#039;s whereabouts. Laughing Bull also succors Spike after his fight with Vincent in Cowboy Bebop: The Movie. Laughing Bull has a son, to whom he occasionally imparts his wisdom.    Laughing Bull refers to Spike as &quot;Swimming Bird&quot;, and calls Jet &quot;Running Rock&quot;.    (wikipedia)"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95319,
-            "name": {
-              "full": "Mona Marshall"
-            }
-          },
-          {
-            "id": 95435,
-            "name": {
-              "full": "Yumi Touma"
-            }
-          },
-          {
-            "id": 115268,
-            "name": {
-              "full": "Alessio Puccio"
-            }
-          },
-          {
-            "id": 104747,
-            "name": {
-              "full": "Susan Sindberg"
-            }
-          },
-          {
-            "id": 158618,
-            "name": {
-              "full": "Pedro Alcântara"
-            }
-          },
-          {
-            "id": 199500,
-            "name": {
-              "full": "Jared Mendoza"
-            }
-          },
-          {
-            "id": 182199,
-            "name": {
-              "full": "Alan Fernando Velázquez"
-            }
-          }
-        ],
-        "node": {
-          "id": 19119,
-          "name": {
-            "full": "Wen"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19119-dTpS5sAhlTD2.jpg"
-          },
-          "description": "Wen was a victim of the Astral Gate accident that caused his body to stop aging. He was a gifted harmonica player that became jaded over time and held people hostage, like Zebra, in order to keep his condition a secret."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 102321,
-            "name": {
-              "full": "Kousei Hirota"
-            }
-          },
-          {
-            "id": 104906,
-            "name": {
-              "full": "Barry Stigler"
-            }
-          },
-          {
-            "id": 102974,
-            "name": {
-              "full": "Wellington Lima"
-            }
-          },
-          {
-            "id": 222238,
-            "name": {
-              "full": "César Soto"
-            }
-          },
-          {
-            "id": 184397,
-            "name": {
-              "full": "Octavio Rojas"
-            }
-          },
-          {
-            "id": 113875,
-            "name": {
-              "full": "Thierry Kazazian"
-            }
-          }
-        ],
-        "node": {
-          "id": 23611,
-          "name": {
-            "full": "Udai Taxim"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23611-mseTShkrE2H3.png"
-          },
-          "description": "Udai Taxim was an assassin and former member of the European syndicate. He was involved in a plot to kill or injure the former ISSP agent Jet Black, who was one of the few police officers not on the syndicate payroll. As a result Jet lost his arm and was forced to use a prosthetic one. In 2071 Udai was transferred on a transport prison ship to Pluto when an electrically short-circuiting allowed him and his fellow inmates to hijack the ship. Jet and his former partner at the ISSP, Fad, tracked the ship down and boarded it. Fad killed Udai after he revealed that his partner was the shooter that took Jet's arm.  He uses the same knives as Navajas, the knife thrower from Desperados (1995)."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95259,
-            "name": {
-              "full": "Ryuusei Nakao"
-            }
-          },
-          {
-            "id": 95771,
-            "name": {
-              "full": "Tom Fahn"
-            }
-          },
-          {
-            "id": 96483,
-            "name": {
-              "full": "Björn Schalla"
-            }
-          },
-          {
-            "id": 96830,
-            "name": {
-              "full": "Wendel Bezerra"
-            }
-          },
-          {
-            "id": 96462,
-            "name": {
-              "full": "Irwin Daayán"
-            }
-          },
-          {
-            "id": 117179,
-            "name": {
-              "full": "Arturo Castañeda"
-            }
-          },
-          {
-            "id": 101720,
-            "name": {
-              "full": "Riccardo Rossi"
-            }
-          },
-          {
-            "id": 154153,
-            "name": {
-              "full": "Constantin Pappas"
-            }
-          }
-        ],
-        "node": {
-          "id": 23686,
-          "name": {
-            "full": "Roco Bonnaro"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23686-kI8TJoYQ4G5v.png"
-          },
-          "description": "Rocco Bonnaro  is a member of Piccaro Calvino&#039;s gang. He is involved in organized crime in order to support his blind younger sister, Stella Bonnaro and does everything he can to help her regain her sight. Rocco sees Spike effortlessly take out several hijackers on a spaceliner and begs Spike to teach him how to fight. He befriends Spike although he does not tell him about the bounty on his head. Everything goes awry when Rocco gives Spike a package to hold onto, which contains a plant called &quot;Grey Ash&quot; that he stole from Calvino. This plant, worth millions upon millions of woolongs, is capable of curing &quot;Venus Sickness&quot;, the disease which has blinded Stella. Rocco has a rendezvous with Spike and they fight against Calvino&#039;s gang.   ~!He ends up dead protecting the plant.!~"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95067,
-            "name": {
-              "full": "Kappei Yamaguchi"
-            }
-          },
-          {
-            "id": 95281,
-            "name": {
-              "full": "Steve Staley"
-            }
-          },
-          {
-            "id": 185307,
-            "name": {
-              "full": "Lucas Gama"
-            }
-          },
-          {
-            "id": 103590,
-            "name": {
-              "full": "Michael Deffert"
-            }
-          },
-          {
-            "id": 230427,
-            "name": {
-              "full": "Maurizio Fiorentini"
-            }
-          },
-          {
-            "id": 96025,
-            "name": {
-              "full": "Bruno Magne"
-            }
-          }
-        ],
-        "node": {
-          "id": 23687,
-          "name": {
-            "full": "Rhint Celonias"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23687-uzV1PzEyejhW.png"
-          },
-          "description": "Rhint is the boyfriend of Jet's old girlfriend that killed an loan shark in Jet's hometown. He has an bounty on his head and he ends up caught by Jet and goes to jail."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95179,
-            "name": {
-              "full": "Masashi Ebara"
-            }
-          },
-          {
-            "id": 95719,
-            "name": {
-              "full": "Daran Norris"
-            }
-          },
-          {
-            "id": 102786,
-            "name": {
-              "full": "Nándor Holl"
-            }
-          },
-          {
-            "id": 154153,
-            "name": {
-              "full": "Constantin Pappas"
-            }
-          },
-          {
-            "id": 191888,
-            "name": {
-              "full": "Marco Antônio Costa"
-            }
-          },
-          {
-            "id": 108299,
-            "name": {
-              "full": "Idzi Dutkiewicz"
-            }
-          },
-          {
-            "id": 232410,
-            "name": {
-              "full": "Ulises Zavala"
-            }
-          },
-          {
-            "id": 96096,
-            "name": {
-              "full": "Sandro Acerbo"
-            }
-          }
-        ],
-        "node": {
-          "id": 23740,
-          "name": {
-            "full": "Andy Von de Oniyate"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b23740-NCE7b9okKmeI.png"
-          },
-          "description": "Andy is a hunter who went after a criminal called Teddy Bomber whom he thought to be Spike. He is always with his mare, Onyx. He&#039;s a member of YMCA, Young Man&#039;s Cowboy Association. After fighting and losing he gives his cowboy title to Spike and turns into a samurai."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95330,
-            "name": {
-              "full": "Banjou Ginga"
-            }
-          },
-          {
-            "id": 132010,
-            "name": {
-              "full": "Kevin Seymour"
-            }
-          },
-          {
-            "id": 185047,
-            "name": {
-              "full": "Elcio Romar"
-            }
-          },
-          {
-            "id": 283821,
-            "name": {
-              "full": "Massimo Pizzirani"
-            }
-          },
-          {
-            "id": 96025,
-            "name": {
-              "full": "Bruno Magne"
-            }
-          }
-        ],
-        "node": {
-          "id": 29313,
-          "name": {
-            "full": "Tongpu"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b29313-F2xCYvnsemie.png"
-          },
-          "description": "Mad &quot;Tongpu&quot; Pierrot is an assassin who targets high ranking syndicate officials. He is highly skilled with all manner of firearms and is armed with an armory equal to a military platoon under his large coat. He takes a child-like enjoyment in killing and causing destruction, always arriving and leaving with a smile, always laughing when &quot;working&quot;.     ~!Mad Pierrot was a patient in a program to develop a super soldier. The process was, however, too much for him to handle, and his mental state degraded to an almost vegetative state. As he was transported to his permanent holding cell after being removed from the program, he freed himself and killed everybody he encountered in the facility - all while smiling. Since the experiment made him bulletproof, Pierrot has never felt pain, and thus his mind collapsed when Spike made him suffer a minor leg wound. Pierrot died in a theme park, squashed by a giant robotic dog&#039;s foot. !~"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95836,
-            "name": {
-              "full": "Ryuuzaburou Ootomo"
-            }
-          },
-          {
-            "id": 104693,
-            "name": {
-              "full": "Joe Romersa"
-            }
-          },
-          {
-            "id": 96218,
-            "name": {
-              "full": "Matthias Klages"
-            }
-          },
-          {
-            "id": 177125,
-            "name": {
-              "full": "Francisco Junior"
-            }
-          },
-          {
-            "id": 164921,
-            "name": {
-              "full": "Sandro Sardone"
-            }
-          },
-          {
-            "id": 189454,
-            "name": {
-              "full": "Óscar Flores"
-            }
-          },
-          {
-            "id": 113875,
-            "name": {
-              "full": "Thierry Kazazian"
-            }
-          }
-        ],
-        "node": {
-          "id": 29559,
-          "name": {
-            "full": "Abdul Hakim"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b29559-qOTqO50T3EUx.png"
-          },
-          "description": "The notorious serial pet thief who went after Ein. His appearance and fighting style were modeled after the NBA star Kareem Abdul-Jabbar.    source: http://cowboybebop.wikia.com/wiki/Abdul_Hakim"
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 102001,
-            "name": {
-              "full": "Yurika Hino"
-            }
-          },
-          {
-            "id": 132012,
-            "name": {
-              "full": "Katia Moraes"
-            }
-          },
-          {
-            "id": 101102,
-            "name": {
-              "full": "Heide Domanowski"
-            }
-          },
-          {
-            "id": 104747,
-            "name": {
-              "full": "Susan Sindberg"
-            }
-          },
-          {
-            "id": 180472,
-            "name": {
-              "full": "Carol Valença"
-            }
-          },
-          {
-            "id": 100682,
-            "name": {
-              "full": "Laura Torres"
-            }
-          },
-          {
-            "id": 96846,
-            "name": {
-              "full": "Cristina Hernández"
-            }
-          },
-          {
-            "id": 234173,
-            "name": {
-              "full": "Cristina Boraschi"
-            }
-          }
-        ],
-        "node": {
-          "id": 30572,
-          "name": {
-            "full": "Katerina Solensan"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b30572-YNz2H3RivVp1.png"
-          },
-          "description": "Katerina Solensan was a drug smuggler and woman of the criminal Asimov Solensan. She dreamed of leaving the Tijuana asteroid for a better life on Mars, but died in her escape attempt alongside Asimov."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95257,
-            "name": {
-              "full": "Nobuyuki Hiyama"
-            }
-          },
-          {
-            "id": 105954,
-            "name": {
-              "full": "Kirk Baily"
-            }
-          },
-          {
-            "id": 109757,
-            "name": {
-              "full": "Won-Hyeong Choi"
-            }
-          },
-          {
-            "id": 96025,
-            "name": {
-              "full": "Bruno Magne"
-            }
-          },
-          {
-            "id": 104253,
-            "name": {
-              "full": "Francesco Bulckaen"
-            }
-          },
-          {
-            "id": 184978,
-            "name": {
-              "full": "André Sauer"
-            }
-          }
-        ],
-        "node": {
-          "id": 35870,
-          "name": {
-            "full": "Shin"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b35870-pw3TfWPtAoxJ.jpg"
-          },
-          "description": "Shin is Lin&#039;s brother who proves to be more loyal to his friends than to the Red Dragon Crime Syndicate. He appeared in Session 25: The Real Folk Blues (Part One), where he assists Spike in a duel against members of the Syndicate. He is the one who informs Spike that Vicious has tried to seize control of the organization and was sentenced to death. Shin also states that everyone close to Spike is being hunted down."
-        }
-      },
-      {
-        "role": "SUPPORTING",
-        "voiceActors": [
-          {
-            "id": 95768,
-            "name": {
-              "full": "Perla Liberatori"
-            }
-          },
-          {
-            "id": 95802,
-            "name": {
-              "full": "Arisa Ogasawara"
-            }
-          },
-          {
-            "id": 102070,
-            "name": {
-              "full": "Patricia Ja Lee"
-            }
-          },
-          {
-            "id": 113871,
-            "name": {
-              "full": "Marjolaine Poulain"
-            }
-          },
-          {
-            "id": 168030,
-            "name": {
-              "full": "Isabella Simi"
-            }
-          }
-        ],
-        "node": {
-          "id": 36364,
-          "name": {
-            "full": "Meifa Puzi"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36364-jGuXkkNyIkl3.png"
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315631-GLsgmUdVPOvY.png"
           },
           "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 111943,
+            "name": {
+              "full": "Meiko Kawasaki"
+            }
+          }
+        ],
+        "node": {
+          "id": 315632,
+          "name": {
+            "full": "Sarentsu-sha B"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 100365,
+            "name": {
+              "full": "Ai Satou"
+            }
+          },
+          {
+            "id": 315635,
+            "name": {
+              "full": "Kamiri Matsuda"
+            }
+          },
+          {
+            "id": 230480,
+            "name": {
+              "full": "Patrícia Scalvi"
+            }
+          },
+          {
+            "id": 104886,
+            "name": {
+              "full": "Nathalie Bienaimé"
+            }
+          },
+          {
+            "id": 166336,
+            "name": {
+              "full": "Valeria Perilli"
+            }
+          },
+          {
+            "id": 109977,
+            "name": {
+              "full": "Shin-Hee Park"
+            }
+          }
+        ],
+        "node": {
+          "id": 315634,
+          "name": {
+            "full": "Yakusou-ka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315634-P8SlQd4L5IVp.png"
+          },
+          "description": "A herbalist that lives in a village in the Turk Region."
         }
       }
     ]
@@ -2033,58 +1885,69 @@
   "relations": {
     "edges": [
       {
-        "relationType": "SIDE_STORY",
-        "node": {
-          "id": 5,
-          "title": {
-            "romaji": "Cowboy Bebop: Tengoku no Tobira"
-          },
-          "type": "ANIME",
-          "format": "MOVIE"
-        }
-      },
-      {
-        "relationType": "SIDE_STORY",
-        "node": {
-          "id": 17205,
-          "title": {
-            "romaji": "Cowboy Bebop: Ein no Natsuyasumi"
-          },
-          "type": "ANIME",
-          "format": "SPECIAL"
-        }
-      },
-      {
         "relationType": "ADAPTATION",
         "node": {
-          "id": 30173,
+          "id": 118586,
           "title": {
-            "romaji": "Cowboy Bebop"
+            "romaji": "Sousou no Frieren"
           },
           "type": "MANGA",
           "format": "MANGA"
         }
       },
       {
-        "relationType": "ADAPTATION",
+        "relationType": "CHARACTER",
         "node": {
-          "id": 30174,
+          "id": 169811,
           "title": {
-            "romaji": "Shooting Star Bebop: Cowboy Bebop"
+            "romaji": "Yuusha"
           },
-          "type": "MANGA",
-          "format": "MANGA"
+          "type": "ANIME",
+          "format": "MUSIC"
         }
       },
       {
-        "relationType": "SUMMARY",
+        "relationType": "SIDE_STORY",
         "node": {
-          "id": 4037,
+          "id": 170068,
           "title": {
-            "romaji": "Cowboy Bebop: Yoseatsume Blues"
+            "romaji": "Sousou no Frieren: ●● no Mahou"
           },
           "type": "ANIME",
-          "format": "SPECIAL"
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 175691,
+          "title": {
+            "romaji": "Haru"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 182255,
+          "title": {
+            "romaji": "Sousou no Frieren 2nd Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 189513,
+          "title": {
+            "romaji": "Sousou no Frieren: ●● no Mahou Part 2"
+          },
+          "type": "ANIME",
+          "format": "ONA"
         }
       }
     ]
@@ -2094,218 +1957,218 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 6,
+            "id": 457,
             "title": {
-              "romaji": "TRIGUN"
+              "romaji": "Mushishi"
             }
           },
-          "rating": 651
+          "rating": 290
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 329,
+            "id": 486,
             "title": {
-              "romaji": "Planetes"
+              "romaji": "Kino no Tabi: the Beautiful World"
             }
           },
-          "rating": 22
+          "rating": 250
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 205,
+            "id": 21827,
             "title": {
-              "romaji": "Samurai Champloo"
+              "romaji": "Violet Evergarden"
             }
           },
-          "rating": 1634
+          "rating": 1149
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 400,
+            "id": 114535,
             "title": {
-              "romaji": "Seihou Bukyou Outlaw Star"
+              "romaji": "Fumetsu no Anata e"
             }
           },
-          "rating": 81
+          "rating": 415
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 2451,
+            "id": 477,
             "title": {
-              "romaji": "Space Cobra"
+              "romaji": "ARIA The ANIMATION"
             }
           },
-          "rating": 32
+          "rating": 70
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20057,
+            "id": 975,
             "title": {
-              "romaji": "Space☆Dandy"
+              "romaji": "Yokohama Kaidashi Kikou"
             }
           },
-          "rating": 314
+          "rating": 62
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 2025,
+            "id": 99420,
             "title": {
-              "romaji": "DARKER THAN BLACK: Kuro no Keiyakusha"
+              "romaji": "Shoujo Shuumatsu Ryokou"
             }
           },
-          "rating": 58
+          "rating": 250
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 2251,
+            "id": 112609,
             "title": {
-              "romaji": "Baccano!"
+              "romaji": "Majo no Tabitabi"
             }
           },
-          "rating": 169
+          "rating": 494
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 4087,
+            "id": 2966,
             "title": {
-              "romaji": "Michiko to Hatchin"
+              "romaji": "Ookami to Koushinryou"
             }
           },
-          "rating": 114
+          "rating": 119
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20661,
+            "id": 99457,
             "title": {
-              "romaji": "Zankyou no Terror"
+              "romaji": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou"
             }
           },
-          "rating": 19
+          "rating": 231
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 522,
+            "id": 4081,
             "title": {
-              "romaji": "Metropolis"
+              "romaji": "Natsume Yuujinchou"
             }
           },
-          "rating": 22
+          "rating": 43
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 958,
+            "id": 387,
             "title": {
-              "romaji": "HeatGuy J"
+              "romaji": "Haibane Renmei"
             }
           },
-          "rating": 7
+          "rating": 40
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 474,
+            "id": 98436,
             "title": {
-              "romaji": "Macross Plus"
+              "romaji": "Mahoutsukai no Yome"
             }
           },
-          "rating": 35
+          "rating": 57
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 1980,
+            "id": 146065,
             "title": {
-              "romaji": "TRAVA: FIST PLANET"
+              "romaji": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
             }
           },
-          "rating": 9
+          "rating": 23
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 20727,
+            "id": 108465,
             "title": {
-              "romaji": "Kekkai Sensen"
+              "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu"
             }
           },
-          "rating": 50
+          "rating": 115
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 1194,
+            "id": 127720,
             "title": {
-              "romaji": "Coyote Ragtime Show"
+              "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
             }
           },
-          "rating": 6
+          "rating": 46
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 889,
+            "id": 128546,
             "title": {
-              "romaji": "BLACK LAGOON"
+              "romaji": "Vivy: Fluorite Eye’s Song"
             }
           },
-          "rating": 291
+          "rating": 18
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 467,
+            "id": 98444,
             "title": {
-              "romaji": "Koukaku Kidoutai: STAND ALONE COMPLEX"
+              "romaji": "Yuru Camp△"
             }
           },
-          "rating": 85
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 1412,
+            "id": 97986,
             "title": {
-              "romaji": "Lupin III"
+              "romaji": "Made in Abyss"
             }
           },
-          "rating": 79
+          "rating": 52
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 650,
+            "id": 108617,
             "title": {
-              "romaji": "Gunsmith Cats"
+              "romaji": "Somali to Mori no Kamisama"
             }
           },
           "rating": 45
@@ -2314,98 +2177,110 @@
       {
         "node": {
           "mediaRecommendation": {
-            "id": 567,
+            "id": 138565,
             "title": {
-              "romaji": "THE Big O"
+              "romaji": "Fumetsu no Anata e Season 2"
             }
           },
-          "rating": 51
+          "rating": 18
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 411,
+            "id": 130166,
             "title": {
-              "romaji": "Gun x Sword"
+              "romaji": "Leadale no Daichi nite"
             }
           },
-          "rating": 16
+          "rating": 5
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 25,
+            "id": 136430,
             "title": {
-              "romaji": "Sunabouzu"
+              "romaji": "VINLAND SAGA SEASON 2"
             }
           },
-          "rating": 14
+          "rating": 20
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 202,
+            "id": 130550,
             "title": {
-              "romaji": "Wolf's Rain"
+              "romaji": "Totsukuni no Shoujo (2022)"
             }
           },
-          "rating": 31
+          "rating": 17
         }
       },
       {
         "node": {
           "mediaRecommendation": {
-            "id": 1462,
+            "id": 108268,
             "title": {
-              "romaji": "MEMORIES"
+              "romaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen"
             }
           },
-          "rating": 9
+          "rating": 30
         }
       }
     ]
   },
   "externalLinks": [
     {
-      "site": "Hulu",
-      "url": "http://www.hulu.com/cowboy-bebop",
-      "id": 609
+      "site": "Official Site",
+      "url": "https://frieren-anime.jp/",
+      "id": 57541
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/anime_frieren",
+      "id": 57542
     },
     {
       "site": "Crunchyroll",
-      "url": "http://www.crunchyroll.com/cowboy-bebop",
-      "id": 3346
+      "url": "https://www.crunchyroll.com/series/GG5H5XQX4/frieren-beyond-journeys-end",
+      "id": 75027
     },
     {
-      "site": "Amazon Prime Video",
-      "url": "https://www.amazon.com/gp/video/detail/B00R2KO8ZE/",
-      "id": 13042
+      "site": "Bilibili TV",
+      "url": "https://www.bilibili.tv/en/media/2090295",
+      "id": 79221
     },
     {
-      "site": "Tubi TV",
-      "url": "https://tubitv.com/series/2052",
-      "id": 16098
+      "site": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl10YPPR7qDsVf10wZfYnIMK",
+      "id": 79244
     },
     {
-      "site": "Adult Swim",
-      "url": "https://www.adultswim.com/videos/cowboy-bebop",
-      "id": 16099
+      "site": "TikTok",
+      "url": "https://www.tiktok.com/@anime_frieren",
+      "id": 79793
     },
     {
       "site": "Netflix",
-      "url": "https://www.netflix.com/title/80001305",
-      "id": 39888
+      "url": "https://www.netflix.com/title/81726714",
+      "id": 80623
     },
     {
-      "site": "Official Site",
-      "url": "https://cowboy-bebop.net/",
-      "id": 83633
+      "site": "Hulu",
+      "url": "https://www.hulu.com/series/frieren-beyond-journeys-end-1d4725f8-06d1-43fb-a077-72143ac5502f",
+      "id": 114776
+    },
+    {
+      "site": "Amazon Prime Video",
+      "url": "https://www.primevideo.com/detail/0FCJEHY4FXTDVCLZ5NR9A0N42N",
+      "id": 114777
     }
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427165
+  "updatedAt": 1784426422,
+  "chapters": null,
+  "volumes": null
 }
