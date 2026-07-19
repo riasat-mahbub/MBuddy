@@ -164,7 +164,7 @@
   ],
   "averageScore": 91,
   "meanScore": 91,
-  "popularity": 459746,
+  "popularity": 460227,
   "favourites": 54324,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
@@ -1984,7 +1984,7 @@
               "romaji": "Violet Evergarden"
             }
           },
-          "rating": 1149
+          "rating": 1150
         }
       },
       {
@@ -2280,7 +2280,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784426422,
-  "chapters": null,
-  "volumes": null
+  "updatedAt": 1784484036
 }

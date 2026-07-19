@@ -212,7 +212,7 @@
   ],
   "averageScore": 84,
   "meanScore": 84,
-  "popularity": 397603,
+  "popularity": 397743,
   "favourites": 22890,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97986-TQ7dCgbS3y5s.jpg",
@@ -1826,7 +1826,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427214,
-  "chapters": null,
-  "volumes": null
+  "updatedAt": 1784484041
 }

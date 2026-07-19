@@ -3,6 +3,1180 @@
   "idMal": 21,
   "title": {
     "romaji": "DEATH NOTE",
-    "english": "Death Note"
-  }
+    "english": "Death Note",
+    "native": "DEATH NOTE"
+  },
+  "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?<br><br>(Source: VIZ Media)",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 108,
+  "volumes": 12,
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Psychological",
+    "Supernatural",
+    "Thriller"
+  ],
+  "tags": [
+    {
+      "name": "Detective",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Police",
+      "rank": 94,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 92,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Crime",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gods",
+      "rank": 77,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Male Cast",
+      "rank": 76,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Espionage",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shounen",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Memory Manipulation",
+      "rank": 66,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Demons",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 48,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Politics",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cult",
+      "rank": 20,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 84,
+  "meanScore": 84,
+  "popularity": 98037,
+  "favourites": 6580,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30021-FE6kmrfpuKyb.jpg",
+    "color": "#f1e4ae"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/n30021-eZbrTpIjv10E.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Art",
+        "node": {
+          "id": 96888,
+          "name": {
+            "full": "Takeshi Obata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96888-S7t8RBq40Y70.png"
+          }
+        }
+      },
+      {
+        "role": "Story",
+        "node": {
+          "id": 97111,
+          "name": {
+            "full": "Tsugumi Ooba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97111-HDCVp6Q1AaDT.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 114533,
+          "name": {
+            "full": "Kahiro Kyouda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 140037,
+          "name": {
+            "full": "Ryou Ogawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n140037-sIMGGo7qiSqw.png"
+          }
+        }
+      },
+      {
+        "role": "Touch-up Art & Lettering (English)",
+        "node": {
+          "id": 214170,
+          "name": {
+            "full": "Gia Cam Luc"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English: vols 4-7)",
+        "node": {
+          "id": 214177,
+          "name": {
+            "full": "Alexis Kirsch"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214177-gBMnIyUiqfnk.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 214718,
+          "name": {
+            "full": "Marc Bernabé"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214718-EZfh6IyUJaQx.png"
+          }
+        }
+      },
+      {
+        "role": "Touch-up Art & Lettering (French)",
+        "node": {
+          "id": 217595,
+          "name": {
+            "full": "Eric Montesinos"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n217595-F63MoBQHUjoS.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English: vols 8-12)",
+        "node": {
+          "id": 218585,
+          "name": {
+            "full": "Tetsuichiro Miyaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 219476,
+          "name": {
+            "full": "Kay Hermann"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French: vols 1-7)",
+        "node": {
+          "id": 219477,
+          "name": {
+            "full": "Myloo Anhmet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish)",
+        "node": {
+          "id": 219478,
+          "name": {
+            "full": "Paweł Dybała"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219478-jHAPka9Ld6Nu.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English: vols 1-3)",
+        "node": {
+          "id": 219479,
+          "name": {
+            "full": "Pookie Rolf"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Italian)",
+        "node": {
+          "id": 219480,
+          "name": {
+            "full": "Giacomo Calorio"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219480-J5WVq3n7hnKa.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French: vols 8-12)",
+        "node": {
+          "id": 219485,
+          "name": {
+            "full": "Shinya Seto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 219593,
+          "name": {
+            "full": "Kouji Yoshida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219593-RdlwJoAGidWC.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 231831,
+          "name": {
+            "full": "Tatsunosuke Sonoda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 234745,
+          "name": {
+            "full": "Kazushi Hinoki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n234745-E0AK9uW7LRjF.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 242266,
+          "name": {
+            "full": "Rica Sakata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 264863,
+          "name": {
+            "full": "Nobuhiro Satou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Turkish)",
+        "node": {
+          "id": 275237,
+          "name": {
+            "full": "Hüseyin Erkin"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n275237-8T2l54ttfYqy.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Swedish)",
+        "node": {
+          "id": 281653,
+          "name": {
+            "full": "Kami Anani"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n281653-dn0UgF9kzIx1.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese) ",
+        "node": {
+          "id": 342376,
+          "name": {
+            "full": "Cassius Medaur"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n342376-zWSA4zMhTJF9.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese)",
+        "node": {
+          "id": 342411,
+          "name": {
+            "full": "Marcelo Del Greco"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n342411-OiYEODfVOpuC.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (English)",
+        "node": {
+          "id": 369570,
+          "name": {
+            "full": "Maria Diaz"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n369570-TEzKQXFabzPt.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 71,
+          "name": {
+            "full": "L Lawliet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71-1W4panC53vfs.png"
+          },
+          "description": "**Height**: 179 cm (5'10\")\n\nL Lawliet is a world-renowned detective who takes on the challenge of catching Kira. In his investigation, L becomes suspicious of [Light Yagami](https://anilist.co/character/80/Light-Yagami) and makes it his goal to prove that Light is Kira. L is very secretive and only communicates with the world through his assistant, [Watari](https://anilist.co/character/2179/Quillsh-Wammy). He never shows his face to the world in person, instead, representing himself with a capital letter L.\n\nL is highly intelligent, though his disheveled and languid appearance masks his great powers of deduction, and many question his abilities upon viewing him. L tends to second-guess everything he is presented with and is extremely meticulous and analytical. He is good at deceiving his opponents and is willing to take drastic measures to solve a case. He is also shown to have a dry sense of humor, and he isn't above making sarcastic remarks to people. Although he tends to be polite to some, L can seem condescending at times.\n\nL has several quirks, such as preferring to crouch rather than sit, eating only sweet foods, and holding items by using only a thumb and a finger. He is often seen arranging objects and very intently stacking, or in other ways playing with, his staple food items. L is almost always encountered while performing actions that are considered inappropriate or rude in public. These actions/habits include biting fingernails, placing feet on furniture, slouching, chewing with an open mouth, talking with his mouth full, and calling out personal observations that may offend others."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 75,
+          "name": {
+            "full": "Ryuk"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75-IkEpzO21LgFy.jpg"
+          },
+          "description": "The original Shinigami who dropped the Death Note in the human world, which [Light Yagami](https://anilist.co/character/80/Light-Yagami) ended up picking up. \n\nActing out of pure boredom, Ryuk begins the story of Death Note on a whim. Perhaps neutral by nature, Ryuk often refuses to aid Light and instead enjoys watching him struggle for his goal. The most important facet of Ryuk's character is that he is not Light's friend. He acts for his own interests and entertainment, and often fails to tell Light key details about the Death Note. Ryuk is selfish, however, and will aid Light if it serves his own goals, such as providing amusement or obtaining apples, which he loves."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 80,
+          "name": {
+            "full": "Light Yagami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b80-26EhwSsSqQ50.png"
+          },
+          "description": "__Height:__ 179 cm (5'10\")\n\nLight is a third year high school student (12th Grade) at Daikoku Private Academy who also attends supplemental classes at Gamou Prep Academy in the beginning of the story. Light has a father, [Soichiro Yagami](https://anilist.co/character/1927/Yagami-Souichirou), who is the head of the Police Force. Light also has a mother, [Sachiko Yagami](https://anilist.co/character/14735/Yagami-Sachiko), and a younger sister, [Sayu Yagami](https://anilist.co/character/8135/Yagami-Sayu). In Spring 2004, he becomes a first-year student (freshman) at To-Oh University and gets one of the top scores of its entrance exam.\n\nNicknamed \"Kira\", he uses the Death Note to create his ideal world of justice under him; its new God. Though he looks frail, Light is an extremely athletic person, with an aptitude to find an opponent's weak point. He is a genius, which adds to his notion that only he is fit to judge humanity and steer it on a proper moral course."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 463,
+          "name": {
+            "full": "Mihael Keehl"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b463-QBLeLf6XxVg6.png"
+          },
+          "description": "Mello is the older of L's two successors raised in Wammy's House, Watari's orphanage for gifted children, in Winchester, England, United Kingdom.  Similar to L's fondness for sweets, Mello is often seen eating bars of chocolate. Mello has an excellent mind and that he sometimes lets his emotions get in his way.\n\n~!Instead of working alongside Near to discover Kira after the news of L's death, [Near](https://anilist.co/character/464), Mello refuses, citing an inability to work with Near, to whom he is considered second. Mello instead decides to find Kira his own way, joining the Mafia.!~  \n\nMello is the narrator of the spinoff novel Death Note - Another Note: The Los Angeles BB Murder Cases."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 464,
+          "name": {
+            "full": "Nate River"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n464-6KeJpU6g7Hwj.jpg"
+          },
+          "description": "Near is the younger of [L's](https://anilist.co/character/71/L-Lawliet) two successors raised in Wammy's House—[Watari's](https://anilist.co/character/2179/Quillsh-Wammy) orphanage for gifted children, in Winchester, England. Of the successors, Near is the more level-headed one, able to remain calm and calculated, while the other, [Mello](https://anilist.co/character/463/Mihael-Keehl), is more emotional and quick to act. The two of them share a strong rivalry.\n\nNear is very intelligent, although his childish appearance and demeanor can cause others to question his abilities. He has an obsession with solving complex problems and views an investigation as solving a puzzle. Despite his genius abilities, Near has low social knowledge and is bad at interacting with others. Much like L, Near shows various odd behaviors during his normal life, such as usually seen hunched over rather than sitting, and constantly playing with various toys, which he uses in his theories, as well as idly twiddling strands of his hair. He shows a great respect for L, basing much of how he solves crime on L's methods, even to the point where he only takes cases that he is interested with rather than trying to pursue justice."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 835,
+          "name": {
+            "full": "Misa Amane"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b835-CiZa8y2z2gCz.png"
+          },
+          "description": "__Height:__ 152 cm (4'11\")\n\nMisa is a famous model, singer and actress and has an immense crush on [Light Yagami](https://anilist.co/character/80). She usually refers to herself in the third person by calling herself \"Misa-Misa\" and tends to be hyperactive. \n\nShe poses as the second Kira to attract the attention of the first Kira. She decides to devote her life to Light because he punished the criminal that killed her parents when she was younger; a burglar killed Misa's parents in front of her eyes. Misa, unable to forgive the killer and wanting to kill the burglar herself, saw multiple delays in the killer's trial before Kira killed him. The Shinigami who follows her is [Rem](https://anilist.co/character/1905/Rem)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1904,
+          "name": {
+            "full": "Teru Mikami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1904-xKw2NgiE6VbU.jpg"
+          },
+          "description": "__Height:__ 175 cm (5'9\")\n\nA young man with a strong feeling for justice, and who worships [Kira](https://anilist.co/character/80/Yagami-Light) and refers to him as \"God\". He is prepared to help Kira by any means, even if it means sacrificing his own life.\n\nMikami works as a lawyer, and was bullied for standing up for what is right when he was younger in school. He was an excellent student and did well academically. He became a prosecuting agent to impose the punishment that criminals deserved. Mikami lives alone and likes to work out consistently, even on New Year's Day. He's maniacally rigorous and punctual, and overall he's a talented and intelligent person who has the tendency to act in a way that is described as \"Kira-like\"."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1905,
+          "name": {
+            "full": "Rem"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1905-9GfCvLFKNRLR.png"
+          },
+          "description": "Rem is the Shinigami who first gives Misa her Death Note and Shinigami eyes. Similar to Ryuk, Rem possesses two Death Notes; she purposely gives a Death Note to Misa. Rem inherited her second Death Note from Jealous, another Shinigami who died when he saved Misa's life, and thought it only right to pass it on to Misa. Rem inherits Jealous' love for Misa as well and is prompt to defend Misa even at the cost of her life. She shows this when she openly shows her lack of trust for Light stating that if Misa dies before her time, Rem will kill Light. In the manga and anime, Rem tells Misa that she is actually a female Shinigami. In the second live-action film, this is not mentioned, leaving it ambiguous."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1906,
+          "name": {
+            "full": "Touta Matsuda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1906-JCWKEGGook3Z.png"
+          },
+          "description": "__Height:__  174 cm (5'8\")\n\nRecognized as the most outspoken member of the investigation team, Matsuda possesses an enthusiastic yet impulsive and naïve personality, often lacking the seriousness required for his work. Compared to his colleagues in the task force, he stands out as notably inexperienced, often being perceived as the weakest link within the group. Despite his evident shortcomings and lack of experience, Matsuda proves to be valuable and, at times, indispensable to the investigation. He is not afraid to take dangerous risks, going out of his way to support the team.\n\nWhile the majority of the Task Force sees Kira as a malevolent serial killer, Matsuda frequently questions whether Kira's actions could be construed as performing good deeds. This skepticism grows, particularly as more people seem to align with Kira's ideology. Matsuda displays a certain level of understanding and sympathy towards Kira's followers. However, his ultimate loyalty remains with the Task Force, and he is unwavering in his commitment to solving the Kira Case alongside his fellow officers. His allegiance is especially strong towards [Soichiro Yagami](https://anilist.co/character/1927/Souichirou-Yagami), whom he views as a mentor."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1927,
+          "name": {
+            "full": "Souichirou Yagami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1927-iaIWrFITyeJw.jpg"
+          },
+          "description": "Souichirou Yagami is Light's father and the leader of the remains of his investigation team under L's command. \n\nHe is a kind man with a strong sense of justice. He cares greatly for his family and the members of the Japanese Task Force. He is a serious and responsible man that gains the respect of many. He has a strong sense of duty, and even after the police stop funding the Kira investigation he continues trying to solve the case with the Task Force."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1928,
+          "name": {
+            "full": "Kyosuke Higuchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1928-u4ybFpwCKqg2.png"
+          },
+          "description": "Kyosuke Higuchi is the head of Technology Development at the Yotsuba Corporation and one of the eight members of the Yotsuba Group: a group inside of the Yotsuba Corporation that uses the Death Note to kill individuals from competing companies to dominate the business industry."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1929,
+          "name": {
+            "full": "Reiji Namikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1929-TYRt1UCHOS33.png"
+          },
+          "description": "Namikawa is the Vice President of Sales of the Yotsuba Corporation. He initially encourages the Yotsuba Kira. He is seen as the \"most talented\" of the board members who has the potential to &quot;make it to the top&quot; without Kira. He has a talent in shogi at the professional 4-dan level. He detests useless subordinates."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1930,
+          "name": {
+            "full": "Arayoshi Hatori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1930-1ILYLHyqkMQb.png"
+          },
+          "description": "Arayoshi Hatori is one of the eight members of the Yotsuba Group."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1931,
+          "name": {
+            "full": "Masahiko Kida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1931-kJH9pspSPKMJ.png"
+          },
+          "description": "The Vice President of Rights and Planning, Kida controls the finances of the committee and contacts &quot;Eraldo Coil.&quot; How to Read 13 describes him as &quot;calm and collected.&quot; However he is not able to &quot;deal with surprises,&quot; leading him to panic when &quot;Eraldo Coil&quot; asks for more money."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1932,
+          "name": {
+            "full": "Tierry Morello"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1932-eeWL3KSOTlVx.jpg"
+          },
+          "description": "A professional con-man, Aiber is hired by L for his skills. He was proven helpful in playing the role of Eraldo Coil in the Yotsuba Arc, and in coaching Misa for her interview with the Yotsuba group. He died from liver cancer on 7 April, 2005. Aiber is also known by his initial &quot;A&quot;, just like &quot;L&quot; and other people who have great influence in the organization that hunts down Kira."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 1933,
+          "name": {
+            "full": "Mary Kenwood"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n1933-WNDtxqOr1d51.png"
+          },
+          "description": "__Birthday:__ November 2  \n\n Wedy, real name Mary Kenwood, is a professional burglar in the employ of L. She installs bugs in the Yotsuba Group&#039;s meeting room to secretly observe the group&#039;s weekly meetings. She does the same for Higuchi&#039;s car, allowing the team to watch his desperate attempts to kill Matsuda. Since she is a professional criminal, she is known solely in the underworld.    Wedy uses her initial in computer communication; to avoid confusion with Watari (&quot;W&quot;), she deliberately uses the lowercase form, &quot;w&quot;.    She (like Aiber) is referenced to, but does not appear in, Death Note: Another Note.    Ohba said that he created Aiber and Wedy so he could use characters with &quot;special abilities&quot; to advance the storyline. He said that he wanted to use Wedy more than Aiber. As an example he explained a scenario involving Light controlling Wedy, making her place cameras in the headquarters so Misa could see L&#039;s face &quot;... or something.&quot;    According to Obata, he drew Wedy as a female model as he did not know what kind of character she would be. Obata added that Wedy has the &quot;stereotypical female spy look.&quot; Obata believes that if he drew Aiber and Wedy to look &quot;a little bit more original&quot;, Ohba could have included the characters in a larger role in Death Note.     ~!After L&#039;s death, Light kills her using his Death Note; Mary Kenwood dies in a motorcycle accident in Colorado.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 2179,
+          "name": {
+            "full": "Quillsh Wammy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n2179-qF49l5qEurt5.png"
+          },
+          "description": "Watari is [L's](https://anilist.co/character/71/L-Lawliet) assistant, providing logistics to the investigation team. Before the team is formed, he is the only person who has seen L, and the only one capable of contacting L directly. Like L, he represents himself with an Old English \"W\" on computer screens. He is also a fatherly figure to L. Outside of the investigation, he is known as Quillsh Wammy, a famous inventor and the founder of Wammy's House, an orphanage for gifted children in Winchester, England. Watari is well trained in espionage and marksmanship.<br>"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 2402,
+          "name": {
+            "full": "Shidoh"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/2402.jpg"
+          },
+          "description": "Shidoh is a Shinigami whose Death Note is stolen by Ryuk. In fact, Ryuk takes his Note and gives it to Light, which becomes Higuchi's note and is finally passed on to Mello's gang (more specifically, Mello's subordinate, Kal Snyder (also known as Jack Neylon)). Shidoh has a great liking for chocolate. Since Shidoh has neglected to kill people and extend his own lifetime, he probably did not notice that his Note is stolen. As the end of his lifetime approaches, Shidoh finds Ryuk and learns that Mello is in possession of his Note. Later, he finds Snyder in the human world. To regain his Note, Shidoh agrees to help Mello's gang against the SPK and Light. After Light regains the Death Note from Mello, he returns the note to Shidoh for him to stop interfering and return to the Shinigami world. Although these events occurred over the course of about one volume in the manga, Shidoh was only in two episodes in the anime version (episode 28 where he was merely introduced in the last few minutes of the episode, and episode 29, which relays most events of Shidoh's regaining of his Death Note).    Shidoh's name is written in English as &quot;Shidoh&quot; in Death Note: How to Read 13, but written &quot;Sidoh&quot; in both the tankōbon character introductions page and within the translated English manga.    *Wiki"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 2730,
+          "name": {
+            "full": "Mail Jeevas"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n2730-SNbfxShpg90k.png"
+          },
+          "description": "__Height:__ 168cm (5'6\")\n\nMatt is a cohort of [Mello's](https://anilist.co/character/463/). He does some espionage work for him and is an accomplice in [Takada's](https://anilist.co/character/3765/) kidnapping. He follows orders without question, usually smoking a cigarette as he does. Not much else is known about him, other than he is a former resident of [Wammy's](https://anilist.co/character/2179/) orphanage. \n\nMatt likes video games, but dislikes going out, and Matt was behind Mello and [Near](https://anilist.co/character/464/) to succeed [L](https://anilist.co/character/71/). It was said that during his time in Wammy's orphanage he and Mello were very close friends and liked to cause trouble. Also it was reported that his calm demeanor and laid back attitude was the reason why he is third in line to be L. His lack of motivation and drive the only thing holding him back from being first. His intelligence matching even surpassing Mello and Nears'."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3765,
+          "name": {
+            "full": "Kiyomi Takada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3765-XmrhzN7qO27e.png"
+          },
+          "description": "Kiyomi Takada is the former college classmate and girlfriend of [Light Yagami](https://anilist.co/character/80/Yagami-Light) who later becomes Kira's spokeswoman on the NHN television station."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3766,
+          "name": {
+            "full": "Kanzo Mogi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3766-xMCG0Vajfe2z.png"
+          },
+          "description": "One of the most dedicated members of the investigation team. Little else is known of him. \n\nHe remains mostly silent. This silence is marked when he refuses to answer Near&#039;s questions about the Japanese Investigative Team, even when he is clearly affected by the theories that Near was presenting to him."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3767,
+          "name": {
+            "full": "Shuuichi Aizawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3767-pSbmazo2I7ZD.png"
+          },
+          "description": "Aizawa is an intelligent, respected member of both the NPA and Task Force. He takes his work very seriously and chooses to work strictly within the law. Out of all the members in the Task Force, Aizawa is the most overtly skeptical, questioning L's basis for his conclusions and expressing the most doubt in them, and often finds himself clashing and opposing many of L's ideas and actions. He has a wife, [Eriko](https://anilist.co/character/84531/Eriko-Aizawa), and two children, including [Yumi](https://anilist.co/character/84527/Yumi-Aizawa), his daughter, and his baby son, whose name is unknown. Due to him rarely being able to visit home during his work on the Kira case, his personal life and relationship with his family becomes strained."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3769,
+          "name": {
+            "full": "Halle Bullook"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3769-QJUZtTvWhOJt.png"
+          },
+          "description": "__Height:__ 180 cm\n__Likes:__ Jacuzzi \n__Dislikes:__ Insects\n\n\nHalle Lidner, real name Halle Bullook, works for Near as part of his investigation team, along with Gevanni and Rester. She is mentioned to be a former CIA agent.   \n\n~! In the manga, Lidner knows Mello and leaks SPK information to Mello; Near is unaware of Lidner's SPK information leaking. When Mello questions her and asks her which side she is on(Near or his), She replies that she is on neither side, and merely helps both of them because they are after Kira. Later on, she calls Mello and tells him about Near's plan (Having Mikami write everyone's name down in the notebook), and he replies \"I'm the only one who can do it.\". This can be seen as the real push that drove Mello to kidnap Takada and eventually save the lives of both investigation teams.  Mikami views her real name, Halle Bullook, with his Shinigami eyes and proceeds to write her name as well as the other SPK members' names into his Death Note, but she remains alive due to the notebook being a fake.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3770,
+          "name": {
+            "full": "Stephen Loud"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3770-tvFv3ulGAmjt.png"
+          },
+          "description": "Stephen works for Near as part of his investigation team, along with Lidner and Rester, and later plays an important role in stopping Kira. When suspicions arise towards Mikami, Near assigns Gevanni the task of following him, studying his methodic lifestyle, and finding his connections to the Death Note. Before the final showdown with Light at the warehouse, Near has Gevanni steal both the fake and real Death Notes from Mikami, and tampers one of the fake's pages. \n\nHe also creates another fake, replacing the real one, that is later used as Light's ultimate downfall, and ends up being Near's key to proving Light's identity as Kira. While looking for the SPK members's real names, Mikami views his real name as Stephen Loud through his Shinigami Eyes.  \n\nIn the one-shot chapter set three years after Light's death, while he didn't have any speaking lines and much any involvement in the short story, he did appear in one panel alongside Rester and Lidner. This suggests that he may still be working with them under the new L, Near"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 3883,
+          "name": {
+            "full": "Jealous"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3883-KOxHbNKKnVrk.png"
+          },
+          "description": "Jealous only appears in a flashback when Rem explains a method to kill a Shinigami. In this flashback, Rem recalls Jealous watching over a woman  in the human world. Surprised by his concern, Rem eventually looks over his shoulder and witnesses what should have been the woman's last moments on Earth. In a dark alley, a distraught man mistakes woman as the woman who broke up with him and attempts to stab her to death. Apparently infatuated with the woman, Jealous uses his Death Note to kill her destined murderer; the man suddenly walks away to commit suicide. Moments later, Jealous himself turns to a pile of sand and rust as consequence for extending a human life. Rem takes his Death Note and gave it to Misa    Jealous' name is commonly misspelled &quot;Gelus,&quot; which is what his name was romanized to until Death Note: How to Read 13 revealed the official spelling as Jealous. The first through fourth printings of Volume 4 of the English-language manga refers to him as Gelus.    Ken'ichi Matsuyama, who portrayed L in the live action films, voices Jealous in the anime. Jealous is one of the few left handed characters in the show."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 2994,
+          "title": {
+            "romaji": "DEATH NOTE Rewrite"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 1535,
+          "title": {
+            "romaji": "DEATH NOTE"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 33645,
+          "title": {
+            "romaji": "DEATH NOTE"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 34941,
+          "title": {
+            "romaji": "DEATH NOTE C-Kira-hen"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 37458,
+          "title": {
+            "romaji": "DEATH NOTE Another Note: Los Angeles BB Renzoku Satsujin Jiken"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 91260,
+          "title": {
+            "romaji": "L FILE No. 15"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 127819,
+          "title": {
+            "romaji": "DEATH NOTE: Tanpenshuu"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 135124,
+          "title": {
+            "romaji": "DEATH NOTE ni Rakugaki 4-koma"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 35802,
+            "title": {
+              "romaji": "LOST+BRAIN"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87423,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 75
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31649,
+            "title": {
+              "romaji": "LIAR GAME"
+            }
+          },
+          "rating": 117
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 49323,
+            "title": {
+              "romaji": "Tsumi to Batsu: A Falsified Romance"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30344,
+            "title": {
+              "romaji": "ES: Eternal Sabbath"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 90911,
+            "title": {
+              "romaji": "Dead Word Puzzle"
+            }
+          },
+          "rating": 0
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33572,
+            "title": {
+              "romaji": "Tobaku Mokushiroku Kaiji"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 38967,
+            "title": {
+              "romaji": "Onani Master Kurosawa"
+            }
+          },
+          "rating": 86
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86635,
+            "title": {
+              "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31101,
+            "title": {
+              "romaji": "Akumetsu"
+            }
+          },
+          "rating": 44
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 35627,
+            "title": {
+              "romaji": "BLOODY MONDAY"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 67109,
+            "title": {
+              "romaji": "Yokokuhan"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 40169,
+            "title": {
+              "romaji": "Maou: Juvenile Remix"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30401,
+            "title": {
+              "romaji": "Kiseijuu"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 109679,
+            "title": {
+              "romaji": "Ultimate Janken"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108196,
+            "title": {
+              "romaji": "My Home Hero"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30001,
+            "title": {
+              "romaji": "MONSTER"
+            }
+          },
+          "rating": 123
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 79865,
+            "title": {
+              "romaji": "Ajin"
+            }
+          },
+          "rating": 42
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85226,
+            "title": {
+              "romaji": "Inuyashiki"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 45205,
+            "title": {
+              "romaji": "Zetsuen no Tempest"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30584,
+            "title": {
+              "romaji": "Mirai Nikki"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 43290,
+            "title": {
+              "romaji": "Ningen Shikkaku"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86526,
+            "title": {
+              "romaji": "Platinum End"
+            }
+          },
+          "rating": 50
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99536,
+            "title": {
+              "romaji": "Munou na Nana"
+            }
+          },
+          "rating": 42
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 41327,
+            "title": {
+              "romaji": "One Outs"
+            }
+          },
+          "rating": 25
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "MANGA Plus",
+      "url": "https://mangaplus.shueisha.co.jp/titles/100008",
+      "id": 22595
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/shonenjump/chapters/death-note",
+      "id": 26585
+    },
+    {
+      "site": "MANGA Plus",
+      "url": "https://mangaplus.shueisha.co.jp/titles/200009",
+      "id": 60927
+    },
+    {
+      "site": "Shonen Jump Plus",
+      "url": "https://shonenjumpplus.com/episode/10833519556325021815",
+      "id": 137542
+    },
+    {
+      "site": "Naver Series",
+      "url": "https://series.naver.com/comic/detail.series?productNo=2549418",
+      "id": 137543
+    },
+    {
+      "site": "KakaoPage",
+      "url": "https://page.kakao.com/content/47557740",
+      "id": 137544
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.shueisha.co.jp/books/search/search.html?seriesid=35213",
+      "id": 137545
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/manga-books/manga/death-note/all",
+      "id": 142915
+    },
+    {
+      "site": "Kana",
+      "url": "https://www.kana.fr/series/death-note/",
+      "id": 146900
+    },
+    {
+      "site": "TOKYOPOP",
+      "url": "https://tokyopop.de/buecher/shonen/death-note/",
+      "id": 158548
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784484103
 }

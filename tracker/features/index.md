@@ -22,5 +22,7 @@
 | 018 | [Cross-medium bridge](018-cross-medium-bridge.md) | OPEN | cross-medium,phase-3 |
 | 019 | [Unified search API](019-unified-search-api.md) | OPEN | api,phase-3,search |
 | 020 | [Simple WebUI](020-simple-webui.md) | OPEN | webui,phase-4,frontend |
+| 021 | [Phase 0: Kitsu fetcher + parser](021-phase-0-kitsu-fetcher-parser.md) | CLOSED | phase-0,kitsu,ingestion |
+| 022 | [Phase 0: MAL API v2 fetcher + parser](022-phase-0-mal-api-v2-fetcher-parser.md) | CLOSED | phase-0,mal,ingestion |
 
-**OPEN:** 17  **CLOSED:** 3  **Total:** 20
+**OPEN:** 17  **CLOSED:** 5  **Total:** 22

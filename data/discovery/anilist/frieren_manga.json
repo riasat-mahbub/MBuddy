@@ -10,11 +10,8 @@
   "type": "MANGA",
   "format": "MANGA",
   "status": "RELEASING",
-  "season": null,
-  "seasonYear": null,
-  "episodes": null,
-  "duration": null,
-  "source": "ORIGINAL",
+  "chapters": null,
+  "volumes": null,
   "genres": [
     "Adventure",
     "Drama",
@@ -129,16 +126,13 @@
   ],
   "averageScore": 87,
   "meanScore": 87,
-  "popularity": 83394,
+  "popularity": 83433,
   "favourites": 8007,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx118586-CXKgWikBFQgS.jpg",
     "color": "#e4ae5d"
   },
   "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/118586-R1c7mc72oPvS.jpg",
-  "studios": {
-    "nodes": []
-  },
   "staff": {
     "edges": [
       {
@@ -315,7 +309,6 @@
     "edges": [
       {
         "role": "MAIN",
-        "voiceActors": [],
         "node": {
           "id": 176754,
           "name": {
@@ -329,7 +322,6 @@
       },
       {
         "role": "MAIN",
-        "voiceActors": [],
         "node": {
           "id": 183965,
           "name": {
@@ -343,7 +335,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 184310,
           "name": {
@@ -357,7 +348,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 184311,
           "name": {
@@ -371,7 +361,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 184312,
           "name": {
@@ -385,7 +374,6 @@
       },
       {
         "role": "MAIN",
-        "voiceActors": [],
         "node": {
           "id": 184313,
           "name": {
@@ -399,7 +387,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 205177,
           "name": {
@@ -413,7 +400,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 219110,
           "name": {
@@ -427,7 +413,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 219732,
           "name": {
@@ -441,7 +426,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 219733,
           "name": {
@@ -455,7 +439,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 219734,
           "name": {
@@ -469,7 +452,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 246054,
           "name": {
@@ -483,7 +465,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 246055,
           "name": {
@@ -497,7 +478,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 246056,
           "name": {
@@ -511,7 +491,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 246057,
           "name": {
@@ -525,7 +504,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 246058,
           "name": {
@@ -539,7 +517,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 293727,
           "name": {
@@ -553,7 +530,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 293728,
           "name": {
@@ -567,7 +543,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 300778,
           "name": {
@@ -581,7 +556,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 315278,
           "name": {
@@ -595,7 +569,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 315929,
           "name": {
@@ -609,7 +582,6 @@
       },
       {
         "role": "BACKGROUND",
-        "voiceActors": [],
         "node": {
           "id": 315937,
           "name": {
@@ -623,7 +595,6 @@
       },
       {
         "role": "BACKGROUND",
-        "voiceActors": [],
         "node": {
           "id": 315938,
           "name": {
@@ -637,7 +608,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 316985,
           "name": {
@@ -651,7 +621,6 @@
       },
       {
         "role": "SUPPORTING",
-        "voiceActors": [],
         "node": {
           "id": 316986,
           "name": {
@@ -1062,7 +1031,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427216,
-  "chapters": null,
-  "volumes": null
+  "updatedAt": 1784484051
 }

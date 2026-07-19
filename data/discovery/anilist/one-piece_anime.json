@@ -79,6 +79,11 @@
       "isMediaSpoiler": false
     },
     {
+      "name": "Prophecy",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
       "name": "Politics",
       "rank": 79,
       "isMediaSpoiler": false
@@ -115,12 +120,7 @@
     },
     {
       "name": "Crime",
-      "rank": 73,
-      "isMediaSpoiler": false
-    },
-    {
-      "name": "Prophecy",
-      "rank": 73,
+      "rank": 74,
       "isMediaSpoiler": false
     },
     {
@@ -4086,7 +4086,7 @@
               "romaji": "HUNTER×HUNTER (2011)"
             }
           },
-          "rating": 2155
+          "rating": 2156
         }
       },
       {
@@ -4240,7 +4240,7 @@
               "romaji": "FAIRY TAIL"
             }
           },
-          "rating": 187
+          "rating": 188
         }
       },
       {
@@ -4407,7 +4407,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784427166,
-  "chapters": null,
-  "volumes": null
+  "updatedAt": 1784484017
 }
