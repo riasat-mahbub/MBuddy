@@ -5,6 +5,6 @@ Single source of truth for project state — bugs, features, and cross-cutting i
 | Folder | OPEN | CLOSED | Total |
 |--------|------|--------|-------|
 | [bugs/](bugs/index.md) | 0 | 0 | 0 |
-| [features/](features/index.md) | 20 | 0 | 20 |
+| [features/](features/index.md) | 19 | 1 | 20 |
 | [issues/](issues/index.md) | 7 | 0 | 7 |
-| **Total** | **27** | **0** | **27** |
+| **Total** | **26** | **1** | **27** |

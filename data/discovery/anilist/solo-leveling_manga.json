@@ -1,0 +1,91 @@
+{
+  "id": 105231,
+  "idMal": null,
+  "title": {
+    "romaji": "Gal Isha Ayappe",
+    "english": null,
+    "native": "ギャル医者あやっぺ"
+  },
+  "description": "<br><br>\n<i>Nominated for the Tsugimanga 2020 Award in the Manga Category.<i>",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "RELEASING",
+  "chapters": null,
+  "volumes": null,
+  "genres": [
+    "Comedy"
+  ],
+  "tags": [
+    {
+      "name": "Gyaru",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": null,
+  "meanScore": 75,
+  "popularity": 40,
+  "favourites": 1,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx105231-bb2XHCFfjX2u.jpg",
+    "color": "#1abbf1"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/n105231-ldCHsL88Phd7.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 129024,
+          "name": {
+            "full": "Akihito Nagaiki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n129024-LxwkJyVeQab6.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": []
+  },
+  "relations": {
+    "edges": []
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 106050,
+            "title": {
+              "romaji": "Kawahara Kachou to Gyaru Buka-chan"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 174752,
+            "title": {
+              "romaji": "Inaka no Kuro Gal JK to Kekkon Shimashita"
+            }
+          },
+          "rating": 1
+        }
+      }
+    ]
+  },
+  "externalLinks": [],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1783173269
+}

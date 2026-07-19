@@ -1,0 +1,499 @@
+{
+  "id": 86284,
+  "idMal": 90334,
+  "title": {
+    "romaji": "Queen's Quality",
+    "english": "Queen's Quality",
+    "native": "クイーンズ・クオリティ"
+  },
+  "description": "Fumi Nishioka lives with Kyutaro Horikita and his family of “Sweepers,” people who specialize in cleaning the minds of those overcome by negative energy and harmful spirits. Fumi has always displayed mysterious abilities, but will those powers be used for evil when she begins to truly awaken as a Queen?\n<br><br>\n(Source: VIZ Media)",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 108,
+  "volumes": 25,
+  "genres": [
+    "Drama",
+    "Romance",
+    "Supernatural"
+  ],
+  "tags": [
+    {
+      "name": "Shoujo",
+      "rank": 100,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dissociative Identities",
+      "rank": 70,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Magic",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "School",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Denpa",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Henshin",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 33,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Orphan",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 79,
+  "meanScore": 81,
+  "popularity": 6270,
+  "favourites": 220,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx86284-NYFc0pOjoQkn.png",
+    "color": null
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/86284-ATCZ3Y1qkWsq.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 98218,
+          "name": {
+            "full": "Kyousuke Motomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98218-R4hkVzDynts9.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 282310,
+          "name": {
+            "full": "Sonia Verschueren"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n282310-7BPem6mow5pl.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 213734,
+          "name": {
+            "full": "Kyuutarou Horikita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b213734-6Ipa5AMShjxq.png"
+          },
+          "description": "He is currently a second year high school student in Kurakado High School and is also a cleaning member. He is known by his classmates as a little weird, but really excellent at cleaning, in which they describe him as someone who does not leave even a speck of dust. Also, he often comes to the high school's old campus, which is dubbed as a \"haunted house.\""
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 213735,
+          "name": {
+            "full": "Fumi Nishioka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b213735-1vXGWdEBuJyz.jpg"
+          },
+          "description": "Fumi is a second year student at Kurokado Private High School and a Sweeper apprentice for the Horikita Clan. She's a very determined, headstrong girl, who despite being in uncomfortable situations, keeps a positive mindset. She also possesses the powers of a Queen."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 350808,
+          "name": {
+            "full": "Ataru Shikata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b350808-8mCq0SNpXc6K.jpg"
+          },
+          "description": "A former bug handler who uses bugs to manipulate people. \n\n~!After being saved Fumi and Kyutaro, he joined the Genbu Clan.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 350809,
+          "name": {
+            "full": "Takaya Kitahara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b350809-utHnJRB2dHzk.jpg"
+          },
+          "description": "One of the Genbu Clan, he was originally a member of the main Byakko Clan. He's na expert with suggestive therapy. \n\n~!He's Fumi's uncle.!~"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 85303,
+          "title": {
+            "romaji": "QQ Sweeper"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101517,
+            "title": {
+              "romaji": "Jujutsu Kaisen"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30012,
+            "title": {
+              "romaji": "BLEACH"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 35255,
+            "title": {
+              "romaji": "Dengeki Daisy"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30077,
+            "title": {
+              "romaji": "Alice 19th"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30094,
+            "title": {
+              "romaji": "D・N・ANGEL"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33636,
+            "title": {
+              "romaji": "Rasetsu no Hana"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86568,
+            "title": {
+              "romaji": "Vanitas no Carte"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33031,
+            "title": {
+              "romaji": "Pandora Hearts"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30027,
+            "title": {
+              "romaji": "X"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33633,
+            "title": {
+              "romaji": "Beast Master"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30158,
+            "title": {
+              "romaji": "Ghost Hunt"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87384,
+            "title": {
+              "romaji": "Niehime to Kemono no Ou"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30106,
+            "title": {
+              "romaji": "Cardcaptor Sakura"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87296,
+            "title": {
+              "romaji": "Cardcaptor Sakura: Clear Card-hen"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30036,
+            "title": {
+              "romaji": "Kamikaze Kaitou Jeanne"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30092,
+            "title": {
+              "romaji": "Bishoujo Senshi Sailor Moon"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85307,
+            "title": {
+              "romaji": "Bungou Stray Dogs"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 40270,
+            "title": {
+              "romaji": "Karneval"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 51525,
+            "title": {
+              "romaji": "Akatsuki no Yona"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 54692,
+            "title": {
+              "romaji": "Noragami"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30025,
+            "title": {
+              "romaji": "Hagane no Renkinjutsushi"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 59887,
+            "title": {
+              "romaji": "SERVAMP"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30101,
+            "title": {
+              "romaji": "Shugo Chara!"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 178887,
+            "title": {
+              "romaji": "Shugo Chara! Jewel Joker"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30824,
+            "title": {
+              "romaji": "Kemono-tachi no Yoru"
+            }
+          },
+          "rating": 2
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://betsucomi.shogakukan.co.jp/work/67/",
+      "id": 36105
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/queen-s-quality",
+      "id": 104352
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/vizmanga/chapters/queens-quality",
+      "id": 111832
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784427260
+}

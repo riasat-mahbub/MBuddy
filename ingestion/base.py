@@ -33,28 +33,43 @@ class SourceFetcher:
 
     def _request(self, method: str, url: str, **kwargs) -> dict[str, Any] | None:
         self._rate_limit()
-        for attempt in range(3):
+        max_attempts = 5
+        for attempt in range(max_attempts):
             try:
                 resp = self.client.request(method, url, **kwargs)
                 if resp.status_code == 429:
                     retry = int(resp.headers.get("Retry-After", "5"))
-                    logger.warning(f"429 rate limited, retrying in {retry}s")
+                    logger.warning(f"429 rate limited, retrying in {retry}s (attempt {attempt+1}/{max_attempts})")
                     time.sleep(retry)
+                    continue
+                if resp.status_code == 504:
+                    wait = 10 * (attempt + 1)
+                    logger.warning(f"504 gateway timeout, retrying in {wait}s (attempt {attempt+1}/{max_attempts})")
+                    time.sleep(wait)
                     continue
                 resp.raise_for_status()
                 return resp.json()
             except httpx.HTTPStatusError as e:
-                if e.response.status_code == 429:
+                status = e.response.status_code
+                if status == 429:
                     retry = int(e.response.headers.get("Retry-After", "5"))
                     time.sleep(retry)
                     continue
-                logger.error(f"HTTP {e.response.status_code} for {url}: {e}")
+                if status == 504:
+                    wait = 10 * (attempt + 1)
+                    logger.warning(f"504 gateway timeout, retrying in {wait}s (attempt {attempt+1}/{max_attempts})")
+                    time.sleep(wait)
+                    continue
+                if status == 404:
+                    body = e.response.text[:500]
+                    logger.warning(f"HTTP 404 for {url}: {body}")
+                    return None
+                logger.error(f"HTTP {status} for {url}: {e}")
                 return None
             except httpx.RequestError as e:
                 logger.error(f"Request failed for {url}: {e}")
-                time.sleep(2 ** attempt)
-                return None
-        logger.error(f"All retries exhausted for {url}")
+                time.sleep(5 * (attempt + 1))
+        logger.error(f"All {max_attempts} retries exhausted for {url}")
         return None
 
     def save_raw(self, slug: str, data: dict[str, Any]):

@@ -1,0 +1,268 @@
+{
+  "id": 85140,
+  "idMal": 60201,
+  "title": {
+    "romaji": "Onee-chan ga Kita",
+    "english": null,
+    "native": "お姉ちゃんが来た"
+  },
+  "description": "The story revolves around Tomoya Mizuhara, a 13-year-old boy who suddenly gains a big sister when his father remarries. 17-year-old Ichika is a little strange, and her affection for Tomoya is rather overwhelming, if not scary. On top of things, Ichika's friend Ruri is the ultimate sadist. Then there is Ichika's big-breasted quarter-Japanese friend Marina.\n<br><br>\n(Source: Anime News Network)",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 230,
+  "volumes": 15,
+  "genres": [
+    "Comedy",
+    "Slice of Life"
+  ],
+  "tags": [
+    {
+      "name": "4-koma",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 56,
+  "meanScore": 62,
+  "popularity": 1061,
+  "favourites": 9,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx85140-WVvSe55gKhhl.jpg",
+    "color": "#e4d65d"
+  },
+  "bannerImage": null,
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 169631,
+          "name": {
+            "full": "Riko Anzai"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n169631-OvWfB8kr6j2m.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 88118,
+          "name": {
+            "full": "Ichika Mizuhara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88118.jpg"
+          },
+          "description": "The older step sister who is outspoken and passionate. She adores Tomoya and is overly protective of him, to the point of stalkerish and possessive. Their parents recently married."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 88119,
+          "name": {
+            "full": "Tomoya Mizuhara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88119.jpg"
+          },
+          "description": "The younger brother who is reserved and well mannered. He rejects Ichika's intimacy due to his shy nature, nonetheless he seems to be captivated by Ichika and her friends. He has a crush on Mina Fujisaki due to not knowing her true nature.\r\n\r\n(Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88223,
+          "name": {
+            "full": "Eiko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88223.jpg"
+          },
+          "description": "Tomoya's classmate. She gave him obligatory chocolate on Valentine's day."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88224,
+          "name": {
+            "full": "Yoshiko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88224.jpg"
+          },
+          "description": "Tomoya's classmate. She gave him obligatory chocolate on Valentine's day."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88225,
+          "name": {
+            "full": "Utako"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88225.jpg"
+          },
+          "description": "Tomoya's classmate. She gave him obligatory chocolate on Valentine's day."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88226,
+          "name": {
+            "full": "Souichirou Fuji"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88226.jpg"
+          },
+          "description": "Marina-san's half brother who is quoted as \"what you call 'just a pretty face.'\" Half-Russian. Believes Ichika looks just like iPri's Minori-chan."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88227,
+          "name": {
+            "full": "Mina Fujisaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88227.jpg"
+          },
+          "description": "Tomoya's classmate who is cute and sweet on the facade but secretly is a narcissist. She dislikes Ichika, and to a lesser extent Tomoya (at least briefly) due to the former taking others attention off of her. It is implied that she has a crush on Kouki."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88228,
+          "name": {
+            "full": "Mitsuru Hanazono"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88228.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88229,
+          "name": {
+            "full": "Ruri Hayasaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88229.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88230,
+          "name": {
+            "full": "Kouki Hayasaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88230.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88231,
+          "name": {
+            "full": "Yuuko Mizuhara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88231.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88232,
+          "name": {
+            "full": "Masaya Mizuhara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88232.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 88233,
+          "name": {
+            "full": "Marina Mochizuki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88233.jpg"
+          },
+          "description": "Ichika's friend who is a reasonable and well-endowed young lady. She has it tough playing the straight man while all others can notice is her bust. She has a brother complex directed towards her otaku half-brother."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20473,
+          "title": {
+            "romaji": "Onee-chan ga Kita"
+          },
+          "type": "ANIME",
+          "format": "TV_SHORT"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101756,
+            "title": {
+              "romaji": "Danshi Koukousei wo Yashinaitai Onee-san no Hanashi"
+            }
+          },
+          "rating": 1
+        }
+      }
+    ]
+  },
+  "externalLinks": [],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784419937
+}

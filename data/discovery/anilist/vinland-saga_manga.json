@@ -1,0 +1,114 @@
+{
+  "id": 85142,
+  "idMal": 148124,
+  "title": {
+    "romaji": "Soul Cartel",
+    "english": "Soul Cartel",
+    "native": "소울 카르텔"
+  },
+  "description": "Sihoon is a boy who lost his parents and lives with his older sister. This story begins as he meets Mephisto that came to the world to find Faust and makes a deal with Mephisto to supervise the fights between Mephistopheles and Faust.\n",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 223,
+  "volumes": null,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Supernatural"
+  ],
+  "tags": [
+    {
+      "name": "Full Color",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 68,
+  "meanScore": 71,
+  "popularity": 1696,
+  "favourites": 54,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/55142.jpg",
+    "color": "#5daee4"
+  },
+  "bannerImage": null,
+  "staff": {
+    "edges": [
+      {
+        "role": "Story",
+        "node": {
+          "id": 129160,
+          "name": {
+            "full": "Eunhyo Kim"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Art",
+        "node": {
+          "id": 129161,
+          "name": {
+            "full": "Yeong-Ji Kim"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": []
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 188806,
+          "title": {
+            "romaji": "Baengnyeongeim"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 43492,
+            "title": {
+              "romaji": "Ao no Exorcist"
+            }
+          },
+          "rating": 4
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "WEBTOON",
+      "url": "https://www.webtoons.com/en/fantasy/soul-cartel/list?title_no=72",
+      "id": 22707
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "KR",
+  "updatedAt": 1784131364
+}

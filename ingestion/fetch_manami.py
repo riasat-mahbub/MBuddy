@@ -6,7 +6,7 @@ import httpx
 
 from ingestion.base import logger
 
-MANAMI_URL = "https://raw.githubusercontent.com/manami-project/anime-offline-database/master/anime-offline-database.json"
+MANAMI_URL = "https://github.com/manami-project/anime-offline-database/releases/download/2026-27/anime-offline-database-minified.json"
 LOCAL_PATH = Path("data/discovery/manami/anime-offline-database.json")
 
 SOURCE_PATTERNS: dict[str, re.Pattern] = {

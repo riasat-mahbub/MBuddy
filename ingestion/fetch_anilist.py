@@ -1,4 +1,4 @@
-from ingestion.base import SourceFetcher
+from ingestion.base import SourceFetcher, logger
 
 ANILIST_API = "https://graphql.anilist.co"
 
@@ -75,6 +75,16 @@ class AniListFetcher(SourceFetcher):
     name = "anilist"
     rate_per_minute = 90
 
+    def search_by_mal_id(self, mal_id: int, media_type: str) -> dict | None:
+        query = ANIME_QUERY if media_type == "anime" else MANGA_QUERY
+        data = self._request("POST", ANILIST_API, json={
+            "query": query,
+            "variables": {"idMal": mal_id}
+        })
+        if data and data.get("data", {}).get("Media"):
+            return data["data"]["Media"]
+        return None
+
     def fetch(self, slug: str, media_id: int, media_type: str) -> dict | None:
         query = ANIME_QUERY if media_type == "anime" else MANGA_QUERY
         data = self._request("POST", ANILIST_API, json={
@@ -83,7 +93,8 @@ class AniListFetcher(SourceFetcher):
         })
         if data and data.get("data", {}).get("Media"):
             media_data = data["data"]["Media"]
-            self.save_raw(slug, media_data)
+            file_slug = f"{slug}_{media_type}"
+            self.save_raw(file_slug, media_data)
             return media_data
-        logger.warning(f"No data for {slug} (id={media_id}, type={media_type})")
+        logger.warning(f"No AniList data for {slug} (id={media_id}, type={media_type})")
         return None

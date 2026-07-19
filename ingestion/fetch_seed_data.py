@@ -18,6 +18,7 @@ logger = logging.getLogger("fetch_seed_data")
 def fetch_all():
     fetchers = {}
     results = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "manami": 0}
+    failures = {"anilist": 0, "jikan": 0, "mangaupdates": 0}
 
     # 1. AniList
     logger.info("=== Fetching from AniList ===")
@@ -27,6 +28,22 @@ def fetch_all():
         if data:
             results["anilist"] += 1
             logger.info(f"  ✓ {slug} ({media_type})")
+        else:
+            # Fallback: search by MAL ID
+            mal_entry = next((e for e in SEED_ENTRIES if e.slug == slug and e.medium == media_type and e.mal_id), None)
+            if mal_entry and mal_entry.mal_id:
+                logger.info(f"  Trying MAL ID {mal_entry.mal_id} for {slug} ({media_type})")
+                data = fetchers["anilist"].search_by_mal_id(mal_entry.mal_id, media_type)
+                if data:
+                    file_slug = f"{slug}_{media_type}"
+                    fetchers["anilist"].save_raw(file_slug, data)
+                    results["anilist"] += 1
+                    logger.info(f"  ✓ {slug} ({media_type}) via MAL ID")
+                else:
+                    failures["anilist"] += 1
+                    logger.warning(f"  ✗ {slug} ({media_type}) - no AniList ID found")
+            else:
+                failures["anilist"] += 1
 
     # 2. Jikan / MAL
     logger.info("=== Fetching from Jikan/MAL ===")
@@ -35,7 +52,10 @@ def fetch_all():
         data = fetchers["jikan"].fetch(slug, mal_id, media_type)
         if data:
             results["jikan"] += 1
-            logger.info(f"  ✓ {slug}")
+            logger.info(f"  ✓ {slug} ({media_type})")
+        else:
+            failures["jikan"] += 1
+            logger.warning(f"  ✗ {slug} ({media_type})")
 
     # 3. MangaUpdates
     logger.info("=== Fetching from MangaUpdates ===")
@@ -45,24 +65,33 @@ def fetch_all():
         if data:
             results["mangaupdates"] += 1
             logger.info(f"  ✓ {slug}")
+        else:
+            failures["mangaupdates"] += 1
+            logger.warning(f"  ✗ {slug}")
 
     # 4. manami-project
     logger.info("=== Fetching from manami-project ===")
-    fetchers["manami"] = ManamiFetcher()
-    fetchers["manami"].load_local()
-    for entry in SEED_ENTRIES:
-        if entry.mal_id:
-            found = fetchers["manami"].find_by_mal_id(entry.mal_id)
-            if found:
-                results["manami"] += 1
-                logger.info(f"  ✓ {entry.slug} found in manami (mal_id={entry.mal_id})")
+    try:
+        fetchers["manami"] = ManamiFetcher()
+        fetchers["manami"].load_local()
+        for entry in SEED_ENTRIES:
+            if entry.mal_id:
+                found = fetchers["manami"].find_by_mal_id(entry.mal_id)
+                if found:
+                    results["manami"] += 1
+                    logger.info(f"  ✓ {entry.slug} ({entry.medium}) found in manami (mal_id={entry.mal_id})")
+                # Also extract and save IDs for this entry
+        logger.info(f"  manami-project: {results['manami']} entries matched from {len(fetchers['manami'].data)} total")
+    except Exception as e:
+        logger.error(f"  manami-project failed: {e}")
 
     # Summary
     logger.info("=" * 40)
     logger.info("Fetch complete!")
     for source, count in results.items():
         logger.info(f"  {source}: {count} entries")
-    logger.info(f"  Total: {sum(results.values())}")
+    logger.info(f"  Failures: {failures}")
+    logger.info(f"  Total succeeded: {sum(results.values())}")
 
 
 if __name__ == "__main__":

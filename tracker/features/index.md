@@ -2,7 +2,7 @@
 
 | ID | Name | Status | Tags |
 |----|------|--------|------|
-| 001 | [Discovery: Seed data retrieval](001-discovery-seed-data-retrieval.md) | OPEN | phase-0,discovery,scripts |
+| 001 | [Discovery: Seed data retrieval](001-discovery-seed-data-retrieval.md) | CLOSED | phase-0,discovery,scripts |
 | 002 | [Discovery: Parsing scripts](002-discovery-parsing-scripts.md) | OPEN | phase-0,discovery,scripts |
 | 003 | [Discovery: Field mapping + schema derivation](003-discovery-field-mapping-schema-derivation.md) | OPEN | phase-0,discovery,schema |
 | 004 | [Project scaffold + Docker Compose](004-project-scaffold-docker-compose.md) | OPEN | infrastructure,phase-1 |
@@ -23,4 +23,4 @@
 | 019 | [Unified search API](019-unified-search-api.md) | OPEN | api,phase-3,search |
 | 020 | [Simple WebUI](020-simple-webui.md) | OPEN | webui,phase-4,frontend |
 
-**OPEN:** 20  **CLOSED:** 0  **Total:** 20
+**OPEN:** 19  **CLOSED:** 1  **Total:** 20
