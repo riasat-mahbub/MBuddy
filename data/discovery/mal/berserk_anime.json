@@ -1,0 +1,280 @@
+{
+  "id": 32379,
+  "title": "Berserk",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/anime/10/79352.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/10/79352l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Berserk (2016)",
+    "ja": "ベルセルク"
+  },
+  "start_date": "2016-07-01",
+  "end_date": "2016-09-16",
+  "synopsis": "Now branded for death and destined to be hunted by demons until the day he dies, Guts embarks on a journey to defy such a gruesome fate, as waves of beasts relentlessly pursue him. Steeling his resolve, he takes up the monstrous blade Dragonslayer and vows to exact vengeance on the one responsible, hunting down the very man he once looked up to and considered a friend.\n\nAlong the way, he encounters some unlikely allies, such as a small elf named Puck, and Isidro, a young thief looking to learn swordsmanship from the former mercenary. As the ragtag group slowly comes together after having decided to join Guts in his quest, they will face incredible danger unlike anything they have ever experienced before.\n\n[Written by MAL Rewrite]",
+  "mean": 6.34,
+  "rank": 8930,
+  "popularity": 684,
+  "num_list_users": 400031,
+  "num_scoring_users": 198218,
+  "nsfw": "white",
+  "media_type": "tv",
+  "status": "finished_airing",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 58,
+      "name": "Gore"
+    },
+    {
+      "id": 14,
+      "name": "Horror"
+    },
+    {
+      "id": 38,
+      "name": "Military"
+    },
+    {
+      "id": 40,
+      "name": "Psychological"
+    },
+    {
+      "id": 42,
+      "name": "Seinen"
+    }
+  ],
+  "num_episodes": 12,
+  "start_season": {
+    "year": 2016,
+    "season": "summer"
+  },
+  "broadcast": {
+    "day_of_the_week": "friday",
+    "start_time": "22:30"
+  },
+  "source": "manga",
+  "average_episode_duration": 1465,
+  "rating": "r+",
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/anime/9/78409.jpg",
+      "large": "https://cdn.myanimelist.net/images/anime/9/78409l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/anime/10/79352.jpg",
+      "large": "https://cdn.myanimelist.net/images/anime/10/79352l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/anime/9/80644.jpg",
+      "large": "https://cdn.myanimelist.net/images/anime/9/80644l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/anime/1616/97545.jpg",
+      "large": "https://cdn.myanimelist.net/images/anime/1616/97545l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/anime/1696/152892.jpg",
+      "large": "https://cdn.myanimelist.net/images/anime/1696/152892l.jpg"
+    }
+  ],
+  "background": "",
+  "related_anime": [
+    {
+      "node": {
+        "id": 33,
+        "title": "Kenpuu Denki Berserk",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
+        }
+      },
+      "relation_type": "prequel",
+      "relation_type_formatted": "Prequel"
+    },
+    {
+      "node": {
+        "id": 12115,
+        "title": "Berserk: Ougon Jidai-hen III - Kourin",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/12/41305.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/12/41305l.webp"
+        }
+      },
+      "relation_type": "prequel",
+      "relation_type_formatted": "Prequel"
+    },
+    {
+      "node": {
+        "id": 34055,
+        "title": "Berserk 2nd Season",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/12/85296.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/12/85296l.jpg"
+        }
+      },
+      "relation_type": "sequel",
+      "relation_type_formatted": "Sequel"
+    },
+    {
+      "node": {
+        "id": 35009,
+        "title": "Berserk Recap",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/9/84535.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/9/84535l.webp"
+        }
+      },
+      "relation_type": "summary",
+      "relation_type_formatted": "Summary"
+    }
+  ],
+  "related_manga": [],
+  "recommendations": [
+    {
+      "node": {
+        "id": 1818,
+        "title": "Claymore",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/3/21834.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/3/21834l.jpg"
+        }
+      },
+      "num_recommendations": 8
+    },
+    {
+      "node": {
+        "id": 37521,
+        "title": "Vinland Saga",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 37349,
+        "title": "Goblin Slayer",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/1719/95621.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1719/95621l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 19,
+        "title": "Monster",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/10/18793.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 1200,
+        "title": "Gun-dou Musashi",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/1047/153905.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1047/153905l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 31339,
+        "title": "Drifters",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/10/80271.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/10/80271l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 34572,
+        "title": "Black Clover",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/2/88336.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/2/88336l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 8086,
+        "title": "Densetsu no Yuusha no Densetsu",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/8/73651.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/8/73651l.webp"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 36474,
+        "title": "Sword Art Online: Alicization",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/1993/93837.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1993/93837l.webp"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 22687,
+        "title": "Terra Formars",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/anime/2/67117.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/2/67117l.webp"
+        }
+      },
+      "num_recommendations": 1
+    }
+  ],
+  "studios": [
+    {
+      "id": 1237,
+      "name": "Millepensee"
+    },
+    {
+      "id": 1381,
+      "name": "GEMBA"
+    }
+  ],
+  "statistics": {
+    "status": {
+      "watching": "24058",
+      "completed": "235521",
+      "on_hold": "8007",
+      "dropped": "34636",
+      "plan_to_watch": "97631"
+    },
+    "num_list_users": 399853
+  }
+}

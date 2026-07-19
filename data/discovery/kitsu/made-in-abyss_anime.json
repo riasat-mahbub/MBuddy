@@ -1,0 +1,209 @@
+{
+  "id": "13273",
+  "type": "anime",
+  "links": {
+    "self": "https://kitsu.io/api/edge/anime/13273"
+  },
+  "attributes": {
+    "createdAt": "2017-03-26T03:54:40.985Z",
+    "updatedAt": "2026-07-19T18:00:35.206Z",
+    "slug": "made-in-abyss",
+    "synopsis": "The enormous cave system, known as the Abyss, is the only unexplored place in the world. Nobody knows how deep down goes this titanic pit, inhabited by strange and wondrous creatures and full of mysterious ancient relics which purpose in unknown to modern man. Generations of bold adventurers have been drawn by the cryptic depths of the Abyss. In course of time those bold enough to explore the dangerous pit came to be known as \"Cave Raiders.\"\n\nIn Oosu, the town at the edge of the Abyss, there lives a little orphan named Rico, who dreams of becoming as great a cave raider as her mother was and solving the great mystery of the pit. One day exploring the murky depths she stumbles upon a little boy, who turns out to be a robot...",
+    "description": "The enormous cave system, known as the Abyss, is the only unexplored place in the world. Nobody knows how deep down goes this titanic pit, inhabited by strange and wondrous creatures and full of mysterious ancient relics which purpose in unknown to modern man. Generations of bold adventurers have been drawn by the cryptic depths of the Abyss. In course of time those bold enough to explore the dangerous pit came to be known as \"Cave Raiders.\"\n\nIn Oosu, the town at the edge of the Abyss, there lives a little orphan named Rico, who dreams of becoming as great a cave raider as her mother was and solving the great mystery of the pit. One day exploring the murky depths she stumbles upon a little boy, who turns out to be a robot...",
+    "coverImageTopOffset": 0,
+    "titles": {
+      "en_jp": "Made in Abyss",
+      "en_us": "Made in Abyss",
+      "ja_jp": "メイドインアビス"
+    },
+    "canonicalTitle": "Made in Abyss",
+    "abbreviatedTitles": [],
+    "averageRating": "82.24",
+    "ratingFrequencies": {
+      "2": "1902",
+      "3": "32",
+      "4": "89",
+      "5": "18",
+      "6": "93",
+      "7": "33",
+      "8": "2034",
+      "9": "23",
+      "10": "404",
+      "11": "66",
+      "12": "734",
+      "13": "133",
+      "14": "5026",
+      "15": "444",
+      "16": "5809",
+      "17": "1259",
+      "18": "8697",
+      "19": "903",
+      "20": "15383"
+    },
+    "userCount": 92034,
+    "favoritesCount": 1764,
+    "startDate": "2017-07-07",
+    "endDate": "2017-09-29",
+    "nextRelease": null,
+    "popularityRank": 103,
+    "ratingRank": 204,
+    "ageRating": "R",
+    "ageRatingGuide": "Violence, Profanity",
+    "subtype": "TV",
+    "status": "finished",
+    "tba": null,
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/anime/poster_images/13273/tiny.jpg",
+      "large": "https://media.kitsu.app/anime/poster_images/13273/large.jpg",
+      "small": "https://media.kitsu.app/anime/poster_images/13273/small.jpg",
+      "medium": "https://media.kitsu.app/anime/poster_images/13273/medium.jpg",
+      "original": "https://media.kitsu.app/anime/poster_images/13273/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 110,
+            "height": 156
+          },
+          "large": {
+            "width": 550,
+            "height": 780
+          },
+          "small": {
+            "width": 284,
+            "height": 402
+          },
+          "medium": {
+            "width": 390,
+            "height": 554
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/anime/cover_images/13273/tiny.jpg",
+      "large": "https://media.kitsu.app/anime/cover_images/13273/large.jpg",
+      "small": "https://media.kitsu.app/anime/cover_images/13273/small.jpg",
+      "original": "https://media.kitsu.app/anime/cover_images/13273/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 840,
+            "height": 200
+          },
+          "large": {
+            "width": 3360,
+            "height": 800
+          },
+          "small": {
+            "width": 1680,
+            "height": 400
+          }
+        }
+      }
+    },
+    "episodeCount": 13,
+    "episodeLength": 26,
+    "totalLength": 312,
+    "youtubeVideoId": "MuboGrmPDIg",
+    "showType": "TV",
+    "nsfw": false
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/genres",
+        "related": "https://kitsu.io/api/edge/anime/13273/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/categories",
+        "related": "https://kitsu.io/api/edge/anime/13273/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/castings",
+        "related": "https://kitsu.io/api/edge/anime/13273/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/installments",
+        "related": "https://kitsu.io/api/edge/anime/13273/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/anime/13273/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/anime/13273/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/anime/13273/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/characters",
+        "related": "https://kitsu.io/api/edge/anime/13273/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/staff",
+        "related": "https://kitsu.io/api/edge/anime/13273/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/productions",
+        "related": "https://kitsu.io/api/edge/anime/13273/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/anime/13273/quotes"
+      }
+    },
+    "episodes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/episodes",
+        "related": "https://kitsu.io/api/edge/anime/13273/episodes"
+      }
+    },
+    "streamingLinks": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/streaming-links",
+        "related": "https://kitsu.io/api/edge/anime/13273/streaming-links"
+      }
+    },
+    "animeProductions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/anime-productions",
+        "related": "https://kitsu.io/api/edge/anime/13273/anime-productions"
+      }
+    },
+    "animeCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/anime-characters",
+        "related": "https://kitsu.io/api/edge/anime/13273/anime-characters"
+      }
+    },
+    "animeStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/13273/relationships/anime-staff",
+        "related": "https://kitsu.io/api/edge/anime/13273/anime-staff"
+      }
+    }
+  }
+}

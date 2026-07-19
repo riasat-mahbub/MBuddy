@@ -1,0 +1,210 @@
+{
+  "id": "11655",
+  "type": "anime",
+  "links": {
+    "self": "https://kitsu.io/api/edge/anime/11655"
+  },
+  "attributes": {
+    "createdAt": "2015-12-22T05:03:04.119Z",
+    "updatedAt": "2026-07-19T18:00:35.206Z",
+    "slug": "berserk-2016",
+    "synopsis": "Now branded for death and destined to be hunted by demons until the day he dies, Guts embarks on a journey to defy such a gruesome fate, as waves of beasts relentlessly pursue him. Steeling his resolve, he takes up the monstrous blade Dragonslayer and vows to exact vengeance on the one responsible, hunting down the very man he once looked up to and considered a friend.\n\nAlong the way, he encounters some unlikely allies, such as a small elf named Puck, and Isidro, a young thief looking to learn swordsmanship from the former mercenary. As the ragtag group slowly comes together after having decided to join Guts in his quest, they will face incredible danger unlike anything they have ever experienced before.\n\n(Source: MAL Rewrite)",
+    "description": "Now branded for death and destined to be hunted by demons until the day he dies, Guts embarks on a journey to defy such a gruesome fate, as waves of beasts relentlessly pursue him. Steeling his resolve, he takes up the monstrous blade Dragonslayer and vows to exact vengeance on the one responsible, hunting down the very man he once looked up to and considered a friend.\n\nAlong the way, he encounters some unlikely allies, such as a small elf named Puck, and Isidro, a young thief looking to learn swordsmanship from the former mercenary. As the ragtag group slowly comes together after having decided to join Guts in his quest, they will face incredible danger unlike anything they have ever experienced before.\n\n(Source: MAL Rewrite)",
+    "coverImageTopOffset": 50,
+    "titles": {
+      "en": "Berserk (2016)",
+      "en_jp": "Berserk",
+      "en_us": "Berserk",
+      "ja_jp": "ベルセルク"
+    },
+    "canonicalTitle": "Berserk",
+    "abbreviatedTitles": [],
+    "averageRating": "60.31",
+    "ratingFrequencies": {
+      "2": "676",
+      "3": "33",
+      "4": "448",
+      "5": "23",
+      "6": "466",
+      "7": "24",
+      "8": "838",
+      "9": "17",
+      "10": "652",
+      "11": "37",
+      "12": "1054",
+      "13": "61",
+      "14": "1521",
+      "15": "58",
+      "16": "902",
+      "17": "46",
+      "18": "477",
+      "19": "19",
+      "20": "872"
+    },
+    "userCount": 22240,
+    "favoritesCount": 184,
+    "startDate": "2016-07-01",
+    "endDate": "2016-09-16",
+    "nextRelease": null,
+    "popularityRank": 751,
+    "ratingRank": 11692,
+    "ageRating": "R",
+    "ageRatingGuide": "17+ (violence & profanity)",
+    "subtype": "TV",
+    "status": "finished",
+    "tba": "",
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/anime/poster_images/11655/tiny.jpg",
+      "large": "https://media.kitsu.app/anime/poster_images/11655/large.jpg",
+      "small": "https://media.kitsu.app/anime/poster_images/11655/small.jpg",
+      "medium": "https://media.kitsu.app/anime/poster_images/11655/medium.jpg",
+      "original": "https://media.kitsu.app/anime/poster_images/11655/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 110,
+            "height": 156
+          },
+          "large": {
+            "width": 550,
+            "height": 780
+          },
+          "small": {
+            "width": 284,
+            "height": 402
+          },
+          "medium": {
+            "width": 390,
+            "height": 554
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/anime/cover_images/11655/tiny.jpg",
+      "large": "https://media.kitsu.app/anime/cover_images/11655/large.jpg",
+      "small": "https://media.kitsu.app/anime/cover_images/11655/small.jpg",
+      "original": "https://media.kitsu.app/anime/cover_images/11655/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 840,
+            "height": 200
+          },
+          "large": {
+            "width": 3360,
+            "height": 800
+          },
+          "small": {
+            "width": 1680,
+            "height": 400
+          }
+        }
+      }
+    },
+    "episodeCount": 12,
+    "episodeLength": 24,
+    "totalLength": 288,
+    "youtubeVideoId": "XQr7LvFZrlE",
+    "showType": "TV",
+    "nsfw": false
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/genres",
+        "related": "https://kitsu.io/api/edge/anime/11655/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/categories",
+        "related": "https://kitsu.io/api/edge/anime/11655/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/castings",
+        "related": "https://kitsu.io/api/edge/anime/11655/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/installments",
+        "related": "https://kitsu.io/api/edge/anime/11655/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/anime/11655/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/anime/11655/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/anime/11655/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/characters",
+        "related": "https://kitsu.io/api/edge/anime/11655/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/staff",
+        "related": "https://kitsu.io/api/edge/anime/11655/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/productions",
+        "related": "https://kitsu.io/api/edge/anime/11655/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/anime/11655/quotes"
+      }
+    },
+    "episodes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/episodes",
+        "related": "https://kitsu.io/api/edge/anime/11655/episodes"
+      }
+    },
+    "streamingLinks": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/streaming-links",
+        "related": "https://kitsu.io/api/edge/anime/11655/streaming-links"
+      }
+    },
+    "animeProductions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/anime-productions",
+        "related": "https://kitsu.io/api/edge/anime/11655/anime-productions"
+      }
+    },
+    "animeCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/anime-characters",
+        "related": "https://kitsu.io/api/edge/anime/11655/anime-characters"
+      }
+    },
+    "animeStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/11655/relationships/anime-staff",
+        "related": "https://kitsu.io/api/edge/anime/11655/anime-staff"
+      }
+    }
+  }
+}

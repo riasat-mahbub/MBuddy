@@ -1,0 +1,212 @@
+{
+  "id": "46231",
+  "type": "anime",
+  "links": {
+    "self": "https://kitsu.io/api/edge/anime/46231"
+  },
+  "attributes": {
+    "createdAt": "2022-07-03T21:53:15.496Z",
+    "updatedAt": "2026-07-19T18:00:35.206Z",
+    "slug": "solo-leveling",
+    "synopsis": "They say whatever doesn’t kill you makes you stronger, but that’s not the case for the world’s weakest hunter Sung Jinwoo. After being brutally slaughtered by monsters in a high-ranking dungeon, Jinwoo came back with the System, a program only he could see, that’s leveling him up in every way. Now, he’s inspired to discover the secrets behind his powers and the dungeon that spawned them.\n\n(Source: Crunchyroll)",
+    "description": "They say whatever doesn’t kill you makes you stronger, but that’s not the case for the world’s weakest hunter Sung Jinwoo. After being brutally slaughtered by monsters in a high-ranking dungeon, Jinwoo came back with the System, a program only he could see, that’s leveling him up in every way. Now, he’s inspired to discover the secrets behind his powers and the dungeon that spawned them.\n\n(Source: Crunchyroll)",
+    "coverImageTopOffset": 0,
+    "titles": {
+      "en": "Solo Leveling",
+      "en_jp": "Ore Dake Level Up na Ken",
+      "ja_jp": "俺だけレベルアップな件"
+    },
+    "canonicalTitle": "Ore Dake Level Up na Ken",
+    "abbreviatedTitles": [
+      "나 혼자만 레벨업",
+      "Na Honjaman Level Up"
+    ],
+    "averageRating": "82.92",
+    "ratingFrequencies": {
+      "2": "116",
+      "3": "3",
+      "4": "26",
+      "5": "2",
+      "6": "43",
+      "7": "8",
+      "8": "219",
+      "9": "13",
+      "10": "147",
+      "11": "24",
+      "12": "263",
+      "13": "80",
+      "14": "1340",
+      "15": "236",
+      "16": "1317",
+      "17": "392",
+      "18": "1150",
+      "19": "205",
+      "20": "2878"
+    },
+    "userCount": 18227,
+    "favoritesCount": 237,
+    "startDate": "2024-01-06",
+    "endDate": "2024-03-30",
+    "nextRelease": null,
+    "popularityRank": 926,
+    "ratingRank": 113,
+    "ageRating": "PG",
+    "ageRatingGuide": "Teens 13 or older",
+    "subtype": "TV",
+    "status": "finished",
+    "tba": null,
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/anime/46231/poster_image/tiny-7d855638194552cca8000acb56544ead.jpeg",
+      "large": "https://media.kitsu.app/anime/46231/poster_image/large-cdadff31f42490b9f48a035939a01a92.jpeg",
+      "small": "https://media.kitsu.app/anime/46231/poster_image/small-8850292e573c458ea5f2442a4299924d.jpeg",
+      "medium": "https://media.kitsu.app/anime/46231/poster_image/medium-d75b57ef0c9056044cc0e277ac34d6e5.jpeg",
+      "original": "https://media.kitsu.app/anime/46231/poster_image/63b0009b44fcba44e86701d7c30c93d5.png",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 110,
+            "height": 156
+          },
+          "large": {
+            "width": 550,
+            "height": 780
+          },
+          "small": {
+            "width": 284,
+            "height": 402
+          },
+          "medium": {
+            "width": 390,
+            "height": 554
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/anime/46231/cover_image/tiny-d029c43df50d0d014e6d945ff29ac9e8.jpeg",
+      "large": "https://media.kitsu.app/anime/46231/cover_image/large-33273dc297cdc8b10cc1140de07d3dae.jpeg",
+      "small": "https://media.kitsu.app/anime/46231/cover_image/small-ff0997f6857e1dde6f3c5a62c594cbd4.jpeg",
+      "original": "https://media.kitsu.app/anime/46231/cover_image/3889183203c74864e499990fce30cadf.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 840,
+            "height": 200
+          },
+          "large": {
+            "width": 3360,
+            "height": 800
+          },
+          "small": {
+            "width": 1680,
+            "height": 400
+          }
+        }
+      }
+    },
+    "episodeCount": 12,
+    "episodeLength": 24,
+    "totalLength": 288,
+    "youtubeVideoId": "HkIKAnwLZCw",
+    "showType": "TV",
+    "nsfw": false
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/genres",
+        "related": "https://kitsu.io/api/edge/anime/46231/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/categories",
+        "related": "https://kitsu.io/api/edge/anime/46231/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/castings",
+        "related": "https://kitsu.io/api/edge/anime/46231/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/installments",
+        "related": "https://kitsu.io/api/edge/anime/46231/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/anime/46231/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/anime/46231/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/anime/46231/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/characters",
+        "related": "https://kitsu.io/api/edge/anime/46231/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/staff",
+        "related": "https://kitsu.io/api/edge/anime/46231/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/productions",
+        "related": "https://kitsu.io/api/edge/anime/46231/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/anime/46231/quotes"
+      }
+    },
+    "episodes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/episodes",
+        "related": "https://kitsu.io/api/edge/anime/46231/episodes"
+      }
+    },
+    "streamingLinks": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/streaming-links",
+        "related": "https://kitsu.io/api/edge/anime/46231/streaming-links"
+      }
+    },
+    "animeProductions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/anime-productions",
+        "related": "https://kitsu.io/api/edge/anime/46231/anime-productions"
+      }
+    },
+    "animeCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/anime-characters",
+        "related": "https://kitsu.io/api/edge/anime/46231/anime-characters"
+      }
+    },
+    "animeStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/anime/46231/relationships/anime-staff",
+        "related": "https://kitsu.io/api/edge/anime/46231/anime-staff"
+      }
+    }
+  }
+}

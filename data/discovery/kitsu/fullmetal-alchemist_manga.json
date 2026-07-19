@@ -1,0 +1,203 @@
+{
+  "id": "66",
+  "type": "manga",
+  "links": {
+    "self": "https://kitsu.io/api/edge/manga/66"
+  },
+  "attributes": {
+    "createdAt": "2013-12-18T13:48:29.844Z",
+    "updatedAt": "2026-07-19T18:00:58.420Z",
+    "slug": "fullmetal-alchemist",
+    "synopsis": "In an alchemical ritual gone wrong, Edward Elric lost his arm and his leg, and his brother Alphonse became nothing but a soul in a suit of armor. Equipped with mechanical \"auto-mail\" limbs, Edward becomes a state alchemist, seeking the one thing that can restore his brother and himself... the legendary Philosopher's Stone.\n\nWon the 49th Shogakukan Manga Award in the Shounen category.\nWon the 15th Tezuka Osamu Cultural Award New Artist Prize.\nWon the Eagle Award's \"Favourite Manga\" in 2010/2011.\nWon the Seiun Award for best science fiction comic in 2011.",
+    "description": "In an alchemical ritual gone wrong, Edward Elric lost his arm and his leg, and his brother Alphonse became nothing but a soul in a suit of armor. Equipped with mechanical \"auto-mail\" limbs, Edward becomes a state alchemist, seeking the one thing that can restore his brother and himself... the legendary Philosopher's Stone.\n\nWon the 49th Shogakukan Manga Award in the Shounen category.\nWon the 15th Tezuka Osamu Cultural Award New Artist Prize.\nWon the Eagle Award's \"Favourite Manga\" in 2010/2011.\nWon the Seiun Award for best science fiction comic in 2011.",
+    "coverImageTopOffset": 0,
+    "titles": {
+      "en": "Fullmetal Alchemist",
+      "en_jp": "Hagane no Renkinjutsushi",
+      "ja_jp": "鋼の錬金術師",
+      "ko_kr": "강철의 연금술사",
+      "ru_ru": "Сталевий Алхімік",
+      "th_th": "แขนกล คนแปรธาตุ"
+    },
+    "canonicalTitle": "Fullmetal Alchemist",
+    "abbreviatedTitles": [
+      "Full Metal Alchemist",
+      "FMA",
+      "HagaRen",
+      "Fullmetal Alchemist Gaiden"
+    ],
+    "averageRating": "83.97",
+    "ratingFrequencies": {
+      "2": "1721",
+      "3": "43",
+      "4": "84",
+      "5": "25",
+      "6": "71",
+      "7": "20",
+      "8": "1653",
+      "9": "21",
+      "10": "153",
+      "11": "40",
+      "12": "243",
+      "13": "55",
+      "14": "3743",
+      "15": "130",
+      "16": "1481",
+      "17": "249",
+      "18": "2412",
+      "19": "266",
+      "20": "17280"
+    },
+    "userCount": 55793,
+    "favoritesCount": 1057,
+    "startDate": "2001-07-12",
+    "endDate": "2010-09-11",
+    "nextRelease": null,
+    "popularityRank": 19,
+    "ratingRank": 37,
+    "ageRating": "PG",
+    "ageRatingGuide": "Teens 13 or older",
+    "subtype": "manga",
+    "status": "finished",
+    "tba": null,
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/manga/66/poster_image/tiny-aea9f19cadf8dfaacbbb0a559b79fad2.jpeg",
+      "large": "https://media.kitsu.app/manga/66/poster_image/large-1dbec771ad51716858f0388bfc6018ac.jpeg",
+      "small": "https://media.kitsu.app/manga/66/poster_image/small-15b3b8de1741979580efba5808ebd993.jpeg",
+      "medium": "https://media.kitsu.app/manga/66/poster_image/medium-4bb970848beb759fec195453dcc1a251.jpeg",
+      "original": "https://media.kitsu.app/manga/66/poster_image/41144631a5310fb30f82e8be3e405239.png",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 110,
+            "height": 156
+          },
+          "large": {
+            "width": 550,
+            "height": 780
+          },
+          "small": {
+            "width": 284,
+            "height": 402
+          },
+          "medium": {
+            "width": 390,
+            "height": 554
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/manga/66/cover_image/tiny-44372aefc17ef7b031164d5181825da7.jpeg",
+      "large": "https://media.kitsu.app/manga/66/cover_image/large-7229abc32c82e7e4870bc81f1c9ad8e8.jpeg",
+      "small": "https://media.kitsu.app/manga/66/cover_image/small-96c1fd9b28f0381e97c14b4d8efa6bc9.jpeg",
+      "original": "https://media.kitsu.app/manga/66/cover_image/583412684cfbe1349888ec25ec2238aa.png",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 840,
+            "height": 200
+          },
+          "large": {
+            "width": 3360,
+            "height": 800
+          },
+          "small": {
+            "width": 1680,
+            "height": 400
+          }
+        }
+      }
+    },
+    "chapterCount": 116,
+    "volumeCount": 27,
+    "serialization": "Shounen Gangan",
+    "mangaType": "manga"
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/genres",
+        "related": "https://kitsu.io/api/edge/manga/66/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/categories",
+        "related": "https://kitsu.io/api/edge/manga/66/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/castings",
+        "related": "https://kitsu.io/api/edge/manga/66/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/installments",
+        "related": "https://kitsu.io/api/edge/manga/66/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/manga/66/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/manga/66/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/manga/66/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/characters",
+        "related": "https://kitsu.io/api/edge/manga/66/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/staff",
+        "related": "https://kitsu.io/api/edge/manga/66/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/productions",
+        "related": "https://kitsu.io/api/edge/manga/66/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/manga/66/quotes"
+      }
+    },
+    "chapters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/chapters",
+        "related": "https://kitsu.io/api/edge/manga/66/chapters"
+      }
+    },
+    "mangaCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/manga-characters",
+        "related": "https://kitsu.io/api/edge/manga/66/manga-characters"
+      }
+    },
+    "mangaStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/66/relationships/manga-staff",
+        "related": "https://kitsu.io/api/edge/manga/66/manga-staff"
+      }
+    }
+  }
+}

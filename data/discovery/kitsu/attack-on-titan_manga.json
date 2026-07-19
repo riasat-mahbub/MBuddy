@@ -1,0 +1,219 @@
+{
+  "id": "14916",
+  "type": "manga",
+  "links": {
+    "self": "https://kitsu.io/api/edge/manga/14916"
+  },
+  "attributes": {
+    "createdAt": "2013-12-18T13:59:39.232Z",
+    "updatedAt": "2026-07-19T18:00:58.420Z",
+    "slug": "shingeki-no-kyojin",
+    "synopsis": "A century ago, the grotesque giants known as Titans appeared and consumed all but a few thousand humans. The survivors took refuge behind giant walls. Today, the threat of the Titans is a distant memory, and a boy named Eren yearns to explore the world beyond Wall Maria. But what began as a childish dream will become an all-too-real nightmare when the Titans return and humanity is once again on the brink of extinction … Attack on Titan is the award-winning and New York Times-bestselling series that is the manga hit of the decade! Spawning the monster hit anime TV series of the same name, Attack on Titan has become a pop culture sensation. \n\n(Source: Kodansha Comics)\n\nVolume 3 contains the special story \"Rivai Heishichou\" (リヴァイ兵士長, Captain Levi).\nVolume 5 contains the side story \"Ilse no Techou\" (イルゼの手帳, Ilse's Notebook).",
+    "description": "A century ago, the grotesque giants known as Titans appeared and consumed all but a few thousand humans. The survivors took refuge behind giant walls. Today, the threat of the Titans is a distant memory, and a boy named Eren yearns to explore the world beyond Wall Maria. But what began as a childish dream will become an all-too-real nightmare when the Titans return and humanity is once again on the brink of extinction … Attack on Titan is the award-winning and New York Times-bestselling series that is the manga hit of the decade! Spawning the monster hit anime TV series of the same name, Attack on Titan has become a pop culture sensation. \n\n(Source: Kodansha Comics)\n\nVolume 3 contains the special story \"Rivai Heishichou\" (リヴァイ兵士長, Captain Levi).\nVolume 5 contains the side story \"Ilse no Techou\" (イルゼの手帳, Ilse's Notebook).",
+    "coverImageTopOffset": 112,
+    "titles": {
+      "ar": "العملاق المهاجم",
+      "en": "Attack on Titan",
+      "cs_cz": "Útok Titánů",
+      "en_jp": "Shingeki no Kyojin",
+      "es_es": "Ataque a los Titanes",
+      "fa_ir": "حمله به تایتان",
+      "fi_fi": "Titaanien sota",
+      "fr_fr": "L'Attaque des Titans",
+      "hr_hr": "Napad Titana",
+      "it_it": "L'attacco dei Giganti",
+      "ja_jp": "進撃の巨人",
+      "ko_kr": "진격의 거인",
+      "pt_br": "Ataque dos Titãs",
+      "ru_ru": "Атака на титанов",
+      "th_th": "ผ่าพิภพไททัน",
+      "tr_tr": "Titana Saldırı",
+      "vi_vn": "Đại Chiến Titan",
+      "zh_cn": "进击的巨人"
+    },
+    "canonicalTitle": "Attack on Titan",
+    "abbreviatedTitles": [
+      "L'attaque sur les titans",
+      "Атака титанов",
+      "ھێرش بۆ سەر زەبەلاحەكان",
+      "進擊的巨人",
+      "SNK",
+      "AOT",
+      "Ilse no Techou",
+      "Rivai Heishichou"
+    ],
+    "averageRating": "84.15",
+    "ratingFrequencies": {
+      "2": "4794",
+      "3": "74",
+      "4": "212",
+      "5": "63",
+      "6": "269",
+      "7": "62",
+      "8": "3880",
+      "9": "67",
+      "10": "635",
+      "11": "132",
+      "12": "1056",
+      "13": "212",
+      "14": "11120",
+      "15": "438",
+      "16": "4033",
+      "17": "843",
+      "18": "5182",
+      "19": "850",
+      "20": "49265"
+    },
+    "userCount": 147119,
+    "favoritesCount": 2506,
+    "startDate": "2009-09-09",
+    "endDate": "2021-04-09",
+    "nextRelease": null,
+    "popularityRank": 4,
+    "ratingRank": 31,
+    "ageRating": "R",
+    "ageRatingGuide": "Horror",
+    "subtype": "manga",
+    "status": "finished",
+    "tba": null,
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/manga/poster_images/14916/tiny.jpg",
+      "large": "https://media.kitsu.app/manga/poster_images/14916/large.jpg",
+      "small": "https://media.kitsu.app/manga/poster_images/14916/small.jpg",
+      "medium": "https://media.kitsu.app/manga/poster_images/14916/medium.jpg",
+      "original": "https://media.kitsu.app/manga/poster_images/14916/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": null,
+            "height": null
+          },
+          "large": {
+            "width": null,
+            "height": null
+          },
+          "small": {
+            "width": null,
+            "height": null
+          },
+          "medium": {
+            "width": null,
+            "height": null
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/manga/14916/cover_image/tiny-9b0f7553f256825bad445eacfa020d50.jpeg",
+      "large": "https://media.kitsu.app/manga/14916/cover_image/large-9644285255bd494e3bdeb3be58075a4c.jpeg",
+      "small": "https://media.kitsu.app/manga/14916/cover_image/small-e5382bae16d54986600649053103376a.jpeg",
+      "original": "https://media.kitsu.app/manga/14916/cover_image/57080aa97d2da3c366e90bc0972bf144.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 840,
+            "height": 200
+          },
+          "large": {
+            "width": 3360,
+            "height": 800
+          },
+          "small": {
+            "width": 1680,
+            "height": 400
+          }
+        }
+      }
+    },
+    "chapterCount": 141,
+    "volumeCount": 34,
+    "serialization": "Bessatsu Shounen Magazine",
+    "mangaType": "manga"
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/genres",
+        "related": "https://kitsu.io/api/edge/manga/14916/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/categories",
+        "related": "https://kitsu.io/api/edge/manga/14916/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/castings",
+        "related": "https://kitsu.io/api/edge/manga/14916/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/installments",
+        "related": "https://kitsu.io/api/edge/manga/14916/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/manga/14916/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/manga/14916/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/manga/14916/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/characters",
+        "related": "https://kitsu.io/api/edge/manga/14916/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/staff",
+        "related": "https://kitsu.io/api/edge/manga/14916/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/productions",
+        "related": "https://kitsu.io/api/edge/manga/14916/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/manga/14916/quotes"
+      }
+    },
+    "chapters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/chapters",
+        "related": "https://kitsu.io/api/edge/manga/14916/chapters"
+      }
+    },
+    "mangaCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/manga-characters",
+        "related": "https://kitsu.io/api/edge/manga/14916/manga-characters"
+      }
+    },
+    "mangaStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/14916/relationships/manga-staff",
+        "related": "https://kitsu.io/api/edge/manga/14916/manga-staff"
+      }
+    }
+  }
+}

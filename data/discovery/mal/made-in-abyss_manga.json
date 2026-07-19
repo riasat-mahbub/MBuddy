@@ -1,0 +1,231 @@
+{
+  "id": 91941,
+  "title": "Made in Abyss",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/3/161645.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/161645l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "Made in Abyss",
+    "ja": "メイドインアビス"
+  },
+  "start_date": "2012-10-20",
+  "synopsis": "The Abyss, a hole of unprecedented depth—one young girl and a robot brave its dangers to find the truth.\n\nThe town of Orth is a special one, as it is built around the edges of the massive Abyss, a wonder which has never been fully explored. Those who venture too far down never return, but those brave enough to traverse its territories are known as \"Cave Raiders\" and are heralded as legends. Within this town lives a young girl called Riko, the child of one of the most famous Cave Raiders of all time who disappeared on an expedition many years ago.\n\nOne day, Riko's life changes when she meets a strange robot called Reg, who seems to appear from within the Abyss. Believing this to be a sign from her mother stuck at the bottom of the Abyss, Riko descends into its depths with Reg, ready to confront all the dangers within it.\n\n[Written by MAL Rewrite]",
+  "mean": 8.71,
+  "rank": 68,
+  "popularity": 62,
+  "num_list_users": 185798,
+  "num_scoring_users": 60947,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "currently_publishing",
+  "genres": [
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 24,
+      "name": "Sci-Fi"
+    }
+  ],
+  "num_volumes": 0,
+  "num_chapters": 0,
+  "authors": [
+    {
+      "node": {
+        "id": 38670,
+        "first_name": "Akihito",
+        "last_name": "Tsukushi"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/161645.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/161645l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/161659.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/161659l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/4/197384.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/4/197384l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/4/200125.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/4/200125l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/204460.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/204460l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/220186.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/220186l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/253927.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/253927l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/292800.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/292800l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/4/292801.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/4/292801l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/292802.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/292802l.jpg"
+    }
+  ],
+  "background": "Made in Abyss ranked 13th in the 2018 Kono Manga ga Sugoi! for the Male Readers division. In 2018, the manga was nominated for the 11th Manga Taisho Award and placed eighth in the final ranking. It won the Excellence Award at the 52nd Japan Cartoonists Association Awards in 2023.\n\nThe series has been published in English by Seven Seas Entertainment since January 23, 2018. It has also been published in Mexico by Panini Comics since February 13, 2019; in Italian by J-POP since March 14, 2018; in Spain and Argentina by Editorial Ivrea since May 3, 2018, and May 18, 2018, respectively; in French by Ototo since May 18, 2018; in Brazilian Portuguese by NewPOP Editora since July 13, 2018; in German by Altraverse since June 21, 2018; in Polish by Kotori since September 14, 2018; and in Turkish by Bang! Çizgi since September 2019.",
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 130512,
+        "title": "Made in Abyss: Koushiki Anthology",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/236911.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/236911l.webp"
+        }
+      },
+      "relation_type": "other",
+      "relation_type_formatted": "Other"
+    }
+  ],
+  "recommendations": [
+    {
+      "node": {
+        "id": 100128,
+        "title": "Yakusoku no Neverland",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.webp"
+        }
+      },
+      "num_recommendations": 5
+    },
+    {
+      "node": {
+        "id": 117807,
+        "title": "Tate no Kuni",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/214947.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/214947l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 13,
+        "title": "One Piece",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253146.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253146l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 111745,
+        "title": "Tengoku Daimakyou",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/210308.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/210308l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 38,
+        "title": "+Anima",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/267791.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/267791l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 85781,
+        "title": "Dungeon Meshi",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/148949.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/148949l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 2,
+        "title": "Berserk",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 26,
+        "title": "Hunter x Hunter",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 1075,
+        "title": "7 Seeds",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/196607.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/196607l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 76573,
+        "title": "Asebi to Sora Sekai no Boukensha",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/138489.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/138489l.jpg"
+        }
+      },
+      "num_recommendations": 1
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 1103,
+        "name": "Web Comic Gamma"
+      }
+    }
+  ]
+}

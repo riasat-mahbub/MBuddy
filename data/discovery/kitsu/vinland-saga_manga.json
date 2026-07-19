@@ -1,0 +1,195 @@
+{
+  "id": "1456",
+  "type": "manga",
+  "links": {
+    "self": "https://kitsu.io/api/edge/manga/1456"
+  },
+  "attributes": {
+    "createdAt": "2013-12-18T13:49:26.209Z",
+    "updatedAt": "2026-07-19T18:00:58.420Z",
+    "slug": "vinland-saga",
+    "synopsis": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kill the band's leader, Askeladd, and avenge his father. Sustaining Thorfinn through his ordeal are his pride in his family and his dreams of a fertile westward land, a land without war or slavery … the land Leif called Vinland.\n\n(Source: Kodansha USA)\n\nNotes:\n- Won the Grand Prize at the Japan Media Arts Festival in 2009.\n- Winner of the 36th Kodansha Manga Award in the General category in 2012.",
+    "description": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kill the band's leader, Askeladd, and avenge his father. Sustaining Thorfinn through his ordeal are his pride in his family and his dreams of a fertile westward land, a land without war or slavery … the land Leif called Vinland.\n\n(Source: Kodansha USA)\n\nNotes:\n- Won the Grand Prize at the Japan Media Arts Festival in 2009.\n- Winner of the 36th Kodansha Manga Award in the General category in 2012.",
+    "coverImageTopOffset": 250,
+    "titles": {
+      "en": "Vinland Saga",
+      "en_jp": "Vinland Saga",
+      "ja_jp": "ヴィンランド・サガ"
+    },
+    "canonicalTitle": "Vinland Saga",
+    "abbreviatedTitles": [],
+    "averageRating": "83.77",
+    "ratingFrequencies": {
+      "2": "424",
+      "3": "4",
+      "4": "18",
+      "5": "1",
+      "6": "15",
+      "7": "2",
+      "8": "320",
+      "9": "9",
+      "10": "51",
+      "11": "8",
+      "12": "97",
+      "13": "13",
+      "14": "677",
+      "15": "45",
+      "16": "843",
+      "17": "204",
+      "18": "1477",
+      "19": "270",
+      "20": "3381"
+    },
+    "userCount": 23431,
+    "favoritesCount": 849,
+    "startDate": "2005-07-15",
+    "endDate": "2025-07-25",
+    "nextRelease": null,
+    "popularityRank": 43,
+    "ratingRank": 40,
+    "ageRating": "G",
+    "ageRatingGuide": null,
+    "subtype": "manga",
+    "status": "finished",
+    "tba": null,
+    "posterImage": {
+      "tiny": "https://media.kitsu.app/manga/poster_images/1456/tiny.jpg",
+      "large": "https://media.kitsu.app/manga/poster_images/1456/large.jpg",
+      "small": "https://media.kitsu.app/manga/poster_images/1456/small.jpg",
+      "medium": "https://media.kitsu.app/manga/poster_images/1456/medium.jpg",
+      "original": "https://media.kitsu.app/manga/poster_images/1456/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": 110,
+            "height": 156
+          },
+          "large": {
+            "width": 550,
+            "height": 780
+          },
+          "small": {
+            "width": 284,
+            "height": 402
+          },
+          "medium": {
+            "width": 390,
+            "height": 554
+          }
+        }
+      }
+    },
+    "coverImage": {
+      "tiny": "https://media.kitsu.app/manga/cover_images/1456/tiny.jpg",
+      "large": "https://media.kitsu.app/manga/cover_images/1456/large.jpg",
+      "small": "https://media.kitsu.app/manga/cover_images/1456/small.jpg",
+      "original": "https://media.kitsu.app/manga/cover_images/1456/original.jpg",
+      "meta": {
+        "dimensions": {
+          "tiny": {
+            "width": null,
+            "height": null
+          },
+          "large": {
+            "width": null,
+            "height": null
+          },
+          "small": {
+            "width": null,
+            "height": null
+          }
+        }
+      }
+    },
+    "chapterCount": 220,
+    "volumeCount": 29,
+    "serialization": "Afternoon",
+    "mangaType": "manga"
+  },
+  "relationships": {
+    "genres": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/genres",
+        "related": "https://kitsu.io/api/edge/manga/1456/genres"
+      }
+    },
+    "categories": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/categories",
+        "related": "https://kitsu.io/api/edge/manga/1456/categories"
+      }
+    },
+    "castings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/castings",
+        "related": "https://kitsu.io/api/edge/manga/1456/castings"
+      }
+    },
+    "installments": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/installments",
+        "related": "https://kitsu.io/api/edge/manga/1456/installments"
+      }
+    },
+    "mappings": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/mappings",
+        "related": "https://kitsu.io/api/edge/manga/1456/mappings"
+      }
+    },
+    "reviews": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/reviews",
+        "related": "https://kitsu.io/api/edge/manga/1456/reviews"
+      }
+    },
+    "mediaRelationships": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/media-relationships",
+        "related": "https://kitsu.io/api/edge/manga/1456/media-relationships"
+      }
+    },
+    "characters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/characters",
+        "related": "https://kitsu.io/api/edge/manga/1456/characters"
+      }
+    },
+    "staff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/staff",
+        "related": "https://kitsu.io/api/edge/manga/1456/staff"
+      }
+    },
+    "productions": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/productions",
+        "related": "https://kitsu.io/api/edge/manga/1456/productions"
+      }
+    },
+    "quotes": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/quotes",
+        "related": "https://kitsu.io/api/edge/manga/1456/quotes"
+      }
+    },
+    "chapters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/chapters",
+        "related": "https://kitsu.io/api/edge/manga/1456/chapters"
+      }
+    },
+    "mangaCharacters": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/manga-characters",
+        "related": "https://kitsu.io/api/edge/manga/1456/manga-characters"
+      }
+    },
+    "mangaStaff": {
+      "links": {
+        "self": "https://kitsu.io/api/edge/manga/1456/relationships/manga-staff",
+        "related": "https://kitsu.io/api/edge/manga/1456/manga-staff"
+      }
+    }
+  }
+}
