@@ -1,0 +1,26 @@
+# features/ index
+
+| ID | Name | Status | Tags |
+|----|------|--------|------|
+| 001 | [Discovery: Seed data retrieval](001-discovery-seed-data-retrieval.md) | OPEN | phase-0,discovery,scripts |
+| 002 | [Discovery: Parsing scripts](002-discovery-parsing-scripts.md) | OPEN | phase-0,discovery,scripts |
+| 003 | [Discovery: Field mapping + schema derivation](003-discovery-field-mapping-schema-derivation.md) | OPEN | phase-0,discovery,schema |
+| 004 | [Project scaffold + Docker Compose](004-project-scaffold-docker-compose.md) | OPEN | infrastructure,phase-1 |
+| 005 | [Manga schema + Alembic migrations](005-manga-schema-alembic-migrations.md) | OPEN | schema,phase-1,postgresql |
+| 006 | [AniList manga ingestion](006-anilist-manga-ingestion.md) | OPEN | ingestion,phase-1,anilist |
+| 007 | [Jikan manga ingestion](007-jikan-manga-ingestion.md) | OPEN | ingestion,phase-1,jikan,mal |
+| 008 | [MangaUpdates ingestion](008-mangaupdates-ingestion.md) | OPEN | ingestion,phase-1,mangaupdates |
+| 009 | [Manga entity resolution](009-manga-entity-resolution.md) | OPEN | entity-resolution,phase-1 |
+| 010 | [Manga LLM enrichment](010-manga-llm-enrichment.md) | OPEN | enrichment,phase-1,llm |
+| 011 | [Manga embeddings + pgvector](011-manga-embeddings-pgvector.md) | OPEN | embeddings,phase-1,pgvector |
+| 012 | [Manga API endpoints](012-manga-api-endpoints.md) | OPEN | api,phase-1,fastapi |
+| 013 | [Anime schema + migrations](013-anime-schema-migrations.md) | OPEN | schema,phase-2,postgresql |
+| 014 | [manami-project + Kometa ingestion](014-manami-project-kometa-ingestion.md) | OPEN | ingestion,phase-2,mapping |
+| 015 | [AniList anime ingestion](015-anilist-anime-ingestion.md) | OPEN | ingestion,phase-2,anilist |
+| 016 | [Jikan anime ingestion](016-jikan-anime-ingestion.md) | OPEN | ingestion,phase-2,jikan,mal |
+| 017 | [Anime entity resolution + enrichment + embeddings](017-anime-entity-resolution-enrichment-embeddings.md) | OPEN | entity-resolution,enrichment,embeddings,phase-2 |
+| 018 | [Cross-medium bridge](018-cross-medium-bridge.md) | OPEN | cross-medium,phase-3 |
+| 019 | [Unified search API](019-unified-search-api.md) | OPEN | api,phase-3,search |
+| 020 | [Simple WebUI](020-simple-webui.md) | OPEN | webui,phase-4,frontend |
+
+**OPEN:** 20  **CLOSED:** 0  **Total:** 20
