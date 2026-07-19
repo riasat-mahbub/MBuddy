@@ -7,6 +7,8 @@ from ingestion.parsers.parse_anilist import parse as parse_anilist
 from ingestion.parsers.parse_jikan import parse as parse_jikan
 from ingestion.parsers.parse_mangaupdates import parse as parse_mangaupdates
 from ingestion.parsers.parse_manami import parse as parse_manami
+from ingestion.parsers.parse_kitsu import parse as parse_kitsu
+from ingestion.parsers.parse_mal import parse as parse_mal
 
 
 DISCOVERY_DIR = Path("data/discovery")
@@ -55,6 +57,28 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
                 results["mangaupdates"] = f"ERROR: {e}"
         else:
             results["mangaupdates"] = "NOT_FOUND"
+
+    # Kitsu
+    kitsu_path = DISCOVERY_DIR / "kitsu" / f"{slug}_{medium}.json"
+    raw = load_json(kitsu_path)
+    if raw:
+        try:
+            results["kitsu"] = parse_kitsu(raw)
+        except Exception as e:
+            results["kitsu"] = f"ERROR: {e}"
+    else:
+        results["kitsu"] = "NOT_FOUND"
+
+    # MAL
+    mal_path = DISCOVERY_DIR / "mal" / f"{slug}_{medium}.json"
+    raw = load_json(mal_path)
+    if raw:
+        try:
+            results["mal"] = parse_mal(raw)
+        except Exception as e:
+            results["mal"] = f"ERROR: {e}"
+    else:
+        results["mal"] = "NOT_FOUND"
 
     return results
 
@@ -133,12 +157,16 @@ def main():
 
     # Print success/failure matrix
     print("\n=== Parser Success/Failure Matrix ===\n")
-    print(f"{'Entry':<30} {'AniList':<14} {'Jikan':<14} {'MangaUpdates':<14}")
-    print("-" * 72)
-    successes = {"anilist": 0, "jikan": 0, "mangaupdates": 0}
+    sources = ["anilist", "jikan", "mangaupdates", "kitsu", "mal"]
+    header = f"{'Entry':<30}"
+    for s in sources:
+        header += f" {s:<14}"
+    print(header)
+    print("-" * (30 + 15 * len(sources)))  # approximate
+    successes = {s: 0 for s in sources}
     for key, parsed in sorted(results.items()):
         row = f"{key:<30}"
-        for src in ["anilist", "jikan", "mangaupdates"]:
+        for src in sources:
             val = parsed.get(src)
             if isinstance(val, dict):
                 row += f" {'✓':<14}"

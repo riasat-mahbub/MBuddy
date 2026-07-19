@@ -6,6 +6,8 @@ from ingestion.fetch_anilist import AniListFetcher
 from ingestion.fetch_jikan import JikanFetcher
 from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.fetch_manami import ManamiFetcher
+from ingestion.fetch_kitsu import KitsuFetcher
+from ingestion.fetch_mal import MALFetcher
 
 logging.basicConfig(
     level=logging.INFO,
@@ -17,8 +19,8 @@ logger = logging.getLogger("fetch_seed_data")
 
 def fetch_all():
     fetchers = {}
-    results = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "manami": 0}
-    failures = {"anilist": 0, "jikan": 0, "mangaupdates": 0}
+    results = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "manami": 0, "kitsu": 0, "mal": 0}
+    failures = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "kitsu": 0, "mal": 0}
 
     # 1. AniList
     logger.info("=== Fetching from AniList ===")
@@ -84,6 +86,48 @@ def fetch_all():
         logger.info(f"  manami-project: {results['manami']} entries matched from {len(fetchers['manami'].data)} total")
     except Exception as e:
         logger.error(f"  manami-project failed: {e}")
+
+    # 5. Kitsu (via MAL ID lookup)
+    logger.info("=== Fetching from Kitsu ===")
+    try:
+        fetchers["kitsu"] = KitsuFetcher()
+        for slug, mal_id, media_type in get_mal_ids():
+            data = fetchers["kitsu"].fetch_by_mal_id(mal_id, media_type)
+            if data:
+                file_slug = f"{slug}_{media_type}"
+                fetchers["kitsu"].save_raw(file_slug, data)
+                results["kitsu"] += 1
+                logger.info(f"  ✓ {slug} ({media_type})")
+            else:
+                logger.info(f"  Trying title search for {slug} ({media_type})")
+                entry = next((e for e in SEED_ENTRIES if e.slug == slug and e.medium == media_type), None)
+                if entry:
+                    data = fetchers["kitsu"].search(entry.name, media_type)
+                    if data:
+                        file_slug = f"{slug}_{media_type}"
+                        fetchers["kitsu"].save_raw(file_slug, data)
+                        results["kitsu"] += 1
+                        logger.info(f"  ✓ {slug} ({media_type}) via title search")
+                    else:
+                        failures["kitsu"] += 1
+                        logger.warning(f"  ✗ {slug} ({media_type})")
+    except Exception as e:
+        logger.error(f"  Kitsu fetching failed: {e}")
+
+    # 6. MAL API v2
+    logger.info("=== Fetching from MAL API v2 ===")
+    try:
+        fetchers["mal"] = MALFetcher()
+        for slug, mal_id, media_type in get_mal_ids():
+            data = fetchers["mal"].fetch(slug, mal_id, media_type)
+            if data:
+                results["mal"] += 1
+                logger.info(f"  ✓ {slug} ({media_type})")
+            else:
+                failures["mal"] += 1
+                logger.warning(f"  ✗ {slug} ({media_type})")
+    except Exception as e:
+        logger.error(f"  MAL fetching failed: {e}")
 
     # Summary
     logger.info("=" * 40)
