@@ -9,13 +9,10 @@ from ingestion.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 from ingestion.fetch_mal import MALAnimeFetcher, MALMangaFetcher
 from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.fetch_manami import ManamiFetcher
+from ingestion.logging_config import setup_stdout_logging
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
-    datefmt="%H:%M:%S",
-)
-logger = logging.getLogger("dataset_seed")
+logger = setup_stdout_logging()
+_output_dir = "data/discovery"
 
 
 FETCHER_MAP = {
@@ -26,12 +23,15 @@ FETCHER_MAP = {
 }
 
 
+def _fetcher(source: str, medium: str, **kwargs):
+    cls = FETCHER_MAP[source].get(medium)
+    if cls is None:
+        return None
+    return cls(data_dir=_output_dir, **kwargs)
+
+
 def seed_anilist(medium: str, entries: list = None):
-    cls = FETCHER_MAP["anilist"].get(medium)
-    if not cls:
-        logger.error(f"No AniList fetcher for medium '{medium}'")
-        return 0, 0
-    fetcher = cls()
+    fetcher = _fetcher("anilist", medium)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -61,11 +61,7 @@ def seed_anilist(medium: str, entries: list = None):
 
 
 async def seed_anilist_async(medium: str, entries: list = None):
-    cls = FETCHER_MAP["anilist"].get(medium)
-    if not cls:
-        logger.error(f"No AniList fetcher for medium '{medium}'")
-        return 0, 0
-    fetcher = cls(async_mode=True)
+    fetcher = _fetcher("anilist", medium, async_mode=True)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -84,11 +80,7 @@ async def seed_anilist_async(medium: str, entries: list = None):
 
 
 def seed_kitsu(medium: str, entries: list = None):
-    cls = FETCHER_MAP["kitsu"].get(medium)
-    if not cls:
-        logger.error(f"No Kitsu fetcher for medium '{medium}'")
-        return 0, 0
-    fetcher = cls()
+    fetcher = _fetcher("kitsu", medium)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -108,11 +100,9 @@ def seed_kitsu(medium: str, entries: list = None):
 
 
 async def seed_kitsu_async(medium: str, entries: list = None):
-    cls = FETCHER_MAP["kitsu"].get(medium)
-    if not cls:
-        logger.error(f"No Kitsu fetcher for medium '{medium}'")
+    fetcher = _fetcher("kitsu", medium, async_mode=True)
+    if not fetcher:
         return 0, 0
-    fetcher = cls(async_mode=True)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -131,11 +121,7 @@ async def seed_kitsu_async(medium: str, entries: list = None):
 
 
 def seed_mal(medium: str, client_id: str, entries: list = None):
-    cls = FETCHER_MAP["mal"].get(medium)
-    if not cls:
-        logger.error(f"No MAL fetcher for medium '{medium}'")
-        return 0, 0
-    fetcher = cls(client_id=client_id)
+    fetcher = _fetcher("mal", medium, client_id=client_id)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -155,7 +141,7 @@ def seed_mal(medium: str, client_id: str, entries: list = None):
 
 
 def seed_mangaupdates(entries: list = None):
-    fetcher = MangaUpdatesFetcher()
+    fetcher = MangaUpdatesFetcher(data_dir=_output_dir)
     entries = entries or SEED_ENTRIES
     success = 0
     fail = 0
@@ -225,7 +211,13 @@ def main():
                         help="Medium to fetch (required for multi-medium sources)")
     parser.add_argument("--client-id", default=None,
                         help="MAL API v2 client ID (required for mal)")
+    parser.add_argument("--sweep-dir", default=None,
+                        help="Output directory (default: data/discovery for seed, data/full for build)")
     args = parser.parse_args()
+
+    global _output_dir
+    if args.sweep_dir:
+        _output_dir = args.sweep_dir
 
     if args.source == "all":
         seed_all(client_id=args.client_id)

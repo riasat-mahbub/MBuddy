@@ -3,113 +3,52 @@ import logging
 import sys
 
 from ingestion.seed_entries import SEED_ENTRIES
-from ingestion.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
-from ingestion.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
-from ingestion.fetch_mal import MALAnimeFetcher, MALMangaFetcher
-from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
+from ingestion.logging_config import setup_stdout_logging
+from ingestion.orchestrator import FetchOrchestrator
 
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s [%(name)s] %(levelname)s: %(message)s",
-    datefmt="%H:%M:%S",
-)
-logger = logging.getLogger("build_dataset")
+logger = setup_stdout_logging()
 
 
-FETCHER_CLASSES = {
-    "anilist": {"anime": AniListAnimeFetcher, "manga": AniListMangaFetcher},
-    "kitsu": {"anime": KitsuAnimeFetcher, "manga": KitsuMangaFetcher},
-    "mal": {"anime": MALAnimeFetcher, "manga": MALMangaFetcher},
-    "mangaupdates": {"manga": MangaUpdatesFetcher},
-}
+def build_medium(
+    medium: str,
+    sources: list[str],
+    client_id: str | None = None,
+    entries: list | None = None,
+    skip_existing: bool = True,
+    output_dir: str = "data/full",
+    resume: bool = False,
+) -> dict:
+    orch = FetchOrchestrator(
+        medium=medium,
+        sources=sources,
+        output_dir=output_dir,
+        client_id=client_id,
+        entries=entries or SEED_ENTRIES,
+        resume=resume,
+    )
+    return orch.run()
 
 
-def _entry_id(entry, source: str) -> int | str | None:
-    if source == "anilist":
-        return entry.anilist_id
-    if source == "kitsu":
-        return entry.kitsu_id
-    if source == "mal":
-        return entry.mal_id
-    if source == "mangaupdates":
-        return entry.mangaupdates_title
-    return None
-
-
-def build_medium(medium: str, sources: list[str], client_id: str = None,
-                 entries: list = None, skip_existing: bool = True) -> dict:
-    entries = entries or SEED_ENTRIES
-    results = {}
-    for source in sources:
-        cls_map = FETCHER_CLASSES.get(source)
-        if not cls_map or medium not in cls_map:
-            logger.warning(f"No fetcher for {source}/{medium}")
-            continue
-        cls = cls_map[medium]
-        kwargs = {}
-        if source == "mal":
-            if not client_id:
-                logger.error("--client-id required for mal")
-                continue
-            kwargs["client_id"] = client_id
-        fetcher = cls(**kwargs)
-        success = 0
-        fail = 0
-        for entry in entries:
-            if entry.medium != medium:
-                continue
-            eid = _entry_id(entry, source)
-            if eid is None:
-                continue
-            if skip_existing and fetcher.exists(entry.slug):
-                continue
-            data = fetcher.fetch(entry.slug, eid)
-            if data:
-                success += 1
-            else:
-                fail += 1
-        fetcher.client.close()
-        results[source] = {"success": success, "fail": fail}
-        logger.info(f"  {source}/{medium}: {success} ok, {fail} failed")
-    return results
-
-
-async def build_medium_async(medium: str, sources: list[str], client_id: str = None,
-                              entries: list = None, skip_existing: bool = True) -> dict:
-    entries = entries or SEED_ENTRIES
-    results = {}
-    for source in sources:
-        cls_map = FETCHER_CLASSES.get(source)
-        if not cls_map or medium not in cls_map:
-            logger.warning(f"No fetcher for {source}/{medium}")
-            continue
-        cls = cls_map[medium]
-        kwargs = {"async_mode": True}
-        if source == "mal":
-            if not client_id:
-                logger.error("--client-id required for mal")
-                continue
-            kwargs["client_id"] = client_id
-        fetcher = cls(**kwargs)
-        success = 0
-        fail = 0
-        for entry in entries:
-            if entry.medium != medium:
-                continue
-            eid = _entry_id(entry, source)
-            if eid is None:
-                continue
-            if skip_existing and fetcher.exists(entry.slug):
-                continue
-            data = await fetcher.afetch(entry.slug, eid)
-            if data:
-                success += 1
-            else:
-                fail += 1
-        await fetcher.client.aclose()
-        results[source] = {"success": success, "fail": fail}
-        logger.info(f"  {source}/{medium}: {success} ok, {fail} failed")
-    return results
+async def build_medium_async(
+    medium: str,
+    sources: list[str],
+    client_id: str | None = None,
+    entries: list | None = None,
+    skip_existing: bool = True,
+    output_dir: str = "data/full",
+    resume: bool = False,
+    concurrency: int = 1,
+) -> dict:
+    orch = FetchOrchestrator(
+        medium=medium,
+        sources=sources,
+        output_dir=output_dir,
+        client_id=client_id,
+        entries=entries or SEED_ENTRIES,
+        resume=resume,
+        concurrency=concurrency,
+    )
+    return await orch.arun()
 
 
 def main():
@@ -123,28 +62,37 @@ def main():
     parser.add_argument("--async", dest="use_async", action="store_true",
                         help="Use async fetchers")
     parser.add_argument("--no-skip", dest="skip_existing", action="store_false",
-                        help="Re-fetch even if file exists")
+                        help="Re-fetch even if file exists (ignored with --resume)")
+    parser.add_argument("--output-dir", default="data/full",
+                        help="Output directory (default: data/full)")
+    parser.add_argument("--resume", action="store_true",
+                        help="Resume from last checkpoint (retries all failed entries)")
+    parser.add_argument("--concurrency", type=int, default=1,
+                        help="Max concurrent fetches per source (async only, default: 1)")
     args = parser.parse_args()
 
     sources = [s.strip() for s in args.sources.split(",")]
-    if args.use_async:
-        results = asyncio.run(build_medium_async(
-            args.medium, sources, client_id=args.client_id,
-            skip_existing=args.skip_existing,
-        ))
-    else:
-        results = build_medium(
-            args.medium, sources, client_id=args.client_id,
-            skip_existing=args.skip_existing,
-        )
 
-    total_s = sum(r["success"] for r in results.values())
-    total_f = sum(r["fail"] for r in results.values())
+    kwargs = dict(
+        medium=args.medium,
+        sources=sources,
+        client_id=args.client_id,
+        output_dir=args.output_dir,
+        resume=args.resume,
+    )
+
+    if args.use_async:
+        results = asyncio.run(build_medium_async(**kwargs, concurrency=args.concurrency))
+    else:
+        results = build_medium(**kwargs)
+
+    total_s = sum(s["completed"] for s in results.values())
+    total_f = sum(s["failed"] for s in results.values())
     print(f"\n{'='*50}")
     print(f"Dataset build complete for {args.medium}")
     print(f"Total: {total_s} ok, {total_f} failed")
-    for src, r in results.items():
-        print(f"  {src}: {r['success']}/{r['success'] + r['fail']}")
+    for src, s in results.items():
+        print(f"  {src}: {s['completed']}/{s['total']} ({s['failed']} failed, {s['pending']} pending)")
 
 
 if __name__ == "__main__":
