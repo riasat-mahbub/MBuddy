@@ -1,0 +1,2284 @@
+{
+  "id": 154587,
+  "idMal": 52991,
+  "title": {
+    "romaji": "Sousou no Frieren",
+    "english": "Frieren: Beyond Journey’s End",
+    "native": "葬送のフリーレン"
+  },
+  "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…\n<br><br>\n(Source: Crunchyroll)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "FALL",
+  "seasonYear": 2023,
+  "episodes": 28,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "tags": [
+    {
+      "name": "Travel",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Magic",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Elf",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 83,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Medieval",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kuudere",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Iyashikei",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shounen",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Foreign",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Asexual",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rural",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 58,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Aromantic",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dungeon",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Episodic",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rotoscoping",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Religion",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Snowscape",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "CGI",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Spearplay",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Food",
+      "rank": 41,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dragons",
+      "rank": 38,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Horticulture",
+      "rank": 36,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 91,
+  "meanScore": 91,
+  "popularity": 461093,
+  "favourites": 54482,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
+    "color": "#bbf1a1"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/154587-ivXNJ23SM1xB.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Toho",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "MADHOUSE",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Shogakukan",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Nippon Television Network",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Shogakukan-Shueisha Productions",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Aniplex",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Dentsu",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Producer (English)",
+        "node": {
+          "id": 95472,
+          "name": {
+            "full": "Colleen Clinkenbeard"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95472-fznpewUW95vm.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (French)",
+        "node": {
+          "id": 96613,
+          "name": {
+            "full": "Brigitte Lecordier"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96613-IaW0mZBRchVu.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 4, 13, 17)",
+        "node": {
+          "id": 100812,
+          "name": {
+            "full": "Yoshiaki Kawajiri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100812-1ZrgDInanSvE.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 15)",
+        "node": {
+          "id": 100921,
+          "name": {
+            "full": "Morio Asaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100921-Sd0rSsSxxzpW.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 25)",
+        "node": {
+          "id": 101187,
+          "name": {
+            "full": "Takahiro Yoshimatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101187-r707iYOUsA1n.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 13, 18, 22)",
+        "node": {
+          "id": 101548,
+          "name": {
+            "full": "Tetsuya Kumagai"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 101729,
+          "name": {
+            "full": "Jad Saxton"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101729-tga5Umgm17Mj.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 6)",
+        "node": {
+          "id": 101801,
+          "name": {
+            "full": "Yutaka Nakamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101801-416ksCeKNeKY.png"
+          }
+        }
+      },
+      {
+        "role": "Animation (ED1)",
+        "node": {
+          "id": 102136,
+          "name": {
+            "full": "Kou Yoshinari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102136-UJ0xV3z3dgOp.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, OP2, eps 1, 3)",
+        "node": {
+          "id": 102136,
+          "name": {
+            "full": "Kou Yoshinari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102136-UJ0xV3z3dgOp.jpg"
+          }
+        }
+      },
+      {
+        "role": "Production Committee",
+        "node": {
+          "id": 102500,
+          "name": {
+            "full": "Toshio Nakatani"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102500-iT6NooUatisY.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 16)",
+        "node": {
+          "id": 103251,
+          "name": {
+            "full": "Kyouko Yufu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103251-NtyK9PjWSfJg.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 4, 6)",
+        "node": {
+          "id": 103979,
+          "name": {
+            "full": "Hironori Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Mixing (English)",
+        "node": {
+          "id": 104093,
+          "name": {
+            "full": "Gino Palencia"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "In-Between Animation (ep 7)",
+        "node": {
+          "id": 104448,
+          "name": {
+            "full": "Takeshi Ookoshi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 20)",
+        "node": {
+          "id": 104500,
+          "name": {
+            "full": "Kenichi Umemoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, OP2, eps 1, 2, 4-6, 9, 15, 21, 25, 27)",
+        "node": {
+          "id": 107357,
+          "name": {
+            "full": "Toshiyuki Satou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107357-96PgjYcdwBFt.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 19)",
+        "node": {
+          "id": 107845,
+          "name": {
+            "full": "Kazuo Takigawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 6, 9)",
+        "node": {
+          "id": 112047,
+          "name": {
+            "full": "Tatsuya Yoshihara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n112047-9NkVYZai62wg.png"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 112991,
+          "name": {
+            "full": "Sawako Takagi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1)",
+        "node": {
+          "id": 112999,
+          "name": {
+            "full": "Yuu Yamashita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n112999-3wodDW9REZlG.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 6, 9, 20, 27)",
+        "node": {
+          "id": 114902,
+          "name": {
+            "full": "Tsutomu Miyazawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/114902-85DTt5nX6upp.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 6)",
+        "node": {
+          "id": 114914,
+          "name": {
+            "full": "Shingo Yamashita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n114914-aZHfx54YFvVl.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 3)",
+        "node": {
+          "id": 118415,
+          "name": {
+            "full": "Mai Toda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118415-iHxJPiVPsAez.jpg"
+          }
+        }
+      },
+      {
+        "role": "Design Works",
+        "node": {
+          "id": 118415,
+          "name": {
+            "full": "Mai Toda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118415-iHxJPiVPsAez.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 112215,
+            "name": {
+              "full": "Atsumi Tanezaki"
+            }
+          },
+          {
+            "id": 119697,
+            "name": {
+              "full": "Mallorie Rodak"
+            }
+          },
+          {
+            "id": 116893,
+            "name": {
+              "full": "Marie Nonnenmacher"
+            }
+          },
+          {
+            "id": 185758,
+            "name": {
+              "full": "Jacque Souza"
+            }
+          },
+          {
+            "id": 182231,
+            "name": {
+              "full": "Erika Ugalde"
+            }
+          },
+          {
+            "id": 140688,
+            "name": {
+              "full": "Julia Casper"
+            }
+          },
+          {
+            "id": 153465,
+            "name": {
+              "full": "Martina Felli"
+            }
+          },
+          {
+            "id": 324686,
+            "name": {
+              "full": "Sansanee Tinkeeradit"
+            }
+          },
+          {
+            "id": 335253,
+            "name": {
+              "full": "Haniya Raisha"
+            }
+          },
+          {
+            "id": 165900,
+            "name": {
+              "full": "Ji-Hyun Lee"
+            }
+          }
+        ],
+        "node": {
+          "id": 176754,
+          "name": {
+            "full": "Frieren"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png"
+          },
+          "description": "Frieren is the protagonist of _Sousou no Frieren_ and [Fern](https://anilist.co/character/183965)'s master. She was the Mage of the Hero Party and traveled alongside Hero [Himmel](https://anilist.co/character/184311/Himmel), Warrior [Eisen](https://anilist.co/character/184312/Eisen), and Priest [Heiter](https://anilist.co/character/184310/Heiter) in a 10-year journey to defeat the Demon King. \n\nShe was a magic prodigy at a young age, with an impressive quantity of mana, which caught the interest of [Flamme](https://anilist.co/character/219733/Flamme), a human wizard who taught her everything there is to know about magic and mana control until she passed away. Frieren persists in collecting magic knowledge no matter how trivial it may be."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 124390,
+            "name": {
+              "full": "Kana Ichinose"
+            }
+          },
+          {
+            "id": 120733,
+            "name": {
+              "full": "Jill Harris"
+            }
+          },
+          {
+            "id": 317908,
+            "name": {
+              "full": "Jehanne Thellier"
+            }
+          },
+          {
+            "id": 251138,
+            "name": {
+              "full": "Maria Clara Rosis"
+            }
+          },
+          {
+            "id": 234058,
+            "name": {
+              "full": "Azucena Estrada"
+            }
+          },
+          {
+            "id": 136572,
+            "name": {
+              "full": "Linda Fölster"
+            }
+          },
+          {
+            "id": 172670,
+            "name": {
+              "full": "Agnese Marteddu"
+            }
+          },
+          {
+            "id": 324682,
+            "name": {
+              "full": "Chutikan Bangdaeng"
+            }
+          },
+          {
+            "id": 334181,
+            "name": {
+              "full": "Hana Triana"
+            }
+          },
+          {
+            "id": 350481,
+            "name": {
+              "full": "Yeong Yu"
+            }
+          }
+        ],
+        "node": {
+          "id": 183965,
+          "name": {
+            "full": "Fern"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b183965-uGFohBjlFoTp.png"
+          },
+          "description": "Fern is the young mage apprentice of [Frieren](https://anilist.co/character/176754/Frieren) and accompanies her as a member of her party. She is an orphaned war refugee originally from the Southern Lands, later adopted by  [Heiter](https://anilist.co/character/184310/Heiter) and placed under Frieren's care."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95236,
+            "name": {
+              "full": "Hiroki Touchi"
+            }
+          },
+          {
+            "id": 95039,
+            "name": {
+              "full": "Jason Douglas"
+            }
+          },
+          {
+            "id": 155419,
+            "name": {
+              "full": "Bruno Méyère"
+            }
+          },
+          {
+            "id": 188188,
+            "name": {
+              "full": "Ettore Zuim"
+            }
+          },
+          {
+            "id": 116355,
+            "name": {
+              "full": "Carlo Vázquez"
+            }
+          },
+          {
+            "id": 136567,
+            "name": {
+              "full": "Jens Wendland"
+            }
+          },
+          {
+            "id": 95781,
+            "name": {
+              "full": "Massimo De Ambrosis"
+            }
+          },
+          {
+            "id": 324684,
+            "name": {
+              "full": "Rujira Khajeecharoen"
+            }
+          },
+          {
+            "id": 334178,
+            "name": {
+              "full": "Agathon Hafi"
+            }
+          },
+          {
+            "id": 109777,
+            "name": {
+              "full": "Sang-Hyeon Eom"
+            }
+          }
+        ],
+        "node": {
+          "id": 184310,
+          "name": {
+            "full": "Heiter"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184310-tiXvrq4FINXP.jpg"
+          },
+          "description": "A priest who is a part of the Hero's party. He later took care of [Fern](https://anilist.co/character/183965/Fern) until [Frieren](https://anilist.co/character/176754/Frieren) arrived."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95270,
+            "name": {
+              "full": "Nobuhiko Okamoto"
+            }
+          },
+          {
+            "id": 119609,
+            "name": {
+              "full": "Clifford Chapin"
+            }
+          },
+          {
+            "id": 313017,
+            "name": {
+              "full": "Philippe Ariotti"
+            }
+          },
+          {
+            "id": 312169,
+            "name": {
+              "full": "Yoann Borg"
+            }
+          },
+          {
+            "id": 102351,
+            "name": {
+              "full": "Gilberto Baroli"
+            }
+          },
+          {
+            "id": 141356,
+            "name": {
+              "full": "Alexander Vestri"
+            }
+          },
+          {
+            "id": 182216,
+            "name": {
+              "full": "Miguel Ángel Leal "
+            }
+          },
+          {
+            "id": 175310,
+            "name": {
+              "full": "Alexander Merbeth"
+            }
+          },
+          {
+            "id": 115092,
+            "name": {
+              "full": "Manuel Meli"
+            }
+          },
+          {
+            "id": 324685,
+            "name": {
+              "full": "Kittitorn Pankokgruad"
+            }
+          },
+          {
+            "id": 331783,
+            "name": {
+              "full": "Amar Saifullah"
+            }
+          },
+          {
+            "id": 174634,
+            "name": {
+              "full": "Gianni Giuliano"
+            }
+          },
+          {
+            "id": 109853,
+            "name": {
+              "full": "Yong-U Sin"
+            }
+          }
+        ],
+        "node": {
+          "id": 184311,
+          "name": {
+            "full": "Himmel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
+          },
+          "description": "Hero and Leader of the party that defeated the Demon King, and a self-proclaimed handsome narcissist. He cares about his friends and can't help but help those in need. He had a great influence on [Frieren](https://anilist.co/character/176754/Frieren), with whom he had adventures for 10 years.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95926,
+            "name": {
+              "full": "Youji Ueda"
+            }
+          },
+          {
+            "id": 116333,
+            "name": {
+              "full": "Chris Guerrero"
+            }
+          },
+          {
+            "id": 272261,
+            "name": {
+              "full": "Laurent Blanpain"
+            }
+          },
+          {
+            "id": 285932,
+            "name": {
+              "full": "Sérgio Fortuna"
+            }
+          },
+          {
+            "id": 184299,
+            "name": {
+              "full": "Raúl Solo"
+            }
+          },
+          {
+            "id": 262963,
+            "name": {
+              "full": "Bojan Havic"
+            }
+          },
+          {
+            "id": 157834,
+            "name": {
+              "full": "Dario Oppido"
+            }
+          },
+          {
+            "id": 324683,
+            "name": {
+              "full": "Ekachai Pongsamai"
+            }
+          },
+          {
+            "id": 331785,
+            "name": {
+              "full": "Toto Warsito"
+            }
+          },
+          {
+            "id": 109863,
+            "name": {
+              "full": "Beom-Gi Hong"
+            }
+          }
+        ],
+        "node": {
+          "id": 184312,
+          "name": {
+            "full": "Eisen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184312-kxd5H6iOHIq4.png"
+          },
+          "description": "Dwarf warrior who was a part of the Hero's party, later became a mentor to [Stark](https://anilist.co/character/184313/Stark)."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 133507,
+            "name": {
+              "full": "Chiaki Kobayashi"
+            }
+          },
+          {
+            "id": 148764,
+            "name": {
+              "full": "Jordan Dash Cruz"
+            }
+          },
+          {
+            "id": 284906,
+            "name": {
+              "full": "Lucas Miagusuku"
+            }
+          },
+          {
+            "id": 184117,
+            "name": {
+              "full": "Eduardo Martínez"
+            }
+          },
+          {
+            "id": 139165,
+            "name": {
+              "full": "Janek Schächter"
+            }
+          },
+          {
+            "id": 186719,
+            "name": {
+              "full": "Kelyan Blanc"
+            }
+          },
+          {
+            "id": 259702,
+            "name": {
+              "full": "Tito Marteddu"
+            }
+          },
+          {
+            "id": 115100,
+            "name": {
+              "full": "Arisa Kiyoto"
+            }
+          },
+          {
+            "id": 320413,
+            "name": {
+              "full": "Pipat Boonsittilers"
+            }
+          },
+          {
+            "id": 95414,
+            "name": {
+              "full": "Brittney Karbowski"
+            }
+          },
+          {
+            "id": 335254,
+            "name": {
+              "full": "Emir Bayhaqi"
+            }
+          },
+          {
+            "id": 391018,
+            "name": {
+              "full": "Sin-U Kim"
+            }
+          },
+          {
+            "id": 139151,
+            "name": {
+              "full": "Sae-Byeok Lee"
+            }
+          }
+        ],
+        "node": {
+          "id": 184313,
+          "name": {
+            "full": "Stark"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg"
+          },
+          "description": "Stark is a warrior who fights alongside [Frieren](https://anilist.co/character/176754/Frieren) and [Fern](https://anilist.co/character/183965/Fern). After his village was attacked by demons, he fled and became [Eisen](https://anilist.co/character/184312/Eisen)'s apprentice. At Eisen's instruction, he joined Frieren's party as their vanguard."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95513,
+            "name": {
+              "full": "Yuuichi Nakamura"
+            }
+          },
+          {
+            "id": 182622,
+            "name": {
+              "full": "Mauro Horta"
+            }
+          },
+          {
+            "id": 151445,
+            "name": {
+              "full": "Natsumi Kawaida"
+            }
+          },
+          {
+            "id": 319621,
+            "name": {
+              "full": "Malte Meibauer"
+            }
+          },
+          {
+            "id": 117629,
+            "name": {
+              "full": "Christopher Wehkamp"
+            }
+          },
+          {
+            "id": 184128,
+            "name": {
+              "full": "Enzo Dannemann"
+            }
+          },
+          {
+            "id": 339822,
+            "name": {
+              "full": "Hardi Dian Anto"
+            }
+          },
+          {
+            "id": 175399,
+            "name": {
+              "full": "Emanuele Ruzza"
+            }
+          },
+          {
+            "id": 294693,
+            "name": {
+              "full": "Emanuele Suarez"
+            }
+          },
+          {
+            "id": 109919,
+            "name": {
+              "full": "Seong-Tae Park"
+            }
+          }
+        ],
+        "node": {
+          "id": 205177,
+          "name": {
+            "full": "Sein"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b205177-hLV4nVQjoBIC.png"
+          },
+          "description": "Sein is a Priest from a small village in the Alt Woods. After [Frieren](https://anilist.co/character/176754/Frieren) spotted his talent, he joined her group for a period of time with the goal of reuniting with his childhood friend Gorilla."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 101996,
+            "name": {
+              "full": "Ayana Taketatsu"
+            }
+          },
+          {
+            "id": 210371,
+            "name": {
+              "full": "Corey Pettit"
+            }
+          },
+          {
+            "id": 193984,
+            "name": {
+              "full": "Luísa Horta"
+            }
+          },
+          {
+            "id": 104886,
+            "name": {
+              "full": "Nathalie Bienaimé"
+            }
+          },
+          {
+            "id": 277265,
+            "name": {
+              "full": "Federica Russello"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 371899,
+            "name": {
+              "full": "Mi Jang"
+            }
+          }
+        ],
+        "node": {
+          "id": 219110,
+          "name": {
+            "full": "Aura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219110-LEB5T4oG0gel.png"
+          },
+          "description": "Aura is one of the Seven Sages of Destruction directly serving the Demon King. \n\n~!She later was killed by [Frieren](https://anilist.co/character/176754/Frieren) after being commanded to kill herself using her own Auserlese.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95160,
+            "name": {
+              "full": "Takehito Koyasu"
+            }
+          },
+          {
+            "id": 100069,
+            "name": {
+              "full": "Hermes Baroli"
+            }
+          },
+          {
+            "id": 175397,
+            "name": {
+              "full": "Stefano Broccoletti"
+            }
+          },
+          {
+            "id": 143814,
+            "name": {
+              "full": "Stefan Brönneke"
+            }
+          },
+          {
+            "id": 100361,
+            "name": {
+              "full": "Orion Pitts"
+            }
+          }
+        ],
+        "node": {
+          "id": 219732,
+          "name": {
+            "full": "Kraft"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219732-GKmSY9oTm6cR.jpg"
+          },
+          "description": "He is an elf that Frieren's group meets in a cabin in the mountains. He's a monk and believed to be the last elf alive until meeting Frieren."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95100,
+            "name": {
+              "full": "Atsuko Tanaka"
+            }
+          },
+          {
+            "id": 100999,
+            "name": {
+              "full": "Pascale Chemin"
+            }
+          },
+          {
+            "id": 195618,
+            "name": {
+              "full": "Alexandra Vicencio"
+            }
+          },
+          {
+            "id": 143795,
+            "name": {
+              "full": "Jennifer Böttcher"
+            }
+          },
+          {
+            "id": 265401,
+            "name": {
+              "full": "Erica Kou"
+            }
+          },
+          {
+            "id": 175398,
+            "name": {
+              "full": "Serena Sigismondo"
+            }
+          },
+          {
+            "id": 95511,
+            "name": {
+              "full": "Lydia Mackay"
+            }
+          },
+          {
+            "id": 331792,
+            "name": {
+              "full": "Prinka Ashilla"
+            }
+          },
+          {
+            "id": 391138,
+            "name": {
+              "full": "Hyeon-Jeong Jo"
+            }
+          }
+        ],
+        "node": {
+          "id": 219733,
+          "name": {
+            "full": "Flamme"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219733-FgXseEhMdDE9.png"
+          },
+          "description": "She lived a millennium before the story and was [Frieren](https://anilist.co/character/176754/Frieren)'s teacher."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95655,
+            "name": {
+              "full": "Mariya Ise"
+            }
+          },
+          {
+            "id": 199394,
+            "name": {
+              "full": "Paola Molinari"
+            }
+          },
+          {
+            "id": 331777,
+            "name": {
+              "full": "Anissa Anggraeni"
+            }
+          },
+          {
+            "id": 138554,
+            "name": {
+              "full": "Jenny Maria Meyer"
+            }
+          },
+          {
+            "id": 105292,
+            "name": {
+              "full": "Anastasia Muñoz"
+            }
+          },
+          {
+            "id": 232593,
+            "name": {
+              "full": "Mattea Serpelloni"
+            }
+          },
+          {
+            "id": 139040,
+            "name": {
+              "full": "Hye-Won Jeong"
+            }
+          }
+        ],
+        "node": {
+          "id": 219734,
+          "name": {
+            "full": "Serie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219734-aS4UMAb16DGd.jpg"
+          },
+          "description": "An elven mage who is said to possess knowledge about nearly every magic that exists. She was Flamme's master. She founded the Continental Magic Association around 20 years before Himmel's death. First-class mages get the privilege of meeting her and can ask for any magic they desire."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118602,
+            "name": {
+              "full": "Reina Ueda"
+            }
+          },
+          {
+            "id": 321364,
+            "name": {
+              "full": "Fernanda Ferrer"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 95313,
+            "name": {
+              "full": "Caitlin Glass"
+            }
+          },
+          {
+            "id": 233513,
+            "name": {
+              "full": "Valentina De Marchi"
+            }
+          },
+          {
+            "id": 139152,
+            "name": {
+              "full": "Ga-Ryeong Kim"
+            }
+          }
+        ],
+        "node": {
+          "id": 246054,
+          "name": {
+            "full": "Methode"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246054-TKwFFWVGISUd.png"
+          },
+          "description": "A mage that can use restraint and mental manipulation magic. Good at detecting mana and can use simple recovery magic."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102242,
+            "name": {
+              "full": "Tarusuke Shingaki"
+            }
+          },
+          {
+            "id": 179920,
+            "name": {
+              "full": "Rodolfo Novaes"
+            }
+          },
+          {
+            "id": 114283,
+            "name": {
+              "full": "Aaron Roberts"
+            }
+          },
+          {
+            "id": 154419,
+            "name": {
+              "full": "Andrea Lavagnino"
+            }
+          },
+          {
+            "id": 235419,
+            "name": {
+              "full": "Seung-Gon Ryu"
+            }
+          }
+        ],
+        "node": {
+          "id": 246055,
+          "name": {
+            "full": "Genau"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246055-3eoVNiZu3bTy.png"
+          },
+          "description": "First-class mage who was a proctor for the first examination."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118738,
+            "name": {
+              "full": "Shizuka Ishigami"
+            }
+          },
+          {
+            "id": 254216,
+            "name": {
+              "full": "Colombina Rivas"
+            }
+          },
+          {
+            "id": 207067,
+            "name": {
+              "full": "Marisa Duran"
+            }
+          },
+          {
+            "id": 300500,
+            "name": {
+              "full": "Sara Giacopello"
+            }
+          },
+          {
+            "id": 371846,
+            "name": {
+              "full": "Sae-Bom Kang"
+            }
+          }
+        ],
+        "node": {
+          "id": 246056,
+          "name": {
+            "full": "Laufen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246056-erQexxLtGHVU.png"
+          },
+          "description": "A third-class mage. Specializes in magic that makes her move at high speed. Treats Denken as her grandfather."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 132768,
+            "name": {
+              "full": "Ikumi Hasegawa"
+            }
+          },
+          {
+            "id": 120246,
+            "name": {
+              "full": "Morgan Berry"
+            }
+          },
+          {
+            "id": 190504,
+            "name": {
+              "full": "Thay Marciano"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 183876,
+            "name": {
+              "full": "Sara Labidi"
+            }
+          },
+          {
+            "id": 216931,
+            "name": {
+              "full": "Ye-Na Jang"
+            }
+          }
+        ],
+        "node": {
+          "id": 246057,
+          "name": {
+            "full": "Übel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246057-ixvDfpng6I1S.png"
+          },
+          "description": "Übel is a third-class mage. Was disqualified in an earlier examination due to killing a first-class wizard. Specializes in magic that allows her to copy the spells of people she can empathize with. Relies mostly on her intuition and is not bound by logical reasoning. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102914,
+            "name": {
+              "full": "Jirou Saitou"
+            }
+          },
+          {
+            "id": 185362,
+            "name": {
+              "full": "Mauro Castro"
+            }
+          },
+          {
+            "id": 127810,
+            "name": {
+              "full": "Ben Phillips"
+            }
+          },
+          {
+            "id": 152325,
+            "name": {
+              "full": "Rodolfo Bianchi"
+            }
+          },
+          {
+            "id": 250070,
+            "name": {
+              "full": "Jang-Hyeok An"
+            }
+          }
+        ],
+        "node": {
+          "id": 246058,
+          "name": {
+            "full": "Denken"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246058-FOtuSIUBQ4WJ.png"
+          },
+          "description": "Denken is an imperial mage of the second-class. In his youth he belonged to an army but became an imperial mage after winning a power struggle. Often calm and calculating, however he still has a fire burning within despite his old age. He saw Frieren as his motivation to become a mage. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 126963,
+            "name": {
+              "full": "Sayumi Suzushiro"
+            }
+          },
+          {
+            "id": 302997,
+            "name": {
+              "full": "Bruna Martins"
+            }
+          },
+          {
+            "id": 335258,
+            "name": {
+              "full": "Viola Athaya"
+            }
+          },
+          {
+            "id": 318612,
+            "name": {
+              "full": "Rebecca Danae"
+            }
+          },
+          {
+            "id": 137987,
+            "name": {
+              "full": "Lucrezia Marricchi"
+            }
+          },
+          {
+            "id": 371846,
+            "name": {
+              "full": "Sae-Bom Kang"
+            }
+          }
+        ],
+        "node": {
+          "id": 293727,
+          "name": {
+            "full": "Lawine"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293727-Jaf2eiNfINWx.png"
+          },
+          "description": "Lawine is a third-class mage in the Second Party of the First Class Mage Examinations. She specializes in manipulating ice."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 119517,
+            "name": {
+              "full": "Azumi Waki"
+            }
+          },
+          {
+            "id": 262679,
+            "name": {
+              "full": "Nina Medeiros"
+            }
+          },
+          {
+            "id": 331792,
+            "name": {
+              "full": "Prinka Ashilla"
+            }
+          },
+          {
+            "id": 127741,
+            "name": {
+              "full": "Madeleine Morris"
+            }
+          },
+          {
+            "id": 176758,
+            "name": {
+              "full": "Vittoria Bartolomei"
+            }
+          },
+          {
+            "id": 391137,
+            "name": {
+              "full": "Si-U Bang"
+            }
+          }
+        ],
+        "node": {
+          "id": 293728,
+          "name": {
+            "full": "Kanne"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293728-0ylNRoIOORcD.png"
+          },
+          "description": "Kanne is a third-class mage who graduated from the Academy of Magic. She is childhood friends and classmates with [Lawine](https://anilist.co/character/293727), and the two entered the first-class mage exam together. In the first stage of the exam, she was paired with Lawine and [Frieren](https://anilist.co/character/176754)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95025,
+            "name": {
+              "full": "Hiroki Yasumoto"
+            }
+          },
+          {
+            "id": 200008,
+            "name": {
+              "full": "Vanderlan Mendes"
+            }
+          },
+          {
+            "id": 198310,
+            "name": {
+              "full": "Roberto Mendiola"
+            }
+          },
+          {
+            "id": 140007,
+            "name": {
+              "full": "Martin Sabel"
+            }
+          },
+          {
+            "id": 96179,
+            "name": {
+              "full": "Antoine Tomé"
+            }
+          },
+          {
+            "id": 296094,
+            "name": {
+              "full": "Carlo Petruccetti"
+            }
+          },
+          {
+            "id": 138011,
+            "name": {
+              "full": "Major Attaway"
+            }
+          },
+          {
+            "id": 109827,
+            "name": {
+              "full": "Wan-Gyeong Seong"
+            }
+          }
+        ],
+        "node": {
+          "id": 315278,
+          "name": {
+            "full": "Qual"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315278-PKRDf4IJJ1GK.png"
+          },
+          "description": "A feared and powerful demon who served the Demon King."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 203133,
+            "name": {
+              "full": "Kento Shiraishi"
+            }
+          }
+        ],
+        "node": {
+          "id": 315628,
+          "name": {
+            "full": "Sanretsu-sha C"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 315633,
+            "name": {
+              "full": "Yoshimi Mitsui"
+            }
+          }
+        ],
+        "node": {
+          "id": 315629,
+          "name": {
+            "full": "Sarentsu-sha A"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 163674,
+            "name": {
+              "full": "Kenta Sasa"
+            }
+          },
+          {
+            "id": 167016,
+            "name": {
+              "full": "Manfred Liptow"
+            }
+          },
+          {
+            "id": 200008,
+            "name": {
+              "full": "Vanderlan Mendes"
+            }
+          }
+        ],
+        "node": {
+          "id": 315630,
+          "name": {
+            "full": "Ou-sama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315630-8KezkCJX7RoK.png"
+          },
+          "description": "The King resides in the Royal Capital in the Central Lands. The King's influence reaches across the Central and Northern Lands. When the Hero Party first set out on their journey to defeat the Demon King, he provided them with ten copper coins."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 254486,
+            "name": {
+              "full": "Masafumi Kobatake"
+            }
+          },
+          {
+            "id": 184122,
+            "name": {
+              "full": "Alberto Castillo"
+            }
+          },
+          {
+            "id": 319146,
+            "name": {
+              "full": "Eduardo Nogueira"
+            }
+          }
+        ],
+        "node": {
+          "id": 315631,
+          "name": {
+            "full": "Mahou-ten Tenshu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315631-GLsgmUdVPOvY.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 111943,
+            "name": {
+              "full": "Meiko Kawasaki"
+            }
+          }
+        ],
+        "node": {
+          "id": 315632,
+          "name": {
+            "full": "Sarentsu-sha B"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 100365,
+            "name": {
+              "full": "Ai Satou"
+            }
+          },
+          {
+            "id": 315635,
+            "name": {
+              "full": "Kamiri Matsuda"
+            }
+          },
+          {
+            "id": 230480,
+            "name": {
+              "full": "Patrícia Scalvi"
+            }
+          },
+          {
+            "id": 104886,
+            "name": {
+              "full": "Nathalie Bienaimé"
+            }
+          },
+          {
+            "id": 166336,
+            "name": {
+              "full": "Valeria Perilli"
+            }
+          },
+          {
+            "id": 109977,
+            "name": {
+              "full": "Shin-Hee Park"
+            }
+          }
+        ],
+        "node": {
+          "id": 315634,
+          "name": {
+            "full": "Yakusou-ka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315634-P8SlQd4L5IVp.png"
+          },
+          "description": "A herbalist that lives in a village in the Turk Region."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 118586,
+          "title": {
+            "romaji": "Sousou no Frieren"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 169811,
+          "title": {
+            "romaji": "Yuusha"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 170068,
+          "title": {
+            "romaji": "Sousou no Frieren: ●● no Mahou"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 175691,
+          "title": {
+            "romaji": "Haru"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 182255,
+          "title": {
+            "romaji": "Sousou no Frieren 2nd Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 189513,
+          "title": {
+            "romaji": "Sousou no Frieren: ●● no Mahou Part 2"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 457,
+            "title": {
+              "romaji": "Mushishi"
+            }
+          },
+          "rating": 290
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 486,
+            "title": {
+              "romaji": "Kino no Tabi: the Beautiful World"
+            }
+          },
+          "rating": 250
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21827,
+            "title": {
+              "romaji": "Violet Evergarden"
+            }
+          },
+          "rating": 1150
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 114535,
+            "title": {
+              "romaji": "Fumetsu no Anata e"
+            }
+          },
+          "rating": 417
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 477,
+            "title": {
+              "romaji": "ARIA The ANIMATION"
+            }
+          },
+          "rating": 70
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 975,
+            "title": {
+              "romaji": "Yokohama Kaidashi Kikou"
+            }
+          },
+          "rating": 62
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99420,
+            "title": {
+              "romaji": "Shoujo Shuumatsu Ryokou"
+            }
+          },
+          "rating": 251
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 112609,
+            "title": {
+              "romaji": "Majo no Tabitabi"
+            }
+          },
+          "rating": 494
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2966,
+            "title": {
+              "romaji": "Ookami to Koushinryou"
+            }
+          },
+          "rating": 119
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99457,
+            "title": {
+              "romaji": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou"
+            }
+          },
+          "rating": 231
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 4081,
+            "title": {
+              "romaji": "Natsume Yuujinchou"
+            }
+          },
+          "rating": 43
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 387,
+            "title": {
+              "romaji": "Haibane Renmei"
+            }
+          },
+          "rating": 40
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98436,
+            "title": {
+              "romaji": "Mahoutsukai no Yome"
+            }
+          },
+          "rating": 57
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 146065,
+            "title": {
+              "romaji": "Mushoku Tensei II: Isekai Ittara Honki Dasu"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108465,
+            "title": {
+              "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu"
+            }
+          },
+          "rating": 115
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 127720,
+            "title": {
+              "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
+            }
+          },
+          "rating": 46
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 128546,
+            "title": {
+              "romaji": "Vivy: Fluorite Eye’s Song"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98444,
+            "title": {
+              "romaji": "Yuru Camp△"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97986,
+            "title": {
+              "romaji": "Made in Abyss"
+            }
+          },
+          "rating": 52
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108617,
+            "title": {
+              "romaji": "Somali to Mori no Kamisama"
+            }
+          },
+          "rating": 45
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 138565,
+            "title": {
+              "romaji": "Fumetsu no Anata e Season 2"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 130166,
+            "title": {
+              "romaji": "Leadale no Daichi nite"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 136430,
+            "title": {
+              "romaji": "VINLAND SAGA SEASON 2"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 130550,
+            "title": {
+              "romaji": "Totsukuni no Shoujo (2022)"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108268,
+            "title": {
+              "romaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen"
+            }
+          },
+          "rating": 30
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://frieren-anime.jp/",
+      "id": 57541
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/anime_frieren",
+      "id": 57542
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GG5H5XQX4/frieren-beyond-journeys-end",
+      "id": 75027
+    },
+    {
+      "site": "Bilibili TV",
+      "url": "https://www.bilibili.tv/en/media/2090295",
+      "id": 79221
+    },
+    {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/playlist?list=PLwLSw1_eDZl10YPPR7qDsVf10wZfYnIMK",
+      "id": 79244
+    },
+    {
+      "site": "TikTok",
+      "url": "https://www.tiktok.com/@anime_frieren",
+      "id": 79793
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/81726714",
+      "id": 80623
+    },
+    {
+      "site": "Hulu",
+      "url": "https://www.hulu.com/series/frieren-beyond-journeys-end-1d4725f8-06d1-43fb-a077-72143ac5502f",
+      "id": 114776
+    },
+    {
+      "site": "Amazon Prime Video",
+      "url": "https://www.primevideo.com/detail/0FCJEHY4FXTDVCLZ5NR9A0N42N",
+      "id": 114777
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653210
+}

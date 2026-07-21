@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from ingestion.seed_entries import SEED_ENTRIES, SeedEntry
-from ingestion.logging_config import StructuredLogger
+from ingestion.orchestration.logging_config import StructuredLogger
 
 logger = logging.getLogger("orchestrator")
 
@@ -18,21 +18,21 @@ def _get_fetcher_class(source: str, medium: str):
     key = f"{source}/{medium}"
     if key not in FETCHER_CACHE:
         if source == "anilist":
-            from ingestion.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
+            from ingestion.fetchers.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
             FETCHER_CACHE[key] = {"anime": AniListAnimeFetcher, "manga": AniListMangaFetcher}[medium]
         elif source == "kitsu":
-            from ingestion.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
+            from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
             FETCHER_CACHE[key] = {"anime": KitsuAnimeFetcher, "manga": KitsuMangaFetcher}[medium]
         elif source == "mal":
-            from ingestion.fetch_mal import MALAnimeFetcher, MALMangaFetcher
+            from ingestion.fetchers.fetch_mal import MALAnimeFetcher, MALMangaFetcher
             FETCHER_CACHE[key] = {"anime": MALAnimeFetcher, "manga": MALMangaFetcher}[medium]
         elif source == "mangaupdates":
             if medium != "manga":
                 return None
-            from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
+            from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
             FETCHER_CACHE[key] = MangaUpdatesFetcher
         elif source == "manami":
-            from ingestion.fetch_manami import ManamiFetcher
+            from ingestion.fetchers.fetch_manami import ManamiFetcher
             FETCHER_CACHE[key] = ManamiFetcher
     return FETCHER_CACHE.get(key)
 

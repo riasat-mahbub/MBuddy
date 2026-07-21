@@ -1,0 +1,1379 @@
+{
+  "id": 53390,
+  "idMal": 23390,
+  "title": {
+    "romaji": "Shingeki no Kyojin",
+    "english": "Attack on Titan",
+    "native": "進撃の巨人"
+  },
+  "description": "In this post-apocalyptic sci-fi story, humanity has been devastated by the bizarre, giant humanoids known as the Titans. Little is known about where they came from or why they are bent on consuming mankind. Seemingly unintelligent, they have roamed the world for years, killing everyone they see. For the past century, what's left of man has hidden in a giant, three-walled city. People believe their 50-meter-high walls will protect them from the Titans, but the sudden appearance of an immense Titan is about to change everything.\n<br><br>\n(Source: Kodansha USA)\n<br><br>\n<i>Note: Includes two extra chapters.</i>",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 141,
+  "volumes": 34,
+  "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery"
+  ],
+  "tags": [
+    {
+      "name": "Dystopian",
+      "rank": 94,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 93,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "War",
+      "rank": 92,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Philosophy",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Military",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Survival",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 89,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shapeshifting",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kaiju",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Memory Manipulation",
+      "rank": 85,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Politics",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Henshin",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Monster Boy",
+      "rank": 81,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Terrorism",
+      "rank": 80,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mythology",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Steampunk",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Post-Apocalyptic",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Super Power",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 77,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Manipulation",
+      "rank": 77,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Body Horror",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cosmic Horror",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Time Skip",
+      "rank": 71,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shounen",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cannibalism",
+      "rank": 69,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Slavery",
+      "rank": 65,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Torture",
+      "rank": 63,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Swordplay",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Espionage",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Amnesia",
+      "rank": 57,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tsundere",
+      "rank": 56,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Kuudere",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Class Struggle",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Disability",
+      "rank": 52,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Religion",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cult",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dissociative Identities",
+      "rank": 47,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Drugs",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Achronological Order",
+      "rank": 46,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Transgender",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 44,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Reincarnation",
+      "rank": 40,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Suicide",
+      "rank": 35,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Acrobatics",
+      "rank": 30,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 84,
+  "meanScore": 84,
+  "popularity": 224743,
+  "favourites": 24602,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx53390-1RsuABC34P9D.jpg",
+    "color": "#d6431a"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/53390-6Uru5rrjh8zv.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 98543,
+          "name": {
+            "full": "Tatsuya Endou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98543-PbFshjbz7YpJ.png"
+          }
+        }
+      },
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 106705,
+          "name": {
+            "full": "Hajime Isayama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106705-ttS2qZpF2FTZ.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 118764,
+          "name": {
+            "full": "Yuusuke Nomura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118764-I3fXa2QzPyYp.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 119679,
+          "name": {
+            "full": "Kouhei Nagashii"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119679-xRCr0bQ7CScl.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 129713,
+          "name": {
+            "full": "Kouta Sannomiya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n129713-aKRnfluYas3s.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 140211,
+          "name": {
+            "full": "Kyuu Takahata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n140211-0U8H07Saepj5.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 196414,
+          "name": {
+            "full": "Shintarou Kawakubo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n196414-1thAQs6MoMuE.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 199272,
+          "name": {
+            "full": "Yuuji Kaba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n199272-RbL1FJStSZ2S.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish)",
+        "node": {
+          "id": 219478,
+          "name": {
+            "full": "Paweł Dybała"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219478-jHAPka9Ld6Nu.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 219580,
+          "name": {
+            "full": "Ko Ransom"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219580-yQUP1oanetPa.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 221086,
+          "name": {
+            "full": "Claudia Peter"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n221086-OMizTXsrhXPd.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 221189,
+          "name": {
+            "full": "Sylvain Chollet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 225420,
+          "name": {
+            "full": "Erika Abreu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Chinese)",
+        "node": {
+          "id": 320179,
+          "name": {
+            "full": "Yifeng Zhang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Portuguese:vol 15)",
+        "node": {
+          "id": 331323,
+          "name": {
+            "full": "Diógenes Dih"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n331323-YjwnH1Ps7914.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 40881,
+          "name": {
+            "full": "Mikasa Ackerman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
+          },
+          "description": "__Height:__ 170 cm (5'7\") - 176 cm (5'9½\")\n__Position:__ 104th Training Corps, Survey Corps\n__Relatives:__ [Birth Mother](https://anilist.co/character/84341/Mikasa-no-Haha) (Deceased), [Birth Father](https://anilist.co/character/84339/Mikasa-no-Chichi) (Deceased), [Grisha Yaeger](https://anilist.co/character/62477/Grisha-Yeager) (Foster Father), [Carla Yaeger](https://anilist.co/character/62475/Carla-Yeager) (Foster Mother, Deceased), [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager) (Foster Brother)\n\nMikasa is Eren Yaeger's foster sister and mutual childhood friend of [Armin Arlert](https://anilist.co/character/46494), living with the two of them in Shiganshina District within the southern region of Wall Maria. \n\nWhen she was young, her parents were killed by human traffickers, and she was kidnapped. Eren discovered this and helped her escape her captors. Later, Eren gave her his scarf, which she constantly wears and shares an emotional attachment to. She was adopted by the Yaeger family soon after. Because of these past events, Mikasa shares an unbreakable bond with Eren and lives to protect him, constantly worrying for Eren's well-being. After the Titans broke through Wall Maria and killed her and Eren's mother, she chose to follow Eren into the military to try and keep him safe from danger. \n\nEven as a child, Mikasa possessed impressive fighting skill and strength, and that skill was only honed further during her training.  Mikasa is considered a genius among all the army trainees and is incredibly skilled at combat and agility, to the point that she was known as the greatest soldier among the 104th Training Corps and graduated in first place. Though being among the best of the best, she remains humble and refrains from displaying arrogance. Ultimately, Mikasa's loyalty remains with Eren no matter the circumstance, with her only true desire being to live a peaceful life with him.\n"
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 40882,
+          "name": {
+            "full": "Eren Yeager"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg"
+          },
+          "description": "__Height:__ 170 cm (5'7\") - 183 cm (6'0\")\n__Affiliation:__ 104th Trainees Squad, Survey Corps. \n\nEren was born to [Carla](https://anilist.co/character/62475/Yeager-Carla) and [Grisha Yeager](https://anilist.co/character/62477/Yeager-Grisha) in Shiganshina District within the southern region of Wall Maria. He grew up in the town with his parents and foster sister [Mikasa](https://anilist.co/character/40881/Ackerman-Mikasa), who moved in with the Yeagers as a child. Eren spent most of his time with Mikasa and their mutual best friend [Armin Arlert](https://anilist.co/character/46494/Arlert-Armin), whom the pair often defended from neighborhood bullies.  \n\nEren is a passionate, determined, hardheaded, and impulsive young man. When they were children, Armin showed him a book depicting the wonders of the outside world. Eren grew to share Armin's curiosity of the world beyond the Walls and resolved to see it for himself. This dream inspired his admiration of the Survey Corps and his desire to join their ranks as soon as he became eligible for enrollment. \n\nWhen the Titans suddenly broke through Wall Maria into Shiganshina, Eren was forced to watch on as his mother became trapped under the rubble of their house and eaten by a titan. Forever changed from this event, Eren vows to kill every last titan."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 45627,
+          "name": {
+            "full": "Levi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png"
+          },
+          "description": "__Height:__ 160 cm (5'3\")\n\nSquad Captain of the Special Operations Squad (known as Squad Levi) within the Survey Corps. He is known as humanity's strongest soldier. \n\nLevi is abrasive, blunt, and has a strong respect for structure and discipline. He is a clean-freak, demanding spotless cleanliness of himself, his equipment, and his environment. Rumors say he was involved in underground crime in his life before coming a soldier. Despite his emotionless and unfriendly demeanor, Levi cares deeply for his squad and greatly values human life."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 45887,
+          "name": {
+            "full": "Sasha Blouse"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg"
+          },
+          "description": "__Initial Height:__ 168cm\n__Affiliations__: 104th Cadet Corps, Survey Corps; Soldier\n__Relatives__: [Artur Blouse](https://anilist.co/character/131281/Artur-Blouse) (Father), [Lisa Blouse](https://anilist.co/character/134952/Lisa-Blouse) (Mother)\n\nOriginally from Dauper, a remote and scarcely populated village of hunters located in a mountain forest in the southern area of Wall Rose, Sasha joined the military as a cadet of the 104th Training Corps, where she ranked 9th upon graduation. After graduating, she'd choose to enlist in the Scouting Regiment. \n\nSasha is a friendly and fun-loving girl. She speaks with a local accent from her home village, but initially hid it out of embarrassment by using overly formal and polite speech. She is a constant food hoarder and is known to have an incredible appetite; eating provided her with considerable gratification and relief, especially during times of great stress, and food was often the only thing on her mind when at ease. Raised as an animal hunter, Sasha specializes in archery, horseback riding, and tracking, although her eccentricity and unconventional methods tend to make her a poor fit for group operations.\n\n~!She later saves a child named [Kaya](https://anilist.co/character/132738/Kaya) from a titan attack, who her family ends up adopting.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46484,
+          "name": {
+            "full": "Reiner Braun"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png"
+          },
+          "description": "__Height__: 185 cm (6'1\")\n\nMember of the Survey Corps and former cadet of the 104th Training Corps. Reiner is a passionate and strong-willed young man with a strong sense of duty. He ranked 2nd in his training class upon graduation, finishing behind only [Mikasa](https://anilist.co/character/40881). His comrades have great trust in him, and he is stated to be the \"big brother\" of the 104th cadets."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46486,
+          "name": {
+            "full": "Connie Springer"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
+          },
+          "description": "__Height__: 158 cm (5'2\")  \n__Relatives:__ [Mother](https://anilist.co/character/137287/Conny-no-Haha), Martin Springer (Brother), Sunny Springer (Sister)\n\nConnie Springer is a graduate of the 104th Training Corps, having ranked 8th in class. He is known to be one of the quickest soldiers while using ODM gear and is skilled at making very sharp turns. He hails from the rural Ragako Village within Wall Rose, his greatest ambition being to make his family and village proud of him. Upon graduation, he chose to join the Survey Corps. \n\nUpbeat and naive, Connie is rather unfocused outside of combat, and enjoys goofing around and messing with his friends, but can also be a bit dense at times, as he can have some difficulty comprehending new developments as they appear. Connie always tries to remain optimistic, consistently caring for the well-being of his friends, family and village, and being willing to help in any way he can. However, this soft spot and the struggles he goes through as a member of the Survey Corps takes a toll on him, as he often responds to grief and loss with anger, irritation and hatred, causing him to at times make rash, impulsive decisions. He will do anything to protect his family, whether it be his biological family or his closest friends."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46488,
+          "name": {
+            "full": "Bertolt Hoover"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46488-wm6HvkdkHoZu.jpg"
+          },
+          "description": "__Height__: 192 cm (6'3\")  \n__Affiliation__: Survey Corps\n\nMember of the Survey Corps and former cadet of the 104th Training Corps. Bertoldt ranked 3rd in his training class upon graduation, finishing behind only [Mikasa](https://anilist.co/character/40881) and his hometown friend [Reiner](https://anilist.co/character/46484). He is a quiet young man who identifies himself as someone with a weak will that follows popular opinion. Despite ranking 3rd in his class, his training commandant noted him to be a person with great potential, but an utter lack of initiative. Bertoldt originally he enlisted in the military with aspirations of joining the Military Police and living in the safety of the inner wall, but after the Battle of Trost he instead decided to join the Survey Corps."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46490,
+          "name": {
+            "full": "Annie Leonhart"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
+          },
+          "description": "__Height__: 153 cm (5\")  \n\nA member of the 104th Southern Division in the Cadet Corps. After graduating from the 104th, ranked 4th place in the top 10, she ends up joining the Military Police. She is roommates with [Hitch Dreyse](https://anilist.co/character/86017).\n\nA stoic girl, Annie is considered to be an isolated, solitary type, being rarely seen smiling or socializing and often having an emotionless expression. She is apathetic and somnolent, with little desire to put in any effort into meaningless disciplines or activities. Nonetheless, what drives Annie more than anything is her desire for a normal life.\n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46492,
+          "name": {
+            "full": "Hannes"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46492-5kRaMLDCVD0B.jpg"
+          },
+          "description": "A soldier who saves Eren and Mikasa during the prologue. He owes a debt to the Yeager family."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 46494,
+          "name": {
+            "full": "Armin Arlert"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
+          },
+          "description": "__Height:__ 163 cm (5'4\")\n__Position:__ 104th Trainees Squad, Survey Corps\n__Relatives:__ [Grandfather](https://anilist.co/character/84313/Armin-no-Ojiisan)\n\nArmin is a young boy who was born and raised in the Shiganshina District within the walls, being childhood friends with both [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager) and [Mikasa Ackerman](https://anilist.co/character/40881). After Wall Maria was breached, he chose to join Mikasa and Eren in joining the military, both to try to make a good and meaningful impact on the world, and to fulfill his dream of seeing the outside world.\n\nEven when he was young, the naturally curious Armin has always had a deep fascination with the world beyond the Walls. As a child, he found and studied an illegal book about the outside world that was owned by his grandfather. He often shared the book and information contained in it with Eren Yeager, his best friend, and his dreams of seeing the world outside the walls. Armin was branded a heretic by other children for his unusual interest in the outside world and was thus frequently picked on. Too timid to defend himself, Armin would often rely on his friends Eren and Mikasa Ackerman to protect him from local bullies. This, coupled with his frail physique, was a deep shame for Armin, leading him to have poor self-esteem and to believe that he is a burden to others. Because of this, Armin has always been very eager to prove his worth, especially towards his close friends. \n\nArmin is known to be exceptionally loyal and selfless. He constantly worries for the safety of his friends, and he is always prepared to throw himself into dangerous situations to save them. Alongside his kindhearted nature and emotionally intelligence, Armin is a very analytical person. He likes to think deeply about situations and solve problems using his mind. These personality traits, in conjunction with his intelligence, good judgment, level headedness, ability to plan ahead, come up with creative ideas and to think outside the box, are what make him a great tactician. Although he may appear among the physically weakest of the 104th Training Corps, his incredible intelligence and strategic genius makes him an invaluable asset to any team.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46496,
+          "name": {
+            "full": "Erwin Smith"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
+          },
+          "description": "**Height:** 188 cm\n**Position:** 13th Commander, Survey Corps\n\nDiscerning, intelligent, and widely respected, Erwin is the unshakable and calculated 13th commander of the Survey Corps. While he cares deeply for his men, he does not hesitate to sacrifice them for the good and prosperity of mankind, and his men have proven more than willing to stake their lives at his order. Erwin developed the Long-Distance Enemy Scouting Formation.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 46498,
+          "name": {
+            "full": "Jean Kirstein"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png"
+          },
+          "description": "__Height__: 175 cm (5'8\")\n__Relatives__: [Mother](https://anilist.co/character/131444/Jean-no-Haha)\n\nJean Kirschtein is a graduate of the 104th Cadet Corps, among whom he ranked 6th for his skills with ODM gear and ability to look at things through a more tactical lense. Jean hails from Wall Rose's Trost District, and joined the military with hopes of living a peaceful life within the walls as part of the Military Police. However, he would later find himself joining the Survey Corps after being convinced both by his close friend [Marco Bott's](https://anilist.co/character/62479/Marco-Bott) words, and after witnessing the death of several of his comrades.\n\nJean has a blunt personality. He holds no restraint when it comes to speaking his mind, even when he knows it would not be wise to do so or when it could spark conflict. Jean is also pragmatic: he has a strong aversion to exposing himself to dangerous situations. During his time as a cadet, Jean was extremely hot-headed, easily becoming frustrated and quick to resort to violence when pushed. Jean was also very cynical about defeating the Titans, believing that humanity has no chance against them and openly mocking more idealistic individuals like [Eren Yeager](https://anilist.co/character/40882/Eren-Yeager), and saw resisting the Titans as a hopeless cause. However, despite these things, and although he presents himself as self-centered, Jean places high value on the lives of his comrades, and is willing to risk his life to prevent countless more deaths from his comrades. Even with his shortcomings, Jean has shown himself to be a natural leader, being able to understand others and assess situations well because of his flaws, and proves capable of leading his fellow soldiers when they are left confused and without a plan. \n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62475,
+          "name": {
+            "full": "Carla Yeager"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n62475-CExspVnLfweu.png"
+          },
+          "description": "Eren's mother.   ~!She's eaten alive in the second chapter.!~ Note: Carla Yeager is the official English translation by Kodansha."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62477,
+          "name": {
+            "full": "Grisha Yeager"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg"
+          },
+          "description": "Father of [Eren Yaeger](https://anilist.co/character/40882/Eren-Yeager) and caretaker of [Mikasa Ackerman](https://anilist.co/character/40881/Mikasa-Ackerman). He is a renowned doctor who was well respected in the District of Shiganshina after he saved the village from a mysterious viral epidemic by developing vaccines. He also provides a medical house call service to the people of Shiganshina and to various towns in addition to having a network of contacts within the Corps of the Shiganshina District. He is married to [Carla Yaeger](https://anilist.co/character/62475).\n\n~!In the basement of the Yeager family house, he hides a secret which he refers to as the \"truth\". Upon finding Eren after the fall of Wall Maria, he injects him with a series of chemicals and amnesiacs and entrusts him with the key to the \"truth\", before mysteriously disappearing. This strange serum resulted in Eren gaining the ability to transform into a titan.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62479,
+          "name": {
+            "full": "Marco Bott"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg"
+          },
+          "description": "__Height__: 178 cm (5'9\")\n__Affiliations__: 104th Training Corps\n\nOriginally from Jinae District. Marco ranked 7th in the 104th Training Corps and is widely respected by other cadets of the 104th. Marco is a very kind, calm, and idealistic person, valuing the good of the group above his own interests, as well as understanding and coping with his own shortcomings and limitations. He is seen as a natural leader, and desires to join the Military Police to serve near the King. \n\n*Note: Marco Bott is the official English translation by Kodansha.*"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62481,
+          "name": {
+            "full": "Krista Lenz"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png"
+          },
+          "description": "__Height__: 145 cm (4'8\")\n__Affiliations__: 104th Trainees Squad, Survey Corps\n\nRanked tenth in the trainee class, Krista is a very shy and kind, caring person, often being described as a \"goddess\" or \"angel\" by her peers. She is good friends with [Ymir](https://anilist.co/character/71479/Ymir)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62483,
+          "name": {
+            "full": "Thomas Wagner"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62483-zpSlfucUEgwQ.png"
+          },
+          "description": "Thomas Wagner was from Trost District. A member of the 104th Trainees Squad, he first met Eren Yeager while questioning him about the Colossal Titan. Later, he operated the training gear for the Three Dimensional Maneuver Gear during Eren's second attempt at his aptitude test. At Keith Shadis' orders, Thomas exchanged gear with Eren and it was discovered that Eren's gear was defective. After graduating, Thomas planned to join the Scouting Legion.   ~!After the second attack of the Colossal Titan, he was assigned to the middle guard along with Eren Yeager and Armin Arlert. Initially tasked with working under the training corps, they eventually were incorporated into the front guard due to the number of titans. Catching the group unaware, a titan lunged at the rooftop they were standing on. The group scattered but unfortunately, Thomas wasn't fast enough. He was caught and swallowed whole, while his teammate, Eren, looked on in terror.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62485,
+          "name": {
+            "full": "Dot Pixis"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62485-I0U5Cat3z65K.png"
+          },
+          "description": "The highest-ranked Administrator of the Southern Region. Head of the Garrison's Southern Territories, Pixis is a cunning leader with astute insights. However, he is also an alcoholic who is constantly watched over by his aid, [Anka](https://anilist.co/character/84331/Anka-Rheinberger), who constantly scolds him for sleeping and drinking during critical moments.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62487,
+          "name": {
+            "full": "Ilse Langnar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/62487-XnpqXJq5Vig7.jpg"
+          },
+          "description": "__Affiliation:__ Survey Corps; Soldier. \n\nIlse Langnar was a member of the Scout Regiment. She was a participant of the 34th expedition beyond the Walls and was in charge of the left wing of the second brigade who went MIA. In a notebook, she documented information regarding an [Abnormal Titan](https://anilist.co/character/133213/Abnormal-Titan) she encountered, which later was discovered and aided in [Hange Zoë's](https://anilist.co/character/71121/Hange-Zoe) research. \n\nIlse appeared to be quite emotional, yet brave, attempting to stand firm in moments of despair. She seemed to be a very devoted and smart soldier. She cared deeply for her family, regretful of being unable to give anything back to her parents. Ilse thought of herself as a proud member of the Survey Corps and resolved to do whatever she could to benefit the branch. \n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 62501,
+          "name": {
+            "full": "Petra Ral"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n62501-CfTtAAgs64nE.jpg"
+          },
+          "description": "__Height:__ 158 cm (5'2\")\n__Affiliation:__ Survey Corps; Soldier, Special Operations Squad.\n__Relatives:__ [Father](https://anilist.co/character/131987/Petra-no-Chichi)\n\nPetra Ral is a soldier of the Survey Corps hand-picked by [Captain Levi](https://anilist.co/character/45627/Levi) to join the Special Operations Squad.\n\nPetra is a very kind and caring woman, going out of her way to look after and guiding [Eren Yaeger](https://anilist.co/character/40882/Eren-Yeager) when he was first admitted to the squad. She seemed to have the most attachment to Eren among Levi Squad, as she was often the only one shown to actually worry about him and his wellbeing, at least at first. Although all of Levi's squad wished for Eren's unconditional trust, it was ultimately Petra who convinced him to do so. \n\nDespite her kind nature, Petra was a conditioned soldier with a quick reaction time against perceived danger. She displays extreme loyalty to her leaders, superiors and their orders, and cares deeply for her team, although she tends to be at odds with [Oluo Bozad](https://anilist.co/character/71687/Oluo-Bozard) due to his irritating tendency to try and imitate Levi. She greatly looks up to Levi as her superior and is deeply devoted to him, willing to completely dedicate her life to his cause. It is implied that she may harbor romantic feelings for her captain."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 71119,
+          "name": {
+            "full": "Mike Zacharias"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/71119.jpg"
+          },
+          "description": "\nSquad Captain of his own squad, Squad Mike, a major division within the Survey Corps. He has been described by others as \"humanity's second strongest soldier\", being only behind [Levi](https://anilist.co/character/45627/Levi).\n\nMike is an extremely strong and durable soldier and an acknowledged leader with a brave heart and a tactical mind. He also has a remarkably good sense of smell, which allows him to detect Titans from great distances. During times of ease, Mike is shown to be a quiet and reserved man, rarely speaking unless it concerned a more serious matter. He also has a bizarre habit of \"sniffing\" people when he meets them."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 71121,
+          "name": {
+            "full": "Hange Zoe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png"
+          },
+          "description": "__Height:__ 170 cm (5'7\")\n__Affiliation:__ Survey Corps; Section Commander, Squad Leader.\n\nLeader of the Survey Corps' Fourth Squad, Hange is also in charge of conducting research on Titans, and pursues this knowledge so passionately that they have become obsessed with Titans as a result. After originally holding a deep hatred for the creatures, Hange decided to take on a new outside-the-box approach to their research by letting go of their resentment towards Titans and approaching the test subjects with compassion. \n\nHange is an energetic, freethinking and quirky scientist, with a unique way of conducting both themselves and their work. Hange is a genius outside of just Titan research too, using their brain to create weapons, tactical plans, and inventions for the benefit of humanity. As a leader, Hange is thoughtful of their comrades, and can easily figure out complex problems in order to create plans for their teammates to carry out."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 71123,
+          "name": {
+            "full": "Nile Dok"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71123-FswK9rrdbR9h.png"
+          },
+          "description": "Chief of the Military Police."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 71125,
+          "name": {
+            "full": "Darius Zackly"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b71125-XXymqijVoYzV.png"
+          },
+          "description": "The head of all three divisions of the army.   \n\n__ _Note:___ Darius Zackly is the official English translation by Kodansha."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 71453,
+          "name": {
+            "full": "Nick"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n71453-IxgKWV5eR1pw.jpg"
+          },
+          "description": "Pastor Nick is a member of a religion that worships the Walls as holy.  He claims that he lost his family as a result of addiction to Vine.   As a religious leader, Pastor Nick used his influence to oppose any modification of the walls, be it permanently sealing the gates or even mounting cannons on the top. Though he claimed it was blasphemy for humans to \"maim\" the wall,  ~!the real reason was to reduce the risk of workers discovering the Titans within during renovations.!~ (Source: Shingeki no Kyojin Wikia)  Note: Minister Nick is the official English translation by Kodansha."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 16498,
+          "title": {
+            "romaji": "Shingeki no Kyojin"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 85199,
+          "title": {
+            "romaji": "Shingeki no Kyojin Gaiden: Kuinaki Sentaku"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20691,
+          "title": {
+            "romaji": "Shingeki no Kyojin Zenpen: Guren no Yumiya"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20692,
+          "title": {
+            "romaji": "Shingeki no Kyojin Kouhen: Jiyuu no Tsubasa"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 66535,
+          "title": {
+            "romaji": "Shingeki! Kyojin Chuugakkou"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 93313,
+          "title": {
+            "romaji": "Shingeki no Kyojin: LOST GIRLS"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 100465,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 2: Kakusei no Houkou"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 20958,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 99147,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 3"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 100232,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Kakuzetsu Toshi no Joou"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 85420,
+          "title": {
+            "romaji": "Shingeki no Kyojin Volume 0"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 89879,
+          "title": {
+            "romaji": "Sungeki no Kyojin"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 104578,
+          "title": {
+            "romaji": "Shingeki no Kyojin Season 3 Part 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 106489,
+          "title": {
+            "romaji": "Shingeki! Kyojin Chuugakkou: Seishun! Tonari no Marley Gakuen"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 18397,
+          "title": {
+            "romaji": "Shingeki no Kyojin OVA"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 110277,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 73999,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Before the fall"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 131681,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season Part 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 119113,
+          "title": {
+            "romaji": "Shingeki no Kyojin: Chronicle"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 146984,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 162314,
+          "title": {
+            "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 63327,
+            "title": {
+              "romaji": "Tokyo Ghoul"
+            }
+          },
+          "rating": 19
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87423,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 266
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30025,
+            "title": {
+              "romaji": "Hagane no Renkinjutsushi"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30002,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 129
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 56857,
+            "title": {
+              "romaji": "Hakaijuu"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85506,
+            "title": {
+              "romaji": "Dolly Kill Kill"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30642,
+            "title": {
+              "romaji": "Vinland Saga"
+            }
+          },
+          "rating": 55
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 74489,
+            "title": {
+              "romaji": "Houseki no Kuni"
+            }
+          },
+          "rating": 105
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 73661,
+            "title": {
+              "romaji": "Owari no Seraph"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104517,
+            "title": {
+              "romaji": "Koutetsujou no Kabaneri"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30656,
+            "title": {
+              "romaji": "Vagabond"
+            }
+          },
+          "rating": -2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30583,
+            "title": {
+              "romaji": "CLAYMORE"
+            }
+          },
+          "rating": 121
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30564,
+            "title": {
+              "romaji": "GANTZ"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110605,
+            "title": {
+              "romaji": "Simhaesu"
+            }
+          },
+          "rating": 0
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113510,
+            "title": {
+              "romaji": "Semelparous"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 43723,
+            "title": {
+              "romaji": "Sidonia no Kishi"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110937,
+            "title": {
+              "romaji": "Tokyo Dragon Night"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31474,
+            "title": {
+              "romaji": "Devilman"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 120760,
+            "title": {
+              "romaji": "Kaijuu 8-gou"
+            }
+          },
+          "rating": 175
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97764,
+            "title": {
+              "romaji": "Shokuryou Jinrui: Starving Anonymous"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31605,
+            "title": {
+              "romaji": "Shoukoku no Altair"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 47365,
+            "title": {
+              "romaji": "Muv-Luv Alternative"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30698,
+            "title": {
+              "romaji": "Shin Seiki Evangelion"
+            }
+          },
+          "rating": 40
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31528,
+            "title": {
+              "romaji": "Code Geass: Hangyaku no Lelouch"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 112410,
+            "title": {
+              "romaji": "Galia Senki"
+            }
+          },
+          "rating": 2
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Pocket Magazine",
+      "url": "https://pocket.shonenmagazine.com/episode/13932016480029113127",
+      "id": 12905
+    },
+    {
+      "site": "MangaPlaza",
+      "url": "https://mangaplaza.com/title/0303001570/?content_id=103030015700001",
+      "id": 44825
+    },
+    {
+      "site": "Kodansha USA",
+      "url": "https://kodansha.us/series/attack-on-titan/",
+      "id": 50565
+    },
+    {
+      "site": "INKR",
+      "url": "https://comics.inkr.com/title/409-attack-on-titan",
+      "id": 60345
+    },
+    {
+      "site": "Coolmic",
+      "url": "https://coolmic.me/titles/5069",
+      "id": 75391
+    },
+    {
+      "site": "Omoi",
+      "url": "https://www.azuki.co/series/attack-on-titan",
+      "id": 82257
+    },
+    {
+      "site": "K MANGA",
+      "url": "https://kmanga.kodansha.com/title/10136/episode/312468",
+      "id": 82258
+    },
+    {
+      "site": "KakaoPage",
+      "url": "https://page.kakao.com/content/46321870",
+      "id": 137297
+    },
+    {
+      "site": "Naver Series",
+      "url": "https://series.naver.com/comic/detail.series?productNo=487862",
+      "id": 137298
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.kodansha.co.jp/titles/1000004974",
+      "id": 137299
+    },
+    {
+      "site": "Shonen Jump",
+      "url": "https://shonenmagazine.com/special_page/shingeki/",
+      "id": 137300
+    },
+    {
+      "site": "Carlsen Manga!",
+      "url": "https://www.carlsen.de/reihe/attack-titan",
+      "id": 149536
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653274
+}

@@ -4,8 +4,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from ingestion.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
-from ingestion.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
+from ingestion.fetchers.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
+from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("resolve_v2")

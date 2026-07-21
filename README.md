@@ -87,7 +87,7 @@ python -m ingestion.dataset_seed all --client-id KEY
 
 ```bash
 source .venv/bin/activate
-jupyter notebook ingestion/fetch_notebook.ipynb
+jupyter notebook notebooks/fetch_notebook.ipynb
 ```
 
 9 cells covering: configure sources → run fetch (sync/async) → view summary → inspect failures → browse raw JSON → browse parsed canonical dict → retry failures → tail structured log.

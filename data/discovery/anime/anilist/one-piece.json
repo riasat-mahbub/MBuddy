@@ -1,0 +1,4411 @@
+{
+  "id": 21,
+  "idMal": 21,
+  "title": {
+    "romaji": "ONE PIECE",
+    "english": "ONE PIECE",
+    "native": "ONE PIECE"
+  },
+  "description": "Gold Roger was known as the Pirate King, the strongest and most infamous being to have sailed the Grand Line. The capture and death of Roger by the World Government brought a change throughout the world. His last words before his death revealed the location of the greatest treasure in the world, One Piece. It was this revelation that brought about the Grand Age of Pirates, men who dreamed of finding One Piece (which promises an unlimited amount of riches and fame), and quite possibly the most coveted of titles for the person who found it, the title of the Pirate King.<br><br>\nEnter Monkey D. Luffy, a 17-year-old boy that defies your standard definition of a pirate. Rather than the popular persona of a wicked, hardened, toothless pirate who ransacks villages for fun, Luffy’s reason for being a pirate is one of pure wonder; the thought of an exciting adventure and meeting new and intriguing people, along with finding One Piece, are his reasons of becoming a pirate. Following in the footsteps of his childhood hero, Luffy and his crew travel across the Grand Line, experiencing crazy adventures, unveiling dark mysteries and battling strong enemies, all in order to reach One Piece.<br><br>\n<b>*This includes the following special episodes:</b><br>\n- Chopperman to the Rescue! Protect the TV Station by the Shore! (Episode 336)<br>\n- The Strongest Tag-Team! Luffy and Toriko's Hard Struggle! (Episode 492)<br>\n- Team Formation! Save Chopper (Episode 542)<br>\n- History's Strongest Collaboration vs. Glutton of the Sea (Episode 590)<br>\n- 20th Anniversary! Special Romance Dawn (Episode 907)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "RELEASING",
+  "season": "FALL",
+  "seasonYear": 1999,
+  "episodes": null,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Drama",
+    "Fantasy"
+  ],
+  "tags": [
+    {
+      "name": "Pirates",
+      "rank": 98,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 94,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shounen",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Super Power",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 81,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Ships",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Slapstick",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Prophecy",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 79,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "War",
+      "rank": 77,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dystopian",
+      "rank": 77,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Slavery",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Fugitive",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gods",
+      "rank": 74,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Crime",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Lost Civilization",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Monster Boy",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anthropomorphism",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Henshin",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Cyborg",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Food",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shapeshifting",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Animals",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Prison",
+      "rank": 63,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Medicine",
+      "rank": 63,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Skeleton",
+      "rank": 63,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Guns",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Robots",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Desert",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Samurai",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anachronism",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Post-Apocalyptic",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Indigenous Cultures",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Espionage",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Royal Affairs",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Marriage",
+      "rank": 58,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Artificial Intelligence",
+      "rank": 58,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Dragons",
+      "rank": 58,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Asexual",
+      "rank": 58,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kuudere",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Aromantic",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 57,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Drugs",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fairy",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Monster Girl",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Assassins",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Battle Royale",
+      "rank": 54,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ninja",
+      "rank": 51,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mermaid",
+      "rank": 51,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dinosaurs",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Kabuki",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Manipulation",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Musical Theater",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Arranged Marriage",
+      "rank": 47,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Gender Bending",
+      "rank": 47,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Clone",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Zombie",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Angels",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Trains",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Human Experimentation",
+      "rank": 40,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Unrequited Love",
+      "rank": 37,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Blackmail",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fake Relationship",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Boxing",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Brainwashing",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Interspecies",
+      "rank": 10,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 87,
+  "meanScore": 87,
+  "popularity": 731678,
+  "favourites": 107891,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg",
+    "color": "#e49335"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21-wf37VakJmZqs.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Toei Animation",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Funimation",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Fuji TV",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "4Kids Entertainment",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "TAP",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Asatsu DK",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Magic Bus",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Mushi Production",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Studio Guts",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Asahi Production",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Avex Pictures",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "Theme Song Performance (English; OP1, OP3, ED11)",
+        "node": {
+          "id": 95043,
+          "name": {
+            "full": "Vic Mignogna"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95043-cgQunZolvkPW.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 95202,
+          "name": {
+            "full": "Mike McFarland"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/202.jpg"
+          }
+        }
+      },
+      {
+        "role": "Producer (English)",
+        "node": {
+          "id": 95203,
+          "name": {
+            "full": "Justin Cook"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95203-S3aCVxUoYwJl.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (English; ED2, ED7, ED10)",
+        "node": {
+          "id": 95313,
+          "name": {
+            "full": "Caitlin Glass"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95313-zK3WpeNtACvm.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (English; ED4, ED12)",
+        "node": {
+          "id": 95475,
+          "name": {
+            "full": "Stephanie Young"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95475-QV9KFgsYrsPb.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (English; OP2)",
+        "node": {
+          "id": 95535,
+          "name": {
+            "full": "Meredith McCoy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/535.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (English; OP4, ED1)",
+        "node": {
+          "id": 95659,
+          "name": {
+            "full": "Brina Palencia"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/659.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (English; ED6)",
+        "node": {
+          "id": 95859,
+          "name": {
+            "full": "Leah Clark"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/859.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English; eps 131-135)",
+        "node": {
+          "id": 96339,
+          "name": {
+            "full": "Jeremy Inman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1339.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director Assistant (Brazilian Portuguese; 2nd dub)",
+        "node": {
+          "id": 96423,
+          "name": {
+            "full": "Marcelo Campos"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96423-YaAvwaxG5fNk.jpg"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 96881,
+          "name": {
+            "full": "Eiichirou Oda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96881-Cyv6wFJxpDw7.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 199)",
+        "node": {
+          "id": 100067,
+          "name": {
+            "full": "Mamoru Hosoda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100067-uJP6jmnZhqmF.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (Brazilian Portuguese; 1st dub)",
+        "node": {
+          "id": 100138,
+          "name": {
+            "full": "Vagner Fagundes"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100138-5aMzO7vjUu0J.jpg"
+          }
+        }
+      },
+      {
+        "role": "Director (eps 1-278)",
+        "node": {
+          "id": 100162,
+          "name": {
+            "full": "Kounosuke Uda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100162-JuVs6OqdYknv.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director",
+        "node": {
+          "id": 100162,
+          "name": {
+            "full": "Kounosuke Uda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100162-JuVs6OqdYknv.png"
+          }
+        }
+      },
+      {
+        "role": "Script",
+        "node": {
+          "id": 100163,
+          "name": {
+            "full": "Junki Takegami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100163-gyQMbVmrXDsY.png"
+          }
+        }
+      },
+      {
+        "role": "Series Composition (eps 1-195)",
+        "node": {
+          "id": 100163,
+          "name": {
+            "full": "Junki Takegami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100163-gyQMbVmrXDsY.png"
+          }
+        }
+      },
+      {
+        "role": "Script",
+        "node": {
+          "id": 100165,
+          "name": {
+            "full": "Ryouta Yamaguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100165-fjyEWHG6kzmn.png"
+          }
+        }
+      },
+      {
+        "role": "Script",
+        "node": {
+          "id": 100170,
+          "name": {
+            "full": "Yoshiyuki Suga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100170-znhdDCa8kmcd.png"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer (English)",
+        "node": {
+          "id": 100316,
+          "name": {
+            "full": "Gen Fukunaga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100316-tG6FdGzqgxli.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director",
+        "node": {
+          "id": 100653,
+          "name": {
+            "full": "Yuuki Kinoshita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100653-LpKc3EUAxTL7.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (German; eps 315-400)",
+        "node": {
+          "id": 100886,
+          "name": {
+            "full": "Inez Günther"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/5886.jpg"
+          }
+        }
+      },
+      {
+        "role": "Script (German; eps 314-400)",
+        "node": {
+          "id": 100886,
+          "name": {
+            "full": "Inez Günther"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/5886.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English; eps 24-27, 192-195)",
+        "node": {
+          "id": 100990,
+          "name": {
+            "full": "Charles Campbell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/5990.jpg"
+          }
+        }
+      },
+      {
+        "role": "Music",
+        "node": {
+          "id": 101055,
+          "name": {
+            "full": "Kouhei Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101055-3QNbr0raaApy.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95075,
+            "name": {
+              "full": "Mayumi Tanaka"
+            }
+          },
+          {
+            "id": 95472,
+            "name": {
+              "full": "Colleen Clinkenbeard"
+            }
+          },
+          {
+            "id": 96163,
+            "name": {
+              "full": "Renato Novara"
+            }
+          },
+          {
+            "id": 96267,
+            "name": {
+              "full": "Luigi Rosa"
+            }
+          },
+          {
+            "id": 180472,
+            "name": {
+              "full": "Carol Valença"
+            }
+          },
+          {
+            "id": 100143,
+            "name": {
+              "full": "Daniel Schlauch"
+            }
+          },
+          {
+            "id": 101616,
+            "name": {
+              "full": "Jaime Roca"
+            }
+          },
+          {
+            "id": 101906,
+            "name": {
+              "full": "Erica Schroeder"
+            }
+          },
+          {
+            "id": 109027,
+            "name": {
+              "full": "Pepa Agudo"
+            }
+          },
+          {
+            "id": 109753,
+            "name": {
+              "full": "Su-Jin Kang"
+            }
+          },
+          {
+            "id": 115498,
+            "name": {
+              "full": "Chuck Powers"
+            }
+          },
+          {
+            "id": 116407,
+            "name": {
+              "full": "Stéphane Excoffier"
+            }
+          },
+          {
+            "id": 100138,
+            "name": {
+              "full": "Vagner Fagundes"
+            }
+          },
+          {
+            "id": 188407,
+            "name": {
+              "full": "Vinícius Fagundes"
+            }
+          },
+          {
+            "id": 117333,
+            "name": {
+              "full": "Mireya Mendoza"
+            }
+          },
+          {
+            "id": 185888,
+            "name": {
+              "full": "Ma Zink"
+            }
+          },
+          {
+            "id": 202447,
+            "name": {
+              "full": "Diana Pérez"
+            }
+          },
+          {
+            "id": 108265,
+            "name": {
+              "full": "Karina Altamirano"
+            }
+          },
+          {
+            "id": 304186,
+            "name": {
+              "full": "Vincent Barazzoni"
+            }
+          }
+        ],
+        "node": {
+          "id": 40,
+          "name": {
+            "full": "Luffy Monkey"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40-MNypXsxSRb1R.png"
+          },
+          "description": "__Height:__ 172 cm\n__Affiliations:__ ~!Straw Hat Pirates (Captain); Four Emperors!~ \n__Devil Fruit:__ Gomu Gomu no Mi (Rubber-Rubber Fruit) \n__Devil Fruit Type:__ Paramecia\n~!__True Devil Fruit:__ Hito Hito no Mi Model: Nika (Human-Human Fruit)\n__True Devil Fruit Type:__ Mythical Zoan!~\n__Bounty:__ ~!3,000,000,000 (previously: 1,500,000,000, 500,000,000, 400,000,000, 300,000,000, 100,000,000 and 30,000,000)!~\n\nLuffy is the captain of the Straw Hat Pirates and is best friends with all of them and values them over all else. At first glance, Luffy does not appear to be very intelligent, often seeing things in childish manner and can easily be amazed by the simplest things. However, because he views the world in a straightforward and simple manner, he is occasionally the only person who can see past the events and see what should be done.  \n\nLuffy seems to have an unstoppable appetite, a characteristic that is common to the Japanese archetype of the (at times simple-minded) young adventurer with a heart of gold; perhaps the hunger more so in Luffy's case due to having an elastic stomach. Luffy is also another one of the several characters given the middle initial \"D\".  \n\nAlthough Luffy is fairly lightheaded and a funny character, he has an unstoppable sense of determination, optimism and commitment and will do anything to stand up for his friends and comrades. Along with that, he has great courage to back it up as well as unbelievable strength. Ever since consuming the devil fruit he was shown to be not worried about his inability to swim, much like his brother. Much of these traits are common among D's. His only display of true fear is towards his grandfather, to the point that he does not fight back and is intimidated at the mere mention of him.  \n\nLuffy never kills any of the villains, no matter how cold-hearted they are; instead, he frequently sends the villain flying, knocking them out or until the point that they are almost near death, which results in some of the villains searching for revenge, such as [Buggy the Clown](https://anilist.co/character/725) and [Alvida](https://anilist.co/character/4899). Author [Eiichiro Oda](https://anilist.co/staff/96881) explains that it's not a question of morality so much as a matter of punishing the villains for their crimes - he feels that killing the villains lets them off too lightly, whereas he considers letting them live to see their dreams be ruined a far more fitting punishment.  \n\nLuffy has a dream, and to even have a chance at achieving this dream, he says that he must find the One Piece and become King of the Pirates. He knows that to achieve his goal, he will have to defeat many strong opponents, including the World Government and his childhood hero [Shanks](https://anilist.co/character/727)."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95130,
+            "name": {
+              "full": "Yuriko Yamaguchi"
+            }
+          },
+          {
+            "id": 95475,
+            "name": {
+              "full": "Stephanie Young"
+            }
+          },
+          {
+            "id": 95905,
+            "name": {
+              "full": "Veronica Taylor"
+            }
+          },
+          {
+            "id": 95983,
+            "name": {
+              "full": "Yuuko Kobayashi"
+            }
+          },
+          {
+            "id": 100881,
+            "name": {
+              "full": "Simone Brahmann"
+            }
+          },
+          {
+            "id": 100178,
+            "name": {
+              "full": "Samira Fernandes"
+            }
+          },
+          {
+            "id": 108961,
+            "name": {
+              "full": "Rosa Campillo"
+            }
+          },
+          {
+            "id": 109865,
+            "name": {
+              "full": "So-Yeon"
+            }
+          },
+          {
+            "id": 111463,
+            "name": {
+              "full": "Anzu Nagai"
+            }
+          },
+          {
+            "id": 116347,
+            "name": {
+              "full": "Marcha Van Boven"
+            }
+          },
+          {
+            "id": 106637,
+            "name": {
+              "full": "Angélica Santos"
+            }
+          },
+          {
+            "id": 182238,
+            "name": {
+              "full": "Kerygma Flores"
+            }
+          },
+          {
+            "id": 96275,
+            "name": {
+              "full": "Patrizia Scianca"
+            }
+          },
+          {
+            "id": 101729,
+            "name": {
+              "full": "Jad Saxton"
+            }
+          },
+          {
+            "id": 107011,
+            "name": {
+              "full": "Natasha Parker"
+            }
+          },
+          {
+            "id": 244870,
+            "name": {
+              "full": "Gigi Patta"
+            }
+          },
+          {
+            "id": 158831,
+            "name": {
+              "full": "Céline Melloul"
+            }
+          },
+          {
+            "id": 116893,
+            "name": {
+              "full": "Marie Nonnenmacher"
+            }
+          },
+          {
+            "id": 165055,
+            "name": {
+              "full": "Fabienne Loriaux"
+            }
+          }
+        ],
+        "node": {
+          "id": 61,
+          "name": {
+            "full": "Robin Nico"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b61-ywXUyyocEEqt.png"
+          },
+          "description": "__Height:__ 188 cm (6'2\")\n__Affiliation:__ ~!Straw Hat Pirates (Current); Baltigo (Revolutionaries, Former, Temporary); Alabasta (Baroque Works, Former); Ohara (Former)!~\n__Position:__ Archaeologist\n__Devil Fruit:__  ~!Hana Hana no Mi (Flower Flower Fruit)!~\n__Devil Fruit Type:__ ~!Paramecia!~\n__Bounty:__ ~!930,000,000 (previously; 79,000,000, 80,000,000 and 130,000,000)!~\n\nRobin is the seventh member of Straw Hat's Crew. She had a bounty of 79 million beri since she was eight years old, during an incident in which she supposedly destroyed six Buster Call ships through the use of the powers she gained by eating the Hana Hana no Mi (Flower Flower or Blooming Blooming Fruit). The fruit's power enables her to conjure up multiple replicas of her body parts (most often her arms) upon any surface she is able to see making her very powerful and dexterous as a result. Robin joined the Straw Hat Pirates after [Luffy](https://anilist.co/character/40) saved her life, or (how she states it) Luffy forced her to live when she wanted to die. To atone for his crime, Robin demands that Luffy allow her to join his crew, to which he complies leaving every other crew member except [Sanji](https://anilist.co/character/305) in shock. Although feared at first, she is quickly accepted and viewed as a comrade by the crew.\n\nRobin is actually an archaeologist of talent and despises anyone who thoughtlessly damages any piece of history. The World Government fears her because she can decipher Poneglyphs (stones marked with glyphs from an ancient language), which contain details capable of reviving ancient weapons that have the power to destroy the world. In reality, Robin has stated that she does not care about ancient weapons and that her dream is to find the True History written on the Rio Poneglyph.\n\nRobin is a mysterious and serious person who appears quiet and reclusive, and the wisest in the Straw Hat's Crew. She was thought by those around her to be cold and mean, but it was proven that she is actually a kind person who always thinks before she acts. She often only speaks when something interesting or important has happened. She loves to study history, and the comfort and freedom to study and read. She is also quick to point out gross or realistically morbid facts, often creeping out [Nami](https://anilist.co/character/723) or [Usopp](https://anilist.co/character/724). Robin is the wisest and most sensible member of the crew. She has a vast knowledge of the seas and the world and usually keeps her head during surprising situations, allowing her to logically analyze the situation without losing her cool. This trait makes her different from the other Straw Hats, who often comically react melodramatically to unexpected happenings and hold irrational ideas and conclusions. Despite her attempts to keep herself distant, Robin has fallen for her new friends and has taken the role of the distant den mother."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95123,
+            "name": {
+              "full": "Kazuya Nakai"
+            }
+          },
+          {
+            "id": 95253,
+            "name": {
+              "full": "Christopher Sabat"
+            }
+          },
+          {
+            "id": 95851,
+            "name": {
+              "full": "Cynthia Cranz"
+            }
+          },
+          {
+            "id": 96268,
+            "name": {
+              "full": "Patrizio Prata"
+            }
+          },
+          {
+            "id": 96418,
+            "name": {
+              "full": "Marc Diraison"
+            }
+          },
+          {
+            "id": 175197,
+            "name": {
+              "full": "Glauco Marques"
+            }
+          },
+          {
+            "id": 100144,
+            "name": {
+              "full": "Philipp Brammer"
+            }
+          },
+          {
+            "id": 101663,
+            "name": {
+              "full": "Megumi Urawa"
+            }
+          },
+          {
+            "id": 104937,
+            "name": {
+              "full": "Tony Beck"
+            }
+          },
+          {
+            "id": 106997,
+            "name": {
+              "full": "Yoram Yosefsberg"
+            }
+          },
+          {
+            "id": 108959,
+            "name": {
+              "full": "Jorge Saudinós"
+            }
+          },
+          {
+            "id": 109819,
+            "name": {
+              "full": "Seung-Jun Kim"
+            }
+          },
+          {
+            "id": 115080,
+            "name": {
+              "full": "Christophe Hespel"
+            }
+          },
+          {
+            "id": 115510,
+            "name": {
+              "full": "Brian Zimmerman"
+            }
+          },
+          {
+            "id": 137255,
+            "name": {
+              "full": "Uwe Thomsen"
+            }
+          },
+          {
+            "id": 96423,
+            "name": {
+              "full": "Marcelo Campos"
+            }
+          },
+          {
+            "id": 106637,
+            "name": {
+              "full": "Angélica Santos"
+            }
+          },
+          {
+            "id": 185306,
+            "name": {
+              "full": "Marina Santana"
+            }
+          },
+          {
+            "id": 189429,
+            "name": {
+              "full": "Dafnis Fernández"
+            }
+          },
+          {
+            "id": 95659,
+            "name": {
+              "full": "Brina Palencia"
+            }
+          },
+          {
+            "id": 100200,
+            "name": {
+              "full": "Andrew Rannells"
+            }
+          },
+          {
+            "id": 182237,
+            "name": {
+              "full": "Alfredo Gabriel Basurto"
+            }
+          },
+          {
+            "id": 199500,
+            "name": {
+              "full": "Jared Mendoza"
+            }
+          },
+          {
+            "id": 160134,
+            "name": {
+              "full": "Antoine Nouel"
+            }
+          },
+          {
+            "id": 255349,
+            "name": {
+              "full": "Alain Eloy"
+            }
+          },
+          {
+            "id": 173664,
+            "name": {
+              "full": "Patrick Noérie"
+            }
+          },
+          {
+            "id": 115080,
+            "name": {
+              "full": "Christophe Hespel"
+            }
+          }
+        ],
+        "node": {
+          "id": 62,
+          "name": {
+            "full": "Zoro Roronoa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b62-S7oAeA9WInjV.png"
+          },
+          "description": "__Height:__ 178 cm (5'10\")\n__Affiliation:__ ~!Straw Hat Pirates (current); Kuraigane Island (former, temporary); Shimotsuki Village (former)!~\n__Bounty:__  ~!1,111,000,000 (previously: 60,000,000, 120,000,000 and 320,000,000)!~\n\nZoro was the first crew member to be recruited by [Luffy](https://anilist.co/character/40/Luffy-Monkey). \n\nZoro is a skilled swordsman who fights with his own unique sword style known as santoryu (three katana fighting style). This is achieved by using one katana in each hand, and another in his mouth. He is also seen fighting with only one or two swords. When in a serious fight he ties his normally, tied on the arm bandana, on his head. Though not a samurai, he appears to maintain a certain degree of bushido, and is frequently mistaken for one. Unlike Luffy and most of the other Straw Hat pirates, Zoro has been known to kill his opponents if he has to, though never in cold blood. \n\nZoro has a stern, serious and distanced personality, however he often reacts in a goofy and exaggerated comic style due to his gruff, impatient attitude. On the ship, he normally either trains with weights or sleeps. The only work he is seen doing regularly is hoisting the anchor using his great strength. He also likes sake, almost to the degree that Luffy likes meat, but like [Nami](https://anilist.co/character/723/Nami), he never gets drunk due to his inhumanly-high endurance and tolerance for alcohol. Another notable trait is his lack of orientation, as Zoro often gets lost, even in small, familiar spaces or when being led by someone. Despite this, he is often the first to sense an enemy or danger, and the first to react. He is often displayed being well aware of dangerous situations and people around him.  \n\nZoro often reminds others of the harsh facts, which often shocks some of the other crew members, although they usually decide he is right. Zoro has also stated that he is an atheist, and has never believed in anything except himself. He often comes across as arrogant and overconfident, but only because he knows he's a strong man with great fighting ability. Even so, Zoro knows that he still has a lot of untapped potential, and is constantly seen training and trying to improve his fighting skills. He adheres to a strict sword master's code of honor, and never falsely brags or lies about his abilities, sometimes outright admitting a weakness, even to an enemy. He also never tries to escape from a fight or use trickery to win, believing that doing so is cowardly and scorning anyone who uses such tactics. Zoro is very vigorous, strong-willed, and determined."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95131,
+            "name": {
+              "full": "Kazuki Yao"
+            }
+          },
+          {
+            "id": 95277,
+            "name": {
+              "full": "Junko Noda"
+            }
+          },
+          {
+            "id": 95340,
+            "name": {
+              "full": "Patrick Seitz"
+            }
+          },
+          {
+            "id": 101797,
+            "name": {
+              "full": "Riccardo Rovatti"
+            }
+          },
+          {
+            "id": 104078,
+            "name": {
+              "full": "Terri Doty"
+            }
+          },
+          {
+            "id": 108977,
+            "name": {
+              "full": "Miguel Angel Perez"
+            }
+          },
+          {
+            "id": 109855,
+            "name": {
+              "full": "Ju-Chang Lee"
+            }
+          },
+          {
+            "id": 155789,
+            "name": {
+              "full": "Frank Engelhardt"
+            }
+          },
+          {
+            "id": 183844,
+            "name": {
+              "full": "Duda Ribeiro"
+            }
+          },
+          {
+            "id": 176909,
+            "name": {
+              "full": "Victor Hugo Fernandes"
+            }
+          },
+          {
+            "id": 96025,
+            "name": {
+              "full": "Bruno Magne"
+            }
+          },
+          {
+            "id": 272524,
+            "name": {
+              "full": "Martin Spinhayer"
+            }
+          },
+          {
+            "id": 111673,
+            "name": {
+              "full": "Manuel Campuzano"
+            }
+          },
+          {
+            "id": 107480,
+            "name": {
+              "full": "Subaru Kimura"
+            }
+          }
+        ],
+        "node": {
+          "id": 64,
+          "name": {
+            "full": "Franky"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n64-ChX6ZzHHjXqA.png"
+          },
+          "description": "__Height:__ 225 cm (7'4½\")\n__Affiliation:__ Straw Hat Pirates (previously; Franky Family, Tom's Workers)\n__Position:__ Shipwright\n__Devil Fruit:__ None\n__Bounty:__  ~!394,000,000 (previously; 44,000,000 and 94,000,000)!~\n\nFranky is a cyborg who is the shipwright of the Straw Hat Pirates. He first appeared in the Water 7 arc. Franky is one of \"Tom's Workers\".\n\nFranky's dream is to build a ship that would travel to the end of the Grand Line. This is the ship that the Straw Hats are currently riding, but his dream is not yet achieved until they make it to the end.\n\nFranky usually acts tough and is quickly angered, but he is also very emotional when it comes to sad tales and often bursts into large tears, or on some occasions, plays a song. His most distinguishable personality trait is his flamboyant attitude. He frequently shouts the word 'SUPER' when he's in a positive mood, or adds it into his speech. He also has a signature pose which he uses very often.\n\nFranky is quick to defend other people (eg. Franky Family, [Nico Robin](https://anilist.co/character/61/Nico-Robin)) and take action if his friends are harmed. He is also quick in making friends, allies, and comrades with even the most unlikely of individuals. Because of this, he is seen as a 'big brother' figure. [Monkey D. Luffy](https://anilist.co/character/40/Monkey-D-Luffy) bears similar qualities (with the exception of engaging in unnecessary fights) and because of this, despite the disputes the two had in the past, both grew to respect each other during the events of the Enies Lobby Arc."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95125,
+            "name": {
+              "full": "Hiroaki Hirata"
+            }
+          },
+          {
+            "id": 95128,
+            "name": {
+              "full": "Ikue Ootani"
+            }
+          },
+          {
+            "id": 95312,
+            "name": {
+              "full": "Eric Vale"
+            }
+          },
+          {
+            "id": 95509,
+            "name": {
+              "full": "Christine Auten"
+            }
+          },
+          {
+            "id": 95575,
+            "name": {
+              "full": "Paul Pistore"
+            }
+          },
+          {
+            "id": 96239,
+            "name": {
+              "full": "Lorenzo Scattorin"
+            }
+          },
+          {
+            "id": 96830,
+            "name": {
+              "full": "Wendel Bezerra"
+            }
+          },
+          {
+            "id": 100867,
+            "name": {
+              "full": "David Moo"
+            }
+          },
+          {
+            "id": 102228,
+            "name": {
+              "full": "Diana Torres"
+            }
+          },
+          {
+            "id": 102964,
+            "name": {
+              "full": "Hubertus von Lerchenfeld"
+            }
+          },
+          {
+            "id": 108975,
+            "name": {
+              "full": "Alfredo Martínez"
+            }
+          },
+          {
+            "id": 109775,
+            "name": {
+              "full": "Seok-Jeong Yang"
+            }
+          },
+          {
+            "id": 109829,
+            "name": {
+              "full": "Il Kim"
+            }
+          },
+          {
+            "id": 115512,
+            "name": {
+              "full": "Joseph Murray"
+            }
+          },
+          {
+            "id": 116929,
+            "name": {
+              "full": "Olivier Cuvellier"
+            }
+          },
+          {
+            "id": 188229,
+            "name": {
+              "full": "Gabriel Martins"
+            }
+          },
+          {
+            "id": 184292,
+            "name": {
+              "full": "Noé Velázquez"
+            }
+          },
+          {
+            "id": 95905,
+            "name": {
+              "full": "Veronica Taylor"
+            }
+          },
+          {
+            "id": 184301,
+            "name": {
+              "full": "Oliver Díaz"
+            }
+          },
+          {
+            "id": 160134,
+            "name": {
+              "full": "Antoine Nouel"
+            }
+          },
+          {
+            "id": 116393,
+            "name": {
+              "full": "Julie Basecqz"
+            }
+          },
+          {
+            "id": 104936,
+            "name": {
+              "full": "Sophie Landresse"
+            }
+          }
+        ],
+        "node": {
+          "id": 305,
+          "name": {
+            "full": "Sanji"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b305-6lisPmHtCnLT.png"
+          },
+          "description": "__Height:__ 177 cm (5'9\")\n__Affiliation:__ ~!Straw Hat Pirates (current); Momoiro Island (former, temporary); Baratie (former); Germa Kingdom (former)!~\n__Bounty:__ ~!1,032,000,000 (previously; 77,000,000, 177,000,000 (Only Alive) and 330,000,000)!~\n\nSanji is the chain-smoking chef of the Straw Hat Pirate Crew. He has superb fighting skills that only make use of his legs, in an effort to minimize damage to his hands which would impair his cooking skills. Sanji uses an array of powerful and varied kicking moves when he fights. His cooking skills are world class, and he was mentored in both cooking and fighting by Chef \"Red Leg\" Zeff of the Baratie. He was born in the North Blue, but grew up in the East Blue. Sanji is trash-talking and serious, and usually gruff and impatient, especially around men. This is contrasted by his \"love-cook\" side, as he is very amorous around women. Sanji is completely devoted to any beautiful woman, usually losing all common sense and composure in front of them, then attempting to comically swoon them. He has sworn to never let insult or injury happen to any woman while he can still stand, even if that woman is trying to kill him. This is often problematic in his fighting as he can't attack female opponents, and would rather die than hurt them. All this is apparently the result of a \"strict upbringing\".\n\nHis goal in life is to find the All Blue, a legendary ocean, which contains all the fish in the world. As such, it would be paradise for any cook with as much love for his work as Sanji, who holds great respect for the tools, ingredients, and art of cooking. So great is his devotion to his calling, that Sanji will not let any person or creature starve, regardless of them being friend or foe.  Being the crew's chef, he looks out for the health of his crew mates. Sanji respects [Luffy](https://anilist.co/character/40) as a captain, but often gets angry at him for eating too much, showing disrespect for the aesthetics of cooking, and generally being daft and irresponsible. He is constantly in petty fights with [Zoro](https://anilist.co/character/62) (sometimes calling him Marimo) over each others' traits and they have developed a rivalry, but have managed to make a devastating team together. He is very protective of the female crew members and [Nami](https://anilist.co/character/723) likes to take advantage of him, exploiting his extreme servility. Sanji originally wanted to cook [Chopper](https://anilist.co/character/309), but has come to respect him as a crew member and friend. He's also good friends with [Usopp](https://anilist.co/character/724); they team up and interact often, and Sanji understands him quite well."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95128,
+            "name": {
+              "full": "Ikue Ootani"
+            }
+          },
+          {
+            "id": 95420,
+            "name": {
+              "full": "Kazue Ikura"
+            }
+          },
+          {
+            "id": 95659,
+            "name": {
+              "full": "Brina Palencia"
+            }
+          },
+          {
+            "id": 95783,
+            "name": {
+              "full": "Lisa Ortiz"
+            }
+          },
+          {
+            "id": 96291,
+            "name": {
+              "full": "Federica Valenti"
+            }
+          },
+          {
+            "id": 100892,
+            "name": {
+              "full": "Florian Halm"
+            }
+          },
+          {
+            "id": 100908,
+            "name": {
+              "full": "Emlyn Morinelli"
+            }
+          },
+          {
+            "id": 106624,
+            "name": {
+              "full": "Nallely Solís"
+            }
+          },
+          {
+            "id": 109025,
+            "name": {
+              "full": "Luis Vicente Ivars"
+            }
+          },
+          {
+            "id": 116185,
+            "name": {
+              "full": "Agatha Paulita"
+            }
+          },
+          {
+            "id": 108323,
+            "name": {
+              "full": "Affonso Amajones"
+            }
+          },
+          {
+            "id": 96108,
+            "name": {
+              "full": "Fábio Lucindo"
+            }
+          },
+          {
+            "id": 176644,
+            "name": {
+              "full": "Marie Van Ermengem"
+            }
+          }
+        ],
+        "node": {
+          "id": 309,
+          "name": {
+            "full": "Chopper Tony Tony"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b309-H64NhbJ2ywIQ.jpg"
+          },
+          "description": "__Height:__ 90 cm (2'11¼\")\n__Affiliation:__ Straw Hat Pirates\n__Position:__  Doctor\n__Devil Fruit:__ Hito Hito no Mi (Human Human Fruit)\n__Devil Fruit Type:__ Zoan\n__Bounty:__ ~!1,000 (previously; 50 and 100)!~\n\nChopper is the 6th member to join the Straw Hat Pirates, acting as their general physician, despite being a reindeer. \n\nAfter a set of unusual circumstances, he ate the Hito Hito no Mi (Human Human Fruit), which permitted him the ability to speak, think, and (to a limited extent) change into a human. Chopper often acts like a child, but he is an upright friend and companion who will try anything to overcome a task given by his team. He also still has distrust in humankind because of events his youth, where he was treated as a brutal monster. He will often outright insult a human who compliments him while smiling, dancing, and being obviously pleased. He also shows a certain interest in books, but mostly medicine related ones. Chopper is more or less on a journey to define himself, seeing almost anybody on his crew as a role model. This, combined with his naiveness, often causes him to imitate the other Straw Hats' actions, no matter how obviously silly. Because of this, he often gets involved in the crazy antics of [Luffy](https://anilist.co/character/40/Luffy-Monkey) and [Usopp](https://anilist.co/character/724/Usopp), wholeheartedly believing that what they are doing is sensible and fun. \n\nChopper is one of the most innocent Straw Hat Pirates, and is also very naive, resulting in a tendency to believe anything told to him, even the outrageously fictitious and exaggerated lies of Usopp. [Sanji](https://anilist.co/character/305/Sanji) originally wanted to cook Chopper and continues to refer to him as \"the emergency food supply\" to tease him but considers him a friend. Although he is the crew's doctor, he wasn't originally hired by Luffy for that purpose, but rather, in Luffy's words, for being  \"a cool reindeer that can transform\"."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95076,
+            "name": {
+              "full": "Akemi Okamura"
+            }
+          },
+          {
+            "id": 95189,
+            "name": {
+              "full": "Luci Christian"
+            }
+          },
+          {
+            "id": 95496,
+            "name": {
+              "full": "Wakana Yamazaki"
+            }
+          },
+          {
+            "id": 96090,
+            "name": {
+              "full": "Emanuela Pacotto"
+            }
+          },
+          {
+            "id": 96442,
+            "name": {
+              "full": "Tatiane Keplmair"
+            }
+          },
+          {
+            "id": 102198,
+            "name": {
+              "full": "Bárbara Lourenço"
+            }
+          },
+          {
+            "id": 102228,
+            "name": {
+              "full": "Diana Torres"
+            }
+          },
+          {
+            "id": 103812,
+            "name": {
+              "full": "Mi-Sook Jeong"
+            }
+          },
+          {
+            "id": 104626,
+            "name": {
+              "full": "Kerry Williams"
+            }
+          },
+          {
+            "id": 105717,
+            "name": {
+              "full": "Stephanie Kellner"
+            }
+          },
+          {
+            "id": 107400,
+            "name": {
+              "full": "Georgina Sánchez"
+            }
+          },
+          {
+            "id": 115506,
+            "name": {
+              "full": "Alison Lester"
+            }
+          },
+          {
+            "id": 116403,
+            "name": {
+              "full": "Delphine Moriau"
+            }
+          },
+          {
+            "id": 116429,
+            "name": {
+              "full": "Kelly Marot"
+            }
+          },
+          {
+            "id": 116645,
+            "name": {
+              "full": "Chio Su Ping"
+            }
+          },
+          {
+            "id": 116647,
+            "name": {
+              "full": "Cindy Creekmore"
+            }
+          },
+          {
+            "id": 100178,
+            "name": {
+              "full": "Samira Fernandes"
+            }
+          },
+          {
+            "id": 179915,
+            "name": {
+              "full": "Luiza Porto"
+            }
+          },
+          {
+            "id": 144437,
+            "name": {
+              "full": "Naïké Fauveau"
+            }
+          }
+        ],
+        "node": {
+          "id": 723,
+          "name": {
+            "full": "Nami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b723-vp5hPptgnNEC.png"
+          },
+          "description": "__Height:__ 169 cm (5'6½”)\n__Affiliation:__ Straw Hat Pirates\n__Position:__  Navigator\n__Bounty:__  ~!366,000,000 (previously; 16,000,000 and 66,000,000)!~\n\nNami is the third person to align herself with Straw Hat Pirates, and the fifth to actually join as an official member. Possibly one of the best navigators currently sailing the Grand Line, she has the ability to recognize and analyze even the slightest changes in the weather through sheer intuition, thus saving the ship and the crew from the very unstable Grand Line weather on multiple occasions."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95067,
+            "name": {
+              "full": "Kappei Yamaguchi"
+            }
+          },
+          {
+            "id": 95360,
+            "name": {
+              "full": "Sonny Strait"
+            }
+          },
+          {
+            "id": 181960,
+            "name": {
+              "full": "Adrian Tatini"
+            }
+          },
+          {
+            "id": 101865,
+            "name": {
+              "full": "Jason Griffith"
+            }
+          },
+          {
+            "id": 104926,
+            "name": {
+              "full": "Dirk Meyer"
+            }
+          },
+          {
+            "id": 106920,
+            "name": {
+              "full": "Luca Bottale"
+            }
+          },
+          {
+            "id": 108965,
+            "name": {
+              "full": "Pepe Carabias"
+            }
+          },
+          {
+            "id": 110097,
+            "name": {
+              "full": "In-Seong O"
+            }
+          },
+          {
+            "id": 112501,
+            "name": {
+              "full": "Gilad Kletter"
+            }
+          },
+          {
+            "id": 115498,
+            "name": {
+              "full": "Chuck Powers"
+            }
+          },
+          {
+            "id": 116713,
+            "name": {
+              "full": "Jean-Pierre Denuit"
+            }
+          },
+          {
+            "id": 100084,
+            "name": {
+              "full": "Rodrigo Andreatto"
+            }
+          },
+          {
+            "id": 182229,
+            "name": {
+              "full": "Alejandro Orozco"
+            }
+          },
+          {
+            "id": 155420,
+            "name": {
+              "full": "Marco Aurélio Campos"
+            }
+          },
+          {
+            "id": 272731,
+            "name": {
+              "full": "Marc Bretonnière"
+            }
+          },
+          {
+            "id": 160134,
+            "name": {
+              "full": "Antoine Nouel"
+            }
+          }
+        ],
+        "node": {
+          "id": 724,
+          "name": {
+            "full": "Usopp"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b724-GFGgI9AJQkfy.jpg"
+          },
+          "description": "__Height:__ 174 cm (5'8½\")\n__Affiliation:__ Straw Hat Pirates (previously Usopp Pirates)  \n__Position:__ Sniper  \n__Bounty:__  ~!500,000,000 (previously 30,000,000 as Sogeking, 200,000,000 as God Usopp)!~  \n \nUsopp is a liar and likes to play pranks on his crew members or just goof off with [Luffy](https://anilist.co/character/40/Luffy-Monkey) and [Chopper](https://anilist.co/character/309). He loves to tell tall tales to Chopper (who believes him blindly) or anyone who's listening. The other aspect of Usopp besides his lying is his cowardice; he is a very timid person, or so he thinks. In extremely stressful situations, Usopp has proven to be far more courageous than he believes himself to be. He shows great resolve when his friends are threatened or mocked by outsiders. Even though he is a complete coward in battle, he is a useful part to the Straw Hat Pirates. He is extremely handy and can fix almost anything. He sometimes sees a role model in [Zoro](https://anilist.co/character/62/Zoro-Roronoa) who never seems afraid but always proud. Usopp lacks a bit of self esteem and is often taken advantage of by [Nami](https://anilist.co/character/723) to make her weapons or repair and improve them - something he is very adept at, having constructed the ingenious weapon \"Clima Tact.\" \n\nUsopp will also stand up and fight for not only the well-being of people, but also for their ideals - and the ideals of a pirate, which he holds very high. In battle he normally tries to trick his enemy by telling tales or mischievous lies to deceive them. Despite his lack of physical strength compared to other members of the crew, Usopp seems to be just as resilient as his comrades and this ability to bear loads and loads of damage, is one of his best traits, in addition to his cunning and intelligence, which has saved the Straw Hats on many occasions. Usopp also has outstanding marksmanship abilities with his slingshot and is on his way to becoming one of the best snipers in the One Piece world, although his goal in life is to become a proud and strong pirate like his father [Yasopp](https://anilist.co/character/9562/Yasopp) of the Red Haired Pirate Crew."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95202,
+            "name": {
+              "full": "Mike McFarland"
+            }
+          },
+          {
+            "id": 95255,
+            "name": {
+              "full": "Shigeru Chiba"
+            }
+          },
+          {
+            "id": 96479,
+            "name": {
+              "full": "David Wills"
+            }
+          },
+          {
+            "id": 189791,
+            "name": {
+              "full": "Fábio de Castro"
+            }
+          },
+          {
+            "id": 104908,
+            "name": {
+              "full": "Mathieu Moreau"
+            }
+          },
+          {
+            "id": 108975,
+            "name": {
+              "full": "Alfredo Martínez"
+            }
+          },
+          {
+            "id": 112153,
+            "name": {
+              "full": "Micha Morim"
+            }
+          },
+          {
+            "id": 115510,
+            "name": {
+              "full": "Brian Zimmerman"
+            }
+          },
+          {
+            "id": 103882,
+            "name": {
+              "full": "Élcio Sodré"
+            }
+          },
+          {
+            "id": 111673,
+            "name": {
+              "full": "Manuel Campuzano"
+            }
+          },
+          {
+            "id": 145192,
+            "name": {
+              "full": "Gudo Hoegel"
+            }
+          },
+          {
+            "id": 117477,
+            "name": {
+              "full": "Gabriel Ortiz"
+            }
+          },
+          {
+            "id": 104252,
+            "name": {
+              "full": "Martial Le Minoux"
+            }
+          },
+          {
+            "id": 288189,
+            "name": {
+              "full": "Benjamin Thomas"
+            }
+          },
+          {
+            "id": 272731,
+            "name": {
+              "full": "Marc Bretonnière"
+            }
+          },
+          {
+            "id": 115238,
+            "name": {
+              "full": "Giorgio Bonino"
+            }
+          },
+          {
+            "id": 107480,
+            "name": {
+              "full": "Subaru Kimura"
+            }
+          }
+        ],
+        "node": {
+          "id": 725,
+          "name": {
+            "full": "Buggy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n725-g04AaiaK5f9B.png"
+          },
+          "description": "__Height:__ 192 cm (6'3½\")\n__Affiliations:__ ~!Cross Guild; Buggy's Delivery (dissolved into Cross Guild); Buggy Pirates; Buggy and Alvida Alliance; Four Emperors; Seven Warlords of the Sea (disbanded); Roger Pirates (disbanded); Impel Down (former)!~ \n__Origin:__ Grand Line\n__Residence:__ Karai Bari Island; Orange Town (former) \n__Devil Fruit:__ Bara Bara no Mi (Chop Chop Fruit)\n__Devil Fruit Type:__ Paramecia\n__Bounty:__ ~!3,189,000,000 (previously;15,000,000)!~\n\nBuggy accidentally consumed the Bara Bara no Mi, (Chop Chop fruit) a Devil Fruit, which allows him to separate his body parts and control them independent of each other, but robbed him of the ability to swim. The abilities gained from this fruit also make Buggy immune to attacks from knives or swords; any such attack just separates him into his component parts.  In addition, most of his body is capable of flying through the air, fast enough to propel a man through a wall - with the crucial exception of his feet. However, even though the parts are separate, Buggy can still feel what the part feels (for example, when [Luffy](https://anilist.co/character/40/Monkey-D-Luffy) attacked Buggy, he separated his torso from his waist, only to find that Luffy was aiming for the crotch. Needless to say this left him with a rather painful result. Also when Buggy launched his hand out to pin down [Zoro](https://anilist.co/character/62/Roronoa-Zoro) for [Cabaji](https://anilist.co/character/4897/Cabaji)'s Sting of the Unicycle Technique, Luffy stomped on it, inflicting tremendous pain). He also seems to require either a fixed distance from his detachments, or keep them within his line of vision, in order to manipulate them separately.  Besides his Devil fruit abilities he usually fights with three knives between his fingers. During the flashbacks of his youth he already used these three knives. He also has a blade hidden in his shoe and in Logue Town used a sword in his failed attempt to execute Luffy."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95230,
+            "name": {
+              "full": "Misa Watanabe"
+            }
+          },
+          {
+            "id": 95313,
+            "name": {
+              "full": "Caitlin Glass"
+            }
+          },
+          {
+            "id": 96280,
+            "name": {
+              "full": "Elisabetta Spinelli"
+            }
+          },
+          {
+            "id": 96445,
+            "name": {
+              "full": "Fernanda Bullara"
+            }
+          },
+          {
+            "id": 104625,
+            "name": {
+              "full": "Nell Balaban"
+            }
+          },
+          {
+            "id": 104916,
+            "name": {
+              "full": "Kathrin Gaube"
+            }
+          },
+          {
+            "id": 104936,
+            "name": {
+              "full": "Sophie Landresse"
+            }
+          },
+          {
+            "id": 109027,
+            "name": {
+              "full": "Pepa Agudo"
+            }
+          },
+          {
+            "id": 103053,
+            "name": {
+              "full": "Melissa Garcia"
+            }
+          },
+          {
+            "id": 139018,
+            "name": {
+              "full": "Lourdes Arruti"
+            }
+          },
+          {
+            "id": 96445,
+            "name": {
+              "full": "Fernanda Bullara"
+            }
+          },
+          {
+            "id": 201430,
+            "name": {
+              "full": "Valenthina Rodarte"
+            }
+          }
+        ],
+        "node": {
+          "id": 726,
+          "name": {
+            "full": "Vivi Nefertari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b726-DqAIpscMuYYx.png"
+          },
+          "description": "__Height__: 169 cm (5'6½”)\n__Affiliation:__ Alabasta Royal Family (temporarily; Straw Hats Pirates) \n__Position:__ Princess of Alabasta  \n\nNefertari Vivi first appears as a member of Baroque Works, a criminal organization that was behind several scandals in the country of Alabasta, under the alias Miss Wednesday. It is revealed that Vivi is actually the princess of Alabasta, but infiltrated Baroque Works to find the identity of their leader, who turns out to be the Shichibukai member [Sir Crocodile](https://anilist.co/character/2749/Crocodile). With help from the Straw Hat Crew, she hopes to save her country from ruin.   \n\nVivi does not fit the stereotype of a needy and authoritative princess, never demanding any special attention or prioritizing herself above others. In fact, she usually puts the needs of others far above her own and is hesitant to rely on others or ask for help with her problems. In particular, she places an enormous value on the citizens of her country and the lives of her friends. She is also extremely brave and determined, going up against powerful enemies for her friends' sake, even when clearly outmatched. Her selflessness and sense of responsibility push her to carry her country's burden. She is slow to anger and quick to forgive but fiercely loyal to her friends, her family, and her country. Because of this loyalty and bravery, she is willing to make virtually any sacrifice to protect and serve them.\n\n\n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95598,
+            "name": {
+              "full": "Shuuichi Ikeda"
+            }
+          },
+          {
+            "id": 95611,
+            "name": {
+              "full": "Brandon Potter"
+            }
+          },
+          {
+            "id": 115238,
+            "name": {
+              "full": "Giorgio Bonino"
+            }
+          },
+          {
+            "id": 109115,
+            "name": {
+              "full": "Leopoldo Ballesteros"
+            }
+          },
+          {
+            "id": 110099,
+            "name": {
+              "full": "Si-Ho Hong"
+            }
+          },
+          {
+            "id": 115504,
+            "name": {
+              "full": "Christian J. Lee"
+            }
+          },
+          {
+            "id": 107217,
+            "name": {
+              "full": "Sílvio Giraldi"
+            }
+          },
+          {
+            "id": 189453,
+            "name": {
+              "full": "Raúl Anaya"
+            }
+          },
+          {
+            "id": 145190,
+            "name": {
+              "full": "Martin Halm"
+            }
+          },
+          {
+            "id": 156130,
+            "name": {
+              "full": "Paolo Sesana"
+            }
+          },
+          {
+            "id": 215501,
+            "name": {
+              "full": "Nicolas Matthys"
+            }
+          },
+          {
+            "id": 104256,
+            "name": {
+              "full": "Philippe Roullier"
+            }
+          },
+          {
+            "id": 158227,
+            "name": {
+              "full": "Bruno Mullenaerts"
+            }
+          },
+          {
+            "id": 160134,
+            "name": {
+              "full": "Antoine Nouel"
+            }
+          },
+          {
+            "id": 96179,
+            "name": {
+              "full": "Antoine Tomé"
+            }
+          },
+          {
+            "id": 105989,
+            "name": {
+              "full": "Nobunaga Shimazaki"
+            }
+          },
+          {
+            "id": 95254,
+            "name": {
+              "full": "Aaron Dismuke"
+            }
+          }
+        ],
+        "node": {
+          "id": 727,
+          "name": {
+            "full": "Shanks"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b727-wUJx7M1z5xON.png"
+          },
+          "description": "__Height:__ 199 cm (6'6½\")\n__Bounty:__ ~!4,048,900,000!~\n\nRed-Haired Shanks is a legendary and powerful pirate in the Grand Line, being the captain of the Red-Haired Pirate Crew. Furthermore, he is [Monkey D. Luffy](https://anilist.co/character/40/Monkey-D-Luffy)'s childhood hero. Overall, he is greatly respected by most of the characters, despite having a 'soft' and friendly nature and never appearing in actual combat ~!until he started a fight with [Whitebeard](https://anilist.co/character/2751/Edward-Newgate).!~ As a whole, he does not make many appearances in the series, although he appears in a majority of the opening or closing themes of the anime.  Shanks always wears a long black cape over his shoulders and until he met Luffy, wore a straw hat that he had worn for many years beforehand. He always wears trousers that are cut below the knee as well as a pair of sandals. The most striking thing about Shanks is the colour of his red hair, of which his nick-name 'Red Haired Shanks' comes from. ~!He also has three scars across his left eye, which were given to him by [Blackbeard](https://anilist.co/character/3331/Marshall-D-Teach) a long time ago.!~ He has a missing left arm, that he had lost when he saved Luffy from a Sea King. Shanks and his crew are almost always seen partying and drinking alcoholic beverages whenever they make an appearance as the Captain's favourite pastimes are attending and hosting parties and banquets.  According to [Oda](https://anilist.co/staff/96881/Oda-Eiichirou), Shanks is the one character that resembles himself the most out of all the One Piece characters, because of his fun-loving partying nature.\n\n~!Shanks was a former member of Gol D. Roger's Crew and he became one of the Four Emperors 4 years before the beginning of the story (6 years before the timeskip)!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95006,
+            "name": {
+              "full": "Toshiyuki Morikawa"
+            }
+          },
+          {
+            "id": 96602,
+            "name": {
+              "full": "J. Michael Tatum"
+            }
+          },
+          {
+            "id": 109337,
+            "name": {
+              "full": "Luis Bajo"
+            }
+          },
+          {
+            "id": 184125,
+            "name": {
+              "full": "Garcia Júnior"
+            }
+          },
+          {
+            "id": 156060,
+            "name": {
+              "full": "Stephan Hoffmann"
+            }
+          },
+          {
+            "id": 272731,
+            "name": {
+              "full": "Marc Bretonnière"
+            }
+          },
+          {
+            "id": 115238,
+            "name": {
+              "full": "Giorgio Bonino"
+            }
+          }
+        ],
+        "node": {
+          "id": 1541,
+          "name": {
+            "full": "Enel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1541-6c8RouunoL88.jpg"
+          },
+          "description": "__Height:__ 266 cm (8'9\")\n__Affiliations:__ ~!God's Army (former); Automata!~\n__Occupation:__ God of Skypiea\n__Origin:__ Sky Islands (Birka)\n__Residence:__ Moon\nUpper Yard (former); Birka (former)\n__Devil Fruit:__ ~! Goro Goro no Mi (Rumble-Rumble Fruit)!~\n__Type:__ ~!Logia!~\n\nEnel thinks of himself as an invincible god - quite literally. He believes that he is a divine and immortal being, with the authority to do, take or destroy whatever he pleases. As the result, he appears fearless, childish, and without a care in the world. His lifestyle is relaxed and hedonistic, and when not attending to his godly duties of smiting the natives of Skypiea, he spends his time sleeping or eating (Enel's favorite fruit is apples) in his residence, being waited on hand and foot by beautiful women. This attitude carries over to his battles, where he's hardly serious and barely annoyed - instead he's relaxed, and enjoys himself by effortlessly absorbing attacks, and humiliating his opponents. In his fight against [Kamakiri](https://anilist.co/character/22799/Kamakiri), he even went to sleep in the middle of the fight, in order to prove his immortality.  Enel holds no regard for other's lives except his own, and has no moral qualms about killing thousands- instead he sees it as his godly duty, and laughs as he sends Skypiea to its doom. He is in short completely insane, which was more or less undeniable when he sets off for the moon, which he believes to be the home of God (himself). Before [Luffy](https://anilist.co/character/40/Monkey-D-Luffy) showed up, his fruit power and mantra ability made his God complex completely legitimate. Once Luffy began gaining the upper hand in the battle he incapacitated him, in order to remove him as a threat, and reclaim his status as \"invincible\" - and from this point acts somewhat cowardly, trying his best to avoid another confrontation with Luffy.  Enel appears to posses a vast knowledge of mechanics and technology as well. He personally designed his flying ark, Maxim, and knows its inner workings inside and out; if any damage is done to the inside, he is able to repair it (assuming it's repairable). He was even able to design a stormcloud production system (known as Deathpiea), an electrical power system, and a Jet Dial failsafe for the ark, in the event that the main engines are damaged. \n\nAfter Skypiea:\n\n~!After the Skypiea arc, Enel can be seen throughout chapter covers in an adventure called *\"Enel's Great Space Operations\"*. He sees the first lieutenant inside a crater after experiencing devastating defeat. After, the Fox-like space pirates attack once again, and seeing his \"Fairy Vearth\" blown up, he attacks the space pirates almost decimating their forces whilst also charging the generator used by the moonlings. Enel receives thanks and leaves to explore deeper into the crater. He encounters an ancient city and from his overwhelming strength come back. Finally he studies old murals and discovers his abundance of followers and land.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95142,
+            "name": {
+              "full": "Takeshi Aono"
+            }
+          },
+          {
+            "id": 95473,
+            "name": {
+              "full": "John Gremillion"
+            }
+          },
+          {
+            "id": 96087,
+            "name": {
+              "full": "Gianluca Iacono"
+            }
+          },
+          {
+            "id": 102664,
+            "name": {
+              "full": "Hirohiko Kakegawa"
+            }
+          },
+          {
+            "id": 188188,
+            "name": {
+              "full": "Ettore Zuim"
+            }
+          },
+          {
+            "id": 115498,
+            "name": {
+              "full": "Chuck Powers"
+            }
+          },
+          {
+            "id": 130285,
+            "name": {
+              "full": "Matthias Klie"
+            }
+          },
+          {
+            "id": 108319,
+            "name": {
+              "full": "Luiz Antonio Lobue"
+            }
+          },
+          {
+            "id": 184302,
+            "name": {
+              "full": "Esteban Desco"
+            }
+          },
+          {
+            "id": 184296,
+            "name": {
+              "full": "Jorge Badillo"
+            }
+          },
+          {
+            "id": 272731,
+            "name": {
+              "full": "Marc Bretonnière"
+            }
+          },
+          {
+            "id": 104237,
+            "name": {
+              "full": "Yann Pichon"
+            }
+          },
+          {
+            "id": 104908,
+            "name": {
+              "full": "Mathieu Moreau"
+            }
+          }
+        ],
+        "node": {
+          "id": 2064,
+          "name": {
+            "full": "Dracule Mihawk"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n2064-OpnF4nLi6bvL.png"
+          },
+          "description": "__Height:__ 198 cm (6'6\")\n__Devil Fruit:__ None\n__Bounty:__ ~!3,590,000,000!~\n\nMihawk is said to be the strongest swordsman in the One Piece world, and he is commented as being a monster superior to monsters. Because of his status and power, defeating him is Roronoa Zoro's ultimate goal. Mihawk is so strong, in fact, he is accused by some characters (And fans) of having the power of a Devil Fruit; however, nothing has stated anything but that his abilities simply come from pure skill and power.  He wields the Black Sword (Grosses messer), the strongest sword in the world. It's an ornately decorated, man-sized (6 feet) sword shaped like a cross with a shiny black blade, curved at the end. It also seems to generate otherworldly purple streaks as it slices, as seen when he cut down Zoro and when he split Don Krieg's ship in half. He can tear pirate ships apart with a single, unseen slash of his sword, blocking bullets with a simple turn of his sword, and he can easily defend against even legendary swords with a small, inch-long knife concealed in the cross he wears around his neck.  In appearance, Mihawk wears very decorative, ornate, black-and-red clothing. His most identifiable clothing would be his wide-rimmed hat adorned with a large piece of fluff, a long, black cloak, and his cross necklace and sword. He is easily compared to the real-life pirate Bartholomew Roberts, AKA Black Bart, who also donned a crimson overcoat, a wide brimmed hat with a red feather, and a diamond cross attached to a gold chain around his neck. Mihawk travels around in a coffin-shaped raft with two green-flamed candles, a single black sail, and a single seat. The fact that he can traverse across the unforgiving oceans, as well as the Grand Line itself, in such a meager craft is yet another testament to his abilities.   \n\n~!After the events of the Levely, the Navy dismissed all of the Shichibukai, including Mihawk, and who is now a wanted pirate.!~\n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95026,
+            "name": {
+              "full": "Travis Willingham"
+            }
+          },
+          {
+            "id": 95278,
+            "name": {
+              "full": "Daisuke Sakaguchi"
+            }
+          },
+          {
+            "id": 95673,
+            "name": {
+              "full": "Toshio Furukawa"
+            }
+          },
+          {
+            "id": 96236,
+            "name": {
+              "full": "Diego Sabre"
+            }
+          },
+          {
+            "id": 109119,
+            "name": {
+              "full": "Jose Maria Carrero"
+            }
+          },
+          {
+            "id": 109867,
+            "name": {
+              "full": "Jang Kim"
+            }
+          },
+          {
+            "id": 109933,
+            "name": {
+              "full": "Myeong-Jun Jeong"
+            }
+          },
+          {
+            "id": 112819,
+            "name": {
+              "full": "Pascal Breuer"
+            }
+          },
+          {
+            "id": 115508,
+            "name": {
+              "full": "Dwayne Tan"
+            }
+          },
+          {
+            "id": 96423,
+            "name": {
+              "full": "Marcelo Campos"
+            }
+          },
+          {
+            "id": 184290,
+            "name": {
+              "full": "Arturo Cataño"
+            }
+          },
+          {
+            "id": 198310,
+            "name": {
+              "full": "Roberto Mendiola"
+            }
+          },
+          {
+            "id": 115080,
+            "name": {
+              "full": "Christophe Hespel"
+            }
+          },
+          {
+            "id": 244955,
+            "name": {
+              "full": "David Manet"
+            }
+          },
+          {
+            "id": 155419,
+            "name": {
+              "full": "Bruno Méyère"
+            }
+          },
+          {
+            "id": 119590,
+            "name": {
+              "full": "Pierre Le Bec"
+            }
+          },
+          {
+            "id": 185759,
+            "name": {
+              "full": "Vitor Mello"
+            }
+          }
+        ],
+        "node": {
+          "id": 2072,
+          "name": {
+            "full": "Ace Portgas"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2072-Lc6jEdsueJUK.jpg"
+          },
+          "description": "__Height:__ 185 cm (6'1\")\n__Devil Fruit:__ Mera Mera no Mi (Flame Flame Fruit)\n__Devil Fruit Type:__ Logia\n__Bounty:__ 550,000,000\n\nOne of the most obvious features on Ace is his tattoos. Ace's back tattoo is left intact in the English version of the dub despite 4Kids' previous edits to crosses. At the same time Ace also promotes his tattoo to [Luffy](https://anilist.co/character/40/Monkey-D-Luffy), something which is truly considered odd by 4Kids standards. Ace has a tattoo on his back of the Whitebeard symbol; a skull with a white mustache and a manji behind it. To avoid confusion between the two symbols and avoid slander for being a nazi, this was changed to crossbones in the shape of a \"cross\" in the anime, as well as in the most recent chapter of the manga.  Ace has another tattoo on his left arm by the shoulder: it reads \"ASCE\" with the \"S\" crossed out. ~!It serves as a symbol of his other deceased sworn brother Sabo.!~ In the English version of the anime, Ace's shoulder tattoo signifying his name is edited out, as he is referred to there as \"Portgaz D. Trace.\" He appears in One Piece Grand Adventure, once again without the tattoo on his arm.  Ace travels around the Grand Line on his boat which is constructed so his Mera Mera no Mi fuels the engine on the rear end allowing it to move.  Currently, Ace is one of the two known pirates to ever escape arrest by the Marine captain [Smoker](https://anilist.co/character/2753/Smoker), the other escapee being Ace's younger brother Luffy. Ace and Smoker fought to a standstill in Alabasta.  He left Fuusha Village three years before Luffy, and he is a loyal crewman and commands the Second Division of [Whitebeard](https://anilist.co/character/2751/Edward-Newgate), his captain.  In appearance, the two brothers are obviously related, despite the fact that Ace is more muscular than the rather lanky Luffy. He also sports rather childish freckles. He is apparently narcoleptic (a trait common amongst Ace's family) and therefore falls asleep on random occasions, making people wonder if he has dropped dead. As far as personality goes, Ace is much more intelligent, polite, and generally more bearable than his younger brother, which prompts the Straw Hat crew to question whether he is truly related to their bumbling captain. However, the brothers themselves are very close, Ace portraying typical good-big-brother behaviors such as asking the crew to keep an eye on his little brother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95837,
+            "name": {
+              "full": "Kouichi Hashimoto"
+            }
+          },
+          {
+            "id": 95872,
+            "name": {
+              "full": "Kent Williams"
+            }
+          },
+          {
+            "id": 100139,
+            "name": {
+              "full": "Ricardo Sawaya"
+            }
+          },
+          {
+            "id": 109215,
+            "name": {
+              "full": "Juan Carlos Lozano"
+            }
+          },
+          {
+            "id": 109223,
+            "name": {
+              "full": "Gary Littman"
+            }
+          },
+          {
+            "id": 112159,
+            "name": {
+              "full": "Efron Etkin"
+            }
+          },
+          {
+            "id": 115080,
+            "name": {
+              "full": "Christophe Hespel"
+            }
+          },
+          {
+            "id": 115512,
+            "name": {
+              "full": "Joseph Murray"
+            }
+          },
+          {
+            "id": 102974,
+            "name": {
+              "full": "Wellington Lima"
+            }
+          },
+          {
+            "id": 182634,
+            "name": {
+              "full": "Armando Coria"
+            }
+          },
+          {
+            "id": 104240,
+            "name": {
+              "full": "Walter von Hauff"
+            }
+          },
+          {
+            "id": 96289,
+            "name": {
+              "full": "Claudio Moneta"
+            }
+          }
+        ],
+        "node": {
+          "id": 2519,
+          "name": {
+            "full": "Kuro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2519-OfgRt6mP6Ae8.jpg"
+          },
+          "description": "__Height:__ 207 cm (6’9”)\n\nKuro is the former Captain of the Black Cat Pirates. He is known as \"Kuro of the Thousand Plans\" for his elaborate plans that virtually never fail. Thusly, he earns the title of the second most intelligent person in the East Blue behind Ben Beckman.  He has super-human speed with which to deliver his attacks. His skill is such that at full speed he is only able to be seen as a vague blur or by the damage his attacks cause. He primarily uses a special attack called Shakushi (Death Scoop/Death Ladle), that allows him to sweep a large area, killing anything his claws connect with at random, including his own crew. The technique travels roughly the same speed as CP9's Soru ability. The difference is that when Kuro uses that technique, he cannot see what he is attacking, whereas CP9 have mastered this ability and therefore can."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95133,
+            "name": {
+              "full": "Wataru Takagi"
+            }
+          },
+          {
+            "id": 95203,
+            "name": {
+              "full": "Justin Cook"
+            }
+          },
+          {
+            "id": 102270,
+            "name": {
+              "full": "Oliver Mink"
+            }
+          },
+          {
+            "id": 109489,
+            "name": {
+              "full": "Dado Monteiro"
+            }
+          },
+          {
+            "id": 101796,
+            "name": {
+              "full": "Jérome Keen"
+            }
+          },
+          {
+            "id": 201462,
+            "name": {
+              "full": "Patrick Waleffe"
+            }
+          },
+          {
+            "id": 96293,
+            "name": {
+              "full": "Gabriele Calindri"
+            }
+          },
+          {
+            "id": 189472,
+            "name": {
+              "full": "Luis Navarro"
+            }
+          }
+        ],
+        "node": {
+          "id": 2748,
+          "name": {
+            "full": "Bellamy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2748-vnCKira7yjrp.jpg"
+          },
+          "description": "__Height:__ 240 cm (7'10\")\n__Devil Fruit:__ Bane Bane no Mi (Spring Spring Fruit)\n__Devil Fruit Type:__ Paramecia\n\nBellamy \"The Hyena\"  is the captain of the crew and has a 55,000,000 Beli bounty. Bellamy earned his nickname from his trademark grin and his reputation for scavenging riches from other pirates, much like a hyena scavenges its food. Bellamy's character is one that is arrogant, violent and vain, but significantly humbled when facing more powerful foes, as he revealed to Donquixote Doflamingo that he only engages in fights that he knows he can win. This later led to his defeat by Monkey D. Luffy, whom Bellamy thought was weak. Bellamy and his pirate crew play a significant role in the Jaya Arc of the series.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95201,
+            "name": {
+              "full": "John Swasey"
+            }
+          },
+          {
+            "id": 95836,
+            "name": {
+              "full": "Ryuuzaburou Ootomo"
+            }
+          },
+          {
+            "id": 96477,
+            "name": {
+              "full": "David Brimmer"
+            }
+          },
+          {
+            "id": 109083,
+            "name": {
+              "full": "Salvador Serrano"
+            }
+          },
+          {
+            "id": 115510,
+            "name": {
+              "full": "Brian Zimmerman"
+            }
+          },
+          {
+            "id": 177125,
+            "name": {
+              "full": "Francisco Junior"
+            }
+          },
+          {
+            "id": 242354,
+            "name": {
+              "full": "Sebastián Llapur"
+            }
+          },
+          {
+            "id": 140341,
+            "name": {
+              "full": "Frank Röth"
+            }
+          },
+          {
+            "id": 138442,
+            "name": {
+              "full": "Andreas Borcherding"
+            }
+          },
+          {
+            "id": 104252,
+            "name": {
+              "full": "Martial Le Minoux"
+            }
+          },
+          {
+            "id": 116493,
+            "name": {
+              "full": "Thierry Janssen"
+            }
+          },
+          {
+            "id": 157831,
+            "name": {
+              "full": "Stefano Albertini"
+            }
+          },
+          {
+            "id": 96232,
+            "name": {
+              "full": "Alessandro D'Errico"
+            }
+          },
+          {
+            "id": 157834,
+            "name": {
+              "full": "Dario Oppido"
+            }
+          },
+          {
+            "id": 388821,
+            "name": {
+              "full": "Emerson Camargo"
+            }
+          }
+        ],
+        "node": {
+          "id": 2749,
+          "name": {
+            "full": "Crocodile"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2749-e8ebEBN1SlS2.png"
+          },
+          "description": "__Height:__ 253 cm (8'3½\")\n__Affiliations:__ ~!Cross Guild; Shichibukai (former); Baroque Works (former); Impel Down (former)!~\n__Devil Fruit:__ Suna Suna no Mi (Sand Sand Fruit)\n__Devil Fruit Type:__ Logia\n__Bounty:__  ~!1,965,000,000 (previously; 81,000,000)!~\n\nCrocodile is the leader of Baroque Works, a secret organization of assassins and spies, and a member of the Shichibukai. Utilizing Baroque Works, he incites rebellion in the kingdom of Alabasta in order to gain access to the Poneglyph hidden beneath the palace. He believes it will reveal the location of the weapon Pluton, which Crocodile wishes to gain control of in order to establish his military power. He is defeated by Monkey D. Luffy and stripped of his Shichibukai status by the World Government, after which he is imprisoned. Crocodile ate the fictional Devil Fruit Suna Suna no Mi, giving him the ability to control sand, as well as avoid damage by turning into sand."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95159,
+            "name": {
+              "full": "Monica Rial"
+            }
+          },
+          {
+            "id": 95277,
+            "name": {
+              "full": "Junko Noda"
+            }
+          },
+          {
+            "id": 106595,
+            "name": {
+              "full": "Jussara Marques"
+            }
+          },
+          {
+            "id": 100908,
+            "name": {
+              "full": "Emlyn Morinelli"
+            }
+          },
+          {
+            "id": 102198,
+            "name": {
+              "full": "Bárbara Lourenço"
+            }
+          },
+          {
+            "id": 108063,
+            "name": {
+              "full": "Rosa Vivas"
+            }
+          },
+          {
+            "id": 109927,
+            "name": {
+              "full": "Seon-Hye Kim"
+            }
+          },
+          {
+            "id": 114930,
+            "name": {
+              "full": "Maren Rainer"
+            }
+          },
+          {
+            "id": 116455,
+            "name": {
+              "full": "Liliana Barba"
+            }
+          },
+          {
+            "id": 116645,
+            "name": {
+              "full": "Chio Su Ping"
+            }
+          },
+          {
+            "id": 96442,
+            "name": {
+              "full": "Tatiane Keplmair"
+            }
+          },
+          {
+            "id": 109569,
+            "name": {
+              "full": "Gea Riva"
+            }
+          },
+          {
+            "id": 144437,
+            "name": {
+              "full": "Naïké Fauveau"
+            }
+          },
+          {
+            "id": 116393,
+            "name": {
+              "full": "Julie Basecqz"
+            }
+          },
+          {
+            "id": 309161,
+            "name": {
+              "full": "Elise Huwart"
+            }
+          }
+        ],
+        "node": {
+          "id": 2750,
+          "name": {
+            "full": "Tashigi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2750-j3Rf9SC37ehT.jpg"
+          },
+          "description": "__Height:__ 170 cm (5'7\")\n__Position:__ Marine Captain\n\nSergeant Tashigi is a Naval officer serving under Commodore Smoker. She is first introduced, at the rank of Master CPO, when the Straw Hat Pirates dock in Loguetown. While adept at sword fighting, she is unusually clumsy, almost stabbing herself accidentally with her own sword on one occasion. She is also very well-versed in the famous katana of One Piece, knowing their names and origins. Tashigi wields Shigure, a Wazamono sword.   Tashigi's stated goal is to remove all Meitō ,named swords with prestigious histories, from the hands of those who would use them for their own ends. After meeting Roronoa Zoro she set out to sea with Smoker, chasing after him and the rest of the Straw Hat crew. She bears a striking resemblance to Kuina, Zoro's deceased childhood friend."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95459,
+            "name": {
+              "full": "Kinryuu Arimoto"
+            }
+          },
+          {
+            "id": 95480,
+            "name": {
+              "full": "R. Bruce Elliott"
+            }
+          },
+          {
+            "id": 109337,
+            "name": {
+              "full": "Luis Bajo"
+            }
+          },
+          {
+            "id": 95836,
+            "name": {
+              "full": "Ryuuzaburou Ootomo"
+            }
+          },
+          {
+            "id": 179087,
+            "name": {
+              "full": "Antônio Moreno"
+            }
+          },
+          {
+            "id": 145016,
+            "name": {
+              "full": "Manfred Erdmann"
+            }
+          },
+          {
+            "id": 206685,
+            "name": {
+              "full": "Marc Alfos"
+            }
+          },
+          {
+            "id": 285899,
+            "name": {
+              "full": "Jean-François Pages"
+            }
+          },
+          {
+            "id": 145115,
+            "name": {
+              "full": "Marco Balbi"
+            }
+          },
+          {
+            "id": 231047,
+            "name": {
+              "full": "Juan Carlos Tinoco"
+            }
+          },
+          {
+            "id": 156074,
+            "name": {
+              "full": "Josef Vossenkuhl"
+            }
+          }
+        ],
+        "node": {
+          "id": 2751,
+          "name": {
+            "full": "Newgate Edward"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2751-NnzW0N2vCTjX.jpg"
+          },
+          "description": "__Height:__ 666 cm (21'10\")\n__Affiliation:__ ~!Whitebeard Pirates (former/deceased); Sphinx (former); Rocks Pirates (former)!~\n__Position:__ ~!Captain (Whitebeard Pirates); Yonko (one of the 4 emperors of the New World)!~\n__Devil Fruit:__ ~!Gura Gura no Mi (Tremor-Tremor Fruit)!~\n__Devil Fruit Type:__ ~!Paramecia!~\n__Bounty:__ ~!5,046,000,000!~\n\nEdward Newgate, also known as Whitebeard, is the captain of the Whitebeard Pirates.\n\n~!He is part of the Yonko, the 4 emperors of the New World, alongside Big Mom, Blackbeard, Kaido and Red-haired Shanks. The Yonko are part of the San Dai Seiryoku, the Three Great Powers. The other two great powers are the Marine Headquarters and the Shichibukai, the seven warlords of the sea.\n\nWhitebeard is said to be the strongest man in the world and the pirate closest to obtaining the legendary treasure, One Piece. It is said that Whitebeard used to have numerous battles with the late Pirate King, Gol D. Roger, and was marked as his equal in the past.\n\nWhitebeard appears to have some health problems, possibly stemming from his advanced age or from his ferocious encounters with other great pirates during his earlier days. He is always surrounded by nurses and is hooked up to intravenous tubes. But despite this, he still drinks rum by (and directly from) the barrel. Even with his health issues, he is still considered the world's strongest pirate, which raises the question of how powerful he must have been in his prime.\n\nHe was a cheerful and carefree person during his younger years, prior to commanding his own ship and becoming known as Whitebeard. Due to being an orphan who grew up in poverty, Newgate has a strong desire for a family. In adulthood, unlike his comrades who loved treasure and riches, he only desired a family and saw that as the greatest treasure.\n\nIn an attempt to rescue Portgas D. Ace from his execution, Whitebeard declared an all out war with the marine headquarters. Both Ace and Whitebeard died on the battlefield.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95039,
+            "name": {
+              "full": "Jason Douglas"
+            }
+          },
+          {
+            "id": 95160,
+            "name": {
+              "full": "Takehito Koyasu"
+            }
+          },
+          {
+            "id": 104534,
+            "name": {
+              "full": "Marco Balzarotti"
+            }
+          },
+          {
+            "id": 109757,
+            "name": {
+              "full": "Won-Hyeong Choi"
+            }
+          },
+          {
+            "id": 132225,
+            "name": {
+              "full": "Ole Pfennig"
+            }
+          },
+          {
+            "id": 154552,
+            "name": {
+              "full": "César Marchetti"
+            }
+          },
+          {
+            "id": 113867,
+            "name": {
+              "full": "Eric Peter"
+            }
+          },
+          {
+            "id": 182632,
+            "name": {
+              "full": "Carlos Hernández"
+            }
+          }
+        ],
+        "node": {
+          "id": 2752,
+          "name": {
+            "full": "Kuzan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2752-0ENS2a39muDz.png"
+          },
+          "description": "__Height:__ 298 cm (9'9\")\n__Devil Fruit:__ Hie Hie no Mi (Ice Ice Fruit)\n__Devil Fruit Type:__ Logia\n\nKuzan, better known by his former alias Aokiji, is one of the three Marine admirals. Kuzan is a very laid back man, showing no shock or surprise from almost anything. His lack of interest and lazy justice (as he describes his motto himself) let others often believe he can not possibly be a marine of such a high ranking. However, if he deems a situation worthy, he will take action.  He seems to be the kindest of the three admirals, helping [Tonjit](https://anilist.co/character/23202/Tonjit) at Long Ring Land to cross the ocean with the power of his Devil Fruit and even letting [Nico Robin](https://anilist.co/character/61/Nico-Robin) escape the Buster Call on Ohara. He seems to dislike the Shichibukai, or at least [Crocodile](https://anilist.co/character/2749/Crocodile); he said that the only reason he did not kill [Luffy](https://anilist.co/character/40/Monkey-D-Luffy) was that Luffy had defeated Crocodile. In contrast to his fellow admiral [Sakazuki](https://anilist.co/character/22687/Sakazuki), Kuzan has a sense of honor. Kuzan's moral stance is unknown, but it is likely that he follows Moral Justice. He is disgusted by Sakazuki's brutal actions in dealing with situations, calling him a fool. While he may follow Moral Justice, he does understand the position his ranking puts him in, as he does not hesitate to do what is necessary for the needs of the Marines.\n\n~!He was nominated by [Sengoku](https://anilist.co/character/13018/Sengoku) for the position of fleet admiral. However, after losing the position to Akainu (Sakazuki), he resigned from the Marines.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95575,
+            "name": {
+              "full": "Paul Pistore"
+            }
+          },
+          {
+            "id": 96276,
+            "name": {
+              "full": "Giovanni Battezzato"
+            }
+          },
+          {
+            "id": 96551,
+            "name": {
+              "full": "Greg Dulcie"
+            }
+          },
+          {
+            "id": 100438,
+            "name": {
+              "full": "Mahito Ooba"
+            }
+          },
+          {
+            "id": 104135,
+            "name": {
+              "full": "Ginzou Matsuo"
+            }
+          },
+          {
+            "id": 105591,
+            "name": {
+              "full": "Scott Rayow"
+            }
+          },
+          {
+            "id": 100605,
+            "name": {
+              "full": "Cassius Romero"
+            }
+          },
+          {
+            "id": 109827,
+            "name": {
+              "full": "Wan-Gyeong Seong"
+            }
+          },
+          {
+            "id": 112745,
+            "name": {
+              "full": "Simcha Barbiro"
+            }
+          },
+          {
+            "id": 115512,
+            "name": {
+              "full": "Joseph Murray"
+            }
+          },
+          {
+            "id": 108323,
+            "name": {
+              "full": "Affonso Amajones"
+            }
+          },
+          {
+            "id": 182456,
+            "name": {
+              "full": "Dan Osorio"
+            }
+          },
+          {
+            "id": 149615,
+            "name": {
+              "full": "Ekkehardt Belle"
+            }
+          },
+          {
+            "id": 231047,
+            "name": {
+              "full": "Juan Carlos Tinoco"
+            }
+          },
+          {
+            "id": 160134,
+            "name": {
+              "full": "Antoine Nouel"
+            }
+          },
+          {
+            "id": 116715,
+            "name": {
+              "full": "Jean-Marc Delhausse"
+            }
+          },
+          {
+            "id": 96179,
+            "name": {
+              "full": "Antoine Tomé"
+            }
+          },
+          {
+            "id": 309162,
+            "name": {
+              "full": "Didier Cherbuy"
+            }
+          }
+        ],
+        "node": {
+          "id": 2753,
+          "name": {
+            "full": "Smoker"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2753-Y2ja8Pl6PRs0.jpg"
+          },
+          "description": "__Height:__ 209 cm (6'10\")\n__Affiliation:__ The Marines  \n__Position:__ Captain, later Commodore, currently Vice Admiral  \n__Devil Fruit:__ Moku Moku no Mi (Plume-Plume, Smoke-Smoke Fruit)  \n\nSmoker the White Hunter is a Marine. He was first introduced in Loguetown.  Smoker is a muscular white haired man, who carries the very distinct trait of always being seen smoking two cigars at once. He wears a large thick white and blue specialist Marine jacket which he keeps open with greenish fur lining the neck, wrists and hem. Many cigars are strapped to the jacket which has the kanji for \"justice\" written on the back of it. He carries a Seastone tipped jutte as his weapon. He also wears brown leather gloves, blue jeans with a brown belt and large military issue brown leather boots.  Smoker is a tough Marine, who when first introduced, was trying to track down Luffy in Loguetown. Unlike many other Marines in One Piece, Smoker does not follow the rule of Absolute Justice and follows his own brand of justice, which he later preaches to Tashigi.  Despite his stern, businesslike manner, he does seem to have a soft side."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95234,
+            "name": {
+              "full": "Hideyuki Tanaka"
+            }
+          },
+          {
+            "id": 95666,
+            "name": {
+              "full": "Robert McCollum"
+            }
+          },
+          {
+            "id": 115262,
+            "name": {
+              "full": "Oliviero Corbetta"
+            }
+          },
+          {
+            "id": 106530,
+            "name": {
+              "full": "Alexandre Marconato"
+            }
+          },
+          {
+            "id": 112819,
+            "name": {
+              "full": "Pascal Breuer"
+            }
+          },
+          {
+            "id": 130284,
+            "name": {
+              "full": "Gerhard Acktun"
+            }
+          },
+          {
+            "id": 145028,
+            "name": {
+              "full": "Jochen Bendel"
+            }
+          },
+          {
+            "id": 174734,
+            "name": {
+              "full": "Jakob Riedl"
+            }
+          },
+          {
+            "id": 102728,
+            "name": {
+              "full": "Maurizio Merluzzo"
+            }
+          },
+          {
+            "id": 287084,
+            "name": {
+              "full": "Eric Misoffe"
+            }
+          },
+          {
+            "id": 116393,
+            "name": {
+              "full": "Julie Basecqz"
+            }
+          },
+          {
+            "id": 105729,
+            "name": {
+              "full": "Christian Strempler"
+            }
+          },
+          {
+            "id": 95471,
+            "name": {
+              "full": "Tomoe Hanba"
+            }
+          },
+          {
+            "id": 188229,
+            "name": {
+              "full": "Gabriel Martins"
+            }
+          }
+        ],
+        "node": {
+          "id": 2754,
+          "name": {
+            "full": "Doflamingo Donquixote"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2754-B4gGSlNYgsyh.jpg"
+          },
+          "description": "__Height:__ 305cm (10'0\")\n__Affiliation:__ Shichibukai, Human Auction House, Bellamy pirates \n__Position:__ Shichibukai (Warlord of the Sea) \n__Devil Fruit:__ ~!Ito Ito no Mi (String String Fruit)!~\n__Devil Fruit Type:__ ~!Paramecia!~\n__Bounty:__ 340.000.000 Beli (former) \n\nDoflamingo is a larger than normal blond haired man who generally dresses in flamboyant clothes. In reference to his animal theme, the flamingo, his clothes are brightly colored with his feathered coat being distinctively pink. He also has an odd way of walking, a bow-legged waddle (but does not always do this), which is also a reference to his animal theme. Twenty-two years ago, his hair was longer than currently, had two earrings in his left ear, and he sported a pair of goggles that he wore on his forehead, in addition to his sunglasses that he wears to this day. \n\nDoflamingo is one of the most carefree characters in One Piece. He seems to have a penchant for dramatic phrasing, as well as a habit of exaggerated posing when giving declarations. He also appears to fear nothing and no one, as he openly taunts Fleet Admiral Sengoku, sits on the table during the Shichibukai meeting and shows only gleeful interest at the thought of warring with [Whitebeard](https://anilist.co/character/2751/Edward-Newgate). During the Battle of Marineford, all of Doflamingo's interactions have all been for the sake of personal amusement, hinting a sadistic side. He also has an odd habit of sitting in odd positions, like on the back of chairs, on tables, barrels and, even a pile of bodies in the middle of a war zone."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95146,
+            "name": {
+              "full": "Akio Ootsuka"
+            }
+          },
+          {
+            "id": 100441,
+            "name": {
+              "full": "Cole Brown"
+            }
+          },
+          {
+            "id": 109081,
+            "name": {
+              "full": "Fernando Hernandez"
+            }
+          },
+          {
+            "id": 200008,
+            "name": {
+              "full": "Vanderlan Mendes"
+            }
+          },
+          {
+            "id": 96342,
+            "name": {
+              "full": "Chris Rager"
+            }
+          },
+          {
+            "id": 107323,
+            "name": {
+              "full": "Christoph Jablonka"
+            }
+          },
+          {
+            "id": 145115,
+            "name": {
+              "full": "Marco Balbi"
+            }
+          },
+          {
+            "id": 96089,
+            "name": {
+              "full": "Mario Zucca"
+            }
+          },
+          {
+            "id": 304386,
+            "name": {
+              "full": "Gérard Boucaron"
+            }
+          },
+          {
+            "id": 102098,
+            "name": {
+              "full": "Carlos Segundo"
+            }
+          },
+          {
+            "id": 119506,
+            "name": {
+              "full": "Fukushi Ochiai"
+            }
+          }
+        ],
+        "node": {
+          "id": 3331,
+          "name": {
+            "full": "Teach Marshall"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3331-7ZJDc4BNv9Yp.jpg"
+          },
+          "description": "__Height:__ 344 cm\n__Bounty:__ ~!3,996,000,000 (previously 2,247,600,000)!~\n__Devil Fruit:__ ~!Yami Yami no Mi (Dark Dark Fruit)!~ ~!Gura Gura no Mi (Tremor Tremor Fruit)!~\n__Devil Fruit Type:__ ~!Logia!~ ~!Paramecia!~\n\nBlackbeard was formerly a member of the Whitebeard Pirates second division led by [Portgas D. Ace](https://anilist.co/character/2072/Portgas-D-Ace). [Shanks](https://anilist.co/character/727/Shanks) also warned [Whitebeard](https://anilist.co/character/2751/Edward-Newgate) that Blackbeard was becoming stronger than him and had only joined his crew to stay hidden behind the massive shadow of the Whitebeard name, until he became strong enough to make his move. This time came when Blackbeard murdered a member of the Whitebeard Pirates, thus prompting his departure from the crew, and Ace's hunt for him. Blackbeard was also the one who gave Shanks the scars around his eye, a long time ago. Shanks also tells Whitebeard to call back Ace on his hunt for Blackbeard, as he was concerned about the timing of a confrontation between Ace and Blackbeard."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95257,
+            "name": {
+              "full": "Nobuyuki Hiyama"
+            }
+          },
+          {
+            "id": 101998,
+            "name": {
+              "full": "Duncan Brannan"
+            }
+          },
+          {
+            "id": 109215,
+            "name": {
+              "full": "Juan Carlos Lozano"
+            }
+          },
+          {
+            "id": 115260,
+            "name": {
+              "full": "Maurizio Scattorin"
+            }
+          },
+          {
+            "id": 115508,
+            "name": {
+              "full": "Dwayne Tan"
+            }
+          },
+          {
+            "id": 102344,
+            "name": {
+              "full": "Francisco Brêtas"
+            }
+          },
+          {
+            "id": 104940,
+            "name": {
+              "full": "Manfred Trilling"
+            }
+          },
+          {
+            "id": 228156,
+            "name": {
+              "full": "Nacho Rodríguez"
+            }
+          },
+          {
+            "id": 116431,
+            "name": {
+              "full": "Emmanuel Liénart"
+            }
+          },
+          {
+            "id": 104256,
+            "name": {
+              "full": "Philippe Roullier"
+            }
+          },
+          {
+            "id": 96289,
+            "name": {
+              "full": "Claudio Moneta"
+            }
+          }
+        ],
+        "node": {
+          "id": 3879,
+          "name": {
+            "full": "Galdino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3879-wxKVpYpup7ji.png"
+          },
+          "description": "__Devil Fruit:__ Doru Doru no Mi (Wax Wax Fruit)\n__Devil Fruit Type:__ Paramecia\n\nA self proclaimed brilliant strategist, Mr. 3 prides himself that his plans are supposedly flawless, and was ordered to kill the Straw Hat Pirates and decided to claim the bounty on the giants Dorry and Broggy. Mr. 3 ate the Doru Doru no Mi (Wax Wax Fruit in the English), giving him the power to produce molten wax from any part of his body. However, he can't turn himself into wax. He sabotages a sacred battle between the two giants and then captures Vivi, Nami, and Zoro creating a huge, spinning wax cake he made with his devil fruit abilities to rain wax down upon them, the desired effect being that the three will slowly be encased in wax, and suffocate to death. This would also give Mr. 3 human wax statues, as he admits he has trouble making perfect human wax figures himself. Mr. 3 was defeated at the end along with three other Baroque Works Officer Agents, Miss Goldenweek, Mr. 5, and Miss Valentines Day."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95557,
+            "name": {
+              "full": "Masako Nozawa"
+            }
+          },
+          {
+            "id": 96297,
+            "name": {
+              "full": "Maddie Blaustein"
+            }
+          },
+          {
+            "id": 96340,
+            "name": {
+              "full": "Julie Mayfield"
+            }
+          },
+          {
+            "id": 100908,
+            "name": {
+              "full": "Emlyn Morinelli"
+            }
+          },
+          {
+            "id": 108979,
+            "name": {
+              "full": "Julia Martinez Marin"
+            }
+          },
+          {
+            "id": 194112,
+            "name": {
+              "full": "Karen Ramalho"
+            }
+          },
+          {
+            "id": 107095,
+            "name": {
+              "full": "Cecília Lemes"
+            }
+          },
+          {
+            "id": 155792,
+            "name": {
+              "full": "Dagmar Heller"
+            }
+          },
+          {
+            "id": 100682,
+            "name": {
+              "full": "Laura Torres"
+            }
+          },
+          {
+            "id": 162981,
+            "name": {
+              "full": "Lorella De Luca"
+            }
+          },
+          {
+            "id": 157939,
+            "name": {
+              "full": "Caterina Rochira"
+            }
+          },
+          {
+            "id": 156094,
+            "name": {
+              "full": "Danièle Hazan"
+            }
+          },
+          {
+            "id": 309543,
+            "name": {
+              "full": "Myriam Thyrion"
+            }
+          }
+        ],
+        "node": {
+          "id": 4393,
+          "name": {
+            "full": "Kureha"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4393-1ljQxAeV20kB.png"
+          },
+          "description": "Doctor Kureha is the sole remaining doctor on Drum Island. Because of her eccentric treatment of patients (whom she will readily injure if they do not follow her orders) she also displays abnormal fighting abilities and strength (punching through a brick wall several meters thick), along with her reclusive nature, she is often called a \"witch.\" However, she is a legitimate practitioner of medicine, and has kept herself healthy and fit at nearly 140 years old."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 466,
+          "title": {
+            "romaji": "ONE PIECE: Taose! Kaizoku Ganzack"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 1094,
+          "title": {
+            "romaji": "ONE PIECE TV Special: Umi no Heso no Daibouken-hen"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 1237,
+          "title": {
+            "romaji": "ONE PIECE: Oounabara ni Hirake! Dekkai Dekkai Chichi no Yume!"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 1238,
+          "title": {
+            "romaji": "ONE PIECE: Mamore! Saigo no Oobutai"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 2020,
+          "title": {
+            "romaji": "ONE PIECE: Nenmatsu Tokubetsu Kikaku! Mugiwara no Luffy Oyabun Torimonochou"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 2386,
+          "title": {
+            "romaji": "ONE PIECE: Yume no Soccer Ou!"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 2490,
+          "title": {
+            "romaji": "ONE PIECE: Mezase! Kaizoku Yakyuu Ou"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 12001,
+          "title": {
+            "romaji": "ONE PIECE 3D: Gekisou! Trap Coaster"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 16239,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Luffy - Hand Island no Bouken"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 16468,
+          "title": {
+            "romaji": "ONE PIECE FILM: Z - GLORIOUS ISLAND"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 15323,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Nami - Koukaishi no Namida to Nakama no Kizuna"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 19123,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Merry - Mou Hitori no Nakama no Monogatari"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 20835,
+          "title": {
+            "romaji": "ONE PIECE \"3D2Y\": Ace no shi wo Koete! Luffy Nakama to no Chikai"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 21230,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Sabo - 3-Kyoudai no Kizuna Kiseki no Saikai to Uketsugareru Ishi"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 21485,
+          "title": {
+            "romaji": "ONE PIECE: Adventure of Nebulandia"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 21831,
+          "title": {
+            "romaji": "ONE PIECE: Heart of Gold"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 99302,
+          "title": {
+            "romaji": "ONE PIECE: Episode of East Blue - Luffy to 4-nin no Nakama no Daibouken"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 459,
+          "title": {
+            "romaji": "ONE PIECE (Movie)"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 460,
+          "title": {
+            "romaji": "ONE PIECE: Nejimaki-jima no Bouken"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 461,
+          "title": {
+            "romaji": "ONE PIECE: Chinjuu-jima no Chopper Oukoku"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 462,
+          "title": {
+            "romaji": "ONE PIECE THE MOVIE: Dead End no Bouken"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 463,
+          "title": {
+            "romaji": "ONE PIECE: Norowareta Seiken"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 464,
+          "title": {
+            "romaji": "ONE PIECE THE MOVIE: Omatsuri Danshaku to Himitsu no Shima"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 465,
+          "title": {
+            "romaji": "ONE PIECE THE MOVIE: Karakuri-jou no Mecha Kyohei"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 2107,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Alabasta - Sabaku no Oujo to Kaizoku-tachi"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 3848,
+          "title": {
+            "romaji": "ONE PIECE THE MOVIE: Episode of Chopper Plus - Fuyu ni Saku, Kiseki no Sakura"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 4155,
+          "title": {
+            "romaji": "ONE PIECE FILM: STRONG WORLD"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 9999,
+          "title": {
+            "romaji": "ONE PIECE 3D: Mugiwara Chase"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 12859,
+          "title": {
+            "romaji": "ONE PIECE FILM: Z"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 21335,
+          "title": {
+            "romaji": "ONE PIECE FILM: GOLD"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 96427,
+          "title": {
+            "romaji": "ONE PIECE: Loguetown-hen"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30013,
+          "title": {
+            "romaji": "ONE PIECE"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 101918,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Sorajima"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 8740,
+          "title": {
+            "romaji": "ONE PIECE FILM: STRONG WORLD - EPISODE:0"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 105143,
+          "title": {
+            "romaji": "ONE PIECE STAMPEDE"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 102639,
+          "title": {
+            "romaji": "Nissan SERENA x One Piece: Sennyuu Sauzando Sanii-gou"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 106492,
+          "title": {
+            "romaji": "Kyutai Panic Adventure!"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 106572,
+          "title": {
+            "romaji": "ONE PIECE: Episode of Alabasta - Sabaku no Oujo to Kaizoku-tachi"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 107110,
+          "title": {
+            "romaji": "ONE PIECE: Cry heart"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 107256,
+          "title": {
+            "romaji": "Kyutai Panic Adventure Returns!!!"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 2385,
+          "title": {
+            "romaji": "ONE PIECE: Nejimaki-jima no Bouken - Jango no Dance Carnival"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 101099,
+          "title": {
+            "romaji": "HUNGRY DAYS: Aoharu ka yo."
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 21880,
+          "title": {
+            "romaji": "ONE PIECE FILM: GOLD - episode 0 711ver."
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 5252,
+          "title": {
+            "romaji": "ONE PIECE: ROMANCE DAWN STORY"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30793,
+          "title": {
+            "romaji": "WANTED! Oda Eiichiro Tanpenshuu"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 113308,
+          "title": {
+            "romaji": "Kinen Satsuei"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 114761,
+          "title": {
+            "romaji": "A-RA-SHI : Reborn"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 10033,
+          "title": {
+            "romaji": "Toriko"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 813,
+          "title": {
+            "romaji": "Dragon Ball Z"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 126649,
+          "title": {
+            "romaji": "Tokyo One Piece Tower: Tongari Shima no Dai Hihou"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 134184,
+          "title": {
+            "romaji": "Romance Dawn"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 141902,
+          "title": {
+            "romaji": "ONE PIECE FILM: RED"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 143293,
+          "title": {
+            "romaji": "One Piece: Annecy Festival 60th Anniversary"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 167404,
+          "title": {
+            "romaji": "MONSTERS: Ippaku Sanjou Hiryuu Jigoku"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 171630,
+          "title": {
+            "romaji": "THE ONE PIECE"
+          },
+          "type": "ANIME",
+          "format": null
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 177475,
+          "title": {
+            "romaji": "ONE PIECE×KAWAISOUNI! Kono Boushi wo Omae ni Azukeru"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 182469,
+          "title": {
+            "romaji": "ONE PIECE FAN LETTER"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SUMMARY",
+        "node": {
+          "id": 183423,
+          "title": {
+            "romaji": "ONE PIECE: Gyojin Tou-hen"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 187225,
+          "title": {
+            "romaji": "LOS ANGELES LAKERS x ONE PIECE"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 188668,
+          "title": {
+            "romaji": "Koisuru ONE PIECE"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 197178,
+          "title": {
+            "romaji": "ONE PIECE HEROINES"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 187380,
+          "title": {
+            "romaji": "ONE PIECE: Original Episode/Luffy, Law"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 204432,
+          "title": {
+            "romaji": "CHOPPER's"
+          },
+          "type": "ANIME",
+          "format": "TV_SHORT"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5114,
+            "title": {
+              "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST"
+            }
+          },
+          "rating": 115
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20,
+            "title": {
+              "romaji": "NARUTO"
+            }
+          },
+          "rating": 992
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 11061,
+            "title": {
+              "romaji": "HUNTER×HUNTER (2011)"
+            }
+          },
+          "rating": 2157
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 223,
+            "title": {
+              "romaji": "Dragon Ball"
+            }
+          },
+          "rating": 385
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 813,
+            "title": {
+              "romaji": "Dragon Ball Z"
+            }
+          },
+          "rating": 239
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 10033,
+            "title": {
+              "romaji": "Toriko"
+            }
+          },
+          "rating": 53
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101024,
+            "title": {
+              "romaji": "Radiant"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6033,
+            "title": {
+              "romaji": "Dragon Ball Kai"
+            }
+          },
+          "rating": 28
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1604,
+            "title": {
+              "romaji": "Katekyou Hitman REBORN!"
+            }
+          },
+          "rating": 57
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 45,
+            "title": {
+              "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan"
+            }
+          },
+          "rating": 31
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2618,
+            "title": {
+              "romaji": "Takarajima"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1735,
+            "title": {
+              "romaji": "NARUTO: Shippuuden"
+            }
+          },
+          "rating": 660
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97940,
+            "title": {
+              "romaji": "Black Clover"
+            }
+          },
+          "rating": 443
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 14719,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken (TV)"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108040,
+            "title": {
+              "romaji": "Radiant 2"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20789,
+            "title": {
+              "romaji": "Nanatsu no Taizai"
+            }
+          },
+          "rating": 31
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6702,
+            "title": {
+              "romaji": "FAIRY TAIL"
+            }
+          },
+          "rating": 188
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 918,
+            "title": {
+              "romaji": "Gintama"
+            }
+          },
+          "rating": 62
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 269,
+            "title": {
+              "romaji": "BLEACH"
+            }
+          },
+          "rating": 214
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 136,
+            "title": {
+              "romaji": "HUNTER×HUNTER"
+            }
+          },
+          "rating": 80
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1254,
+            "title": {
+              "romaji": "Saint Seiya"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 3588,
+            "title": {
+              "romaji": "Soul Eater"
+            }
+          },
+          "rating": 16
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21459,
+            "title": {
+              "romaji": "Boku no Hero Academia"
+            }
+          },
+          "rating": 74
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97938,
+            "title": {
+              "romaji": "BORUTO: NARUTO NEXT GENERATIONS"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20626,
+            "title": {
+              "romaji": "FAIRY TAIL (2014)"
+            }
+          },
+          "rating": 37
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Crunchyroll",
+      "url": "http://www.crunchyroll.com/one-piece",
+      "id": 534
+    },
+    {
+      "site": "Official Site",
+      "url": "https://one-piece.com/",
+      "id": 967
+    },
+    {
+      "site": "Hulu",
+      "url": "http://www.hulu.com/one-piece",
+      "id": 1711
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/80107103",
+      "id": 19200
+    },
+    {
+      "site": "Bilibili TV",
+      "url": "https://www.bilibili.tv/media/37976",
+      "id": 47414
+    },
+    {
+      "site": "iQ",
+      "url": "https://www.iq.com/album/1bk9icvr331",
+      "id": 47415
+    },
+    {
+      "site": "WeTV",
+      "url": "https://wetv.vip/en/play/tnfk3rniubz3m8o",
+      "id": 47416
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/Eiichiro_Staff/",
+      "id": 49307
+    },
+    {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/@onepieceofficial",
+      "id": 85429
+    },
+    {
+      "site": "Hoopla",
+      "url": "https://www.hoopladigital.com/series/one-piece/14153295320",
+      "id": 101270
+    },
+    {
+      "site": "Instagram",
+      "url": "https://www.instagram.com/onepiece_staff/",
+      "id": 134163
+    },
+    {
+      "site": "YouTube",
+      "url": "https://www.youtube.com/@OnePieceOfficialENG",
+      "id": 134164
+    },
+    {
+      "site": "Official Site",
+      "url": "https://one-piece.com/op/links_eng/",
+      "id": 162255
+    },
+    {
+      "site": "TikTok",
+      "url": "https://www.tiktok.com/@onepiece.staff.official",
+      "id": 162256
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784656806
+}

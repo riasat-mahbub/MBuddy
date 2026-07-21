@@ -1,0 +1,2724 @@
+{
+  "id": 5114,
+  "idMal": 5114,
+  "title": {
+    "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+    "english": "Fullmetal Alchemist: Brotherhood",
+    "native": "鋼の錬金術師 FULLMETAL ALCHEMIST"
+  },
+  "description": "\"In order for something to be obtained, something of equal value must be lost.\"\n<br><br>\nAlchemy is bound by this Law of Equivalent Exchange—something the young brothers Edward and Alphonse Elric only realize after attempting human transmutation: the one forbidden act of alchemy. They pay a terrible price for their transgression—Edward loses his left leg, Alphonse his physical body. It is only by the desperate sacrifice of Edward's right arm that he is able to affix Alphonse's soul to a suit of armor. Devastated and alone, it is the hope that they would both eventually return to their original bodies that gives Edward the inspiration to obtain metal limbs called \"automail\" and become a state alchemist, the Fullmetal Alchemist.\n<br><br>\nThree years of searching later, the brothers seek the Philosopher's Stone, a mythical relic that allows an alchemist to overcome the Law of Equivalent Exchange. Even with military allies Colonel Roy Mustang, Lieutenant Riza Hawkeye, and Lieutenant Colonel Maes Hughes on their side, the brothers find themselves caught up in a nationwide conspiracy that leads them not only to the true nature of the elusive Philosopher's Stone, but their country's murky history as well. In between finding a serial killer and racing against time, Edward and Alphonse must ask themselves if what they are doing will make them human again... or take away their humanity.\n<br><br>\n(Source: MAL Rewrite)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SPRING",
+  "seasonYear": 2009,
+  "episodes": 64,
+  "duration": 25,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "tags": [
+    {
+      "name": "Alchemy",
+      "rank": 97,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 94,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Military",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "War",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 89,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shounen",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fugitive",
+      "rank": 74,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Super Power",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Foreign",
+      "rank": 72,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Steampunk",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gods",
+      "rank": 72,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Necromancy",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Disability",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cyborg",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Lost Civilization",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Anachronism",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Religion",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dissociative Identities",
+      "rank": 63,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Chimera",
+      "rank": 63,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Male Cast",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Orphan",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Slapstick",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Body Horror",
+      "rank": 57,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kuudere",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shapeshifting",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tomboy",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 51,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Guns",
+      "rank": 51,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Chibi",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Human Experimentation",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Trains",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cannibalism",
+      "rank": 47,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 43,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Desert",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tanned Skin",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Vore",
+      "rank": 35,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Tsundere",
+      "rank": 31,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Crossdressing",
+      "rank": 28,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Snowscape",
+      "rank": 28,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cultivation",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 90,
+  "meanScore": 90,
+  "popularity": 713640,
+  "favourites": 71481,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5114-nSWCgQlmOMtj.jpg",
+    "color": "#e4c993"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5114-q0V5URebphSG.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "bones",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Aniplex",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Square Enix",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Mainichi Broadcasting System",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Aniplex of America",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Director (English; eps. 1, 2, 3, 4, 5, 6, 17, 18, 19, 24-64)",
+        "node": {
+          "id": 95202,
+          "name": {
+            "full": "Mike McFarland"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/202.jpg"
+          }
+        }
+      },
+      {
+        "role": "Producer (English)",
+        "node": {
+          "id": 95203,
+          "name": {
+            "full": "Justin Cook"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95203-S3aCVxUoYwJl.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Script (English; eps. 1, 2, 3)",
+        "node": {
+          "id": 95251,
+          "name": {
+            "full": "John Burgmeier"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95251-XG6OaR9iU39R.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English; eps. 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21, 22, 23)",
+        "node": {
+          "id": 95313,
+          "name": {
+            "full": "Caitlin Glass"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95313-zK3WpeNtACvm.jpg"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 96874,
+          "name": {
+            "full": "Hiromu Arakawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96874-afKcZQmOlrJL.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 1-3, 7-9, 12, 14, 17, 19, 30, 32, 40, 46, 53, 55, 56, 58-64)",
+        "node": {
+          "id": 97701,
+          "name": {
+            "full": "Hiroshi Oonogi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97701-oGeu7FcW1RMb.png"
+          }
+        }
+      },
+      {
+        "role": "Series Composition",
+        "node": {
+          "id": 97701,
+          "name": {
+            "full": "Hiroshi Oonogi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97701-oGeu7FcW1RMb.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, ED4, ED5, eps 1, 64)",
+        "node": {
+          "id": 99006,
+          "name": {
+            "full": "Haruo Sotozaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ED4)",
+        "node": {
+          "id": 99006,
+          "name": {
+            "full": "Haruo Sotozaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99006-NuAjczMqcL3W.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP5, eps 19, 28, 38, 48, 63)",
+        "node": {
+          "id": 99472,
+          "name": {
+            "full": "Chizuko Kusakabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99472-zAjDM4UTlION.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Lyrics (ED5)",
+        "node": {
+          "id": 100110,
+          "name": {
+            "full": "Shouko Nakagawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100110-9XwHUPKpNC3d.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (ED5)",
+        "node": {
+          "id": 100110,
+          "name": {
+            "full": "Shouko Nakagawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100110-9XwHUPKpNC3d.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Composition (OP1)",
+        "node": {
+          "id": 100287,
+          "name": {
+            "full": "yui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100287-PJcFoYvW8wZT.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Lyrics (OP1)",
+        "node": {
+          "id": 100287,
+          "name": {
+            "full": "yui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100287-PJcFoYvW8wZT.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP1)",
+        "node": {
+          "id": 100287,
+          "name": {
+            "full": "yui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100287-PJcFoYvW8wZT.png"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer (English)",
+        "node": {
+          "id": 100316,
+          "name": {
+            "full": "Gen Fukunaga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100316-tG6FdGzqgxli.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 1, 20)",
+        "node": {
+          "id": 100323,
+          "name": {
+            "full": "Yukiko Ban"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100323-4tEr8KdY2i6v.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 35, 45)",
+        "node": {
+          "id": 100799,
+          "name": {
+            "full": "Yoshiya Yamamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 33)",
+        "node": {
+          "id": 100956,
+          "name": {
+            "full": "Akira Amemiya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/5956.jpg"
+          }
+        }
+      },
+      {
+        "role": "2nd Key Animation (ep 64)",
+        "node": {
+          "id": 101012,
+          "name": {
+            "full": "Satoshi Ishino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101012-MbH2cR5XbGRK.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 10, 52, 60, 62, 64)",
+        "node": {
+          "id": 101012,
+          "name": {
+            "full": "Satoshi Ishino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101012-MbH2cR5XbGRK.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant Animation Director (ep 12)",
+        "node": {
+          "id": 101012,
+          "name": {
+            "full": "Satoshi Ishino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101012-MbH2cR5XbGRK.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, OP4, OP5, ED2)",
+        "node": {
+          "id": 101012,
+          "name": {
+            "full": "Satoshi Ishino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101012-MbH2cR5XbGRK.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 54)",
+        "node": {
+          "id": 101132,
+          "name": {
+            "full": "Maki Fujioka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 64)",
+        "node": {
+          "id": 101232,
+          "name": {
+            "full": "Yasuhiro Irie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101232-J9biE9aiDieW.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95043,
+            "name": {
+              "full": "Vic Mignogna"
+            }
+          },
+          {
+            "id": 95082,
+            "name": {
+              "full": "Romi Park"
+            }
+          },
+          {
+            "id": 96163,
+            "name": {
+              "full": "Renato Novara"
+            }
+          },
+          {
+            "id": 96423,
+            "name": {
+              "full": "Marcelo Campos"
+            }
+          },
+          {
+            "id": 96471,
+            "name": {
+              "full": "José Manuel Vieira"
+            }
+          },
+          {
+            "id": 102825,
+            "name": {
+              "full": "Máté Szabó"
+            }
+          },
+          {
+            "id": 110097,
+            "name": {
+              "full": "In-Seong O"
+            }
+          },
+          {
+            "id": 115913,
+            "name": {
+              "full": "Muriel Hofmann"
+            }
+          },
+          {
+            "id": 116201,
+            "name": {
+              "full": "Arthur Pestel"
+            }
+          },
+          {
+            "id": 96275,
+            "name": {
+              "full": "Patrizia Scianca"
+            }
+          },
+          {
+            "id": 101105,
+            "name": {
+              "full": "David Turba"
+            }
+          },
+          {
+            "id": 185888,
+            "name": {
+              "full": "Ma Zink"
+            }
+          }
+        ],
+        "node": {
+          "id": 11,
+          "name": {
+            "full": "Edward Elric"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b11-TA5Nuk7EDUZG.jpg"
+          },
+          "description": "__Birthplace:__ Resembool, Amestris\n__Height:__ 1,65m\n__Family:__ [Alphonse Elric](https://anilist.co/character/12/Alphonse-Elric) (brother), [Van Hohenheim](https://anilist.co/character/9792/Van-Hohenheim) (father), [Trisha Elric](https://anilist.co/character/10085/Trisha-Elric) (mother, deceased)\n__Affiliations:__ State Military, [Pinako Rockbell](https://anilist.co/character/65/Pinako-Rockbell), [Izumi Curtis (teacher)](https://anilist.co/character/67/Izumi-Curtis), [Roy Mustang (Commander)](https://anilist.co/character/68/Roy-Mustang)\n__Occupation:__ State Alchemist\n\nEdward \"Fullmetal Alchemist\" Elric is a young alchemical prodigy. He is the youngest State Alchemist ever to be recognized by the Amestris State Military, having received the title at the age of 12. Ed's primary motivation throughout the series is to return his younger brother, Alphonse, to his original body, which was lost in a failed human transmutation. Edward, despite his occasional bouts of immaturity, is a selfless boy who gains a reputation as a \"hero of the people\" throughout his youth. Notably, he doesn't seem concerned about returning his own arm and leg, instead focusing entirely on Al's suffering.\n\nEdward is small for his age, standing at only 149 cm (4'11\"), however his body is that of an experienced martial artist, with noticeable muscles and a wealth of agility. Although he lacks both his right arm and left leg, Ed's ability to fight is not impaired, and is in fact improved, as he will often use alchemy to cause his metal arm to partly transform into a blade or shield. His heavy automail limbs are considered by him to be the very best in Amestris. They were made by his childhood friend, Winry Rockbell, and she is constantly working on them. He is able to think quickly, even in desperate situations, though can still be frightened into paralysis. These qualities, combined with his alchemical powers and physical strength, make him a formidable fighter."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95008,
+            "name": {
+              "full": "Rie Kugimiya"
+            }
+          },
+          {
+            "id": 96162,
+            "name": {
+              "full": "Benedetta Ponticelli"
+            }
+          },
+          {
+            "id": 100084,
+            "name": {
+              "full": "Rodrigo Andreatto"
+            }
+          },
+          {
+            "id": 102763,
+            "name": {
+              "full": "István Baráth"
+            }
+          },
+          {
+            "id": 103722,
+            "name": {
+              "full": "Maxey Whitehead"
+            }
+          },
+          {
+            "id": 109823,
+            "name": {
+              "full": "Mi-Na Yun"
+            }
+          },
+          {
+            "id": 115542,
+            "name": {
+              "full": "Lily Truncale"
+            }
+          },
+          {
+            "id": 154940,
+            "name": {
+              "full": "Audrey Pic"
+            }
+          },
+          {
+            "id": 189471,
+            "name": {
+              "full": "Jhonny Torres"
+            }
+          },
+          {
+            "id": 101066,
+            "name": {
+              "full": "Wanja Gerick"
+            }
+          },
+          {
+            "id": 185306,
+            "name": {
+              "full": "Marina Santana"
+            }
+          }
+        ],
+        "node": {
+          "id": 12,
+          "name": {
+            "full": "Alphonse Elric"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b12-tCKu8yK5kFL5.jpg"
+          },
+          "description": "__Birthplace:__ Resembool\n__Family:__ [Edward Elric](https://anilist.co/character/11) (brother), [Trisha Elric](https://anilist.co/character/10085) (mother, deceased)\n__Occupation:__ Alchemist\n\nAlphonse Elric is a human child who lost his body during a forbidden alchemical transmutation to bring his deceased mother back to life, and had his soul transmuted into a suit of armor by his brother, Edward Elric. \n\nAl's blood seal lies just below the base of the neck at the back of the suit, on the inside. It is drawn with Ed's blood. According to Edward, he needs to be careful whenever he reconstructs Alphonse's body because he must keep the blood seal intact during the transmutation. If the blood seal is removed, Al's soul will be lost."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95046,
+            "name": {
+              "full": "Megumi Takamoto"
+            }
+          },
+          {
+            "id": 95313,
+            "name": {
+              "full": "Caitlin Glass"
+            }
+          },
+          {
+            "id": 96280,
+            "name": {
+              "full": "Elisabetta Spinelli"
+            }
+          },
+          {
+            "id": 102760,
+            "name": {
+              "full": "Anna Győrfi"
+            }
+          },
+          {
+            "id": 109993,
+            "name": {
+              "full": "Ji-Yeong Lee"
+            }
+          },
+          {
+            "id": 139367,
+            "name": {
+              "full": "Demet Fey"
+            }
+          },
+          {
+            "id": 154288,
+            "name": {
+              "full": "Lucille Boulanger"
+            }
+          },
+          {
+            "id": 154939,
+            "name": {
+              "full": "Inès Blázquez"
+            }
+          },
+          {
+            "id": 104887,
+            "name": {
+              "full": "Marie Diot"
+            }
+          },
+          {
+            "id": 154941,
+            "name": {
+              "full": "Melanie Henriquez"
+            }
+          },
+          {
+            "id": 177268,
+            "name": {
+              "full": "Andressa  Andreatto"
+            }
+          },
+          {
+            "id": 139013,
+            "name": {
+              "full": "Montserrat Aguilar"
+            }
+          },
+          {
+            "id": 244870,
+            "name": {
+              "full": "Gigi Patta"
+            }
+          }
+        ],
+        "node": {
+          "id": 63,
+          "name": {
+            "full": "Winry Rockbell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/63-xloedtYxiJ2E.jpg"
+          },
+          "description": "__Birthplace:__ Resembool\n__Occupation:__ Automail Mechanic \n__Family:__ [Pinako Rockbell](https://anilist.co/character/65/Rockbell-Pinako) (grandmother), Urey Rockbell (father, deceased), Sara Rockbell (mother, deceased)\n__Affiliations:__ Rockbell Automail  Atelier Garfiel\n\nA childhood friend of the central characters, the Elric brothers, she is often seen in their company throughout the series. She is evidently [Edward](https://anilist.co/character/11/Elric-Edward)'s love interest. Specializing in mechanical repair, specifically with automail, Winry services Edward's arm and leg whenever it is in need of repair or replacement."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95193,
+            "name": {
+              "full": "Shelley Calene-Black"
+            }
+          },
+          {
+            "id": 95571,
+            "name": {
+              "full": "Mami Koyama"
+            }
+          },
+          {
+            "id": 96542,
+            "name": {
+              "full": "Miyoko Asou"
+            }
+          },
+          {
+            "id": 101912,
+            "name": {
+              "full": "Juli Erickson"
+            }
+          },
+          {
+            "id": 103409,
+            "name": {
+              "full": "Katalin Várnagy"
+            }
+          },
+          {
+            "id": 158513,
+            "name": {
+              "full": "Elisabetta Cesone"
+            }
+          },
+          {
+            "id": 96181,
+            "name": {
+              "full": "Cathy Cerdà"
+            }
+          },
+          {
+            "id": 179630,
+            "name": {
+              "full": "Zayra Zordan"
+            }
+          },
+          {
+            "id": 140334,
+            "name": {
+              "full": "Sibylle Kuhne"
+            }
+          },
+          {
+            "id": 253294,
+            "name": {
+              "full": "Olga Hnidey"
+            }
+          }
+        ],
+        "node": {
+          "id": 65,
+          "name": {
+            "full": "Pinako Rockbell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b65-Yw7j20Y9uewh.png"
+          },
+          "description": "__Occupation:__ Surgeon, Automail Technician\n\nGrandmother of Winry, and old resident of Risembool. Also, a parent like figure to both Edward and Alphonse, after they lost their mother. It is shown that Pinako was Hohenheim&#039;s drinking buddy, and that she was the one to introduce Hohenheim with his future wife, Trisha."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95720,
+            "name": {
+              "full": "Kenta Miyake"
+            }
+          },
+          {
+            "id": 96602,
+            "name": {
+              "full": "J. Michael Tatum"
+            }
+          },
+          {
+            "id": 102857,
+            "name": {
+              "full": "Viczián Ottó"
+            }
+          },
+          {
+            "id": 160266,
+            "name": {
+              "full": "Massimiliano Lotti"
+            }
+          },
+          {
+            "id": 96179,
+            "name": {
+              "full": "Antoine Tomé"
+            }
+          },
+          {
+            "id": 153004,
+            "name": {
+              "full": "Felipe Grinnan"
+            }
+          },
+          {
+            "id": 96694,
+            "name": {
+              "full": "Stephan Schleberger"
+            }
+          },
+          {
+            "id": 199294,
+            "name": {
+              "full": "Ricardo Brust"
+            }
+          },
+          {
+            "id": 177125,
+            "name": {
+              "full": "Francisco Junior"
+            }
+          }
+        ],
+        "node": {
+          "id": 66,
+          "name": {
+            "full": "Scar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b66-bLbGWXrmDqfV.png"
+          },
+          "description": "Scar is a disturbed loner. His right arm does not belong to him, but his brother. His brother was obsessed with finding the Philosopher's Stone and tattooed his whole body.   During the Ishval civil war...  ~!an alchemist, Solf J. Kimblee, killed his brother, blew off Scar's arm, and gave him the \"X\" scar on his forehead. Scar's brother then transmuted his own arm onto Scar's shoulder, giving the maimed warrior priest the powers of alchemic deconstruction that he then uses in his quest for vengeance.!~ Scar seeks his revenge against the state alchemists, all of whom he blames for the destruction of Ishval. His wrath does not extend, however, to non-state alchemists, which is why he does not seek to kill [Alphonse Elric](https://anilist.co/character/12/Elric-Alphonse) during their frequent confrontations."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95509,
+            "name": {
+              "full": "Christine Auten"
+            }
+          },
+          {
+            "id": 95826,
+            "name": {
+              "full": "Hélène Bizot"
+            }
+          },
+          {
+            "id": 96664,
+            "name": {
+              "full": "Shouko Tsuda"
+            }
+          },
+          {
+            "id": 102809,
+            "name": {
+              "full": "Kriszta Németh"
+            }
+          },
+          {
+            "id": 106402,
+            "name": {
+              "full": "Tânia Gaidarji"
+            }
+          },
+          {
+            "id": 104942,
+            "name": {
+              "full": "Donatella Fanfani"
+            }
+          },
+          {
+            "id": 156223,
+            "name": {
+              "full": "Kordula Leiße"
+            }
+          },
+          {
+            "id": 184304,
+            "name": {
+              "full": "Rommy Mendoza"
+            }
+          }
+        ],
+        "node": {
+          "id": 67,
+          "name": {
+            "full": "Izumi Curtis"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67-ggB3aC6DzQqB.png"
+          },
+          "description": "__Nationality:__ Amestrian\n\nIzumi Curtis, born Izumi Harnet, the teacher of Ed and Alphonse Elric, agreed to train the brothers to hone their alchemical abilities after their mother died. She expands their training with a regimen of philosophy, martial arts, and living off the land. Her methods are derived from her own alchemy training: in the manga and second anime, she was forced to survive in the northern region surrounding Briggs Fortress for a month (although it turns out she succeeded by stealing supplies from the northern fortress), whereas in the first anime she was taught by Dante. She thinks of the Elrics as her own sons, and although she severs her student-teacher ties with them after learning of their attempts with human transmutation (and similarly Ed's joining the State Military), she continues to do all she can to help them. She can be quite violent when punishing or sparring with the Elric brothers, so they tend to be deathly afraid of her. Her claim of \"I'm a housewife!\" while confronting Greed was a favorite scene of Arakawa's to draw.  Izumi and her husband Sig Curtis (シグ・カーティス, Shigu Kātisu) were expecting a child years before the start of the series; however, their son was stillborn. Izumi tried and failed to revive the child through human transmutation (an act that created Wrath in the first anime). The failed attempt took some of her internal organs, resulting in infertility, and causing her to periodically cough up blood. Izumi gained the ability to use alchemy without a transmutation circle after seeing the \"truth.\"  In the manga, Izumi attracts the attention of the State Military for surviving the failed human transmutation. As she and her husband travel around Amestris in order to avoid the military, they eventually meet Ed and Al's father Hohenheim. He rearranges her insides to ease the blood flow, and persuades her to help collaborate in bringing down the State Military."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95022,
+            "name": {
+              "full": "Shinichirou Miki"
+            }
+          },
+          {
+            "id": 95026,
+            "name": {
+              "full": "Travis Willingham"
+            }
+          },
+          {
+            "id": 96087,
+            "name": {
+              "full": "Gianluca Iacono"
+            }
+          },
+          {
+            "id": 100069,
+            "name": {
+              "full": "Hermes Baroli"
+            }
+          },
+          {
+            "id": 102852,
+            "name": {
+              "full": "Ferenc Hujber"
+            }
+          },
+          {
+            "id": 109827,
+            "name": {
+              "full": "Wan-Gyeong Seong"
+            }
+          },
+          {
+            "id": 116673,
+            "name": {
+              "full": "Matthew Leonhart"
+            }
+          },
+          {
+            "id": 104252,
+            "name": {
+              "full": "Martial Le Minoux"
+            }
+          },
+          {
+            "id": 95998,
+            "name": {
+              "full": "David Nathan"
+            }
+          },
+          {
+            "id": 184401,
+            "name": {
+              "full": "Rafael Escalante"
+            }
+          },
+          {
+            "id": 104238,
+            "name": {
+              "full": "Rolman Bastidas"
+            }
+          },
+          {
+            "id": 153462,
+            "name": {
+              "full": "William Viana"
+            }
+          }
+        ],
+        "node": {
+          "id": 68,
+          "name": {
+            "full": "Roy Mustang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b68-moBLY2WO2am3.png"
+          },
+          "description": "Roy Mustang is a state alchemist and officer in the Amestrian state military. A hero of the Ishval Civil War and [Edward Elric’s](https://anilist.co/character/11/Edward-Elric) superior officer, Mustang is a remarkably capable commander who plans to become the next Führer of Amestris.\n\nOn the surface, Mustang is presented as a shallow, self-absorbed, and incorrigible womanizer who is infamous among many of his colleagues and subordinates alike for the selfish and narcissistic aura he gives off. Easily as arrogant as Edward Elric, Mustang is one to act ostentatiously and appears to act mostly out of self-interest rather than any sort of philanthropy. He comes off to most as a sort of cocky layabout, shirking most of his duties and delegating his paperwork to subordinates while sitting idly at his desk with an amused smile on his face as he procrastinates, but is quick to take action when it appears that there is glory and military notoriety to be gained. Mustang is expertly manipulative and prone to think several steps ahead of those around him, giving him a remarkable talent for making subordinates act exactly as he wishes despite appearing not to have had a hand in their decisions - all traits which make the fact that he has managed to attain the lofty rank of colonel at such a young age a matter of public gossip.\n\nAt the core, Mustang is a remarkably devoted commander whose primary focus and personal duty is to his friends and subordinates. Though he hides it well behind a veil of cynicism and self-importance, Mustang is a man who cares deeply about the people who trust and support him and goes to great lengths to ensure their safety and well-being, even at the risk of his own. As a man with considerable power, Mustang considers himself a protector to those without and acts accordingly, earning the staunch loyalty of his most trusted compatriots."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95063,
+            "name": {
+              "full": "Keiji Fujiwara"
+            }
+          },
+          {
+            "id": 95360,
+            "name": {
+              "full": "Sonny Strait"
+            }
+          },
+          {
+            "id": 102855,
+            "name": {
+              "full": "Pál Oberfrank"
+            }
+          },
+          {
+            "id": 96232,
+            "name": {
+              "full": "Alessandro D'Errico"
+            }
+          },
+          {
+            "id": 104884,
+            "name": {
+              "full": "Cyrille Monge"
+            }
+          },
+          {
+            "id": 179060,
+            "name": {
+              "full": "Luiz Laffey"
+            }
+          },
+          {
+            "id": 101126,
+            "name": {
+              "full": "Simon T. Roden"
+            }
+          },
+          {
+            "id": 182237,
+            "name": {
+              "full": "Alfredo Gabriel Basurto"
+            }
+          },
+          {
+            "id": 96099,
+            "name": {
+              "full": "Guilherme Briggs"
+            }
+          }
+        ],
+        "node": {
+          "id": 69,
+          "name": {
+            "full": "Maes Hughes"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b69-MRetSG8Qevvu.png"
+          },
+          "description": "__Nationality:__ Amestrian\n__Occupation:__ Intelligence Agent\n\nMaes Hughes is an Amestrian State Military officer stationed in the Investigations Office in Central City and Colonel Roy Mustang's best friend, as well as the closest supporter of Mustang's secret bid for the position of Führer. A devoted family man and exemplary soldier, Hughes is generally well-liked by the other characters.     ~!He is killed by Envy upon his discovery of Father&#039;s plans, and is posthumously promoted to Brigadier General!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95152,
+            "name": {
+              "full": "Fumiko Orikasa"
+            }
+          },
+          {
+            "id": 95472,
+            "name": {
+              "full": "Colleen Clinkenbeard"
+            }
+          },
+          {
+            "id": 100136,
+            "name": {
+              "full": "Letícia Quinto"
+            }
+          },
+          {
+            "id": 109927,
+            "name": {
+              "full": "Seon-Hye Kim"
+            }
+          },
+          {
+            "id": 158216,
+            "name": {
+              "full": "Tania De Domenico"
+            }
+          },
+          {
+            "id": 104881,
+            "name": {
+              "full": "Agnès Manoury"
+            }
+          },
+          {
+            "id": 101148,
+            "name": {
+              "full": "Gabriele Wienand"
+            }
+          },
+          {
+            "id": 195617,
+            "name": {
+              "full": "Annie Rojas"
+            }
+          },
+          {
+            "id": 323941,
+            "name": {
+              "full": "Rocío Mallo"
+            }
+          }
+        ],
+        "node": {
+          "id": 70,
+          "name": {
+            "full": "Riza Hawkeye"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70-k4bCgDspyOdI.png"
+          },
+          "description": "\nRiza Hawkeye is Roy Mustang's most trusted subordinate. She carries out many of the tasks he is too lazy to do, acts as his personal assistant, and protects him from danger. She also doubles as his voice of reason, keeping cool in heated situations and scolding him when he allows his emotions to get in the way. Riza and Roy seem to share a close relationship in both adaptations of Fullmetal Alchemist; in the anime she identifies him as her most precious person, whereas in the manga she loses her resolve to live when believing he has been killed. Riza specializes in firearms, particularly sniper rifles, and can hit nearly any target with lethal accuracy. She adopts a dog, called Black Hayate in both the anime and the manga, which she raises with stern discipline; when Hayate goes to the bathroom inside, she shoots at the wall behind him to reinforce that doing so is bad."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95182,
+            "name": {
+              "full": "Troy Baker"
+            }
+          },
+          {
+            "id": 95190,
+            "name": {
+              "full": "Chris Patton"
+            }
+          },
+          {
+            "id": 95513,
+            "name": {
+              "full": "Yuuichi Nakamura"
+            }
+          },
+          {
+            "id": 106530,
+            "name": {
+              "full": "Alexandre Marconato"
+            }
+          },
+          {
+            "id": 109833,
+            "name": {
+              "full": "Gyeng-Su Hyeon"
+            }
+          },
+          {
+            "id": 96293,
+            "name": {
+              "full": "Gabriele Calindri"
+            }
+          },
+          {
+            "id": 113875,
+            "name": {
+              "full": "Thierry Kazazian"
+            }
+          },
+          {
+            "id": 132004,
+            "name": {
+              "full": "Gregor Höppner"
+            }
+          },
+          {
+            "id": 191979,
+            "name": {
+              "full": "Óscar López"
+            }
+          },
+          {
+            "id": 191888,
+            "name": {
+              "full": "Marco Antônio Costa"
+            }
+          }
+        ],
+        "node": {
+          "id": 351,
+          "name": {
+            "full": "Greed"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b351-XMQzTuMy2Xtn.jpg"
+          },
+          "description": "\nGreed is a greedy Homunculus, nicknamed the &quot;Ultimate Shield&quot;. He is able to rearrange the carbon in his body to make his skin as hard as diamond, thus making himself almost impossible to injure. As his name implies he is a very avaricious character, who likes living in luxury, surrounded by powerful minions and beautiful women. Despite his generally greedy nature, he’s shown to honestly care for his subordinates. He also has a habit of flipping people off in the manga.    \n\n __In the 2003 anime series:__  Greed is the second oldest of the Homunculi created by Dante. However, due to his avarice, Greed rebelled and was eventually captured and imprisoned in lab 5. He was imprisoned for 130 years until an explosion broke his seal. He then freed the caged chimera at Lab 5 in exchange for helping him get his revenge on the other homunculi and their master.    \n\n __In the manga and 2009 anime series:__  He is the third Homunculus created by Father. Greed apparently abandoned the other Homunculi over 100 years before the start of the series and claims to be around two centuries old. He first appears hiding in the Devil&#039;s Nest in Dublith, with his gang of chimeras all of whom he apparently rescued from military experimentation.      ~!After Greed is punished by Father, he later returns as Father removes his son&#039;s Philosopher&#039;s Stone core from his own body and inserts it directly into the body of Ling Yao to create a second Human-based Homunculus. This second Greed maintains all the same personality and powers as the first (his Ouroboros tattoo is even in the same spot), but appears to have none of his previous memories, not recognizing Envy, Gluttony, or the Elric Brothers. As such, he becomes a faithful servant of his Father, as the first Greed was presumed to have been initially, and refers to all actions prior to his rebirth as having been done by &quot;the other Greed&quot;.    After killing a past comrade and follower of his, memories from Greed&#039;s previous life returned, including his time in the Devil&#039;s Nest and the feelings he had for his followers. Remembering this, along with how Bradley killed most of his followers, leads Greed to betray Father once again. He also stops referring to his &quot;previous self&quot; as &quot;the other Greed&quot; upon regaining his memories.  !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95187,
+            "name": {
+              "full": "Laura Bailey"
+            }
+          },
+          {
+            "id": 95195,
+            "name": {
+              "full": "Kikuko Inoue"
+            }
+          },
+          {
+            "id": 102821,
+            "name": {
+              "full": "Janka Solecki"
+            }
+          },
+          {
+            "id": 104747,
+            "name": {
+              "full": "Susan Sindberg"
+            }
+          },
+          {
+            "id": 106785,
+            "name": {
+              "full": "Vanessa Alves"
+            }
+          },
+          {
+            "id": 96277,
+            "name": {
+              "full": "Stefania Patruno"
+            }
+          },
+          {
+            "id": 103783,
+            "name": {
+              "full": "Ilya Welter"
+            }
+          },
+          {
+            "id": 107400,
+            "name": {
+              "full": "Georgina Sánchez"
+            }
+          },
+          {
+            "id": 180472,
+            "name": {
+              "full": "Carol Valença"
+            }
+          }
+        ],
+        "node": {
+          "id": 650,
+          "name": {
+            "full": "Lust"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b650-viEy6bOIcGiU.png"
+          },
+          "description": "Lust is a Homunculus, nicknamed the &quot;Ultimate Spear&quot;, and one of the first antagonists in the Fullmetal Alchemist series. She is the first Homunculus to appear in the series and plays a significant role in the plot of both the manga and 2003 anime series. Lust is also usually partnered with Gluttony to whom she appears to have a particular almost motherly closeness. Her Ouroboros mark is located on her collarbone, just above her breasts.     \n\n __In the 2003 anime series;__  She is largely the same as her manga counterpart, highly intelligent, manipulative, devoted to her own ideals, however she begins to crave becoming a human as the series progresses. Her main purpose amongst the Homunculi is gathering information and traveling abroad, manipulating alchemists into creating Philosopher&#039;s Stones. Gaining true humanity is the focal point of her ambition, arguably much more so than the rest of the Homunculi.     \n\n~!Lust was created by Scar&#039;s brother, when he attempted to use alchemy to bring his lover back from the dead. After he was cast out from Ishbalan society as a heretic, Envy visited the wretched creature and fed it red stones, giving her human shape, and her new name. She was not the first Homunculus to bear the name of Lust, and is the third youngest Homunculus.!~\n\n __In the manga and 2009 anime series;__  Lust is the only female Homunculus and the second to be created by Father. Due to her high intelligence and devotion to Father&#039;s plan, Lust appears to have a great deal of free reign and authority within the organization, seeming to have a position second only to Pride and on par with Wrath. Lust also has a great disdain for humans, thinking them frail, predictable and generally stupid. Moreover, she appears to take pleasure in using and throwing them away. Lust is the first to introduce the idea of Homunculi as superhuman, the next wave of evolution of humanity, and takes pride in her nature.    -Taken in part from Wikia."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95024,
+            "name": {
+              "full": "Minami Takayama"
+            }
+          },
+          {
+            "id": 95574,
+            "name": {
+              "full": "Wendy Powell"
+            }
+          },
+          {
+            "id": 102818,
+            "name": {
+              "full": "Gábor Seder"
+            }
+          },
+          {
+            "id": 107217,
+            "name": {
+              "full": "Sílvio Giraldi"
+            }
+          },
+          {
+            "id": 167453,
+            "name": {
+              "full": "Alessandra Felletti"
+            }
+          },
+          {
+            "id": 101112,
+            "name": {
+              "full": "Julien Haggege"
+            }
+          },
+          {
+            "id": 167453,
+            "name": {
+              "full": "Alessandra Felletti"
+            }
+          },
+          {
+            "id": 208326,
+            "name": {
+              "full": "Jahel Morga"
+            }
+          },
+          {
+            "id": 195191,
+            "name": {
+              "full": "Miguel de Britto"
+            }
+          }
+        ],
+        "node": {
+          "id": 651,
+          "name": {
+            "full": "Envy"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b651-S4mzVOTMzej6.png"
+          },
+          "description": "__Occupation:__ Instigator for Father\n__Ability:__ Shapeshifting\n__Goal:__ Cause discord among humans\n\nEnvy is a homunculus who has the ability to shapeshift. They use this power to assume the form of any person and even copy their voice. They usually serve as a spy, but their abilities are also extremely useful for assassinations. Envy may not be as smart as some of the other homunculi, but they are by no means an idiot. In fact, they can be just as good a puppet master as Lust, but this is overshadowed by their cockiness and bad temper. This temper can easily be set off by insulting their large and delicate ego, causing them to make mistakes.  \n\n__In the 2003 anime series:__ As the oldest Homunculus, Envy claimed that they had forgotten what they originally looked like. Envy also greatly hates all humans and followed Dante mostly for the opportunity of killing as many people as they could. This is what drove Envy in all that they did and unlike other Homunculi, Envy does not care about the Philosopher's Stone, nor about becoming human. ~!Towards the very end of the series it is revealed that Envy was created four hundred years ago by Hohenheim in an attempt to resurrect the son he and Dante had, who later died from mercury poisoning when he was eighteen years old. Envy held a great hatred toward Hohenheim for never being acknowledged as his son and for abandoning them and Dante.!~  \n\n__In the manga and 2009 anime series:__ Envy was the fourth Homunculus created by Father. Though often referred to as a 'he' Envy is apparently genderless and can take almost any form it chooses. Referred to by Lust as the most cruel or sadistic of the Homunculi, Envy shows the most open disdain of humans and relishes in any opportunity to hurt, humiliate, or insult them. They are also quite vain and short tempered and dislikes anyone insulting their appearance. ~!Beneath this cruel exterior, however, Envy is secretly envious of humans' inner strength and the mutually beneficial friendships that they share, since most of the Homunculi show little real concern or emotional support for each other.!~  \n\n(Source: Fullmetal Alchemist Wikia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95138,
+            "name": {
+              "full": "Kenji Utsumi"
+            }
+          },
+          {
+            "id": 95253,
+            "name": {
+              "full": "Christopher Sabat"
+            }
+          },
+          {
+            "id": 96089,
+            "name": {
+              "full": "Mario Zucca"
+            }
+          },
+          {
+            "id": 102351,
+            "name": {
+              "full": "Gilberto Baroli"
+            }
+          },
+          {
+            "id": 102856,
+            "name": {
+              "full": "András Faragó"
+            }
+          },
+          {
+            "id": 101125,
+            "name": {
+              "full": "Detlef Bierstedt"
+            }
+          },
+          {
+            "id": 184397,
+            "name": {
+              "full": "Octavio Rojas"
+            }
+          },
+          {
+            "id": 180569,
+            "name": {
+              "full": "Mauro Ramos"
+            }
+          },
+          {
+            "id": 163977,
+            "name": {
+              "full": "Benoît Allemane"
+            }
+          }
+        ],
+        "node": {
+          "id": 2079,
+          "name": {
+            "full": "Alex Louis Armstrong"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2079-RnhPS44vyqpJ.jpg"
+          },
+          "description": "__Birthplace:__ Amestris\n__Occupation:__ State Alchemist\n\nMajor Alex Louis Armstrong, the Strong Arm Alchemist, was born into an elite family of alchemists and has mastered his family's techniques. Members of his family have, in the past, filled the highest military and political positions in the state. He acquired his alchemy titles for his skill of using arm strength in his alchemy. All though he may look intimidating, he is really friendly and (overly)affectionate, and often stays behind or risks his life for the safety of others. He also has a tendency to show off techniques passed down to him to his enemies, and make them feel somewhat awkward during a battle."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95480,
+            "name": {
+              "full": "R. Bruce Elliott"
+            }
+          },
+          {
+            "id": 104016,
+            "name": {
+              "full": "Shin Aomori"
+            }
+          },
+          {
+            "id": 166141,
+            "name": {
+              "full": "Natale Ciravolo"
+            }
+          },
+          {
+            "id": 179087,
+            "name": {
+              "full": "Antônio Moreno"
+            }
+          },
+          {
+            "id": 139119,
+            "name": {
+              "full": "Dieter Brink"
+            }
+          },
+          {
+            "id": 221440,
+            "name": {
+              "full": "Ricardo Rocha"
+            }
+          }
+        ],
+        "node": {
+          "id": 2439,
+          "name": {
+            "full": "Grand Basque"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b2439-ETW3tuNekJ1w.jpg"
+          },
+          "description": "Brigadier General Basque Grand (the Iron Blood Alchemist) is an ambitious alchemist known for going to any lengths to complete an assignment. His alchemy title refers to Grand's ability to transmute the iron in his blood to an assortment of guns and other weapons. Grand was also in charge of the &quot;defunct&quot; Laboratory 5 in Central, which he ran in hope of creating a philosopher's stone for his own purposes."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95081,
+            "name": {
+              "full": "Nana Mizuki"
+            }
+          },
+          {
+            "id": 96090,
+            "name": {
+              "full": "Emanuela Pacotto"
+            }
+          },
+          {
+            "id": 96804,
+            "name": {
+              "full": "Trina Nishimura"
+            }
+          },
+          {
+            "id": 103062,
+            "name": {
+              "full": "Borbála Csuha"
+            }
+          },
+          {
+            "id": 109995,
+            "name": {
+              "full": "Hye-Ok Jeong"
+            }
+          },
+          {
+            "id": 100178,
+            "name": {
+              "full": "Samira Fernandes"
+            }
+          },
+          {
+            "id": 130888,
+            "name": {
+              "full": "Winnie Brandes"
+            }
+          },
+          {
+            "id": 181975,
+            "name": {
+              "full": "Wendy Malvárez"
+            }
+          },
+          {
+            "id": 184113,
+            "name": {
+              "full": "Patt Souza"
+            }
+          }
+        ],
+        "node": {
+          "id": 3292,
+          "name": {
+            "full": "Lan Fan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3292-aK72k3syf1qP.png"
+          },
+          "description": "Lan Fan is one of two bodyguards of Ling Yao and the granddaughter of Ling's other bodyguard, Fu. She is very quiet and cares deeply for Ling. As a result, she is constantly thinking of his safety and often forgets her own. Lan Fan is a very skilled fighter and is able to sense the presence of a soul (referred to as chi); thus she can quickly identify Homunculi like Envy that have more than one soul in their Philosopher's Stones (meaning she can easily see through Envy's disguises). Although we are never told her age Ling refers to her as a \"girl\" so we can assume that she and Ling are around the same age.   ~!After being heavily injured by the Führer himself, Lan Fan sacrifices her arm to help Ling and herself escape. Later, She leaves with Fu to have an automail arm made for her. Lan Fan comes back six months later with an automail left arm. The automail is equipped with retractable blade starting from her elbow and ending around her shoulder. She uses it in a fight against Gluttony and in the siege of Central.!~ (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95065,
+            "name": {
+              "full": "Mamoru Miyano"
+            }
+          },
+          {
+            "id": 95860,
+            "name": {
+              "full": "Todd Haberkorn"
+            }
+          },
+          {
+            "id": 102779,
+            "name": {
+              "full": "Álmos Előd"
+            }
+          },
+          {
+            "id": 106521,
+            "name": {
+              "full": "Yuri Chesman"
+            }
+          },
+          {
+            "id": 109863,
+            "name": {
+              "full": "Beom-Gi Hong"
+            }
+          },
+          {
+            "id": 103757,
+            "name": {
+              "full": "René Dawn-Claude"
+            }
+          },
+          {
+            "id": 102728,
+            "name": {
+              "full": "Maurizio Merluzzo"
+            }
+          },
+          {
+            "id": 190706,
+            "name": {
+              "full": "Gerardo Ortega"
+            }
+          }
+        ],
+        "node": {
+          "id": 3293,
+          "name": {
+            "full": "Ling Yao"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3293-2GiFTmLQnBw8.jpg"
+          },
+          "description": "__Occupation:__ Prince\n__Goal:__ To find the secret of immortality and become Xingese Emperor\n\nLing Yao is a Xingese character exclusive to the manga and the 2009 anime series. Due to his father, the Emperor's, declining health, Ling left his country to find the Philosopher's Stone to stabilize Xing, as well as grant him the key to immortality. Although he is the 12th son of the Emperor, Ling hopes the Philosopher's Stone will help him rise in the order of succession and achieve the throne thereby securing his clan's welfare. Though he is often laid back and hungry, he's very noble and will do whatever it takes to help his clan. He is also a skilled fighter and has had many incidents involving assassination attempts at his life. He has formed a strong rivalry with [Ed](https://anilist.co/character/11/Elric-Edward), by doing things such as use Ed's money to annoy him.   ~!After the 1st Greed is punished by Father, he gives Ling the secret to immortality by transforming him into the succeeding Greed. Ed tries to help, but Ling denies his help as it is the only way to help his clan in the land of Xing. Even while his body is taken over by Greed his mind and soul are kept intact and can come to the surface. Since Greed understands his strong points their relationship is on some kind of symbiotic level.!~\n\n(Source: Fullmetal Alchemist wiki)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95250,
+            "name": {
+              "full": "Chuck Huber"
+            }
+          },
+          {
+            "id": 96025,
+            "name": {
+              "full": "Bruno Magne"
+            }
+          },
+          {
+            "id": 102625,
+            "name": {
+              "full": "Makoto Nagai"
+            }
+          },
+          {
+            "id": 179062,
+            "name": {
+              "full": "Marcelo Pissardini"
+            }
+          },
+          {
+            "id": 131996,
+            "name": {
+              "full": "Daniel Werner"
+            }
+          },
+          {
+            "id": 158679,
+            "name": {
+              "full": "Federico Danti"
+            }
+          },
+          {
+            "id": 182632,
+            "name": {
+              "full": "Carlos Hernández"
+            }
+          },
+          {
+            "id": 198895,
+            "name": {
+              "full": "Manuel Bastos"
+            }
+          },
+          {
+            "id": 182488,
+            "name": {
+              "full": "Hélio Ribeiro"
+            }
+          }
+        ],
+        "node": {
+          "id": 3696,
+          "name": {
+            "full": "Shou Tucker"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b3696-FXnbdWQXziOr.jpg"
+          },
+          "description": "__Birthplace:__ Amestris\n__Occupation:__ State Alchemist\n\nThe \"Sewing-Life\" Alchemist who created a talking chimera. Later on it is realized that the first speaking chimera he created was made from lab animals and his wife who he transmuted into a chimera out of a fit of anger.    ~!He also created a second \"talking chimera\" by transmuting his daughter Nina and his dog.!~  In the 2003 Series:   ~!Later on he makes another appearance at the abandoned lab. He is first thought to be a chimera by Ed, when he can see Shou's twisted body wrapped around the creature's upper body due to a failed alchemy experiment. Shou then wishes Ed to complete the philosopher's stone so he can then resurrect Nina whom he killed in the first place.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95475,
+            "name": {
+              "full": "Stephanie Young"
+            }
+          },
+          {
+            "id": 95912,
+            "name": {
+              "full": "Youko Soumi"
+            }
+          },
+          {
+            "id": 107095,
+            "name": {
+              "full": "Cecília Lemes"
+            }
+          },
+          {
+            "id": 109755,
+            "name": {
+              "full": "Jeong-Hwa Yang"
+            }
+          },
+          {
+            "id": 130894,
+            "name": {
+              "full": "Susanne Reuter"
+            }
+          },
+          {
+            "id": 116455,
+            "name": {
+              "full": "Liliana Barba"
+            }
+          },
+          {
+            "id": 104985,
+            "name": {
+              "full": "Cinzia Massironi"
+            }
+          }
+        ],
+        "node": {
+          "id": 3934,
+          "name": {
+            "full": "Olivier Mira Armstrong"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n3934-MKTV6tQeP8T3.png"
+          },
+          "description": "__Species:__ Human\n__Occupation:__ Military Officer, Briggs General\n__Weapon:__ A family heirloom sword\n__Known relatives:__ Philip Gargantos Armstrong (father), Alex Louis Armstrong (younger brother), Catherine Elle Armstrong (youngest sister), Amue Armstrong (younger sister), Strongine Armstrong (younger sister)\n\nMajor General Olivier Mira Armstrong is Alex Louis Armstrong&#039;s older sister. She is in charge of Briggs, the northern military border. She scoffs at the concept of &quot;equivalent exchange&quot; and believes &quot;survival of the fittest&quot; is the only law in life. Her subordinates are loyal, but if it ensured the survival of Briggs (or for the sake of the greater good), they are instructed to leave her to die if ever the need arose, and she wouldn&#039;t hold it against them.    One of her closest subordinates is Major Miles, a soldier whose grandfather was Ishvalan; he is of many bloods due to several inter-racial unions, beginning with his grandparents. It is possible that he is also part Xingese, but his Ishvalan blood is the most prominent.     Being the General of Briggs, Olivier has full command of the Fortress. She is also very skilled with her family heirloom sword which she uses unhesitatingly. She also seems to have some proficiency with tanks and artillery."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95659,
+            "name": {
+              "full": "Brina Palencia"
+            }
+          },
+          {
+            "id": 106404,
+            "name": {
+              "full": "Sumire Morohoshi"
+            }
+          },
+          {
+            "id": 96442,
+            "name": {
+              "full": "Tatiane Keplmair"
+            }
+          },
+          {
+            "id": 101117,
+            "name": {
+              "full": "Rieke Werner"
+            }
+          },
+          {
+            "id": 96233,
+            "name": {
+              "full": "Serena Clerici"
+            }
+          },
+          {
+            "id": 180473,
+            "name": {
+              "full": "Leticia Celini"
+            }
+          },
+          {
+            "id": 243312,
+            "name": {
+              "full": "Melissa Hernández"
+            }
+          }
+        ],
+        "node": {
+          "id": 4159,
+          "name": {
+            "full": "Nina Tucker"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4159-g0Q6tQ9SCq6R.jpg"
+          },
+          "description": "__Nationality:__ Amestrian\n\nNina's father is [Shou Tucker](https://anilist.co/character/3696/), the Sowing Life Alchemist.  \n\n~! When her father became desperate in forming another talking chimera he transmuted her and [her dog](https://anilist.co/character/404360/) into a chimera that was able to speak the human language.  Shortly after, she is killed by Scar to put her out of her misery. Later on in the first anime, with the philosopher's stone, the disfigured Chimeric Shou Tucker is able to resurrect his fallen daughter into the form of a chimera homunculus, an artificial human being. However, she never speaks and little is known about what happens after that.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95058,
+            "name": {
+              "full": "Yuuji Ueda"
+            }
+          },
+          {
+            "id": 95202,
+            "name": {
+              "full": "Mike McFarland"
+            }
+          },
+          {
+            "id": 100140,
+            "name": {
+              "full": "Sérgio Corcetti"
+            }
+          },
+          {
+            "id": 102785,
+            "name": {
+              "full": "Dániel Hamvas"
+            }
+          },
+          {
+            "id": 131834,
+            "name": {
+              "full": "Philipp Schepmann"
+            }
+          },
+          {
+            "id": 96268,
+            "name": {
+              "full": "Patrizio Prata"
+            }
+          },
+          {
+            "id": 193994,
+            "name": {
+              "full": "Carlos Monroy"
+            }
+          }
+        ],
+        "node": {
+          "id": 4685,
+          "name": {
+            "full": "Jean Havoc"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n4685-9uloq4hxlcTw.png"
+          },
+          "description": "Second Lieutenant Jean Havoc likes to smoke, and is almost always pictured with a cigarette in his mouth. He is a fair shot with a gun, and one of Roy Mustang's loyal followers; he gives Edward a stern talking-to when Ed bad-mouths Mustang for only caring about promotions. Havoc is a strict man of duty, a very by-the-book soldier, even if he doesn't always agree with the orders.\n\n~!He becomes paralysed from the legs down due to a wound given to him by Lust.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95018,
+            "name": {
+              "full": "Hidekatsu Shibata"
+            }
+          },
+          {
+            "id": 95174,
+            "name": {
+              "full": "Hidenobu Kiuchi"
+            }
+          },
+          {
+            "id": 95610,
+            "name": {
+              "full": "Christopher Bevins"
+            }
+          },
+          {
+            "id": 96336,
+            "name": {
+              "full": "Thomas Blaylock, Jr."
+            }
+          },
+          {
+            "id": 102840,
+            "name": {
+              "full": "Rókus Varga"
+            }
+          },
+          {
+            "id": 108319,
+            "name": {
+              "full": "Luiz Antonio Lobue"
+            }
+          },
+          {
+            "id": 104237,
+            "name": {
+              "full": "Yann Pichon"
+            }
+          },
+          {
+            "id": 106604,
+            "name": {
+              "full": "Ulisses Bezerra"
+            }
+          },
+          {
+            "id": 96669,
+            "name": {
+              "full": "Erich Räuker"
+            }
+          },
+          {
+            "id": 189488,
+            "name": {
+              "full": "Raffaele Fallica"
+            }
+          },
+          {
+            "id": 102098,
+            "name": {
+              "full": "Carlos Segundo"
+            }
+          }
+        ],
+        "node": {
+          "id": 5103,
+          "name": {
+            "full": "King Bradley"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5103-jnflrjKevO3z.png"
+          },
+          "description": "King Bradley is the Führer of the Amestris state military and has all state alchemist under his direct command. King Bradley almost always maintains a kind and calm demeanor even when issuing orders to engage in battle. This trait often confuses his subordinates, and Roy Mustang admits that he \"can't figure the guy out.\" King Bradley has a son, Selim, and an unnamed wife.  In both iterations of Bradley, he is shown to be highly skilled with a saber. He can move and attack with incredible speed and dismember with ease."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95218,
+            "name": {
+              "full": "Tetsu Shiratori"
+            }
+          },
+          {
+            "id": 96138,
+            "name": {
+              "full": "Chris Cason"
+            }
+          },
+          {
+            "id": 113875,
+            "name": {
+              "full": "Thierry Kazazian"
+            }
+          },
+          {
+            "id": 154552,
+            "name": {
+              "full": "César Marchetti"
+            }
+          },
+          {
+            "id": 140553,
+            "name": {
+              "full": "Renier Baaken"
+            }
+          },
+          {
+            "id": 189488,
+            "name": {
+              "full": "Raffaele Fallica"
+            }
+          },
+          {
+            "id": 189474,
+            "name": {
+              "full": "Eleazar Muñoz"
+            }
+          }
+        ],
+        "node": {
+          "id": 5411,
+          "name": {
+            "full": "Gluttony"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/5411.jpg"
+          },
+          "description": "Gluttony is the second homunculus to appear in the series, typically being in the company of Lust. He is a large, simple-minded homunculus whose thoughts rarely stray far from eating. He has powerful jaws, acidic saliva, and can and will eat almost anything. He particularly likes eating people, and the only way he can find enjoyment in a battle is if he believes he can eat his opponent afterwards. A running gag in the manga and anime is asking Lust (or any other Homunculi) if he can eat someone. He apparently prefers girls (as in to eat) and also seems to share a bond with his partner Lust.     There is no significant information pertaining to his role in the 2003 anime series.     __In the manga and 2009 anime series;__  Gluttony is the sixth Homunculus created by Father...   ~!and the failed product of Father&#039;s attempts to create a Gate of Truth. When activating this gate, Gluttony&#039;s stomach opens up, revealing a large eye at its center. His ribs spread out to act as a border for the gate, and then double as large extendable teeth. With these teeth Gluttony can consume everything in his eye&#039;s field of vision in an instant, which is then transported to a realm within himself. Artifacts from centuries before the start of the series can be found there, indicating Gluttony&#039;s age. Gluttony and his philosopher&#039;s stone was eaten by Pride when they&#039;re battling with Edward Elric, Lan Fan, Ling Yao, Fu,and the chimeras.!~    (Taken in part from Wikia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95302,
+            "name": {
+              "full": "Jerry Jewell"
+            }
+          },
+          {
+            "id": 101602,
+            "name": {
+              "full": "Hideyuki Umezu"
+            }
+          },
+          {
+            "id": 103882,
+            "name": {
+              "full": "Élcio Sodré"
+            }
+          },
+          {
+            "id": 139127,
+            "name": {
+              "full": "Arne Obermeyer"
+            }
+          },
+          {
+            "id": 106920,
+            "name": {
+              "full": "Luca Bottale"
+            }
+          },
+          {
+            "id": 189579,
+            "name": {
+              "full": "Héctor Estrada"
+            }
+          },
+          {
+            "id": 115338,
+            "name": {
+              "full": "Mario Jorge Andrade"
+            }
+          }
+        ],
+        "node": {
+          "id": 5428,
+          "name": {
+            "full": "Barry the Chopper"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5428-ZIjtbA5UxvSB.png"
+          },
+          "description": "A butcher who uses the disguise of a female so he can abduct women.   \n\nBarry is a wanted serial killer and later an experiment in 5th laboratory."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95167,
+            "name": {
+              "full": "Tetsuya Kakihara"
+            }
+          },
+          {
+            "id": 95858,
+            "name": {
+              "full": "Kevin M. Connolly"
+            }
+          },
+          {
+            "id": 103391,
+            "name": {
+              "full": "Lehel Kisfalusi"
+            }
+          },
+          {
+            "id": 179088,
+            "name": {
+              "full": "Figueira Júnior"
+            }
+          },
+          {
+            "id": 140542,
+            "name": {
+              "full": "Vittorio Alfieri"
+            }
+          },
+          {
+            "id": 153456,
+            "name": {
+              "full": "Marco Benedetti"
+            }
+          },
+          {
+            "id": 100486,
+            "name": {
+              "full": "Enzo Fortuny"
+            }
+          },
+          {
+            "id": 158618,
+            "name": {
+              "full": "Pedro Alcântara"
+            }
+          }
+        ],
+        "node": {
+          "id": 5705,
+          "name": {
+            "full": "Kain Fuery"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5705-Aoe00iZYSbS1.jpg"
+          },
+          "description": "__Nationality:__ Amestrian\n__Occupation:__ Mechanics and Communication Specialist\n__Goal:__ Support Roy Mustang's goal to become Führer\n\nMaster Sergeant Kain Fuery is a kind man who cares for animals and everyone else. He was the one who brought Black Hayate into the eastern Headquarters, though he freaked out about Riza's methods of training. He is part of Roy Mustang's group and is the youngest member, the only non-commissioned officer in the group.  Fuery is extremely talented with radio signals. Fuery is the soft-spoken technical wizard under Mustang's command. He isn't used to much hand to hand fighting, but is handy enough in a pinch."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95336,
+            "name": {
+              "full": "Kyle Hebert"
+            }
+          },
+          {
+            "id": 95371,
+            "name": {
+              "full": "Kenji Hamada"
+            }
+          },
+          {
+            "id": 102974,
+            "name": {
+              "full": "Wellington Lima"
+            }
+          },
+          {
+            "id": 156130,
+            "name": {
+              "full": "Paolo Sesana"
+            }
+          },
+          {
+            "id": 113875,
+            "name": {
+              "full": "Thierry Kazazian"
+            }
+          },
+          {
+            "id": 107231,
+            "name": {
+              "full": "Andreas Meese"
+            }
+          },
+          {
+            "id": 191981,
+            "name": {
+              "full": "Víctor Delgado"
+            }
+          }
+        ],
+        "node": {
+          "id": 5706,
+          "name": {
+            "full": "Vato Falman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5706-Hh6Su6NIGGT0.jpg"
+          },
+          "description": "Warrant Officer Vato Falman escorts General Hakuro back from his vacation and works in the investigation department under Lieutenant Hughes, as well as aiding Roy Mustang at Eastern Headquarters. Later on, Falman begs Mustang to let him join the team, and after thinking it through Mustang allows him to transfer with him back to Central. Falman is particularly known for his precision and data. Falman is overly formal, causing some of his comrades to wish he would lighten up."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30025,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 6421,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST Mihousou Episode"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 9135,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi: Milos no Seinaru Hoshi"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 121,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 7902,
+          "title": {
+            "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST - Arakawa Hiromu Kaki Oroshi 4-koma Gekijou"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "CHARACTER",
+        "node": {
+          "id": 195600,
+          "title": {
+            "romaji": "Yomi no Tsugai"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21,
+            "title": {
+              "romaji": "ONE PIECE"
+            }
+          },
+          "rating": 115
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99147,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 3"
+            }
+          },
+          "rating": 47
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 11061,
+            "title": {
+              "romaji": "HUNTER×HUNTER (2011)"
+            }
+          },
+          "rating": 3563
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1482,
+            "title": {
+              "romaji": "D.Gray-man"
+            }
+          },
+          "rating": 152
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2251,
+            "title": {
+              "romaji": "Baccano!"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99699,
+            "title": {
+              "romaji": "Golden Kamuy"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104578,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 3 Part 2"
+            }
+          },
+          "rating": 380
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 16498,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 111
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101922,
+            "title": {
+              "romaji": "Kimetsu no Yaiba"
+            }
+          },
+          "rating": 101
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 3588,
+            "title": {
+              "romaji": "Soul Eater"
+            }
+          },
+          "rating": 260
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 11741,
+            "title": {
+              "romaji": "Fate/Zero 2nd Season"
+            }
+          },
+          "rating": 61
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 105310,
+            "title": {
+              "romaji": "Enen no Shouboutai"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101759,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102883,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken: Ougon no Kaze"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101347,
+            "title": {
+              "romaji": "Dororo"
+            }
+          },
+          "rating": 44
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 8311,
+            "title": {
+              "romaji": "Tegami Bachi REVERSE"
+            }
+          },
+          "rating": -2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1735,
+            "title": {
+              "romaji": "NARUTO: Shippuuden"
+            }
+          },
+          "rating": 63
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 14513,
+            "title": {
+              "romaji": "Magi: The labyrinth of magic"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 117755,
+            "title": {
+              "romaji": "Magatsu Wahrheit: ZUERST"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 114236,
+            "title": {
+              "romaji": "Enen no Shouboutai: Ni no Shou"
+            }
+          },
+          "rating": 37
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113415,
+            "title": {
+              "romaji": "Jujutsu Kaisen"
+            }
+          },
+          "rating": 38
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6,
+            "title": {
+              "romaji": "TRIGUN"
+            }
+          },
+          "rating": 26
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2125,
+            "title": {
+              "romaji": "Yuu☆Yuu☆Hakusho: Eizou Hakusho"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1575,
+            "title": {
+              "romaji": "Code Geass: Hangyaku no Lelouch"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 131646,
+            "title": {
+              "romaji": "Vanitas no Carte"
+            }
+          },
+          "rating": 13
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Hulu",
+      "url": "http://www.hulu.com/fullmetal-alchemist-brotherhood",
+      "id": 1503
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "http://www.crunchyroll.com/fullmetal-alchemist-brotherhood",
+      "id": 5244
+    },
+    {
+      "site": "Amazon Prime Video",
+      "url": "https://www.amazon.com/One-All/dp/B002T8C202/ref=sr_1_52/146-1307517-0174061?s=instant-video&rps=1&ie=UTF8&qid=1528858933&sr=1-52&refinements=p_n_theme_browse-bin%3A2650364011%2Cp_85%3A2470955011%2Cp_n_entity_type%3A14069184011%7C14069185011",
+      "id": 5935
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/70204981",
+      "id": 13015
+    },
+    {
+      "site": "iQ",
+      "url": "https://www.iq.com/album/s8lu95if3p",
+      "id": 35653
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.hagaren.jp/fa/",
+      "id": 38744
+    },
+    {
+      "site": "Twitter",
+      "url": "https://x.com/hagaren_anime",
+      "id": 105841
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653208
+}

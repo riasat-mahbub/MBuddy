@@ -4,8 +4,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from ingestion.fetch_kitsu import KitsuFetcher
-from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
+from ingestion.fetchers.fetch_kitsu import KitsuFetcher
+from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.seed_entries import SEED_ENTRIES
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")

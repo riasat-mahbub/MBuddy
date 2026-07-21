@@ -1,0 +1,2420 @@
+{
+  "id": 101348,
+  "idMal": 37521,
+  "title": {
+    "romaji": "VINLAND SAGA",
+    "english": "Vinland Saga",
+    "native": "ヴィンランド・サガ"
+  },
+  "description": "Thorfinn is son to one of the Vikings' greatest warriors, but when his father is killed in battle by the mercenary leader Askeladd, he swears to have his revenge. Thorfinn joins Askeladd's band in order to challenge him to a duel, and ends up caught in the middle of a war for the crown of England.\n<br><br>\n(Source: Kodansha USA)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SUMMER",
+  "seasonYear": 2019,
+  "episodes": 24,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "tags": [
+    {
+      "name": "Vikings",
+      "rank": 98,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Foreign",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "War",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Historical",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 88,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Male Cast",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Military",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Survival",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ships",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Slavery",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Orphan",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Religion",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Pirates",
+      "rank": 61,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Language Barrier",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Snowscape",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Spearplay",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Archery",
+      "rank": 41,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "CGI",
+      "rank": 39,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Achronological Order",
+      "rank": 10,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 87,
+  "meanScore": 87,
+  "popularity": 531915,
+  "favourites": 38083,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101348-2fhDFPCuMNiz.jpg",
+    "color": "#f16b5d"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101348-pivKKffCAwAY.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "WIT STUDIO",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Twin Engine",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Kodansha",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Production I.G",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Dentsu",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 95201,
+          "name": {
+            "full": "John Swasey"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95201-cas6XbtZmMay.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (Italian)",
+        "node": {
+          "id": 96677,
+          "name": {
+            "full": "Rossella Acerbo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1677.jpg"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 97034,
+          "name": {
+            "full": "Makoto Yukimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97034-MZ2ExmRHhXtb.png"
+          }
+        }
+      },
+      {
+        "role": "Series Composition",
+        "node": {
+          "id": 99012,
+          "name": {
+            "full": "Hiroshi Seko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99012-IOasMPctDS6F.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 1-24)",
+        "node": {
+          "id": 99012,
+          "name": {
+            "full": "Hiroshi Seko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99012-IOasMPctDS6F.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (Brazilian Portuguese)",
+        "node": {
+          "id": 100136,
+          "name": {
+            "full": "Letícia Quinto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100136-x5kzXdgnFpS2.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (Latin American Spanish)",
+        "node": {
+          "id": 102094,
+          "name": {
+            "full": "Eduardo Garza"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102094-IK5XCbLdQNrZ.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, ep 9)",
+        "node": {
+          "id": 102528,
+          "name": {
+            "full": "Shinji Ochi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 10)",
+        "node": {
+          "id": 103083,
+          "name": {
+            "full": "Satoshi Kadowaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103083-ISBLVu8AlYPp.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 12, 13, 17, 24)",
+        "node": {
+          "id": 103083,
+          "name": {
+            "full": "Satoshi Kadowaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103083-ISBLVu8AlYPp.png"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 103102,
+          "name": {
+            "full": "Yuusuke Takeda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103102-aEjIrYuaUaVn.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 5)",
+        "node": {
+          "id": 104300,
+          "name": {
+            "full": "Tatsuya Oka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 9, 24)",
+        "node": {
+          "id": 104464,
+          "name": {
+            "full": "Tadahito Matsubayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104464-F2016Kzwfwi2.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 24)",
+        "node": {
+          "id": 104464,
+          "name": {
+            "full": "Tadahito Matsubayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104464-F2016Kzwfwi2.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1, ep 9)",
+        "node": {
+          "id": 104464,
+          "name": {
+            "full": "Tadahito Matsubayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104464-F2016Kzwfwi2.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 13, 17)",
+        "node": {
+          "id": 105428,
+          "name": {
+            "full": "Michio Fukuda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105428-f4N2dkIvoM7d.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 105617,
+          "name": {
+            "full": "Kyle Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105617-5arIxAKK7VvT.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 105617,
+          "name": {
+            "full": "Kyle Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105617-5arIxAKK7VvT.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 4, 6)",
+        "node": {
+          "id": 106638,
+          "name": {
+            "full": "Moriyasu Taniguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106638-3sAI4PgDShpl.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP1)",
+        "node": {
+          "id": 106764,
+          "name": {
+            "full": "Tsuyoshi Yoshioka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "2nd Key Animation (ep 9)",
+        "node": {
+          "id": 106764,
+          "name": {
+            "full": "Tsuyoshi Yoshioka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 9, 14)",
+        "node": {
+          "id": 106764,
+          "name": {
+            "full": "Tsuyoshi Yoshioka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP1, ep 18)",
+        "node": {
+          "id": 107077,
+          "name": {
+            "full": "Kazuya Murata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107077-RzJXEJoyLLjM.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP1)",
+        "node": {
+          "id": 107077,
+          "name": {
+            "full": "Kazuya Murata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107077-RzJXEJoyLLjM.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 16, 21)",
+        "node": {
+          "id": 107683,
+          "name": {
+            "full": "Yoshimitsu Oohashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107683-UHfm9BK6Vzmh.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 118498,
+            "name": {
+              "full": "Yuuto Uemura"
+            }
+          },
+          {
+            "id": 118738,
+            "name": {
+              "full": "Shizuka Ishigami"
+            }
+          },
+          {
+            "id": 102094,
+            "name": {
+              "full": "Eduardo Garza"
+            }
+          },
+          {
+            "id": 202438,
+            "name": {
+              "full": "Desireé González"
+            }
+          },
+          {
+            "id": 175194,
+            "name": {
+              "full": "Vii Zedek"
+            }
+          },
+          {
+            "id": 179914,
+            "name": {
+              "full": "Daniel Figueira"
+            }
+          },
+          {
+            "id": 147792,
+            "name": {
+              "full": "Aleks Le"
+            }
+          },
+          {
+            "id": 129678,
+            "name": {
+              "full": "Laura Stahl"
+            }
+          },
+          {
+            "id": 129461,
+            "name": {
+              "full": "Mike Haimoto"
+            }
+          },
+          {
+            "id": 95603,
+            "name": {
+              "full": "Shannon Emerick"
+            }
+          },
+          {
+            "id": 104880,
+            "name": {
+              "full": "Alexandre N'guyen"
+            }
+          },
+          {
+            "id": 101124,
+            "name": {
+              "full": "Nico Sablik"
+            }
+          },
+          {
+            "id": 138238,
+            "name": {
+              "full": "Melinda Rachfahl"
+            }
+          },
+          {
+            "id": 286473,
+            "name": {
+              "full": "Kaycie Chase"
+            }
+          },
+          {
+            "id": 155745,
+            "name": {
+              "full": "Lorenzo D'Agata"
+            }
+          }
+        ],
+        "node": {
+          "id": 10138,
+          "name": {
+            "full": "Thorfinn Karlsefni"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10138-zOPrka0ddZOR.png"
+          },
+          "description": "__Birthyear:__ 996\n__Height:__ 100 cm (6-7 years old), 153 cm (16-18 years old), 155 cm (19 years old)\n\nThorfinn is a courageous young man armed with two twin blades he inherited from his deceased [father](https://anilist.co/character/13021). He's traveling with [Askeladd](https://anilist.co/character/13020), who is the leader of a ruthless group of mercenaries who take jobs from whoever they think can offer them a reasonable reward. Besides, Askeladd is the man who killed Thorfinn's father, Thors, and the only reason Thorfinn is traveling with Askeladd is so he can defeat him in a duel and win back his father's pride. Thorfinn only wants to win his father's pride with a fair duel. Askeladd only agrees to these duels when Thorfinn completes a certain task (like bringing him the head of the opposing armies general on the battlefield).  He does not fight for the love of battle, but is still prone to losing his composure when in combat. This hotheadedness often costs him battles against more experienced opponents."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95338,
+            "name": {
+              "full": "Naoya Uchida"
+            }
+          },
+          {
+            "id": 133507,
+            "name": {
+              "full": "Chiaki Kobayashi"
+            }
+          },
+          {
+            "id": 127542,
+            "name": {
+              "full": "Maki Kawase"
+            }
+          },
+          {
+            "id": 189429,
+            "name": {
+              "full": "Dafnis Fernández"
+            }
+          },
+          {
+            "id": 179633,
+            "name": {
+              "full": "Leonardo Camillo"
+            }
+          },
+          {
+            "id": 180905,
+            "name": {
+              "full": "Diego Marques"
+            }
+          },
+          {
+            "id": 95232,
+            "name": {
+              "full": "Kirk Thornton"
+            }
+          },
+          {
+            "id": 95610,
+            "name": {
+              "full": "Christopher Bevins"
+            }
+          },
+          {
+            "id": 124164,
+            "name": {
+              "full": "Dawn Bennett"
+            }
+          },
+          {
+            "id": 104777,
+            "name": {
+              "full": "David Wald"
+            }
+          },
+          {
+            "id": 140277,
+            "name": {
+              "full": "Torsten Michaelis"
+            }
+          },
+          {
+            "id": 153407,
+            "name": {
+              "full": "Derya Akyol"
+            }
+          },
+          {
+            "id": 116461,
+            "name": {
+              "full": "Max Felder"
+            }
+          },
+          {
+            "id": 286478,
+            "name": {
+              "full": "Féodor Atkine"
+            }
+          },
+          {
+            "id": 96096,
+            "name": {
+              "full": "Sandro Acerbo"
+            }
+          }
+        ],
+        "node": {
+          "id": 13020,
+          "name": {
+            "full": "Askeladd"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13020-ZdiYlNmpRUNS.png"
+          },
+          "description": "Askeladd is the commander of a small but powerful Viking band, which owed its success to Askeladd's exceptional intelligence. Ten years before the main Vinland Saga storyline, Askeladd accepted a contract to assassinate [Thors](https://anilist.co/character/13021), father of [Thorfinn](https://anilist.co/character/10138). During the Viking invasion and war in England, he manipulated Thorfinn's desire for revenge against him as a way of keeping the gifted young fighter in his service. Askeladd is one of the most skilled fighters in the series, and is particularly adept at predicting his opponents' moves in combat. Askeladd shares the name of Askeladden, a Norwegian folk character known for his cleverness.\n\n~!He is half-Danish and half-Welsh, being the son of a Welsh princess captured by a Viking raider. He believes in the legend of Avalon, which inspired him to support Prince [Canute](https://anilist.co/character/17438)'s bid for kingship of the Danes and ultimately sacrifices himself assassinating King [Sweyn](https://anilist.co/character/27957) in order to install Canute as the Danish King and to ensure the safety of Wales from Denmark.!~\n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 105273,
+            "name": {
+              "full": "Kenichirou Matsuda"
+            }
+          },
+          {
+            "id": 182456,
+            "name": {
+              "full": "Dan Osorio"
+            }
+          },
+          {
+            "id": 177125,
+            "name": {
+              "full": "Francisco Junior"
+            }
+          },
+          {
+            "id": 129683,
+            "name": {
+              "full": "Greg Chun"
+            }
+          },
+          {
+            "id": 95039,
+            "name": {
+              "full": "Jason Douglas"
+            }
+          },
+          {
+            "id": 141778,
+            "name": {
+              "full": "Matti Klemm"
+            }
+          },
+          {
+            "id": 286474,
+            "name": {
+              "full": "Daniel Lobé"
+            }
+          },
+          {
+            "id": 95781,
+            "name": {
+              "full": "Massimo De Ambrosis"
+            }
+          }
+        ],
+        "node": {
+          "id": 13021,
+          "name": {
+            "full": "Thors Snorresson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13021-XJAVDHwMWek2.png"
+          },
+          "description": "__Height:__ 180 cm (5'11\")\n\nThors is the father of [Thorfinn](https://anilist.co/character/10138), a Jomsviking general whose phenomenal combat prowess earns him the epithet &quot;The Troll of Jom&quot;. Thors grows weary of battle after the birth of his children, fakes his own death, and retires to become a pacifist farmer.\n\nThors is largely considered the greatest fighter to appear in the series, having defeated the likes of Askeladd and [Thorkell](https://anilist.co/character/17440) in single combat. Such was his strength that Floki was unwilling to engage him directly, even with an entire squadron of Jomsviking warriors. Unlike his son, Thors has no explicit or implied historical basis."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95819,
+            "name": {
+              "full": "Kenshou Ono"
+            }
+          },
+          {
+            "id": 185307,
+            "name": {
+              "full": "Lucas Gama"
+            }
+          },
+          {
+            "id": 184120,
+            "name": {
+              "full": "Diego Becerril"
+            }
+          },
+          {
+            "id": 127645,
+            "name": {
+              "full": "Griffin Burns"
+            }
+          },
+          {
+            "id": 96047,
+            "name": {
+              "full": "Jessie James Grelle"
+            }
+          },
+          {
+            "id": 140003,
+            "name": {
+              "full": "Patrick Baehr"
+            }
+          },
+          {
+            "id": 275100,
+            "name": {
+              "full": "Martin Faliu"
+            }
+          },
+          {
+            "id": 115092,
+            "name": {
+              "full": "Manuel Meli"
+            }
+          },
+          {
+            "id": 286053,
+            "name": {
+              "full": "Anissa Bellone"
+            }
+          }
+        ],
+        "node": {
+          "id": 17438,
+          "name": {
+            "full": "Canute Svenson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17438-NwyOSMxycmck.png"
+          },
+          "description": "__Birthyear:__ 996\n__Height:__ 170 cm\n\nCanute is the prince of the Danes. He is initially portrayed as timid and womanly, with a bishounen appearance and inability to function without his retainer [Ragnar](https://anilist.co/character/82533). These traits, along with his strong Christianity, earn him the mockery of the Vikings with whom he works. ~!After Ragnar's death, however, he has a sharp reversal of personality, becomes strong and kingly, and develops an ambition to create utopia on earth before God's return. Towards this end, he plots to overthrow his father [Sweyn Forkbeard](https://anilist.co/character/27957) and take the crown of the Danes. Canute is based on the historical King Canute the Great, the most prominent Danish ruler of England.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95146,
+            "name": {
+              "full": "Akio Ootsuka"
+            }
+          },
+          {
+            "id": 108299,
+            "name": {
+              "full": "Idzi Dutkiewicz"
+            }
+          },
+          {
+            "id": 177165,
+            "name": {
+              "full": "Reginaldo Primo"
+            }
+          },
+          {
+            "id": 95340,
+            "name": {
+              "full": "Patrick Seitz"
+            }
+          },
+          {
+            "id": 135565,
+            "name": {
+              "full": "Joe Daniels"
+            }
+          },
+          {
+            "id": 143107,
+            "name": {
+              "full": "Johannes Berenz"
+            }
+          },
+          {
+            "id": 286476,
+            "name": {
+              "full": "Gilles Morvan"
+            }
+          },
+          {
+            "id": 101720,
+            "name": {
+              "full": "Riccardo Rossi"
+            }
+          }
+        ],
+        "node": {
+          "id": 17440,
+          "name": {
+            "full": "Thorkell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17440-XvYe5JY862ZT.png"
+          },
+          "description": "__Height:__ 230 cm (7'7\")\n\nThorkell is a Jomsviking general and brother of the Jomsviking Chief. A giant man who loves combat, Thorkell defected from the Danish army to become a mercenary for the English, believing that fighting his fellow Vikings will give him a better challenge. This same love of war leads him to support Prince [Canute](https://anilist.co/character/17438)'s bid for kingship of the Danes. Before [Thors](https://anilist.co/character/13021)' defection he works with and highly respects the man, and bears a fondness for his son [Thorfinn](https://anilist.co/character/10138) in the main plot. He duels twice with Thorfinn and dominates each time, though he loses two fingers in the first duel and an eye in the second. In battle, Thorkell typically wields a pair of axes as his primary weapons, but his greatest asset is probably his vast physical strength. During a skirmish with [Askeladd](https://anilist.co/character/13020)'s band, he hurled a spear with such force that it skewered three men at once, despite having been thrown from several hundred feet away. Thorkell's character is based on Thorkell the Tall, a historical Jomsviking lord who is a mentor to Canute in the Flateyjarbók.   \n\n~!Joined Canute as his servant after seeing him change in front of Askeladd and Thorfinn.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95025,
+            "name": {
+              "full": "Hiroki Yasumoto"
+            }
+          },
+          {
+            "id": 232410,
+            "name": {
+              "full": "Ulises Zavala"
+            }
+          },
+          {
+            "id": 116467,
+            "name": {
+              "full": "Gabriel Noya"
+            }
+          },
+          {
+            "id": 128717,
+            "name": {
+              "full": "Ray Chase"
+            }
+          },
+          {
+            "id": 96848,
+            "name": {
+              "full": "Andrew Love"
+            }
+          },
+          {
+            "id": 130892,
+            "name": {
+              "full": "Tobias Brecklinghaus"
+            }
+          },
+          {
+            "id": 163981,
+            "name": {
+              "full": "Adrien Antoine"
+            }
+          },
+          {
+            "id": 102751,
+            "name": {
+              "full": "Nanni Baldini"
+            }
+          }
+        ],
+        "node": {
+          "id": 19485,
+          "name": {
+            "full": "Bjorn"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19485-GqL2A0NKp3Tf.png"
+          },
+          "description": "Bjorn is [Askeladd](https://anilist.co/character/13020)'s second in command, a burly man who fights for the love of combat. He is a berserker, able to enter powerful rages through the consumption of certain mushrooms."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95926,
+            "name": {
+              "full": "Youji Ueda"
+            }
+          },
+          {
+            "id": 182226,
+            "name": {
+              "full": "José Luis Orozco"
+            }
+          },
+          {
+            "id": 104613,
+            "name": {
+              "full": "Tatá Guarnieri"
+            }
+          },
+          {
+            "id": 135506,
+            "name": {
+              "full": "Frank  Todaro"
+            }
+          },
+          {
+            "id": 95201,
+            "name": {
+              "full": "John Swasey"
+            }
+          },
+          {
+            "id": 149195,
+            "name": {
+              "full": "Joachim Kaps"
+            }
+          },
+          {
+            "id": 169038,
+            "name": {
+              "full": "Pierre-François Pistorio"
+            }
+          },
+          {
+            "id": 285763,
+            "name": {
+              "full": "Stefano Thermes"
+            }
+          }
+        ],
+        "node": {
+          "id": 19486,
+          "name": {
+            "full": "Leif Erikson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19486-XRzBNqoLb5Le.png"
+          },
+          "description": "__Birthyear:__ 965\n__Height:__ 152 cm (4'11\")\n\n~!An explorer who joins [Thorfinn](https://anilist.co/character/10138) in his quest to find paradise.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95245,
+            "name": {
+              "full": "Satoshi Hino"
+            }
+          },
+          {
+            "id": 105028,
+            "name": {
+              "full": "Yamil Atala"
+            }
+          },
+          {
+            "id": 236691,
+            "name": {
+              "full": "Gab Romúti"
+            }
+          },
+          {
+            "id": 96602,
+            "name": {
+              "full": "J. Michael Tatum"
+            }
+          },
+          {
+            "id": 105617,
+            "name": {
+              "full": "Kyle Jones"
+            }
+          },
+          {
+            "id": 153695,
+            "name": {
+              "full": "Peter Lontzek"
+            }
+          },
+          {
+            "id": 191543,
+            "name": {
+              "full": "Maxime Hoareau"
+            }
+          }
+        ],
+        "node": {
+          "id": 20704,
+          "name": {
+            "full": "Willibald"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20704-N5pntGOae3F4.jpg"
+          },
+          "description": "A 23-year-old Friar who travels with and mentors Prince [Canute](https://anilist.co/character/17438). He enjoys alcohol and is searching for true love."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95184,
+            "name": {
+              "full": "Hitomi Nabatame"
+            }
+          },
+          {
+            "id": 105604,
+            "name": {
+              "full": "Rebeca Gómez"
+            }
+          },
+          {
+            "id": 193984,
+            "name": {
+              "full": "Luísa Horta"
+            }
+          },
+          {
+            "id": 129665,
+            "name": {
+              "full": "Allegra Clark"
+            }
+          },
+          {
+            "id": 129146,
+            "name": {
+              "full": "Olivia Swasey"
+            }
+          },
+          {
+            "id": 102594,
+            "name": {
+              "full": "Esra Vural"
+            }
+          },
+          {
+            "id": 216176,
+            "name": {
+              "full": "Emmylou Homs"
+            }
+          }
+        ],
+        "node": {
+          "id": 27876,
+          "name": {
+            "full": "Ylva"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b27876-Oji0y5oi88oc.jpg"
+          },
+          "description": "She is [Thorfinn](https://anilist.co/character/10138)'s older sister. After Thorfinn has set on a journey to avenge his father, [Thors](https://anilist.co/character/13021), she takes care of household and [her mother](https://anilist.co/character/141589)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95037,
+            "name": {
+              "full": "Takayuki Sugou"
+            }
+          },
+          {
+            "id": 184289,
+            "name": {
+              "full": "Humberto Vélez"
+            }
+          },
+          {
+            "id": 185363,
+            "name": {
+              "full": "Walter Cruz"
+            }
+          },
+          {
+            "id": 95353,
+            "name": {
+              "full": "Jamieson Price"
+            }
+          },
+          {
+            "id": 129494,
+            "name": {
+              "full": "Luis Galindo"
+            }
+          },
+          {
+            "id": 156057,
+            "name": {
+              "full": "Bert Franzke"
+            }
+          },
+          {
+            "id": 238914,
+            "name": {
+              "full": "Emmanuel Jacomy"
+            }
+          }
+        ],
+        "node": {
+          "id": 27957,
+          "name": {
+            "full": "Sweyn"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b27957-1eAJeuybBavR.png"
+          },
+          "description": "Danish king who managed to conquer almost the entirety of England and Wales, all the while keeping control of his more northern kingdoms. Father of [Canute](https://anilist.co/character/17438). ~!After being provoked by Sweyn, [Askeladd](https://anilist.co/character/13020) executes the king by cutting off his head with a sword.!~"
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 105273,
+            "name": {
+              "full": "Kenichirou Matsuda"
+            }
+          },
+          {
+            "id": 185359,
+            "name": {
+              "full": "Sérgio Moreno"
+            }
+          },
+          {
+            "id": 95389,
+            "name": {
+              "full": "Klaus-Dieter Klebsch"
+            }
+          },
+          {
+            "id": 103036,
+            "name": {
+              "full": "Marty Fleck"
+            }
+          },
+          {
+            "id": 225239,
+            "name": {
+              "full": "Richard Darbois"
+            }
+          }
+        ],
+        "node": {
+          "id": 36309,
+          "name": {
+            "full": "Narrator"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+          },
+          "description": "This character page is set to represent and list all narrators, which haven't been given a visual representation of themselves in their respective work. \n\nPlease add other narrator characters, which were given a visual representation of themselves, separately from this narrator page."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107677,
+            "name": {
+              "full": "Jin Urayama"
+            }
+          },
+          {
+            "id": 184116,
+            "name": {
+              "full": "Óscar Rangel"
+            }
+          },
+          {
+            "id": 200008,
+            "name": {
+              "full": "Vanderlan Mendes"
+            }
+          },
+          {
+            "id": 95336,
+            "name": {
+              "full": "Kyle Hebert"
+            }
+          },
+          {
+            "id": 96860,
+            "name": {
+              "full": "Rob Mungle"
+            }
+          },
+          {
+            "id": 102320,
+            "name": {
+              "full": "Hans Bayer"
+            }
+          },
+          {
+            "id": 144895,
+            "name": {
+              "full": "Patrick Messe"
+            }
+          },
+          {
+            "id": 232597,
+            "name": {
+              "full": "Giovanni Caravaglio"
+            }
+          }
+        ],
+        "node": {
+          "id": 82533,
+          "name": {
+            "full": "Ragnar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b82533-EN57FGoTIHn3.png"
+          },
+          "description": "He is the main adviser for Prince [Canute](https://anilist.co/character/17438). Ragnar is bald apart from very long, black, curly hair on the sides of his head. He has very thick black eyebrows that lie close to his deepset eyes. His wrinkles are also very deep, especially in his cheeks, just above his thick beard.\n\n(Source: Vinland Saga Wiki)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 100491,
+            "name": {
+              "full": "Atsushi Ono"
+            }
+          },
+          {
+            "id": 182232,
+            "name": {
+              "full": "Humberto Solórzano"
+            }
+          },
+          {
+            "id": 191888,
+            "name": {
+              "full": "Marco Antônio Costa"
+            }
+          },
+          {
+            "id": 100476,
+            "name": {
+              "full": "Keith Silverstein"
+            }
+          },
+          {
+            "id": 95200,
+            "name": {
+              "full": "Jay Hickman"
+            }
+          },
+          {
+            "id": 102659,
+            "name": {
+              "full": "Torsten Münchow"
+            }
+          },
+          {
+            "id": 286479,
+            "name": {
+              "full": "Jérémie Covillault"
+            }
+          }
+        ],
+        "node": {
+          "id": 82537,
+          "name": {
+            "full": "Floki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b82537-8WGHoXQcaKNI.jpg"
+          },
+          "description": "A Jomsviking commander whom contracted [Askeladd](https://anilist.co/character/13020) to assassinate [Thors](https://anilist.co/character/13021), Floki's former comrade.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 105022,
+            "name": {
+              "full": "Yoshimitsu Shimoyama"
+            }
+          },
+          {
+            "id": 102098,
+            "name": {
+              "full": "Carlos Segundo"
+            }
+          },
+          {
+            "id": 153005,
+            "name": {
+              "full": "Duda Espinoza"
+            }
+          },
+          {
+            "id": 103491,
+            "name": {
+              "full": "Kaiji Tang"
+            }
+          },
+          {
+            "id": 95473,
+            "name": {
+              "full": "John Gremillion"
+            }
+          },
+          {
+            "id": 135842,
+            "name": {
+              "full": "Sven Gerhardt"
+            }
+          },
+          {
+            "id": 249500,
+            "name": {
+              "full": "Julien Kramer"
+            }
+          },
+          {
+            "id": 184953,
+            "name": {
+              "full": "Pasquale Anselmo"
+            }
+          }
+        ],
+        "node": {
+          "id": 140356,
+          "name": {
+            "full": "Halfdan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140356-GtF803Q3VytA.png"
+          },
+          "description": "Halfdan is a wealthy and powerful landowner and moneylender known for his ruthlessness, earning the nickname \"Iron Chain\" for his skilled use of one as a weapon and symbol of his philosophy of chaining others."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96527,
+            "name": {
+              "full": "Mitsuhiro Ichiki"
+            }
+          },
+          {
+            "id": 182555,
+            "name": {
+              "full": "José Antonio Macías"
+            }
+          },
+          {
+            "id": 100084,
+            "name": {
+              "full": "Rodrigo Andreatto"
+            }
+          },
+          {
+            "id": 129182,
+            "name": {
+              "full": "Billy Kametz"
+            }
+          },
+          {
+            "id": 105744,
+            "name": {
+              "full": "Tyler Galindo"
+            }
+          },
+          {
+            "id": 177218,
+            "name": {
+              "full": "Julian Tennstedt"
+            }
+          },
+          {
+            "id": 163980,
+            "name": {
+              "full": "Hervé Grull"
+            }
+          },
+          {
+            "id": 175399,
+            "name": {
+              "full": "Emanuele Ruzza"
+            }
+          }
+        ],
+        "node": {
+          "id": 140357,
+          "name": {
+            "full": "Ari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140357-4RwRiP5fFFhl.png"
+          },
+          "description": "__Height:__ 170 cm\n\nAri is from [Thorfinn](https://anilist.co/character/10138/Thorfinn-Karlsefni)’s village in Iceland.~!He is the husband of [Ylva](https://anilist.co/character/27876) and the father of their four children.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95713,
+            "name": {
+              "full": "Ao Takahashi"
+            }
+          },
+          {
+            "id": 182557,
+            "name": {
+              "full": "Cony Madera"
+            }
+          },
+          {
+            "id": 100136,
+            "name": {
+              "full": "Letícia Quinto"
+            }
+          },
+          {
+            "id": 142596,
+            "name": {
+              "full": "Julia McIlvaine"
+            }
+          },
+          {
+            "id": 129144,
+            "name": {
+              "full": "Patricia Duran"
+            }
+          },
+          {
+            "id": 105699,
+            "name": {
+              "full": "Melanie Hinze"
+            }
+          },
+          {
+            "id": 286475,
+            "name": {
+              "full": "Laura Blanc"
+            }
+          },
+          {
+            "id": 280597,
+            "name": {
+              "full": "Rossa Caputo"
+            }
+          }
+        ],
+        "node": {
+          "id": 141589,
+          "name": {
+            "full": "Helga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141589-z9PsqosVAEpr.jpg"
+          },
+          "description": "She is the mother of [Thorfinn](https://anilist.co/character/10138) and [Ylva](https://anilist.co/character/27876), and the wife of [Thors](https://anilist.co/character/13021). ~!She's the daughter of the Jomsviking Chief.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107615,
+            "name": {
+              "full": "Ryouta Takeuchi"
+            }
+          },
+          {
+            "id": 182634,
+            "name": {
+              "full": "Armando Coria"
+            }
+          },
+          {
+            "id": 239504,
+            "name": {
+              "full": "Henrique Canales"
+            }
+          },
+          {
+            "id": 142595,
+            "name": {
+              "full": "Armen Taylor"
+            }
+          },
+          {
+            "id": 168122,
+            "name": {
+              "full": "Blake Weir"
+            }
+          },
+          {
+            "id": 138294,
+            "name": {
+              "full": "Peter Sura"
+            }
+          }
+        ],
+        "node": {
+          "id": 141590,
+          "name": {
+            "full": "Asgeir"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141590-2XC1g81PDAnu.png"
+          },
+          "description": "__Height:__ 170cm\n\n[Thorkell](https://anilist.co/character/17440)'s first mate. Asgeir is one of the few characters Thorkell outwardly respects, meeting him at eye-level in conversation, listening to his advice, and putting him in charge of strategies and planning. Asgeir is often shown yelling at Thorkell and becoming easily worried and even panicked when Thorkell is in danger."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 106158,
+            "name": {
+              "full": "Hiroki Gotou"
+            }
+          },
+          {
+            "id": 189579,
+            "name": {
+              "full": "Héctor Estrada"
+            }
+          },
+          {
+            "id": 185304,
+            "name": {
+              "full": "Léo Caldas"
+            }
+          },
+          {
+            "id": 129668,
+            "name": {
+              "full": "Sean Chiplock"
+            }
+          },
+          {
+            "id": 135766,
+            "name": {
+              "full": "Orlanders Jones"
+            }
+          },
+          {
+            "id": 145366,
+            "name": {
+              "full": "Tim Moeseritz"
+            }
+          },
+          {
+            "id": 185327,
+            "name": {
+              "full": "Guillaume Orsat"
+            }
+          },
+          {
+            "id": 102728,
+            "name": {
+              "full": "Maurizio Merluzzo"
+            }
+          }
+        ],
+        "node": {
+          "id": 141591,
+          "name": {
+            "full": "Torgrim"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141591-N9phXav8yAv5.png"
+          },
+          "description": "He is [Atli](https://anilist.co/character/141592)'s older brother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 105148,
+            "name": {
+              "full": "Shinya Takahashi"
+            }
+          },
+          {
+            "id": 198310,
+            "name": {
+              "full": "Roberto Mendiola"
+            }
+          },
+          {
+            "id": 102670,
+            "name": {
+              "full": "Cédric Dumond"
+            }
+          },
+          {
+            "id": 103491,
+            "name": {
+              "full": "Kaiji Tang"
+            }
+          },
+          {
+            "id": 129148,
+            "name": {
+              "full": "Ty Mahany"
+            }
+          },
+          {
+            "id": 143679,
+            "name": {
+              "full": "Felix Würgler"
+            }
+          },
+          {
+            "id": 116641,
+            "name": {
+              "full": "Gianluca Crisafi"
+            }
+          },
+          {
+            "id": 244344,
+            "name": {
+              "full": "Rogerio César"
+            }
+          }
+        ],
+        "node": {
+          "id": 141592,
+          "name": {
+            "full": "Atli"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141592-mCB6PhQSb0z0.png"
+          },
+          "description": "He is [Torgrim](https://anilist.co/character/141591)'s younger brother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 112635,
+            "name": {
+              "full": "Makoto Furukawa"
+            }
+          },
+          {
+            "id": 182556,
+            "name": {
+              "full": "Sergio Morel"
+            }
+          },
+          {
+            "id": 179088,
+            "name": {
+              "full": "Figueira Júnior"
+            }
+          },
+          {
+            "id": 96085,
+            "name": {
+              "full": "Benjamin Isaac Diskin"
+            }
+          },
+          {
+            "id": 95473,
+            "name": {
+              "full": "John Gremillion"
+            }
+          },
+          {
+            "id": 96216,
+            "name": {
+              "full": "Gerald Schaale"
+            }
+          },
+          {
+            "id": 196084,
+            "name": {
+              "full": "Emmanuel Karsen"
+            }
+          }
+        ],
+        "node": {
+          "id": 141593,
+          "name": {
+            "full": "Mimi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141593-Yvmnhb2uGwRA.png"
+          },
+          "description": "A member of [Askeladd](https://anilist.co/character/13020)'s band whose remarkable hearing allows him estimate distance and marching speed of enemy troops just by pressing his ear to the ground. He needs complete silence to work, and snow dampens sound enough to severely limit this ability."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 124747,
+            "name": {
+              "full": "Reina Kondou"
+            }
+          },
+          {
+            "id": 181978,
+            "name": {
+              "full": "Nycolle González"
+            }
+          },
+          {
+            "id": 126223,
+            "name": {
+              "full": "Yvonne Greitzke"
+            }
+          },
+          {
+            "id": 104091,
+            "name": {
+              "full": "Alexis Tipton"
+            }
+          },
+          {
+            "id": 100136,
+            "name": {
+              "full": "Letícia Quinto"
+            }
+          },
+          {
+            "id": 129224,
+            "name": {
+              "full": "Ryan Bartley"
+            }
+          }
+        ],
+        "node": {
+          "id": 147777,
+          "name": {
+            "full": "Hordaland "
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b147777-ZPAMF8oz9Rmv.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 107016,
+            "name": {
+              "full": "Yumi Hara"
+            }
+          },
+          {
+            "id": 180908,
+            "name": {
+              "full": "Isabella Guarnieri"
+            }
+          },
+          {
+            "id": 135848,
+            "name": {
+              "full": "Lina Rabea Mohr"
+            }
+          },
+          {
+            "id": 95199,
+            "name": {
+              "full": "Jessica Boone"
+            }
+          },
+          {
+            "id": 129307,
+            "name": {
+              "full": "Kayli Mills"
+            }
+          }
+        ],
+        "node": {
+          "id": 149584,
+          "name": {
+            "full": "Anne"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b149584-FxdawVQg19at.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95092,
+            "name": {
+              "full": "Sayaka Oohara"
+            }
+          },
+          {
+            "id": 108705,
+            "name": {
+              "full": "Laura Post"
+            }
+          },
+          {
+            "id": 95965,
+            "name": {
+              "full": "Joanne Bonasso"
+            }
+          },
+          {
+            "id": 153446,
+            "name": {
+              "full": "Kate Kelly"
+            }
+          },
+          {
+            "id": 103549,
+            "name": {
+              "full": "Antje von der Ahe"
+            }
+          }
+        ],
+        "node": {
+          "id": 156501,
+          "name": {
+            "full": "Lydia"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b156501-9Px2PIJmwSC4.jpg"
+          },
+          "description": "a Welsh noblewoman who was captured and enslaved by the Norse warrior Olaf"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102914,
+            "name": {
+              "full": "Jirou Saitou"
+            }
+          },
+          {
+            "id": 224045,
+            "name": {
+              "full": "Douglas Monteiro"
+            }
+          },
+          {
+            "id": 185656,
+            "name": {
+              "full": "Joscha Fischer-Antze"
+            }
+          },
+          {
+            "id": 280833,
+            "name": {
+              "full": "Seán Patrick Judge"
+            }
+          }
+        ],
+        "node": {
+          "id": 156502,
+          "name": {
+            "full": "Olaf"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b156502-OhqRlwPpcmgd.png"
+          },
+          "description": "Norse warrior and the father of Askeladd."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 103730,
+            "name": {
+              "full": "Tsuguo Mogami"
+            }
+          },
+          {
+            "id": 105729,
+            "name": {
+              "full": "Christian Strempler"
+            }
+          },
+          {
+            "id": 103609,
+            "name": {
+              "full": "Márcio Araújo"
+            }
+          },
+          {
+            "id": 120248,
+            "name": {
+              "full": "Robbie Daymond"
+            }
+          },
+          {
+            "id": 129587,
+            "name": {
+              "full": "Josh Morrison"
+            }
+          },
+          {
+            "id": 140996,
+            "name": {
+              "full": "Robert Glatzeder"
+            }
+          },
+          {
+            "id": 286477,
+            "name": {
+              "full": "Jean-Pierre Michaël"
+            }
+          },
+          {
+            "id": 102145,
+            "name": {
+              "full": "Emiliano Coltorti"
+            }
+          }
+        ],
+        "node": {
+          "id": 156503,
+          "name": {
+            "full": "Asser"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b156503-mSIcfRrmQmbp.jpg"
+          },
+          "description": "is a Welsh envoy"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30642,
+          "title": {
+            "romaji": "Vinland Saga"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 136430,
+          "title": {
+            "romaji": "VINLAND SAGA SEASON 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 145902,
+          "title": {
+            "romaji": "Ponkotsuland Saga"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 16498,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 2822
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33,
+            "title": {
+              "romaji": "Kenpuu Denki Berserk"
+            }
+          },
+          "rating": 1057
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 12031,
+            "title": {
+              "romaji": "Kingdom"
+            }
+          },
+          "rating": 90
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20935,
+            "title": {
+              "romaji": "Arslan Senki (TV)"
+            }
+          },
+          "rating": 43
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97984,
+            "title": {
+              "romaji": "Shoukoku no Altair"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21123,
+            "title": {
+              "romaji": "DRIFTERS"
+            }
+          },
+          "rating": 52
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99412,
+            "title": {
+              "romaji": "Angolmois: Genkou Kassenki"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21560,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1818,
+            "title": {
+              "romaji": "CLAYMORE"
+            }
+          },
+          "rating": 63
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99699,
+            "title": {
+              "romaji": "Golden Kamuy"
+            }
+          },
+          "rating": 120
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101347,
+            "title": {
+              "romaji": "Dororo"
+            }
+          },
+          "rating": 546
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113108,
+            "title": {
+              "romaji": "Kingdom 3rd Season"
+            }
+          },
+          "rating": 45
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 17389,
+            "title": {
+              "romaji": "Kingdom 2nd Season"
+            }
+          },
+          "rating": 25
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20958,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 2"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99147,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 3"
+            }
+          },
+          "rating": 52
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104578,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 3 Part 2"
+            }
+          },
+          "rating": 202
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21,
+            "title": {
+              "romaji": "ONE PIECE"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 119113,
+            "title": {
+              "romaji": "Shingeki no Kyojin: Chronicle"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110277,
+            "title": {
+              "romaji": "Shingeki no Kyojin: The Final Season"
+            }
+          },
+          "rating": 40
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2836,
+            "title": {
+              "romaji": "Chiisana Viking Vickie"
+            }
+          },
+          "rating": 26
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 114535,
+            "title": {
+              "romaji": "Fumetsu no Anata e"
+            }
+          },
+          "rating": 143
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 131930,
+            "title": {
+              "romaji": "Yasuke"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110355,
+            "title": {
+              "romaji": "Golden Kamuy 3rd Season"
+            }
+          },
+          "rating": 31
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99457,
+            "title": {
+              "romaji": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113717,
+            "title": {
+              "romaji": "Ousama Ranking"
+            }
+          },
+          "rating": 59
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://vinlandsaga.jp/",
+      "id": 5472
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/V_SAGA_ANIME",
+      "id": 5476
+    },
+    {
+      "site": "HIDIVE",
+      "url": "https://www.hidive.com/tv/vinland-saga",
+      "id": 53259
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/81249833",
+      "id": 53312
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GEXH3WKK0/vinland-saga",
+      "id": 55106
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653231
+}

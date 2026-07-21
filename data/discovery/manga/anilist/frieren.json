@@ -1,0 +1,1035 @@
+{
+  "id": 118586,
+  "idMal": 126287,
+  "title": {
+    "romaji": "Sousou no Frieren",
+    "english": "Frieren: Beyond Journey’s End",
+    "native": "葬送のフリーレン"
+  },
+  "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about.\n<br><br>\nElf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. With the great struggle over, they all go their separate ways to live a quiet life. But as an elf, Frieren, nearly immortal, will long outlive the rest of her former party. How will she come to terms with the mortality of her friends? How can she find fulfillment in her own life, and can she learn to understand what life means to the humans around her? Frieren begins a new journey to find the answer.<br><br>\n(Source: VIZ Media)\n<br><br>\n<i>Notes:<br>\n- Winner of the Grand Prize at the 14th Manga Taisho Awards.<br>\n- Nominated for the 25th Annual Tezuka Osamu Cultural Prize.<br>\n- Placed 3rd at the 7th Annual Next Manga Award.</i>",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "RELEASING",
+  "chapters": null,
+  "volumes": null,
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "tags": [
+    {
+      "name": "Magic",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Elf",
+      "rank": 94,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 87,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Snowscape",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Unrequited Love",
+      "rank": 79,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Demons",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Iyashikei",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Kuudere",
+      "rank": 69,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Episodic",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Spearplay",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Food",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fairy Tale",
+      "rank": 58,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shounen",
+      "rank": 58,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dungeon",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Manipulation",
+      "rank": 37,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 87,
+  "meanScore": 87,
+  "popularity": 83493,
+  "favourites": 8012,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx118586-CXKgWikBFQgS.jpg",
+    "color": "#e4ae5d"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/118586-R1c7mc72oPvS.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story",
+        "node": {
+          "id": 122202,
+          "name": {
+            "full": "Kanehito Yamada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n122202-lxoDudr9vaul.jpg"
+          }
+        }
+      },
+      {
+        "role": "Art",
+        "node": {
+          "id": 170189,
+          "name": {
+            "full": "Tsukasa Abe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n170189-HOqnSDEYpFKZ.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 222782,
+          "name": {
+            "full": "Géraldine Oudin"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n222782-vlrjHSr2SCGW.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 223785,
+          "name": {
+            "full": "Annaliese Christman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n223785-ShhzmkUJeIOK.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese: vol 14-)",
+        "node": {
+          "id": 225687,
+          "name": {
+            "full": "Luciane Yasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese)",
+        "node": {
+          "id": 242324,
+          "name": {
+            "full": "Selene Kanagawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Portuguese)",
+        "node": {
+          "id": 242324,
+          "name": {
+            "full": "Selene Kanagawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 251859,
+          "name": {
+            "full": "Katsumasa Ogura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n251859-mHnJTN94buyV.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 266712,
+          "name": {
+            "full": "Misa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n266712-GwzDS9nzNyjA.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Turkish)",
+        "node": {
+          "id": 275256,
+          "name": {
+            "full": "Hilal Öndoğan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n275256-eBgZH453rufb.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish)",
+        "node": {
+          "id": 280682,
+          "name": {
+            "full": "Martyna Zdonek"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 301998,
+          "name": {
+            "full": "Hironobu Yoshinaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n301998-3229lHv9WaOD.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 342792,
+          "name": {
+            "full": "Jan Kuhn"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n342792-AWYOyliQgIsv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: vol 9)",
+        "node": {
+          "id": 401323,
+          "name": {
+            "full": "Vinicius Azevedo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 176754,
+          "name": {
+            "full": "Frieren"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png"
+          },
+          "description": "Frieren is the protagonist of _Sousou no Frieren_ and [Fern](https://anilist.co/character/183965)'s master. She was the Mage of the Hero Party and traveled alongside Hero [Himmel](https://anilist.co/character/184311/Himmel), Warrior [Eisen](https://anilist.co/character/184312/Eisen), and Priest [Heiter](https://anilist.co/character/184310/Heiter) in a 10-year journey to defeat the Demon King. \n\nShe was a magic prodigy at a young age, with an impressive quantity of mana, which caught the interest of [Flamme](https://anilist.co/character/219733/Flamme), a human wizard who taught her everything there is to know about magic and mana control until she passed away. Frieren persists in collecting magic knowledge no matter how trivial it may be."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 183965,
+          "name": {
+            "full": "Fern"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b183965-uGFohBjlFoTp.png"
+          },
+          "description": "Fern is the young mage apprentice of [Frieren](https://anilist.co/character/176754/Frieren) and accompanies her as a member of her party. She is an orphaned war refugee originally from the Southern Lands, later adopted by  [Heiter](https://anilist.co/character/184310/Heiter) and placed under Frieren's care."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 184310,
+          "name": {
+            "full": "Heiter"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184310-tiXvrq4FINXP.jpg"
+          },
+          "description": "A priest who is a part of the Hero's party. He later took care of [Fern](https://anilist.co/character/183965/Fern) until [Frieren](https://anilist.co/character/176754/Frieren) arrived."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 184311,
+          "name": {
+            "full": "Himmel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
+          },
+          "description": "Hero and Leader of the party that defeated the Demon King, and a self-proclaimed handsome narcissist. He cares about his friends and can't help but help those in need. He had a great influence on [Frieren](https://anilist.co/character/176754/Frieren), with whom he had adventures for 10 years.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 184312,
+          "name": {
+            "full": "Eisen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184312-kxd5H6iOHIq4.png"
+          },
+          "description": "Dwarf warrior who was a part of the Hero's party, later became a mentor to [Stark](https://anilist.co/character/184313/Stark)."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 184313,
+          "name": {
+            "full": "Stark"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg"
+          },
+          "description": "Stark is a warrior who fights alongside [Frieren](https://anilist.co/character/176754/Frieren) and [Fern](https://anilist.co/character/183965/Fern). After his village was attacked by demons, he fled and became [Eisen](https://anilist.co/character/184312/Eisen)'s apprentice. At Eisen's instruction, he joined Frieren's party as their vanguard."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 205177,
+          "name": {
+            "full": "Sein"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b205177-hLV4nVQjoBIC.png"
+          },
+          "description": "Sein is a Priest from a small village in the Alt Woods. After [Frieren](https://anilist.co/character/176754/Frieren) spotted his talent, he joined her group for a period of time with the goal of reuniting with his childhood friend Gorilla."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 219110,
+          "name": {
+            "full": "Aura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219110-LEB5T4oG0gel.png"
+          },
+          "description": "Aura is one of the Seven Sages of Destruction directly serving the Demon King. \n\n~!She later was killed by [Frieren](https://anilist.co/character/176754/Frieren) after being commanded to kill herself using her own Auserlese.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 219732,
+          "name": {
+            "full": "Kraft"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219732-GKmSY9oTm6cR.jpg"
+          },
+          "description": "He is an elf that Frieren's group meets in a cabin in the mountains. He's a monk and believed to be the last elf alive until meeting Frieren."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 219733,
+          "name": {
+            "full": "Flamme"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219733-FgXseEhMdDE9.png"
+          },
+          "description": "She lived a millennium before the story and was [Frieren](https://anilist.co/character/176754/Frieren)'s teacher."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 219734,
+          "name": {
+            "full": "Serie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219734-aS4UMAb16DGd.jpg"
+          },
+          "description": "An elven mage who is said to possess knowledge about nearly every magic that exists. She was Flamme's master. She founded the Continental Magic Association around 20 years before Himmel's death. First-class mages get the privilege of meeting her and can ask for any magic they desire."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 246054,
+          "name": {
+            "full": "Methode"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246054-TKwFFWVGISUd.png"
+          },
+          "description": "A mage that can use restraint and mental manipulation magic. Good at detecting mana and can use simple recovery magic."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 246055,
+          "name": {
+            "full": "Genau"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246055-3eoVNiZu3bTy.png"
+          },
+          "description": "First-class mage who was a proctor for the first examination."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 246056,
+          "name": {
+            "full": "Laufen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246056-erQexxLtGHVU.png"
+          },
+          "description": "A third-class mage. Specializes in magic that makes her move at high speed. Treats Denken as her grandfather."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 246057,
+          "name": {
+            "full": "Übel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246057-ixvDfpng6I1S.png"
+          },
+          "description": "Übel is a third-class mage. Was disqualified in an earlier examination due to killing a first-class wizard. Specializes in magic that allows her to copy the spells of people she can empathize with. Relies mostly on her intuition and is not bound by logical reasoning. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 246058,
+          "name": {
+            "full": "Denken"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b246058-FOtuSIUBQ4WJ.png"
+          },
+          "description": "Denken is an imperial mage of the second-class. In his youth he belonged to an army but became an imperial mage after winning a power struggle. Often calm and calculating, however he still has a fire burning within despite his old age. He saw Frieren as his motivation to become a mage. ~!Becomes a first-class mage after the examination.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 293727,
+          "name": {
+            "full": "Lawine"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293727-Jaf2eiNfINWx.png"
+          },
+          "description": "Lawine is a third-class mage in the Second Party of the First Class Mage Examinations. She specializes in manipulating ice."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 293728,
+          "name": {
+            "full": "Kanne"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b293728-0ylNRoIOORcD.png"
+          },
+          "description": "Kanne is a third-class mage who graduated from the Academy of Magic. She is childhood friends and classmates with [Lawine](https://anilist.co/character/293727), and the two entered the first-class mage exam together. In the first stage of the exam, she was paired with Lawine and [Frieren](https://anilist.co/character/176754)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 300778,
+          "name": {
+            "full": "Macht"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b300778-kvoUHowLjexj.png"
+          },
+          "description": "Macht is a demon and a member of the Seven Sages of Destruction that directly serve the Demon King.\n\nHe wishes to understand human emotions and find a solution for humans and demons to coexist.\nHe strives for this goal by utilizing inhumane methods."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 315278,
+          "name": {
+            "full": "Qual"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315278-PKRDf4IJJ1GK.png"
+          },
+          "description": "A feared and powerful demon who served the Demon King."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 315929,
+          "name": {
+            "full": "Edel"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315929-mJfCA4CLVxJZ.png"
+          },
+          "description": "Edel is a second-class mage in the Seventeenth Party, alongside Blei and Dunst, of the First Class Mage Exam. She specializes in Hypnosis Magic."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 315937,
+          "name": {
+            "full": "Maou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315937-KCesrp8gDRtM.png"
+          },
+          "description": "The Demon King was the leader of the Demon King Army and the primary objective of the Hero Party's ten year quest."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 315938,
+          "name": {
+            "full": "Böse"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b315938-GOkQKOqUAQo9.png"
+          },
+          "description": "Böse, also known as the Immortal Böse, was one of the Seven Sages of Destruction."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 316985,
+          "name": {
+            "full": "Lügner"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b316985-YkCeSIfDF7U1.png"
+          },
+          "description": "Lügner was a demon who served [Aura the Guillotine](https://anilist.co/character/219110/Aura)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 316986,
+          "name": {
+            "full": "Linie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b316986-spmwGktNwX3W.png"
+          },
+          "description": "Linie is a Demon working under [Aura](https://anilist.co/character/219110/Aura). Under Aura's instruction, she was sent to assist [Lügner](https://anilist.co/character/316985/Lgner) alongside [Draht](https://anilist.co/character/316987/Draht) to perform negotiations with [Graf Granat](https://anilist.co/character/318147/Granat-Hakushaku)."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 154587,
+          "title": {
+            "romaji": "Sousou no Frieren"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 173310,
+          "title": {
+            "romaji": "Sousou no Frieren Anthology"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 179850,
+          "title": {
+            "romaji": "Shousetsu Sousou no Frieren ~Zensou～"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 182255,
+          "title": {
+            "romaji": "Sousou no Frieren 2nd Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 209939,
+          "title": {
+            "romaji": "Sousou no Frieren 3rd Season"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97830,
+            "title": {
+              "romaji": "Fumetsu no Anata e"
+            }
+          },
+          "rating": 269
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30004,
+            "title": {
+              "romaji": "Yokohama Kaidashi Kikou"
+            }
+          },
+          "rating": 114
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 103687,
+            "title": {
+              "romaji": "Yuusha Goikkou no Kaerimichi"
+            }
+          },
+          "rating": 157
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102029,
+            "title": {
+              "romaji": "Henkyou no Roukishi: Bard Loen"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86082,
+            "title": {
+              "romaji": "Dungeon Meshi"
+            }
+          },
+          "rating": 265
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30418,
+            "title": {
+              "romaji": "Mushishi"
+            }
+          },
+          "rating": 81
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98489,
+            "title": {
+              "romaji": "Kino no Tabi: the Beautiful World"
+            }
+          },
+          "rating": 45
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 47465,
+            "title": {
+              "romaji": "Omoide Emanon"
+            }
+          },
+          "rating": 32
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98263,
+            "title": {
+              "romaji": "Tongari Boushi no Atelier"
+            }
+          },
+          "rating": 389
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 105913,
+            "title": {
+              "romaji": "Majo no Tabitabi"
+            }
+          },
+          "rating": 42
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 65313,
+            "title": {
+              "romaji": "Majo no Shinzou"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 125933,
+            "title": {
+              "romaji": "Chikyuu Kiroku 0001"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 106779,
+            "title": {
+              "romaji": "Risa no Taberarenai Shokutaku"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 66903,
+            "title": {
+              "romaji": "Sasurai Emanon"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98826,
+            "title": {
+              "romaji": "Grancrest Senki"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 136063,
+            "title": {
+              "romaji": "Snowball Earth"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30081,
+            "title": {
+              "romaji": "ARIA"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86720,
+            "title": {
+              "romaji": "Helck"
+            }
+          },
+          "rating": 38
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30002,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": -2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101521,
+            "title": {
+              "romaji": "Saihate no Paladin"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86217,
+            "title": {
+              "romaji": "Yuushatachi"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110964,
+            "title": {
+              "romaji": "Elf to Shuryoushi no Item Koubou"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100693,
+            "title": {
+              "romaji": "Nozomanu Fushi no Boukensha"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101551,
+            "title": {
+              "romaji": "Heterogenia Linguistico: Ishuzoku Gengogaku Nyuumon"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 135378,
+            "title": {
+              "romaji": "Tensei Shite High Elf ni Narimashita ga, Slow Life wa 120-nen de Akimashita"
+            }
+          },
+          "rating": 43
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Sunday Webry",
+      "url": "https://www.sunday-webry.com/detail.php?title_id=1093",
+      "id": 17888
+    },
+    {
+      "site": "Bilibili",
+      "url": "https://manga.bilibili.com/detail/mc30460",
+      "id": 46709
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/vizmanga/chapters/frieren-the-journeys-end",
+      "id": 102438
+    },
+    {
+      "site": "Twitter",
+      "url": "https://x.com/Frieren_manga",
+      "id": 103038
+    },
+    {
+      "site": "Official Site",
+      "url": "http://www.ki-oon.com/mangas/tomes-1766-frieren.html",
+      "id": 103039
+    },
+    {
+      "site": "Official Site",
+      "url": "https://websunday.net/work/708/",
+      "id": 104314
+    },
+    {
+      "site": "Twitter",
+      "url": "https://x.com/FRIEREN_PR",
+      "id": 106592
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/frieren-beyond-journeys-end",
+      "id": 143146
+    },
+    {
+      "site": "Piccoma",
+      "url": "https://piccoma.com/web/product/40768?etype=episode",
+      "id": 146950
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.shogakukanasia.com/manga-catalogue/p/frieren-remnants-of-the-departed-volume-1?rq=frieren",
+      "id": 146951
+    },
+    {
+      "site": "Comico",
+      "url": "https://www.comico.jp/magazine_comic/233551",
+      "id": 146952
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653282
+}

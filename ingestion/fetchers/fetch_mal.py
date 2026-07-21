@@ -1,12 +1,6 @@
-from pathlib import Path
-
-from dotenv import load_dotenv
-
 from ingestion.base import SourceFetcher, logger
 
 MAL_API = "https://api.myanimelist.net/v2"
-
-load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 
 MANGA_FIELDS = (
     "id,title,main_picture,alternative_titles,start_date,end_date,"

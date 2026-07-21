@@ -1,0 +1,1971 @@
+{
+  "id": 205,
+  "idMal": 205,
+  "title": {
+    "romaji": "Samurai Champloo",
+    "english": "Samurai Champloo",
+    "native": "サムライチャンプルー"
+  },
+  "description": "Let's break it down. Mugen's a reckless sword-slinger with a style that's more b-boy than Shaolin. He's got a nasty streak that makes people want to stick a knife in his throat. Then there's Jin, a deadbeat ronin who speaks softly but carries a big blade. He runs game old-school style, but he can make your blood spray with the quickness. When these roughnecks bring the ruckus, it ain't good for anybody, especially them. Enter Fuu, the ditzy waitress who springs her new friends from a deadly jam. All she wants in return is help solving a riddle from her past. She and the boys are tracking the scent, but there's 99 ways to die between them and the sunflower samurai.<br>\n<br>\n(Source: Funimation)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SPRING",
+  "seasonYear": 2004,
+  "episodes": 26,
+  "duration": 24,
+  "source": "ORIGINAL",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "tags": [
+    {
+      "name": "Travel",
+      "rank": 99,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Samurai",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rural",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Assassins",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Historical",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Orphan",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Episodic",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anachronism",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Martial Arts",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Hip-hop Music",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Prostitution",
+      "rank": 65,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Kuudere",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Calligraphy",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Tanned Skin",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Pirates",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Religion",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ninja",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Drugs",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Yakuza",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 47,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shogi",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Language Barrier",
+      "rank": 35,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Zombie",
+      "rank": 30,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Baseball",
+      "rank": 29,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "LGBTQ+ Themes",
+      "rank": 28,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Indigenous Cultures",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Guns",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Disability",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 84,
+  "meanScore": 84,
+  "popularity": 275194,
+  "favourites": 16726,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx205-7tHVFu6dPBm9.png",
+    "color": null
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/205-L7WpOOWUmVjh.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Manglobe",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Fuji TV",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Geneon Entertainment",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 95232,
+          "name": {
+            "full": "Kirk Thornton"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/232.jpg"
+          }
+        }
+      },
+      {
+        "role": "Post-Recording Director",
+        "node": {
+          "id": 96223,
+          "name": {
+            "full": "Tsutomu Kashiwakura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96223-xO0rLABJz5TQ.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 96498,
+          "name": {
+            "full": "Tom Wyner"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96498-4vM2F6nFUINv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 1, 12, 14, 17, 26)",
+        "node": {
+          "id": 97009,
+          "name": {
+            "full": "Shinichirou Watanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 97009,
+          "name": {
+            "full": "Shinichirou Watanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 12, 23-26)",
+        "node": {
+          "id": 97009,
+          "name": {
+            "full": "Shinichirou Watanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ED, eps 1, 26)",
+        "node": {
+          "id": 97009,
+          "name": {
+            "full": "Shinichirou Watanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97009-4K1Wc7JG9iLR.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 26)",
+        "node": {
+          "id": 97307,
+          "name": {
+            "full": "Keiji Gotou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97307-zziUpWjBxWFO.png"
+          }
+        }
+      },
+      {
+        "role": "Script (ep 16)",
+        "node": {
+          "id": 97334,
+          "name": {
+            "full": "Keiko Nobumoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97334-ewqQWYWhU3wm.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ep 9)",
+        "node": {
+          "id": 97349,
+          "name": {
+            "full": "Hiroyuki Imaishi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97349-OG5UDDs1g0AI.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ep 23)",
+        "node": {
+          "id": 97762,
+          "name": {
+            "full": "Tensai Okamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97762-v2ZiOuaBQuMZ.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP)",
+        "node": {
+          "id": 100067,
+          "name": {
+            "full": "Mamoru Hosoda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100067-uJP6jmnZhqmF.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation  (ep 9)",
+        "node": {
+          "id": 100068,
+          "name": {
+            "full": "Masaaki Yuasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100068-6DCiwXuyBESm.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 5, 8, 9, 18, 22)",
+        "node": {
+          "id": 100245,
+          "name": {
+            "full": "Dai Satou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100245-5IiemeCT9AHa.png"
+          }
+        }
+      },
+      {
+        "role": "Weapon Design",
+        "node": {
+          "id": 100392,
+          "name": {
+            "full": "Mahiro Maeda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100392-t48zYvB0zkq3.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 14)",
+        "node": {
+          "id": 100793,
+          "name": {
+            "full": "Shuukou Murase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100793-dTIUgbZHYgpc.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 14)",
+        "node": {
+          "id": 100793,
+          "name": {
+            "full": "Shuukou Murase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100793-dTIUgbZHYgpc.png"
+          }
+        }
+      },
+      {
+        "role": "Animation (ED)",
+        "node": {
+          "id": 100793,
+          "name": {
+            "full": "Shuukou Murase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100793-dTIUgbZHYgpc.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 3, 14)",
+        "node": {
+          "id": 100793,
+          "name": {
+            "full": "Shuukou Murase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100793-dTIUgbZHYgpc.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 16)",
+        "node": {
+          "id": 100799,
+          "name": {
+            "full": "Yoshiya Yamamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 24, 25)",
+        "node": {
+          "id": 101389,
+          "name": {
+            "full": "Souichi Masui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101389-iWt4q5603NGA.png"
+          }
+        }
+      },
+      {
+        "role": "Character Design",
+        "node": {
+          "id": 101474,
+          "name": {
+            "full": "Kazuto Nakazawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101474-ABQDjR0FwSGz.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (eps 15, 25)",
+        "node": {
+          "id": 101474,
+          "name": {
+            "full": "Kazuto Nakazawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101474-ABQDjR0FwSGz.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ep 15)",
+        "node": {
+          "id": 101474,
+          "name": {
+            "full": "Kazuto Nakazawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101474-ABQDjR0FwSGz.jpg"
+          }
+        }
+      },
+      {
+        "role": "Chief Animation Director (eps 1-26)",
+        "node": {
+          "id": 101474,
+          "name": {
+            "full": "Kazuto Nakazawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101474-ABQDjR0FwSGz.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95012,
+            "name": {
+              "full": "Steven Blum"
+            }
+          },
+          {
+            "id": 95123,
+            "name": {
+              "full": "Kazuya Nakai"
+            }
+          },
+          {
+            "id": 95998,
+            "name": {
+              "full": "David Nathan"
+            }
+          },
+          {
+            "id": 96462,
+            "name": {
+              "full": "Irwin Daayán"
+            }
+          },
+          {
+            "id": 102519,
+            "name": {
+              "full": "Christian Iansante"
+            }
+          },
+          {
+            "id": 188188,
+            "name": {
+              "full": "Ettore Zuim"
+            }
+          }
+        ],
+        "node": {
+          "id": 390,
+          "name": {
+            "full": "Mugen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b390-30DZg8NvIrVk.png"
+          },
+          "description": "__Height:__ 180 cm (5'11\")\n__Eye Color:__ brown  \n__Hair:__ black  \n__Weapons:__ Double-Edged Tsurugi (often mistaken for a Katana) and Tanto (concealed in the hilt of the scabbard)  \n__Sword Style:__ \"Champloo Kendo\"   \n\nMugen is rude, vulgar, and often thinks highly himself. Much of his past is a mystery. He was born on the Ryukyu Islands, never knew his parents, and was a former pirate. After an incident forced him to fake his death, he became a vagabond. But things changed after he met Jin and Fuu. Though very rough around the edges, he has a mutual understanding with Jin and cares for Fuu more than he lets out, considering he usually ends up going after her whenever she gets kidnapped.   His fighting style is described as a \"champloo\", which means \"mix\". It combines all sorts of martial arts, unorthodox swordplay and break dancing. He relies on instinct and reflex to surprise his enemies.   His style of clothing represents the future, whereas Jin's represents the past. His black hair is usually untidy, and is similar in shape to an afro."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95232,
+            "name": {
+              "full": "Kirk Thornton"
+            }
+          },
+          {
+            "id": 95242,
+            "name": {
+              "full": "Ginpei Satou"
+            }
+          },
+          {
+            "id": 96001,
+            "name": {
+              "full": "Markus Pfeiffer"
+            }
+          },
+          {
+            "id": 105729,
+            "name": {
+              "full": "Christian Strempler"
+            }
+          },
+          {
+            "id": 109853,
+            "name": {
+              "full": "Yong-U Sin"
+            }
+          },
+          {
+            "id": 110497,
+            "name": {
+              "full": "Loris Loddi"
+            }
+          },
+          {
+            "id": 161006,
+            "name": {
+              "full": "José Luíz\t Barbeito\t"
+            }
+          }
+        ],
+        "node": {
+          "id": 391,
+          "name": {
+            "full": "Jin"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b391-f9fHDJEEFzn1.png"
+          },
+          "description": "__Height:__ 5'10\" - 5'11\"  \n__Weapons:__ Katana, Wakizashi  \n__Sword Style:__ Mujushin Kenjutsu, Jujutsu   \n\nJin is a mild-mannered vagrant ronin who carries himself in the conventionally stoic manner of a samurai of the Tokugawa era. Using his waist-strung daishou, he fights in the traditional kenjutsu style of a samurai trained in a prominent, sanctioned dojo.   Jin wears glasses, an available but uncommon accessory in Edo era Japan. Jin seldom talks and Fuu seems to prefer him to Mugen. He is reputed to have killed his dojo master and his history is shrouded in mystery.  \n\n(Sources: Wikipedia)"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95013,
+            "name": {
+              "full": "Ayako Kawasumi"
+            }
+          },
+          {
+            "id": 95350,
+            "name": {
+              "full": "Kari Wahlgren"
+            }
+          },
+          {
+            "id": 96002,
+            "name": {
+              "full": "Corinna Dorenkamp"
+            }
+          },
+          {
+            "id": 107507,
+            "name": {
+              "full": "Iara Riça"
+            }
+          },
+          {
+            "id": 109755,
+            "name": {
+              "full": "Jeong-Hwa Yang"
+            }
+          },
+          {
+            "id": 198728,
+            "name": {
+              "full": "Mariana Ortiz"
+            }
+          },
+          {
+            "id": 109583,
+            "name": {
+              "full": "Alessia Amendola"
+            }
+          }
+        ],
+        "node": {
+          "id": 392,
+          "name": {
+            "full": "Fuu Kasumi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b392-wcJS9OT2xfvC.png"
+          },
+          "description": "The girl that brought Mugen and Jin together. Her mother dead, and her father missing for years, we first see her as a teahouse waitress. When the teahouse gets burned down, she takes it as a sign to begin her quest to find the sunflower samurai.   Hidden somewhere in her clothes is Momo-san, her pet flying squirrel, to sometimes help her out of a jam. Fuu is brave, determined, and when she has to improvise (mostly when they're hungry), she uses her wits to reach the goal."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95358,
+            "name": {
+              "full": "Beau Billingslea"
+            }
+          },
+          {
+            "id": 95744,
+            "name": {
+              "full": "Daisuke Gouri"
+            }
+          },
+          {
+            "id": 96685,
+            "name": {
+              "full": "Jürg Löw"
+            }
+          },
+          {
+            "id": 231909,
+            "name": {
+              "full": "José Augusto Sendim"
+            }
+          },
+          {
+            "id": 230286,
+            "name": {
+              "full": "Carlo Marini"
+            }
+          }
+        ],
+        "node": {
+          "id": 393,
+          "name": {
+            "full": "Matsunosuke Shibui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b393-aBMM7QSr2uEz.png"
+          },
+          "description": "Debut: Episode 1 \"Tempestuous Temperaments\"  The local magistrate first seen ordering Jin and Mugen's execution. In flashback we see him extorting taxes from the local populace, having his Yagyuu guards defeated by Jin, and arresting and torturing Jin and Mugen for a crime they did not commit.    ~!He is killed by Jin after attempted execution. !~ (Source: Neko-san's Guide to the Characters of Samurai Champloo)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95390,
+            "name": {
+              "full": "Derek Prince"
+            }
+          },
+          {
+            "id": 95884,
+            "name": {
+              "full": "Masahito Yabe"
+            }
+          },
+          {
+            "id": 109923,
+            "name": {
+              "full": "Seong-Jun Bang"
+            }
+          },
+          {
+            "id": 153005,
+            "name": {
+              "full": "Duda Espinoza"
+            }
+          },
+          {
+            "id": 154287,
+            "name": {
+              "full": "Davide Marzi"
+            }
+          }
+        ],
+        "node": {
+          "id": 394,
+          "name": {
+            "full": "Tomonoshin Shibui"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b394-Hq6Bjr5NQ3tU.png"
+          },
+          "description": "Debut: Episode 1 \"Tempestuous Temperaments\"  The magistrate's spoiled-rotten son, first seen in the teashop. His bleached hair is distinctive, and anachronistic.    ~!Fuu nearly gets killed for spilling tea on him. He gets his fingers and flunkies broken by Mugen, and then dies in the fire caused by Ryujiro. !~ (Source: Neko-san's Guide to the Characters of Samurai Champloo)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95349,
+            "name": {
+              "full": "Dave Wittenberg"
+            }
+          },
+          {
+            "id": 100458,
+            "name": {
+              "full": "Otoya Kawano"
+            }
+          },
+          {
+            "id": 132004,
+            "name": {
+              "full": "Gregor Höppner"
+            }
+          },
+          {
+            "id": 175528,
+            "name": {
+              "full": "Ricardo Juarez"
+            }
+          },
+          {
+            "id": 154516,
+            "name": {
+              "full": "Antonio Sanna"
+            }
+          }
+        ],
+        "node": {
+          "id": 395,
+          "name": {
+            "full": "Ryujirou Sasaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b395-Jhok5avYsO49.png"
+          },
+          "description": "Ryujiro was part of Tomonoshin Shibui's gang and were patrons in the teahouse in episode one.    ~!Impatient with Fuu's clumsiness, Tomonoshin ordered Ryujiro to use his new sword to cut off part of Fuu as a \"lesson\". Mugen interferes when Fuu offers Mugen 100 free dumplings for helping her. Ryujiro picks a fight with Mugen and ends up getting half of his right forearm severed by Mugen. Enraged, he burns down the teahouse, killing Tomonoshin.   Ryujiro returns in episode two to seek revenge on Mugen, Jin, and Fuu, whom he blames for him losing his arm, and to satisfy his desire to see people suffer. He frees Oniwakamaru from jail for use as a bodyguard, kidnaps Fuu to use as a hostage, uses Hotaru to seduce and poison Mugen, and hires a very skilled assassin to kill Jin. !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96035,
+            "name": {
+              "full": "Doug Stone"
+            }
+          },
+          {
+            "id": 100769,
+            "name": {
+              "full": "Kouji Nakata"
+            }
+          },
+          {
+            "id": 182481,
+            "name": {
+              "full": "Ronaldo Júlio"
+            }
+          }
+        ],
+        "node": {
+          "id": 396,
+          "name": {
+            "full": "Seizou Kasumi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b396-x4knMODyfW1U.png"
+          },
+          "description": "The samurai who smells of sunflowers.    ~!The Sunflower Samurai is Kasumi Seizō, a Christian samurai who played a leading role in the Shimabara rebellion. His death is sought by the Shogunate as a result of this betrayal.   The objective of the trio's quest, he is revealed later on in the series to actually be Fuu's father. He left Fuu and her mother to save them from anti-Christian persecution (he was a major proponent of Christianity, considered heretical at the time). Fuu, however, thinks that his abandoning the family was unforgivable. Her only memory of him is a departing figure shifting through a field of sunflowers.   He was relentlessly pursued by the Shogunate, but succeeded in evading them. When Fuu began to search for him, the Shogunate had her followed. She led them right to him, sick and dying in a hut on Ikitsuki Island. Kariya Kagetoki arrives just after Fuu's tearful reconciliation with her father and kills him right in front of her. !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95353,
+            "name": {
+              "full": "Jamieson Price"
+            }
+          },
+          {
+            "id": 100439,
+            "name": {
+              "full": "Seiji Sasaki"
+            }
+          },
+          {
+            "id": 175181,
+            "name": {
+              "full": "Luiz Carlos Persy"
+            }
+          },
+          {
+            "id": 182655,
+            "name": {
+              "full": "Mario Bombardieri"
+            }
+          }
+        ],
+        "node": {
+          "id": 397,
+          "name": {
+            "full": "Oniwakamaru"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b397-hldR7D4ycxMF.png"
+          },
+          "description": "Oniwakamaru is a large man with a misshapen face that frightenes most people. Oniwakamaru is haunted by memories of being chased out of a village by a torch wielding mob, and is what motivates is defensive violence. He wields a large double bladed weapon and is strong enough to knock a defending fighter off their feet.    In episode 2, Ryujiro frees Oniwakamaru from jail and manipulates him into becoming his bodyguard while Ryujiro exacts his vengance upon Mugen, Jin, and Fuu. Ryujiro &quot;controls&quot; Oniwakamaru&#039;s action by bringing up his past, for instance saying that the prefectural police who are after Ryujiro are actually going to hurt Oniwakamaru like the villagers did, causing Oniwakamaru to kill both officers in a blind rage."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95036,
+            "name": {
+              "full": "Wendee Lee"
+            }
+          },
+          {
+            "id": 95342,
+            "name": {
+              "full": "Masako Katsuki"
+            }
+          },
+          {
+            "id": 186386,
+            "name": {
+              "full": "Maíra Góes"
+            }
+          },
+          {
+            "id": 105604,
+            "name": {
+              "full": "Rebeca Gómez"
+            }
+          }
+        ],
+        "node": {
+          "id": 398,
+          "name": {
+            "full": "Hotaru"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b398-CGrqCuPvK83U.png"
+          },
+          "description": "A Russet-haired beauty who the trio encounters while traversing a forest in Episode 2. She has full lips and burgundy lipstick. Mugen fixes her broken sandal strap and she entices him to a nearby shack. They make out, but before going further Mugen pulls away, realizing he has been poisoned. Hotaru informs him that his drink and her lipstick both contain a toxin called \"one Night's Mushroom\" (a mushroom known as Hitoyo-take, C. curtus; related to C. atramentaria), which is normally benign, but which, since it was consumed with alcohol, would kill him by morning. She reveals that she is working for Ryujiro and he has the antidote. With time running short, Mugen spares her life and rushes off. This is the last we see of her.   (Source: samurai-champloo.com)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95284,
+            "name": {
+              "full": "Fumihiko Tachiki"
+            }
+          },
+          {
+            "id": 95351,
+            "name": {
+              "full": "Michael McConnohie"
+            }
+          },
+          {
+            "id": 102320,
+            "name": {
+              "full": "Hans Bayer"
+            }
+          },
+          {
+            "id": 186985,
+            "name": {
+              "full": "Waldyr Sant'anna"
+            }
+          },
+          {
+            "id": 203416,
+            "name": {
+              "full": "Gabriel Pingarrón"
+            }
+          },
+          {
+            "id": 230286,
+            "name": {
+              "full": "Carlo Marini"
+            }
+          }
+        ],
+        "node": {
+          "id": 399,
+          "name": {
+            "full": "Rikiei Nagatomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b399-fLwLMCgNEXCM.png"
+          },
+          "description": "Leader of the \"Nagatomi gang\" and operator of a gambling den. He swindles gamblers out of their money and belongings. He hires Mugen to become one of his bodygaurds."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95493,
+            "name": {
+              "full": "William Knight"
+            }
+          },
+          {
+            "id": 100317,
+            "name": {
+              "full": "Katsuhisa Houki"
+            }
+          },
+          {
+            "id": 231908,
+            "name": {
+              "full": "Miguel Rosenberg"
+            }
+          }
+        ],
+        "node": {
+          "id": 400,
+          "name": {
+            "full": "Daigorou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b400-UT8iwGThZMZz.png"
+          },
+          "description": "The catalyst for the events that unfurl in Episodes 3 and 4. After a dramatic loss at one of Rikiei's gambling establishments, he is pressured to give up either the deed to his business or his daughter, Osuzu, in order to cover his debt.    ~!He pleads with Kawara Heitarou for help, suggesting that Rikiei's establishments practice dishonesty. Kawara refuses, citing a lack of evidence. Daigoro has no choice but to give up his store, but Ishimatsu takes Osuzu as well after Sosuke tries to intervene. !~ (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95814,
+            "name": {
+              "full": "Sayuri"
+            }
+          },
+          {
+            "id": 96054,
+            "name": {
+              "full": "Karen Strassman"
+            }
+          },
+          {
+            "id": 109769,
+            "name": {
+              "full": "Min-Jeong Yeo"
+            }
+          },
+          {
+            "id": 96453,
+            "name": {
+              "full": "Susanne Dobrusskin"
+            }
+          },
+          {
+            "id": 194000,
+            "name": {
+              "full": "Patricia Hannidez"
+            }
+          },
+          {
+            "id": 196594,
+            "name": {
+              "full": "Marisa Leal"
+            }
+          },
+          {
+            "id": 95777,
+            "name": {
+              "full": "Letizia Ciampa"
+            }
+          }
+        ],
+        "node": {
+          "id": 401,
+          "name": {
+            "full": "Osuzu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b401-E2iJMPMyovRO.png"
+          },
+          "description": "Daigorou's demure daughter; she is quite something to look at. Before she is forcibly procured by Ishimatsu, as an excuse to make up for Sousuke's insolence, she was the latter's tutor.    ~!She is put to work with in one of Rikiei's brothels, where she meets Fuu (who is also being forced into prostitution because of bad fortune) and they become friends. Both are emancipated after Rikiei's demise. !~ (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95316,
+            "name": {
+              "full": "Mayumi Yamaguchi"
+            }
+          },
+          {
+            "id": 101363,
+            "name": {
+              "full": "Darrel Guilbeau"
+            }
+          },
+          {
+            "id": 107320,
+            "name": {
+              "full": "Hannes Maurer"
+            }
+          },
+          {
+            "id": 109837,
+            "name": {
+              "full": "Myeong-Seon Lee"
+            }
+          },
+          {
+            "id": 116899,
+            "name": {
+              "full": "Alan Prieto"
+            }
+          },
+          {
+            "id": 176908,
+            "name": {
+              "full": "Renan Freitas"
+            }
+          },
+          {
+            "id": 101868,
+            "name": {
+              "full": "Flavio Aquilone"
+            }
+          }
+        ],
+        "node": {
+          "id": 402,
+          "name": {
+            "full": "Sousuke Kawara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b402-4qu9wqpYG8pJ.png"
+          },
+          "description": "The 12-year-old son of Heitarou. First appears being tutored by Osuzu, then turns up in fight trying to get the deed to Osuzu's father's store back. Jin saves him from a beating and becomes his bodyguard.\n\n~!Takes matters into his own hand after his father refuses to get Osuzu out of the brothel, and he and Jin infiltrate dressed as an old man and a woman, respectively. They fail to free Osuzu, and the next day Susuke kills a Nagatomi who tries to molest her, precipitating a showdown between the clans. Susuke becomes the Nagatomis' hostage-wager, and is freed after Heitarou commits seppuku to atone for the murder, leaving his son as the head of the Kawara clan. !~\n\n(Source: Neko-san's Guide to the Characters of Samurai Champloo)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95018,
+            "name": {
+              "full": "Hidekatsu Shibata"
+            }
+          },
+          {
+            "id": 112553,
+            "name": {
+              "full": "Bernd Kuschmann"
+            }
+          },
+          {
+            "id": 200036,
+            "name": {
+              "full": "Jesse Conde"
+            }
+          },
+          {
+            "id": 302421,
+            "name": {
+              "full": "Renzo Stacchi"
+            }
+          }
+        ],
+        "node": {
+          "id": 403,
+          "name": {
+            "full": "Heitarou Kawara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b403-Zn4ljeeYh70q.png"
+          },
+          "description": "Debut: Episode 3 \"Hellhounds for Hire\" (part 1)  Elderly clan head, known as \"The Merciful\" despite being a yakuza. First appears listening to Daigorou and Osuzu make their plea. Refuses to hire Jin, saying that it will only lead to more bloodshed. Tries several times to prevent escalation, having seen too much bloodshed in the past.    ~!After Susuke is taken hostage, he agrees to settle by wager. He loses the wager and commits seppuku. !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95836,
+            "name": {
+              "full": "Ryuuzaburou Ootomo"
+            }
+          },
+          {
+            "id": 96274,
+            "name": {
+              "full": "Peter Spellos"
+            }
+          },
+          {
+            "id": 208645,
+            "name": {
+              "full": "Hamilton Ricardo"
+            }
+          },
+          {
+            "id": 291526,
+            "name": {
+              "full": "Mauro Bosco"
+            }
+          }
+        ],
+        "node": {
+          "id": 404,
+          "name": {
+            "full": "Ishimatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b404-za6oTYKoPgUe.png"
+          },
+          "description": "A yojimbo to an influential yakuza boss, Rikiei. His considerable height, dark skin and a string of large Buddhist beads he wears around his neck are distinctive features.    ~!Rikiei offers Mugen a partnership after Mugen impresses him with his fighting skills. This does not sit well with Ishimatsu, and he and Mugen do not get along; barely past introductions they are attacking each other. Their duel is cut short by Rikiei, who wants to get down to business. Eventually, disillusioned by Kawara Heitarou's sacrifice, Ishimatsu cuts down Rikiei, and finishes his duel with Mugen. He suffers an honorable defeat. His manriki can be seen as a wild card, in the same light as Mugen's tantou. !~ (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95351,
+            "name": {
+              "full": "Michael McConnohie"
+            }
+          },
+          {
+            "id": 95357,
+            "name": {
+              "full": "Unshou Ishizuka"
+            }
+          },
+          {
+            "id": 131998,
+            "name": {
+              "full": "Karlheinz Tafel"
+            }
+          },
+          {
+            "id": 182481,
+            "name": {
+              "full": "Ronaldo Júlio"
+            }
+          },
+          {
+            "id": 159106,
+            "name": {
+              "full": "Paolo Marchese"
+            }
+          }
+        ],
+        "node": {
+          "id": 405,
+          "name": {
+            "full": "Manzou Nokogiri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b405-rYbSx0jagXNf.png"
+          },
+          "description": "Also known as \"Manzou the Saw\", he is an excellent detective and baseball player who is also a master of disguise and accents."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95022,
+            "name": {
+              "full": "Shinichirou Miki"
+            }
+          },
+          {
+            "id": 102075,
+            "name": {
+              "full": "Ezra Weisz"
+            }
+          },
+          {
+            "id": 109829,
+            "name": {
+              "full": "Il Kim"
+            }
+          },
+          {
+            "id": 105003,
+            "name": {
+              "full": "José Leonardo"
+            }
+          },
+          {
+            "id": 164928,
+            "name": {
+              "full": "Massimo Lodolo"
+            }
+          }
+        ],
+        "node": {
+          "id": 406,
+          "name": {
+            "full": "Moronobu Hishikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b406-7mPf4J1I2uut.png"
+          },
+          "description": "A feline ukiyo-e artist with a captivating smile. (He is one of several actual historical personages to appear in Samurai Champloo.) His long fingernails are a sign he does not do manual labor."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95337,
+            "name": {
+              "full": "Houchuu Ootsuka"
+            }
+          },
+          {
+            "id": 231909,
+            "name": {
+              "full": "José Augusto Sendim"
+            }
+          },
+          {
+            "id": 144170,
+            "name": {
+              "full": "Roberto Stocchi"
+            }
+          }
+        ],
+        "node": {
+          "id": 407,
+          "name": {
+            "full": "Isaac Kitching"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b407-DpyyJ4nFXsKY.png"
+          },
+          "description": "Debut: Episode 6 \"Stranger Searching\"   He claims to be japanese even though his accent and blue eyes suggest otherwise. He tells Mugen, Jin, and Fuu his name is \"Jouji\". He says he will return Jin's sword if he gives him a tour of Edo, Jin agrees. However, it becomes apparent that he knows more about Edo than all of the other characters combined.    ~!Isaac is part of the famous Dutch East India company, the Governor-General in charge of trade. Isaac was to meet with the shogun but instead wanted to see Edo instead, his subordinates had been delaying the meeting while looking for him. Fuu asks him if he's seen \"The Samurai who Smells of Sunflowers\" and shows him her trinket. After Examining it he says to never show it to people and that it's dangerous to be showing it around at all in Japan. !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95010,
+            "name": {
+              "full": "Johnny Yong Bosch"
+            }
+          },
+          {
+            "id": 95815,
+            "name": {
+              "full": "Shigeru Shibuya"
+            }
+          },
+          {
+            "id": 109933,
+            "name": {
+              "full": "Myeong-Jun Jeong"
+            }
+          },
+          {
+            "id": 131937,
+            "name": {
+              "full": "Norman Matt"
+            }
+          },
+          {
+            "id": 210907,
+            "name": {
+              "full": "Francisco Quintiliano"
+            }
+          },
+          {
+            "id": 102145,
+            "name": {
+              "full": "Emiliano Coltorti"
+            }
+          }
+        ],
+        "node": {
+          "id": 408,
+          "name": {
+            "full": "Shinsuke"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b408-yMDChhipp5dD.png"
+          },
+          "description": "Debut: Episode 7 \"A Risky Racket\"   Shinsuke is forced to steal to support himself and his mother. He first appears bumping into Fuu on the street, and it is later revealed that he picked her pocket. His next victim happens to be the head of a band of drug smugglers, yielding a packet of opium powder.    ~!He takes the drugs to Hikoichi for resale (Shinsuke doesn't have the connections to sell it safely), but gets ratted out. Meanwhile, the doctor is telling him that it would take a hundred times his current funds to cure his mother's illness, and his mom is getting antsy because he won't tell her what he's up to. Fuu corners him at the same time the gang tracks him down, he takes her hostage and holes up in a warehouse. He was injured by the gang, and F binds the cut and gets him to talk about his problems. The police announce they will storm in at sunset if he doesn't give himself up, the gang crawls in the window looking for the drugs, and M comes in raging after he realizes that the kidnapper robbed him. In the ensuing chaos, Shinsuke slips out the window and runs across the roof. When he drops to the ground he is killed by a policeman. !~ (Source: Neko-san's Guide to the Characters of Samurai Champloo)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95011,
+            "name": {
+              "full": "Kouichi Yamadera"
+            }
+          },
+          {
+            "id": 95654,
+            "name": {
+              "full": "Tony Oliver"
+            }
+          },
+          {
+            "id": 180474,
+            "name": {
+              "full": "Ricardo Schnetzer"
+            }
+          },
+          {
+            "id": 151654,
+            "name": {
+              "full": "Oreste Baldini"
+            }
+          }
+        ],
+        "node": {
+          "id": 409,
+          "name": {
+            "full": "Nagamitsu Sakonshougen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b409-O6XVLxB9dV2A.png"
+          },
+          "description": "Nagamitsu Sakonshougen is a man who believes he&#039;s destined for great things and has set out to make a name for himself.  A self proclaimed samurai, he travels all over Japan aiming to defeat the best regarded samurai in Japan, eventually hoping to live in Edo castle.  He&#039;s accompanied by two apprentices; Shinpachi and Ogura Bunta.  When challenging someone to battle or making a public scene, Shinpachi will beat-box while Ogura will do various things to make Nagamitsu&#039;s appearance more appealing, such as reflecting sunlight onto Nagamitsu to give him a picture-esque appearance.    Nagamitsu Sakonshougen is actively pursuing samurai who wear glasses, more specifically Jin.  Nagamitsu wants to claim the title of &quot;Undefeated in one thousand duels&quot; originally held by Mariya Enshirō, but now owned by Jin, to further build his fame.  Contrary to his claim, Nagamitsu is a sub par swordsman, often surviving duels through dumb luck.  Although Nagamitsu hits on Fuu, he actually has children and is married to Budoukiba, whom he calls &quot;Osen&quot;."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95484,
+            "name": {
+              "full": "Yuuto Kazama"
+            }
+          },
+          {
+            "id": 185797,
+            "name": {
+              "full": "Júlio  Monjardim"
+            }
+          }
+        ],
+        "node": {
+          "id": 410,
+          "name": {
+            "full": "Bunta Ogura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b410-WRuJLBByGunv.png"
+          },
+          "description": "Debut: Episode 8 \"The Art of Altercation\"   Nagamitsu's mirror-holder and flunky, former student of Mariya Enshiro.    ~!He is first seen in the opening sequence, then comes running into the restaurant to say \"the real one\" has been found. Haggles with the loan shark over the palanquin. Recognizes Jin with his glasses on, accuses Jin of murder, and claims the right of revenge. Outside, he calls Jin a traitor and rushes him (apparently failing to notice that Jin is exuding a level of fury rarely found outside the eye-walls of hurricanes...) only to get quickly and soundly beaten. Jin spares his life so he can report back to the other avengers, and Ogura slinks off with his tail between his legs. (In episode 16, Yukimaru says that he killed himself in shame.) !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95452,
+            "name": {
+              "full": "Melissa Fahn"
+            }
+          },
+          {
+            "id": 96295,
+            "name": {
+              "full": "Maria Kawamura"
+            }
+          },
+          {
+            "id": 109865,
+            "name": {
+              "full": "So-Yeon"
+            }
+          },
+          {
+            "id": 156223,
+            "name": {
+              "full": "Kordula Leiße"
+            }
+          },
+          {
+            "id": 190320,
+            "name": {
+              "full": "Mabel Cezar"
+            }
+          },
+          {
+            "id": 158693,
+            "name": {
+              "full": "Silvia Tognoloni"
+            }
+          }
+        ],
+        "node": {
+          "id": 411,
+          "name": {
+            "full": "Budoukiba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b411-EM9PbErjrtgT.png"
+          },
+          "description": "Debut: Episode 8 \"The Art of Altercation\".\n\n A brunette with dreamy eyes, a penchant for quoting proverbs, and a \"Sweet Tooth for Grapes\" (the source of her given name, which translates literally as \"grape fang\"). Although Nagamitsu, her husband, calls her Osen, \"Budoukiba\" is her name. She first appears in the restaurant scene plying Jin and Mugen with a round of sake.    ~!She convinces them to accompany her to a bar to try grape wine, drinks Jin under the table, and drugs Mugen, then picks their pockets and dumps them in the street in front of their inn. She is seen again walking down the street in front of the pawnshop, drags Nagamitsu off to the ship with her, and is last seen commenting on the stupidity of men. !~ \n\n(Source: Neko-san's Guide to the Characters of Samurai Champloo)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96148,
+            "name": {
+              "full": "Makio Inoue"
+            }
+          },
+          {
+            "id": 96274,
+            "name": {
+              "full": "Peter Spellos"
+            }
+          },
+          {
+            "id": 96685,
+            "name": {
+              "full": "Jürg Löw"
+            }
+          },
+          {
+            "id": 195051,
+            "name": {
+              "full": "Reinaldo Pimenta"
+            }
+          }
+        ],
+        "node": {
+          "id": 412,
+          "name": {
+            "full": "Enshirou Mariya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b412-DgxKJ0hX618Q.png"
+          },
+          "description": "Enshirou Mariya is Jin's sensei, and taught Jin everything he knows about sword combat.  Enshirou is a highly skilled samurai, holding the title of &quot;Undefeated in one thousand duels&quot;."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95448,
+            "name": {
+              "full": "Sakiko Tamagawa"
+            }
+          },
+          {
+            "id": 96045,
+            "name": {
+              "full": "Megan Hollingshead"
+            }
+          },
+          {
+            "id": 109773,
+            "name": {
+              "full": "Jeong-Sin Wu"
+            }
+          },
+          {
+            "id": 113327,
+            "name": {
+              "full": "Circe Luna"
+            }
+          },
+          {
+            "id": 103783,
+            "name": {
+              "full": "Ilya Welter"
+            }
+          },
+          {
+            "id": 284729,
+            "name": {
+              "full": "Fabíola Giardino"
+            }
+          },
+          {
+            "id": 95778,
+            "name": {
+              "full": "Domitilla D'Amico"
+            }
+          }
+        ],
+        "node": {
+          "id": 1835,
+          "name": {
+            "full": "Sara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1835-LvKk9ojl4lmz.png"
+          },
+          "description": "Sara is a beautiful and blind woman who meets the trio near the end of their journey. She is a _goze_: a visually-impaired Japanese woman, most of whom work as musicians. She joins Mugen, Jin and Fuu on their journey for a time, much to the enjoyment of everyone.  \n\n~!Sara is in reality a Shogunate assassin, sent to expunge both Mugen and Jin. She unfolds the blades on her walking staff and wounds Jin in a matter of moments. Out of desperation, Jin cuts the ropes holding up the bridge they are on and they both go plunging into the river below. While searching for their friends, Mugen and Fuu locate an unconscious Sara washed up on the bank. Mugen finds Sara's staff by the river and becomes suspicious of her motives when he finds that the planks of the bridge were sliced. Most likely, he discovers the blades on it and deduces what happened to Jin.  When she has recovered, he uncharacteristically confronts her about it in a quiet and subtle manner. Sara and Mugen fight by the river and he is seriously injured when she cuts him across the stomach. He goes down, but when she moves in for the kill, Fuu throws herself across Mugen and begs Sara not to kill him. She relents, perhaps because she does not want to kill Mugen in front of Fuu. Earlier Sara had said to Mugen that he was like her in that no one had ever loved him, but when Fuu shielded Mugen, Sara saw that she loved him. A Shogunate contact disguised as a pinwheel merchant urges Sara to finish the job, especially if she wants to see her son again. One of his many pinwheels stop, abruptly, and it hints that her son is already dead, and she realizes it. In their second battle, Sara allows Mugen to kill her even though she had the opportunity to kill him, because she no longer has any reason to live. Her death marks the only time we actually see Mugen regret killing someone.  Sara's fighting ability is one of the strongest in the \"Champloo Universe\", being able to noticeably sunder rocks with her Yari in her fight against Mugen and sense opponents' attacks despite her blindness. Unlike previous and future confrontations that Jin and Mugen will face, she is the only one who has been and would be able to best them so completely and utterly in single combat without the use of tactics or trickery, easily surpassing Jin's fluid sword techniques and out-maneuvering Mugen's wild and erratic style on open ground. Her skill is so considerable that after Kariya Kagetoki learns that she has been killed by Fuu's bodyguards, he deems them worthy enough to be defeated by himself personally. Sara's concealed yari weapon and blindness may be references to Zatoichi. !~ \n\n(Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95396,
+            "name": {
+              "full": "Stephanie Sheh"
+            }
+          },
+          {
+            "id": 95487,
+            "name": {
+              "full": "Ai Maeda"
+            }
+          },
+          {
+            "id": 96679,
+            "name": {
+              "full": "Sarah Brückner"
+            }
+          },
+          {
+            "id": 190320,
+            "name": {
+              "full": "Mabel Cezar"
+            }
+          },
+          {
+            "id": 113499,
+            "name": {
+              "full": "Mayra Arellano"
+            }
+          }
+        ],
+        "node": {
+          "id": 4816,
+          "name": {
+            "full": "Kouza"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b4816-ks4VRCyQDHRb.png"
+          },
+          "description": "Mukuro's perpetually gloomy younger sister. She has a fondness for Mugen that dates back to their days of piracy, though the feeling is not quite mutual. Koza isn't so much in love with Mugen as she is attached to him.    ~!This stems from her chronic dependency—she simply can't bear to be alone, which explains why she has remained with Mukuro all this time, even though he clearly repulses her. She devises a scheme to get rid of Mukuro and leave with Mugen, but as Mugen rejects her advances, she replaces him with Shiren. She neglects to inform Mugen what Mukuro has in store for him. After the ship Mugen is on explodes, she manipulates Jin and Mukuro into fighting, which ends in Mukuro's death. As she is leaving with Shiren, Mugen, having survived the explosion, confronts them and cuts Shiren down with a series of lightning-quick slashes despite being rigorously weakened. Koza begs him to kill her. He pays her no heed, sick of her antics and furious beyond words at her betrayal; he departs, leaving her to suffer alone. !~ (Source: Wikipedia)"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30512,
+          "title": {
+            "romaji": "Samurai Champloo"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1,
+            "title": {
+              "romaji": "Cowboy Bebop"
+            }
+          },
+          "rating": 1634
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101347,
+            "title": {
+              "romaji": "Dororo"
+            }
+          },
+          "rating": 347
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 109616,
+            "title": {
+              "romaji": "Mugen no Juunin: IMMORTAL"
+            }
+          },
+          "rating": 47
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20057,
+            "title": {
+              "romaji": "Space☆Dandy"
+            }
+          },
+          "rating": 71
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20590,
+            "title": {
+              "romaji": "Shingeki no Bahamut: GENESIS"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1292,
+            "title": {
+              "romaji": "Afro Samurai"
+            }
+          },
+          "rating": 185
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2694,
+            "title": {
+              "romaji": "Hidamari no Ki"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97619,
+            "title": {
+              "romaji": "LUPIN THE IIIRD: Chikemuri no Ishikawa Goemon"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 9969,
+            "title": {
+              "romaji": "Gintama'"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6594,
+            "title": {
+              "romaji": "Katanagatari"
+            }
+          },
+          "rating": 179
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2216,
+            "title": {
+              "romaji": "Shigurui"
+            }
+          },
+          "rating": 19
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 4087,
+            "title": {
+              "romaji": "Michiko to Hatchin"
+            }
+          },
+          "rating": 70
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20717,
+            "title": {
+              "romaji": "Nobunaga Concerto"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 45,
+            "title": {
+              "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan"
+            }
+          },
+          "rating": 44
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 166,
+            "title": {
+              "romaji": "Samurai 7"
+            }
+          },
+          "rating": 16
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1200,
+            "title": {
+              "romaji": "MUSASHI: GUN-dou"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100248,
+            "title": {
+              "romaji": "Ninja Batman"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100298,
+            "title": {
+              "romaji": "Megalo Box"
+            }
+          },
+          "rating": 31
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 411,
+            "title": {
+              "romaji": "Gun x Sword"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 606,
+            "title": {
+              "romaji": "Kazemakase Tsukikage Ran"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 918,
+            "title": {
+              "romaji": "Gintama"
+            }
+          },
+          "rating": 44
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2251,
+            "title": {
+              "romaji": "Baccano!"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 618,
+            "title": {
+              "romaji": "Juubee Ninpuuchou: Ryuuhougyoku-hen"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2418,
+            "title": {
+              "romaji": "Stranger: Mukou Hadan"
+            }
+          },
+          "rating": 39
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 44,
+            "title": {
+              "romaji": "Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen"
+            }
+          },
+          "rating": 13
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Netflix",
+      "url": "http://movies.netflix.com/WiMovie/Samurai_Champloo/70213065",
+      "id": 36
+    },
+    {
+      "site": "Hulu",
+      "url": "http://www.hulu.com/samurai-champloo",
+      "id": 1782
+    },
+    {
+      "site": "Amazon Prime Video",
+      "url": "https://www.amazon.com/gp/video/detail/B00C14TZFE/",
+      "id": 13045
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://crunchyroll.com/series/G6WEK0026/samurai-champloo",
+      "id": 45807
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653228
+}

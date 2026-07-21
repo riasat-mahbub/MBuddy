@@ -1,0 +1,1476 @@
+{
+  "id": 101759,
+  "idMal": 37779,
+  "title": {
+    "romaji": "Yakusoku no Neverland",
+    "english": "The Promised Neverland",
+    "native": "約束のネバーランド"
+  },
+  "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing.\n<br><br>\n(Source: VIZ Media)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "WINTER",
+  "seasonYear": 2019,
+  "episodes": 12,
+  "duration": 23,
+  "source": "MANGA",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "tags": [
+    {
+      "name": "Dystopian",
+      "rank": 97,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Survival",
+      "rank": 94,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Child Cast",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Orphan",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Prison",
+      "rank": 79,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Demons",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 63,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shounen",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tanned Skin",
+      "rank": 52,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 51,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 83,
+  "meanScore": 83,
+  "popularity": 623554,
+  "favourites": 26760,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx101759-8UR7r9MNVpz2.jpg",
+    "color": "#e4ae50"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101759-MhlCoeqnODso.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "CloverWorks",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Aniplex",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Dentsu",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Fuji TV",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Shueisha",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Aniplex of America",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 95281,
+          "name": {
+            "full": "Steve Staley"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95281-pM54mfq6s7F8.jpg"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (ep 4)",
+        "node": {
+          "id": 101015,
+          "name": {
+            "full": "Takehiro Hamatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 4)",
+        "node": {
+          "id": 101015,
+          "name": {
+            "full": "Takehiro Hamatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Composition (OP, ED: ep 12)",
+        "node": {
+          "id": 101608,
+          "name": {
+            "full": "UVERworld"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101608-vNTgp1uh9oZK.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP, ED: ep 12)",
+        "node": {
+          "id": 101608,
+          "name": {
+            "full": "UVERworld"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101608-vNTgp1uh9oZK.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Arrangement (OP, ED: ep 12)",
+        "node": {
+          "id": 101608,
+          "name": {
+            "full": "UVERworld"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101608-vNTgp1uh9oZK.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Lyrics (OP, ED: ep 12)",
+        "node": {
+          "id": 101650,
+          "name": {
+            "full": "Takuya Shimizu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101650-DtHVRJoE7RgN.png"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 101759,
+          "name": {
+            "full": "Mamoru Kanbe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101759-zc2fa66azUQF.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 12)",
+        "node": {
+          "id": 101759,
+          "name": {
+            "full": "Mamoru Kanbe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101759-zc2fa66azUQF.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 1, 3, 7, 12)",
+        "node": {
+          "id": 101759,
+          "name": {
+            "full": "Mamoru Kanbe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101759-zc2fa66azUQF.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 5)",
+        "node": {
+          "id": 103119,
+          "name": {
+            "full": "Masaya Makita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 10)",
+        "node": {
+          "id": 103125,
+          "name": {
+            "full": "Asami Komatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103125-kj4TeRYkqvlJ.jpg"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 1, 10, 12)",
+        "node": {
+          "id": 103125,
+          "name": {
+            "full": "Asami Komatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103125-kj4TeRYkqvlJ.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 8)",
+        "node": {
+          "id": 103251,
+          "name": {
+            "full": "Kyouko Yufu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103251-NtyK9PjWSfJg.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP)",
+        "node": {
+          "id": 104029,
+          "name": {
+            "full": "Atsushi Nishigori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104029-0tZTM1rQammS.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP)",
+        "node": {
+          "id": 104029,
+          "name": {
+            "full": "Atsushi Nishigori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104029-0tZTM1rQammS.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP)",
+        "node": {
+          "id": 104029,
+          "name": {
+            "full": "Atsushi Nishigori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104029-0tZTM1rQammS.png"
+          }
+        }
+      },
+      {
+        "role": "Art Board",
+        "node": {
+          "id": 104344,
+          "name": {
+            "full": "Hachidai Takayama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Color Design",
+        "node": {
+          "id": 104353,
+          "name": {
+            "full": "Kazuko Nakashima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104353-3X4bKSyO3ARZ.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ED1, ED2)",
+        "node": {
+          "id": 108707,
+          "name": {
+            "full": "Shouko Nakamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n108707-53I2KkhpPltc.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ED1, ED2)",
+        "node": {
+          "id": 108707,
+          "name": {
+            "full": "Shouko Nakamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n108707-53I2KkhpPltc.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ED1, ED2)",
+        "node": {
+          "id": 108707,
+          "name": {
+            "full": "Shouko Nakamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n108707-53I2KkhpPltc.jpg"
+          }
+        }
+      },
+      {
+        "role": "Production ",
+        "node": {
+          "id": 109031,
+          "name": {
+            "full": "Atsuhiro Iwakami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n109031-dwx9wRDFxquk.jpg"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 110647,
+          "name": {
+            "full": "Shigemi Ikeda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n110647-oGP3Qn0HItjN.png"
+          }
+        }
+      },
+      {
+        "role": "Art Design",
+        "node": {
+          "id": 110647,
+          "name": {
+            "full": "Shigemi Ikeda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n110647-oGP3Qn0HItjN.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 108639,
+            "name": {
+              "full": "Maaya Uchida"
+            }
+          },
+          {
+            "id": 119618,
+            "name": {
+              "full": "Jeannie Tirado"
+            }
+          },
+          {
+            "id": 165520,
+            "name": {
+              "full": "Matteo Liofredi"
+            }
+          },
+          {
+            "id": 165978,
+            "name": {
+              "full": "Clara Soares"
+            }
+          },
+          {
+            "id": 138238,
+            "name": {
+              "full": "Melinda Rachfahl"
+            }
+          }
+        ],
+        "node": {
+          "id": 121700,
+          "name": {
+            "full": "Norman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
+          },
+          "description": "__Height:__ 145 cm\n__Farm Identifier:__ 22194\n\nNorman seems to be logical, well-meaning, and devoted, with a slightly naive side. He can easily plan his actions in advance and he anticipates on other's actions. He is one of the top 3 ranking orphans, along with [Emma](https://anilist.co/character/121725/Emma) and [Ray](https://anilist.co/character/121724/Ray). Norman loves Emma and he is helpful and loyal towards her."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95428,
+            "name": {
+              "full": "Yuuko Kaida"
+            }
+          },
+          {
+            "id": 108705,
+            "name": {
+              "full": "Laura Post"
+            }
+          },
+          {
+            "id": 104251,
+            "name": {
+              "full": "Selvaggia Quattrini"
+            }
+          },
+          {
+            "id": 139141,
+            "name": {
+              "full": "Sophie Planet"
+            }
+          },
+          {
+            "id": 103549,
+            "name": {
+              "full": "Antje von der Ahe"
+            }
+          }
+        ],
+        "node": {
+          "id": 121701,
+          "name": {
+            "full": "Isabella"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121701-hP5hanKRUH9u.png"
+          },
+          "description": "__Height:__ 170 cm\n__Farm Identifier:__ 73584\n\nIsabella worked as a Mama at Grace Field House, taking care of the orphans that reside within."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 125129,
+            "name": {
+              "full": "Nao Fujita"
+            }
+          },
+          {
+            "id": 137750,
+            "name": {
+              "full": "Rebeka Thomas"
+            }
+          },
+          {
+            "id": 165971,
+            "name": {
+              "full": "Roberta De Roberto"
+            }
+          },
+          {
+            "id": 114958,
+            "name": {
+              "full": "Gundi Eberhard"
+            }
+          },
+          {
+            "id": 274700,
+            "name": {
+              "full": "Daria Levannier"
+            }
+          }
+        ],
+        "node": {
+          "id": 121702,
+          "name": {
+            "full": "Krone"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121702-yOmK9dyvOvVL.png"
+          },
+          "description": "Sister Krone runs the Grace Field House orphanage with [Madam Isabella](https://anilist.co/character/121701/Isabella). She has the desire to usurp the position of \"Mama\" from Isabella."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95655,
+            "name": {
+              "full": "Mariya Ise"
+            }
+          },
+          {
+            "id": 129678,
+            "name": {
+              "full": "Laura Stahl"
+            }
+          },
+          {
+            "id": 104886,
+            "name": {
+              "full": "Nathalie Bienaimé"
+            }
+          },
+          {
+            "id": 165518,
+            "name": {
+              "full": "Federico Campaiola"
+            }
+          },
+          {
+            "id": 106906,
+            "name": {
+              "full": "Sebastian Fitzner"
+            }
+          }
+        ],
+        "node": {
+          "id": 121724,
+          "name": {
+            "full": "Ray"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121724-SJTdODjeO7e6.jpg"
+          },
+          "description": "__Height:__ 150 cm\n__Farm Identifier:__ 81194\n\nAs one of the three perfect students at the orphanage, Ray is very logical, smart, cunning, extremely patient and is usually shown to read books by himself. Although he is extremely book smart he says that he never liked to study. According to data obtained by sister [Krone](https://anilist.co/character/121702/Krone), his weakness is that he gives up easily. \n\n"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 106404,
+            "name": {
+              "full": "Sumire Morohoshi"
+            }
+          },
+          {
+            "id": 126242,
+            "name": {
+              "full": "Erica Mendez"
+            }
+          },
+          {
+            "id": 116893,
+            "name": {
+              "full": "Marie Nonnenmacher"
+            }
+          },
+          {
+            "id": 165519,
+            "name": {
+              "full": "Beatrice Maruffa"
+            }
+          },
+          {
+            "id": 153410,
+            "name": {
+              "full": "Marie Hinze"
+            }
+          }
+        ],
+        "node": {
+          "id": 121725,
+          "name": {
+            "full": "Emma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
+          },
+          "description": "__Height:__ 145 cm\n__Farm Identifier:__ 63194\n\nEmma acts as an older sister to the other children and loves her family very intensely. She is sweet, heroic, caring, and has a big heart. She can also be naive and reckless, and doesn't hesitate to put herself at risk to ensure the safety of the group. The other kids describe her as having monster reflexes and an astounding ability to learn, which enables her to think fast in difficult situations and makes her a very good strategist. She could be considered a beacon of hope for the rest of the children.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 129782,
+            "name": {
+              "full": "Shinei Ueki"
+            }
+          },
+          {
+            "id": 129654,
+            "name": {
+              "full": "Cedric Williams"
+            }
+          },
+          {
+            "id": 137561,
+            "name": {
+              "full": "Alessandro Campaiola"
+            }
+          },
+          {
+            "id": 140012,
+            "name": {
+              "full": "Linus Drews"
+            }
+          },
+          {
+            "id": 244818,
+            "name": {
+              "full": "Cédric Lemaire"
+            }
+          }
+        ],
+        "node": {
+          "id": 126454,
+          "name": {
+            "full": "Don"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126454-TI3LXk2oN7WV.jpg"
+          },
+          "description": "__Age (2045):__ 10 yo\n__Farm Identifier:__ 16194\n__D.O.B:__ 2035/7/4\n__Height (2045-2049):__ 155 - 174 cm\n\nDon has dark skin and a tall and slender appearance. He has short, messy black hair with an undercut and brown eyes. He wears the standard white uniform. Like [Emma](https://anilist.co/character/121725/Emma), Don cares deeply about his siblings. Don is portrayed as a cheerful and slightly careless boy, however, he too is fairly intelligent, coming around 5th place in the everyday test, after [Gilda](https://anilist.co/character/126455/Gilda). He also has talents in pick pocketing. His physical ability is also fairly strong."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118806,
+            "name": {
+              "full": "Lynn"
+            }
+          },
+          {
+            "id": 129224,
+            "name": {
+              "full": "Ryan Bartley"
+            }
+          },
+          {
+            "id": 151644,
+            "name": {
+              "full": "Jessica Bologna"
+            }
+          },
+          {
+            "id": 163030,
+            "name": {
+              "full": "Caroline Combes"
+            }
+          },
+          {
+            "id": 140262,
+            "name": {
+              "full": "Jodie Blank"
+            }
+          }
+        ],
+        "node": {
+          "id": 126455,
+          "name": {
+            "full": "Gilda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126455-ki6wpr5Un4fF.png"
+          },
+          "description": "__Farm Identifier:__ 65194\n__Height (2045-2049):__ 138 - 155 cm\n\nGilda has short olive drab hair kept in a Chinese bob hairstyle and wears circular-lensed glasses. Gilda is an intuitive young girl. She also has a caring personality. She seems to be an introvert, however she also has her moments of bravery. She can also be quite threatening."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 128640,
+            "name": {
+              "full": "Hiyori Kouno"
+            }
+          },
+          {
+            "id": 137752,
+            "name": {
+              "full": "Amber Connor"
+            }
+          },
+          {
+            "id": 183091,
+            "name": {
+              "full": "Milena Rybiczka"
+            }
+          },
+          {
+            "id": 250065,
+            "name": {
+              "full": "Estelle Darazi"
+            }
+          }
+        ],
+        "node": {
+          "id": 126475,
+          "name": {
+            "full": "Phil"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126475-EqxsU9P6ajKE.jpg"
+          },
+          "description": "__Height:__ 100 cm\n__Farm Identifier:__ 34394 (Grace Field House)\n__D.O.B:__ 2041\n\nPhil is very active and can always be seen running around. \n~!He is also shown to be very mature and intelligent for his age, even suspecting something was wrong when Emma and the other older orphans were trying to find out ways to escape.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 105765,
+            "name": {
+              "full": "Ai Kayano"
+            }
+          },
+          {
+            "id": 120212,
+            "name": {
+              "full": "Brianna Knickerbocker"
+            }
+          },
+          {
+            "id": 96653,
+            "name": {
+              "full": "Julia Meynen"
+            }
+          },
+          {
+            "id": 168680,
+            "name": {
+              "full": "Valérie Bachère"
+            }
+          }
+        ],
+        "node": {
+          "id": 126504,
+          "name": {
+            "full": "Anna"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n126504-xHMVYY9uEfkh.png"
+          },
+          "description": "__Age (2045):__ 9 yo\n__Farm Identifier:__ 48194 (Grace Field House)\n__D.O.B:__ 2036/4/25\n__Height (2045-2049):__ 135 - 162 cm \n\nJust like every other orphans of Grace Field, she wears the standard Grace Field Orphanage uniform. Anna grows to be a surprisingly big boned, tall girl. She has blonde hair tied into twin braids. \n~!Later, she cuts her hair in order to help with the escape.!~~!During her time at the B06-32 shelter, she spends a lot of time studying medicine in order to help her family.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 109905,
+            "name": {
+              "full": "Yuuko Mori"
+            }
+          },
+          {
+            "id": 95406,
+            "name": {
+              "full": "Philece Sampler"
+            }
+          },
+          {
+            "id": 138738,
+            "name": {
+              "full": "Charlotte Uhlig"
+            }
+          },
+          {
+            "id": 258948,
+            "name": {
+              "full": "Benedetta Bottai"
+            }
+          },
+          {
+            "id": 104872,
+            "name": {
+              "full": "Nayeli Forest"
+            }
+          }
+        ],
+        "node": {
+          "id": 129783,
+          "name": {
+            "full": "Lannion"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129783-6KAMdcOzkmCv.jpg"
+          },
+          "description": "__Age (2045):__ 7 yo\n__Farm Identifier:__ 54294 (Grace Field House)\n__D.O.B:__ 2038/4/28\n__Height (2045-2049):__ 125 - 144 cm \n\nLani is a mischievous and resourceful boy, who enjoys pulling pranks with his best friend, [Thoma](https://anilist.co/character/129784/Thoma). He is a bit cowardly, but also blunt and straightforward."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 119707,
+            "name": {
+              "full": "Mari Hino"
+            }
+          },
+          {
+            "id": 95489,
+            "name": {
+              "full": "Cristina Vee"
+            }
+          },
+          {
+            "id": 138243,
+            "name": {
+              "full": "Peggy Pollow"
+            }
+          },
+          {
+            "id": 167910,
+            "name": {
+              "full": "Danny Francucci"
+            }
+          },
+          {
+            "id": 100999,
+            "name": {
+              "full": "Pascale Chemin"
+            }
+          }
+        ],
+        "node": {
+          "id": 129784,
+          "name": {
+            "full": "Thoma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129784-fn5VoMYAqCsk.jpg"
+          },
+          "description": "__Height:__ 123 cm\n__Farm Identifier:__ 55294 (Grace Field House)\n\nThoma is a resourceful and mischievous boy, who enjoys pulling pranks alongside his best friend [Lani](https://anilist.co/character/129783). He is blunt, but can also be quite cowardly.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118663,
+            "name": {
+              "full": "Ari Ozawa"
+            }
+          },
+          {
+            "id": 137751,
+            "name": {
+              "full": "Jackie Lastra"
+            }
+          },
+          {
+            "id": 141337,
+            "name": {
+              "full": "Sarah Tkotsch"
+            }
+          },
+          {
+            "id": 280266,
+            "name": {
+              "full": "Giorgia Venditti"
+            }
+          },
+          {
+            "id": 189450,
+            "name": {
+              "full": "Cécile Gatto"
+            }
+          }
+        ],
+        "node": {
+          "id": 129785,
+          "name": {
+            "full": "Conny"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129785-7MHIm3Cp2HuM.jpg"
+          },
+          "description": "__Height:__ 115cm\n__Farm Identifier:__ 48294\n\nConny is nice and lovely towards Emma, Don and the other orphans. She always carried her stuffed rabbit Little Bernie around with her. Her intellect level seemed to be average for her age."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 118738,
+            "name": {
+              "full": "Shizuka Ishigami"
+            }
+          },
+          {
+            "id": 95085,
+            "name": {
+              "full": "Michelle Ruff"
+            }
+          },
+          {
+            "id": 110555,
+            "name": {
+              "full": "Josephine Schmidt"
+            }
+          },
+          {
+            "id": 283101,
+            "name": {
+              "full": "Mattia Billi"
+            }
+          },
+          {
+            "id": 138012,
+            "name": {
+              "full": "Jessie Lambotte"
+            }
+          }
+        ],
+        "node": {
+          "id": 129805,
+          "name": {
+            "full": "Nat"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129805-rUUS2wWGIAnH.png"
+          },
+          "description": "__Age (2045):__ 9 yo\n__Farm Identifier:__ 48194 (Grace Field House)\n__D.O.B:__ 2036/12/18\n__Height (2045-2049):__ 133 - 156 cm\n\nNat is a rather frail boy, with brown eyes and a tall nose line (which he takes great pride in).  He wears the standard orphanage uniform. Even though he can be easily intimidated, he does have his moments of bravery."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95571,
+            "name": {
+              "full": "Mami Koyama"
+            }
+          },
+          {
+            "id": 95406,
+            "name": {
+              "full": "Philece Sampler"
+            }
+          },
+          {
+            "id": 141074,
+            "name": {
+              "full": "Sabine Walkenbach"
+            }
+          },
+          {
+            "id": 281091,
+            "name": {
+              "full": "Emilia Costa"
+            }
+          },
+          {
+            "id": 161914,
+            "name": {
+              "full": "Marie-Christine Darah"
+            }
+          }
+        ],
+        "node": {
+          "id": 136463,
+          "name": {
+            "full": "Sobo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b136463-CHTYDFuQnr7Q.jpg"
+          },
+          "description": "Grandmother is a high-ranking human and once worked as [Isabella's](https://anilist.co/character/121701/Isabella) Mama although she treated her more as a pawn than a human. \n\n~!On January 27, 2046, it was revealed that all of Isabella's mistakes and responsibilities, as in letting the children escape, were placed on Grandma Sarah. Although Isabella wasn't able to manage her products, Sarah wasn't able to manage Isabella. As a result, Sarah was shipped out to be served at the upcoming Tifari in order to make up for the escapees. Isabella took the role of Grandmother after that.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95149,
+            "name": {
+              "full": "Sanae Kobayashi"
+            }
+          },
+          {
+            "id": 120246,
+            "name": {
+              "full": "Morgan Berry"
+            }
+          }
+        ],
+        "node": {
+          "id": 198999,
+          "name": {
+            "full": "Leslie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b198999-bzNwD1iHZNiz.jpg"
+          },
+          "description": "__Farm Identifier:__ 71584\n\nLeslie was Isabella's childhood friend and is shown to be very kind and loves music."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 273360,
+            "name": {
+              "full": "Anna Lauzeray-Gishi"
+            }
+          },
+          {
+            "id": 174347,
+            "name": {
+              "full": "Kuon Erisa"
+            }
+          }
+        ],
+        "node": {
+          "id": 199114,
+          "name": {
+            "full": "Jemima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b199114-dyn7IeoolRi1.png"
+          },
+          "description": "__Age (2045):__ 5 yo\n__Farm Identifier:__ 31394 (Grace Field House)\n__Height (2045-2049):__ 107 - 134 cm \n\nJemima is cheerful and well-behaved. Though, she can display acts of mischievousness. She is seen to have a strong bond with [Alicia](https://anilist.co/character/199115)."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 87423,
+          "title": {
+            "romaji": "Yakusoku no Neverland"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 108725,
+          "title": {
+            "romaji": "Yakusoku no Neverland 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 184876,
+          "title": {
+            "romaji": "Oyakusoku no Neverland: Tokubetsu no Bangai-hen"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 934,
+            "title": {
+              "romaji": "Higurashi no Naku Koro ni"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97986,
+            "title": {
+              "romaji": "Made in Abyss"
+            }
+          },
+          "rating": 2261
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1535,
+            "title": {
+              "romaji": "DEATH NOTE"
+            }
+          },
+          "rating": 469
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98449,
+            "title": {
+              "romaji": "Kujira no Kora wa Sajou ni Utau"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 16498,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 684
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6114,
+            "title": {
+              "romaji": "RAINBOW: Nisha Rokubou no Shichinin"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 13125,
+            "title": {
+              "romaji": "Shinsekai yori"
+            }
+          },
+          "rating": 221
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21234,
+            "title": {
+              "romaji": "Boku dake ga Inai Machi"
+            }
+          },
+          "rating": 371
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 387,
+            "title": {
+              "romaji": "Haibane Renmei"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20829,
+            "title": {
+              "romaji": "Owari no Seraph"
+            }
+          },
+          "rating": 97
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 9756,
+            "title": {
+              "romaji": "Mahou Shoujo Madoka☆Magica"
+            }
+          },
+          "rating": 54
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 105807,
+            "title": {
+              "romaji": "7SEEDS"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20754,
+            "title": {
+              "romaji": "Gakkou Gurashi!"
+            }
+          },
+          "rating": 36
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99423,
+            "title": {
+              "romaji": "Darling in the Franxx"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20661,
+            "title": {
+              "romaji": "Zankyou no Terror"
+            }
+          },
+          "rating": 41
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 16592,
+            "title": {
+              "romaji": "Danganronpa: Kibou no Gakuen to Zetsubou no Koukousei - The Animation"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 160,
+            "title": {
+              "romaji": "Ima, Soko ni Iru Boku"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108617,
+            "title": {
+              "romaji": "Somali to Mori no Kamisama"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20605,
+            "title": {
+              "romaji": "Tokyo Ghoul"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5114,
+            "title": {
+              "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20958,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 2"
+            }
+          },
+          "rating": 70
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99147,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 3"
+            }
+          },
+          "rating": 61
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110353,
+            "title": {
+              "romaji": "Deca-Dence"
+            }
+          },
+          "rating": 43
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 119113,
+            "title": {
+              "romaji": "Shingeki no Kyojin: Chronicle"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21355,
+            "title": {
+              "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu"
+            }
+          },
+          "rating": 29
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://neverland-anime.com/",
+      "id": 5746
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/yakuneba_staff",
+      "id": 5747
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/the-promised-neverland",
+      "id": 7921
+    },
+    {
+      "site": "Hulu",
+      "url": "https://www.hulu.com/the-promised-neverland",
+      "id": 9304
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/81145640",
+      "id": 14431
+    },
+    {
+      "site": "iQ",
+      "url": "https://www.iq.com/album/fqzoj5ytxt",
+      "id": 35651
+    },
+    {
+      "site": "Official Site",
+      "url": "https://ani.gamer.com.tw/animeVideo.php?sn=12952",
+      "id": 96601
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784653229
+}

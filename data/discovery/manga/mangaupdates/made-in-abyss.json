@@ -1,0 +1,809 @@
+{
+  "series_id": 22899415114,
+  "title": "Made in Abyss",
+  "url": "https://www.mangaupdates.com/series/aippxsa/made-in-abyss",
+  "associated": [
+    {
+      "title": "Meido in Abisu"
+    },
+    {
+      "title": "Stvořen v propasti"
+    },
+    {
+      "title": "Зроблено в Безодні"
+    },
+    {
+      "title": "Созданный в бездне"
+    },
+    {
+      "title": "صنع في الهاوية"
+    },
+    {
+      "title": "ผ่าเหวนรก (Phoenix)"
+    },
+    {
+      "title": "メイドインアビス"
+    },
+    {
+      "title": "来自深渊"
+    },
+    {
+      "title": "메이드 인 어비스"
+    }
+  ],
+  "description": "From Seven Seas:  \nIn an age when the corners of the world have been scoured for their secrets, only one place remains unexplored–a massive cave system known as the Abyss. Those who traverse its endless pits and labyrinth-like tunnels are known as Cave Raiders. A young orphan named Riko dreams of following in her mother’s footsteps as a Cave Raider, and when she meets a strange robot when exploring the Abyss, she’s one step closer to achieving her goal.\n\nNote: Nominated for the 11th Manga Taishou Award in 2018.",
+  "image": {
+    "url": {
+      "original": "https://cdn.mangaupdates.com/image/i495390.jpg",
+      "thumb": "https://cdn.mangaupdates.com/image/thumb/i495390.jpg"
+    },
+    "height": 400,
+    "width": 282
+  },
+  "type": "Manga",
+  "year": "2012",
+  "bayesian_rating": 8.34,
+  "rating_votes": 371,
+  "genres": [
+    {
+      "genre": "Adventure"
+    },
+    {
+      "genre": "Drama"
+    },
+    {
+      "genre": "Ecchi"
+    },
+    {
+      "genre": "Horror"
+    },
+    {
+      "genre": "Mature"
+    },
+    {
+      "genre": "Mystery"
+    },
+    {
+      "genre": "Psychological"
+    },
+    {
+      "genre": "Sci-fi"
+    },
+    {
+      "genre": "Seinen"
+    },
+    {
+      "genre": "Supernatural"
+    },
+    {
+      "genre": "Tragedy"
+    }
+  ],
+  "categories": [
+    {
+      "series_id": 22899415114,
+      "category": "Absent Parent/s",
+      "votes": 12,
+      "votes_plus": 13,
+      "votes_minus": 1,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Adapted to Anime",
+      "votes": 24,
+      "votes_plus": 24,
+      "votes_minus": 0,
+      "added_by": 68735649884
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Adapted to Live Action",
+      "votes": 1,
+      "votes_plus": 1,
+      "votes_minus": 0,
+      "added_by": 59641381499
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Adapted to Movie",
+      "votes": 3,
+      "votes_plus": 3,
+      "votes_minus": 0,
+      "added_by": 59641381499
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Ancient Civilization",
+      "votes": 7,
+      "votes_plus": 9,
+      "votes_minus": 2,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Ancient Technology",
+      "votes": 8,
+      "votes_plus": 10,
+      "votes_minus": 2,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Android/s",
+      "votes": 11,
+      "votes_plus": 11,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Artifact/s",
+      "votes": 17,
+      "votes_plus": 17,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Atypical Art Style",
+      "votes": 21,
+      "votes_plus": 22,
+      "votes_minus": 1,
+      "added_by": 59642193569
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Award-Nominated Work",
+      "votes": 10,
+      "votes_plus": 10,
+      "votes_minus": 0,
+      "added_by": 1079453069
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Award-Winning Work",
+      "votes": 6,
+      "votes_plus": 6,
+      "votes_minus": 0,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Beast/s",
+      "votes": 23,
+      "votes_plus": 23,
+      "votes_minus": 0,
+      "added_by": 59642193569
+    },
+    {
+      "series_id": 22899415114,
+      "category": "BL Subtext",
+      "votes": 5,
+      "votes_plus": 3,
+      "votes_minus": 2,
+      "added_by": 43283976398
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Blood and Gore",
+      "votes": 6,
+      "votes_plus": 6,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Body Horror",
+      "votes": 28,
+      "votes_plus": 28,
+      "votes_minus": 0,
+      "added_by": 20360341082
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Cave",
+      "votes": 11,
+      "votes_plus": 11,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Child Abuse",
+      "votes": 18,
+      "votes_plus": 18,
+      "votes_minus": 0,
+      "added_by": 70951031384
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Child Protagonist",
+      "votes": 29,
+      "votes_plus": 29,
+      "votes_minus": 0,
+      "added_by": 46120605265
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Child/ren Death",
+      "votes": 14,
+      "votes_plus": 14,
+      "votes_minus": 0,
+      "added_by": 74364694095
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Cruelty",
+      "votes": 19,
+      "votes_plus": 19,
+      "votes_minus": 0,
+      "added_by": 37498197025
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Curse/s",
+      "votes": 14,
+      "votes_plus": 14,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Dark Ambience",
+      "votes": 5,
+      "votes_plus": 5,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Dark Fantasy",
+      "votes": 19,
+      "votes_plus": 20,
+      "votes_minus": 1,
+      "added_by": 20672972581
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Exploration",
+      "votes": 28,
+      "votes_plus": 28,
+      "votes_minus": 0,
+      "added_by": 59642193569
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Famous Parent/s",
+      "votes": 14,
+      "votes_plus": 14,
+      "votes_minus": 0,
+      "added_by": 2266798991
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Female Protagonist",
+      "votes": 7,
+      "votes_plus": 7,
+      "votes_minus": 0,
+      "added_by": 53226634322
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Fetish/es",
+      "votes": 5,
+      "votes_plus": 4,
+      "votes_minus": 1,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Friendship",
+      "votes": 11,
+      "votes_plus": 11,
+      "votes_minus": 0,
+      "added_by": 73800361947
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Gender Ambiguous Character/s",
+      "votes": 1,
+      "votes_plus": 1,
+      "votes_minus": 0,
+      "added_by": 73697478651
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Glasses-Wearing Female Lead",
+      "votes": 3,
+      "votes_plus": 3,
+      "votes_minus": 0,
+      "added_by": 5853486903
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Glasses-Wearing Protagonist",
+      "votes": 18,
+      "votes_plus": 18,
+      "votes_minus": 0,
+      "added_by": 46120605265
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Human Becomes Nonhuman",
+      "votes": 12,
+      "votes_plus": 12,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Human Experiment/s",
+      "votes": 28,
+      "votes_plus": 28,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Human-Nonhuman Relationship",
+      "votes": 21,
+      "votes_plus": 21,
+      "votes_minus": 0,
+      "added_by": 30749525902
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Humanoid/s",
+      "votes": 8,
+      "votes_plus": 8,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Immortality",
+      "votes": 7,
+      "votes_plus": 7,
+      "votes_minus": 0,
+      "added_by": 59282681858
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Inverted Nipples",
+      "votes": 2,
+      "votes_plus": 2,
+      "votes_minus": 0,
+      "added_by": 47967675197
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Island/s",
+      "votes": 6,
+      "votes_plus": 5,
+      "votes_minus": 1,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Kemonomimi",
+      "votes": 5,
+      "votes_plus": 6,
+      "votes_minus": 1,
+      "added_by": 37498197025
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Loli",
+      "votes": 11,
+      "votes_plus": 11,
+      "votes_minus": 0,
+      "added_by": 65225837693
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Mad Scientist/s",
+      "votes": 6,
+      "votes_plus": 6,
+      "votes_minus": 0,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Male Demographic with Female Lead",
+      "votes": 3,
+      "votes_plus": 3,
+      "votes_minus": 0,
+      "added_by": 31186861204
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Missing Person",
+      "votes": 7,
+      "votes_plus": 7,
+      "votes_minus": 0,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Mutant/s",
+      "votes": 5,
+      "votes_plus": 5,
+      "votes_minus": 0,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Mutation/s",
+      "votes": 5,
+      "votes_plus": 5,
+      "votes_minus": 0,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Nudity",
+      "votes": 6,
+      "votes_plus": 6,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Orphan/s",
+      "votes": 21,
+      "votes_plus": 21,
+      "votes_minus": 0,
+      "added_by": 46120605265
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Orphanage",
+      "votes": 15,
+      "votes_plus": 15,
+      "votes_minus": 0,
+      "added_by": 46120605265
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Partial Nudity",
+      "votes": 12,
+      "votes_plus": 9,
+      "votes_minus": 3,
+      "added_by": 49006196084
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Psychopath/s",
+      "votes": 4,
+      "votes_plus": 4,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Punishment/s",
+      "votes": 4,
+      "votes_plus": 5,
+      "votes_minus": 3,
+      "added_by": 77054585918
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Quirky Character/s",
+      "votes": 11,
+      "votes_plus": 11,
+      "votes_minus": 0,
+      "added_by": 59642193569
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Robot/s",
+      "votes": 20,
+      "votes_plus": 20,
+      "votes_minus": 0,
+      "added_by": 46120605265
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Searching for Family Member/s",
+      "votes": 6,
+      "votes_plus": 6,
+      "votes_minus": 0,
+      "added_by": 59282681858
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Searching for Someone",
+      "votes": 9,
+      "votes_plus": 9,
+      "votes_minus": 0,
+      "added_by": 59282681858
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Serial Killer/s",
+      "votes": 4,
+      "votes_plus": 4,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Sexual Assault",
+      "votes": 2,
+      "votes_plus": 2,
+      "votes_minus": 0,
+      "added_by": 48715631602
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Shota",
+      "votes": 6,
+      "votes_plus": 8,
+      "votes_minus": 2,
+      "added_by": 56270355551
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Small Breasts",
+      "votes": 2,
+      "votes_plus": 2,
+      "votes_minus": 0,
+      "added_by": 47967675197
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Smart Female Lead",
+      "votes": 5,
+      "votes_plus": 5,
+      "votes_minus": 0,
+      "added_by": 31186861204
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Strong Male Lead",
+      "votes": 7,
+      "votes_plus": 7,
+      "votes_minus": 0,
+      "added_by": 31186861204
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Subtle Romance",
+      "votes": 10,
+      "votes_plus": 13,
+      "votes_minus": 5,
+      "added_by": 30749525902
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Survival",
+      "votes": 7,
+      "votes_plus": 7,
+      "votes_minus": 0,
+      "added_by": 31187393862
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Travel/Journey",
+      "votes": 16,
+      "votes_plus": 16,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Underground",
+      "votes": 12,
+      "votes_plus": 12,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Underworld Society",
+      "votes": 18,
+      "votes_plus": 18,
+      "votes_minus": 0,
+      "added_by": 3182583124
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Violence",
+      "votes": 5,
+      "votes_plus": 5,
+      "votes_minus": 0,
+      "added_by": 2095673730
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Webtoon/Webcomic",
+      "votes": 1,
+      "votes_plus": 1,
+      "votes_minus": 0,
+      "added_by": 5502340756
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Young Female Lead",
+      "votes": 18,
+      "votes_plus": 18,
+      "votes_minus": 0,
+      "added_by": 30749525902
+    },
+    {
+      "series_id": 22899415114,
+      "category": "Young Male Lead",
+      "votes": 14,
+      "votes_plus": 15,
+      "votes_minus": 1,
+      "added_by": 30749525902
+    }
+  ],
+  "latest_chapter": 73,
+  "forum_id": 31263058342,
+  "status": "14 Volumes (Ongoing)",
+  "licensed": true,
+  "completed": false,
+  "anime": {
+    "start": "Vol 1, Chap 1 (S1) / Vol 4, Chap 26 (Movie 3) / Vol 6, Chap 39 (S2)",
+    "end": "Vol 4, Chap 25 (S1) / Vol 5, Chap 38 (Movie 3) / Vol 10, Chap 60 (S2)"
+  },
+  "related_series": [
+    {
+      "relation_id": 102136,
+      "relation_type": "Side Story",
+      "related_series_id": 70807749862,
+      "related_series_name": "Made in Abyss Official Anthology",
+      "related_series_url": "https://www.mangaupdates.com/series/wj13tgm/made-in-abyss-official-anthology",
+      "triggered_by_relation_id": 0
+    }
+  ],
+  "authors": [
+    {
+      "name": "TSUKUSHI Akihito",
+      "author_id": 43736885736,
+      "url": "https://www.mangaupdates.com/author/k3bt90o/tsukushi-akihito",
+      "type": "Author"
+    },
+    {
+      "name": "TSUKUSHI Akihito",
+      "author_id": 43736885736,
+      "url": "https://www.mangaupdates.com/author/k3bt90o/tsukushi-akihito",
+      "type": "Artist"
+    }
+  ],
+  "publishers": [
+    {
+      "publisher_name": "Seven Seas",
+      "publisher_id": 4049363506,
+      "url": "https://www.mangaupdates.com/publisher/1uyvwvm/seven-seas",
+      "type": "English",
+      "notes": "13 Volumes - Ongoing"
+    },
+    {
+      "publisher_name": "Take Shobo",
+      "publisher_id": 58151010364,
+      "url": "https://www.mangaupdates.com/publisher/qpplyrg/take-shobo",
+      "type": "Original",
+      "notes": ""
+    }
+  ],
+  "publications": [
+    {
+      "publication_name": "Manga Life Win +",
+      "publisher_name": "Take Shobo",
+      "publisher_id": 58151010364
+    },
+    {
+      "publication_name": "Web Comic Gamma",
+      "publisher_name": "Take Shobo",
+      "publisher_id": 58151010364
+    }
+  ],
+  "recommendations": [],
+  "category_recommendations": [
+    {
+      "series_name": "Incubus Banishment ~I Was Banished From the Capital. But the More I Get Along With the Girls, the Stronger I Get~ (Novel)",
+      "series_url": "https://www.mangaupdates.com/series/zt1oyci/incubus-banishment-i-was-banished-from-the-capital-but-the-more-i-get-along-with-the-girls-the-stronger-i-get-novel",
+      "series_id": 77943744738,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i512854.jpg",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i512854.jpg"
+        },
+        "height": 400,
+        "width": 280
+      },
+      "weight": 24718
+    },
+    {
+      "series_name": "Legend of Exorcism: Tianbao Fuyao Lu (Novel)",
+      "series_url": "https://www.mangaupdates.com/series/glka5ls/legend-of-exorcism-tianbao-fuyao-lu-novel",
+      "series_id": 36132373216,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i466148.jpg",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i466148.jpg"
+        },
+        "height": 226,
+        "width": 160
+      },
+      "weight": 23622
+    },
+    {
+      "series_name": "Liu Yao: The Revitalization of Fuyao Sect (Novel)",
+      "series_url": "https://www.mangaupdates.com/series/n35jtaz/liu-yao-the-revitalization-of-fuyao-sect-novel",
+      "series_id": 50256714779,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i266240.jpg",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i266240.jpg"
+        },
+        "height": 224,
+        "width": 160
+      },
+      "weight": 21909
+    },
+    {
+      "series_name": "Monstress",
+      "series_url": "https://www.mangaupdates.com/series/v166ohf/monstress",
+      "series_id": 67551107955,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i422526.jpg",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i422526.jpg"
+        },
+        "height": 246,
+        "width": 160
+      },
+      "weight": 20439
+    },
+    {
+      "series_name": "Yakusoku no Neverland",
+      "series_url": "https://www.mangaupdates.com/series/qwxz22l/yakusoku-no-neverland",
+      "series_id": 58588321341,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i518153.jpg",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i518153.jpg"
+        },
+        "height": 400,
+        "width": 254
+      },
+      "weight": 20431
+    }
+  ],
+  "rank": {
+    "position": {
+      "week": 370,
+      "month": 391,
+      "three_months": 354,
+      "six_months": 345,
+      "year": 293
+    },
+    "old_position": {
+      "week": 440,
+      "month": 285,
+      "three_months": 310,
+      "six_months": 290,
+      "year": 243
+    },
+    "lists": {
+      "reading": 2393,
+      "wish": 842,
+      "complete": 47,
+      "unfinished": 71,
+      "custom": 364
+    }
+  },
+  "last_updated": {
+    "timestamp": 1779994937,
+    "as_rfc3339": "2026-05-28T12:02:17-07:00",
+    "as_string": "May 28th, 2026 12:02pm PDT"
+  },
+  "admin": {
+    "approved": true
+  }
+}

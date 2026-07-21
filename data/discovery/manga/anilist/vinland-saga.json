@@ -1,0 +1,1208 @@
+{
+  "id": 30642,
+  "idMal": 642,
+  "title": {
+    "romaji": "Vinland Saga",
+    "english": "Vinland Saga",
+    "native": "ヴィンランド・サガ"
+  },
+  "description": "As a child, Thorfinn sat at the feet of the great Leif Ericson and thrilled to wild tales of a land far to the west. But his youthful fantasies were shattered by a mercenary raid. Raised by the Vikings who murdered his father, Thorfinn became a terrifying warrior, forever seeking to kill the band's leader, Askeladd, and avenge his father. Sustaining Thorfinn through his ordeal are his pride in his family and his dreams of a fertile westward land, a land without war or slavery … the land Leif called Vinland.\n<br><br>\n(Source: Kodansha USA)\n<br><br>\n<i>Notes:<br>\n- Includes the one-shot \"Sayonara ga Chikai no de\" (For Our Farewell Is Near)<br>\n- Includes the one-shot \"Assassin's Creed: Valhalla x Vinland Saga\"<br>\n- Includes two extra chapters.<br>\n- Won the Grand Prize at the Japan Media Arts Festival in 2009.<br>\n- Winner of the 36th Kodansha Manga Award in the General category in 2012.</i>",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 224,
+  "volumes": 29,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "tags": [
+    {
+      "name": "Rehabilitation",
+      "rank": 96,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Historical",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Vikings",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Foreign",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "War",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 84,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Travel",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Male Cast",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Slavery",
+      "rank": 77,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Time Skip",
+      "rank": 76,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ships",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Class Struggle",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Parenthood",
+      "rank": 70,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Rural",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 69,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Agriculture",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Pirates",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Environmental",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Religion",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Marriage",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Indigenous Cultures",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Achronological Order",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
+      "rank": 55,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Language Barrier",
+      "rank": 54,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mythology",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Archery",
+      "rank": 43,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 41,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Wilderness",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tomboy",
+      "rank": 32,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Transgender",
+      "rank": 30,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 90,
+  "meanScore": 90,
+  "popularity": 135863,
+  "favourites": 18523,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30642-0mjRDkf4THpo.jpg",
+    "color": "#f16b43"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/30642-MeizzL2WDv6C.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 97034,
+          "name": {
+            "full": "Makoto Yukimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97034-MZ2ExmRHhXtb.png"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 214065,
+          "name": {
+            "full": "Scott Brown"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 214718,
+          "name": {
+            "full": "Marc Bernabé"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214718-EZfh6IyUJaQx.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 218470,
+          "name": {
+            "full": "Stephen Paul"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n218470-p5ZllMLM1L6d.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Italian)",
+        "node": {
+          "id": 219572,
+          "name": {
+            "full": "Christian Biscaro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 219573,
+          "name": {
+            "full": "Xavière Daumarie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n219573-RpxYb0s6ddEa.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Italian)",
+        "node": {
+          "id": 219574,
+          "name": {
+            "full": "Edoardo Serino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: Vol 24-)",
+        "node": {
+          "id": 220700,
+          "name": {
+            "full": "Beatriz Poszar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220700-thdpUITbOvq5.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 220701,
+          "name": {
+            "full": "Lídia Ivasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220701-AC6HeTKPLVRe.png"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: Vol 21)",
+        "node": {
+          "id": 220716,
+          "name": {
+            "full": "Beth Kodama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220716-kYt3OmFQhY4T.png"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 296221,
+          "name": {
+            "full": "Jules Kollisch"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n296221-3yAUmS9Bq8FT.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 311139,
+          "name": {
+            "full": "Hirofumi Yamada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n311139-6NVHsrX8WCQ2.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (Chinese)",
+        "node": {
+          "id": 320179,
+          "name": {
+            "full": "Yifeng Zhang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: Vol 1-18)",
+        "node": {
+          "id": 328735,
+          "name": {
+            "full": "Bruno Zago"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n328735-TvVftvY9pDwI.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: Vol 22-23)",
+        "node": {
+          "id": 331323,
+          "name": {
+            "full": "Diógenes Dih"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n331323-YjwnH1Ps7914.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese: Vol 19-20)",
+        "node": {
+          "id": 369556,
+          "name": {
+            "full": "Camila Cysneiros"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Portuguese: vol 19)",
+        "node": {
+          "id": 401323,
+          "name": {
+            "full": "Vinicius Azevedo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 10138,
+          "name": {
+            "full": "Thorfinn Karlsefni"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10138-zOPrka0ddZOR.png"
+          },
+          "description": "__Birthyear:__ 996\n__Height:__ 100 cm (6-7 years old), 153 cm (16-18 years old), 155 cm (19 years old)\n\nThorfinn is a courageous young man armed with two twin blades he inherited from his deceased [father](https://anilist.co/character/13021). He's traveling with [Askeladd](https://anilist.co/character/13020), who is the leader of a ruthless group of mercenaries who take jobs from whoever they think can offer them a reasonable reward. Besides, Askeladd is the man who killed Thorfinn's father, Thors, and the only reason Thorfinn is traveling with Askeladd is so he can defeat him in a duel and win back his father's pride. Thorfinn only wants to win his father's pride with a fair duel. Askeladd only agrees to these duels when Thorfinn completes a certain task (like bringing him the head of the opposing armies general on the battlefield).  He does not fight for the love of battle, but is still prone to losing his composure when in combat. This hotheadedness often costs him battles against more experienced opponents."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 13020,
+          "name": {
+            "full": "Askeladd"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13020-ZdiYlNmpRUNS.png"
+          },
+          "description": "Askeladd is the commander of a small but powerful Viking band, which owed its success to Askeladd's exceptional intelligence. Ten years before the main Vinland Saga storyline, Askeladd accepted a contract to assassinate [Thors](https://anilist.co/character/13021), father of [Thorfinn](https://anilist.co/character/10138). During the Viking invasion and war in England, he manipulated Thorfinn's desire for revenge against him as a way of keeping the gifted young fighter in his service. Askeladd is one of the most skilled fighters in the series, and is particularly adept at predicting his opponents' moves in combat. Askeladd shares the name of Askeladden, a Norwegian folk character known for his cleverness.\n\n~!He is half-Danish and half-Welsh, being the son of a Welsh princess captured by a Viking raider. He believes in the legend of Avalon, which inspired him to support Prince [Canute](https://anilist.co/character/17438)'s bid for kingship of the Danes and ultimately sacrifices himself assassinating King [Sweyn](https://anilist.co/character/27957) in order to install Canute as the Danish King and to ensure the safety of Wales from Denmark.!~\n\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 13021,
+          "name": {
+            "full": "Thors Snorresson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13021-XJAVDHwMWek2.png"
+          },
+          "description": "__Height:__ 180 cm (5'11\")\n\nThors is the father of [Thorfinn](https://anilist.co/character/10138), a Jomsviking general whose phenomenal combat prowess earns him the epithet &quot;The Troll of Jom&quot;. Thors grows weary of battle after the birth of his children, fakes his own death, and retires to become a pacifist farmer.\n\nThors is largely considered the greatest fighter to appear in the series, having defeated the likes of Askeladd and [Thorkell](https://anilist.co/character/17440) in single combat. Such was his strength that Floki was unwilling to engage him directly, even with an entire squadron of Jomsviking warriors. Unlike his son, Thors has no explicit or implied historical basis."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 17438,
+          "name": {
+            "full": "Canute Svenson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17438-NwyOSMxycmck.png"
+          },
+          "description": "__Birthyear:__ 996\n__Height:__ 170 cm\n\nCanute is the prince of the Danes. He is initially portrayed as timid and womanly, with a bishounen appearance and inability to function without his retainer [Ragnar](https://anilist.co/character/82533). These traits, along with his strong Christianity, earn him the mockery of the Vikings with whom he works. ~!After Ragnar's death, however, he has a sharp reversal of personality, becomes strong and kingly, and develops an ambition to create utopia on earth before God's return. Towards this end, he plots to overthrow his father [Sweyn Forkbeard](https://anilist.co/character/27957) and take the crown of the Danes. Canute is based on the historical King Canute the Great, the most prominent Danish ruler of England.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 17440,
+          "name": {
+            "full": "Thorkell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b17440-XvYe5JY862ZT.png"
+          },
+          "description": "__Height:__ 230 cm (7'7\")\n\nThorkell is a Jomsviking general and brother of the Jomsviking Chief. A giant man who loves combat, Thorkell defected from the Danish army to become a mercenary for the English, believing that fighting his fellow Vikings will give him a better challenge. This same love of war leads him to support Prince [Canute](https://anilist.co/character/17438)'s bid for kingship of the Danes. Before [Thors](https://anilist.co/character/13021)' defection he works with and highly respects the man, and bears a fondness for his son [Thorfinn](https://anilist.co/character/10138) in the main plot. He duels twice with Thorfinn and dominates each time, though he loses two fingers in the first duel and an eye in the second. In battle, Thorkell typically wields a pair of axes as his primary weapons, but his greatest asset is probably his vast physical strength. During a skirmish with [Askeladd](https://anilist.co/character/13020)'s band, he hurled a spear with such force that it skewered three men at once, despite having been thrown from several hundred feet away. Thorkell's character is based on Thorkell the Tall, a historical Jomsviking lord who is a mentor to Canute in the Flateyjarbók.   \n\n~!Joined Canute as his servant after seeing him change in front of Askeladd and Thorfinn.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 19485,
+          "name": {
+            "full": "Bjorn"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19485-GqL2A0NKp3Tf.png"
+          },
+          "description": "Bjorn is [Askeladd](https://anilist.co/character/13020)'s second in command, a burly man who fights for the love of combat. He is a berserker, able to enter powerful rages through the consumption of certain mushrooms."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 19486,
+          "name": {
+            "full": "Leif Erikson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b19486-XRzBNqoLb5Le.png"
+          },
+          "description": "__Birthyear:__ 965\n__Height:__ 152 cm (4'11\")\n\n~!An explorer who joins [Thorfinn](https://anilist.co/character/10138) in his quest to find paradise.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 20704,
+          "name": {
+            "full": "Willibald"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20704-N5pntGOae3F4.jpg"
+          },
+          "description": "A 23-year-old Friar who travels with and mentors Prince [Canute](https://anilist.co/character/17438). He enjoys alcohol and is searching for true love."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 27876,
+          "name": {
+            "full": "Ylva"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b27876-Oji0y5oi88oc.jpg"
+          },
+          "description": "She is [Thorfinn](https://anilist.co/character/10138)'s older sister. After Thorfinn has set on a journey to avenge his father, [Thors](https://anilist.co/character/13021), she takes care of household and [her mother](https://anilist.co/character/141589)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 27957,
+          "name": {
+            "full": "Sweyn"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b27957-1eAJeuybBavR.png"
+          },
+          "description": "Danish king who managed to conquer almost the entirety of England and Wales, all the while keeping control of his more northern kingdoms. Father of [Canute](https://anilist.co/character/17438). ~!After being provoked by Sweyn, [Askeladd](https://anilist.co/character/13020) executes the king by cutting off his head with a sword.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 28030,
+          "name": {
+            "full": "Einar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b28030-APYJLr7FvqtM.jpg"
+          },
+          "description": "__Height:__ 184 cm\n\nEinar is a man from Northern England that was sold into slavery. He ends up in Denmark, where he meets [Thorfinn](https://anilist.co/character/10138). Together with him, Einar is working his way out of slavery by harvesting the land his master has lent to him and Thorfinn.\n~!After [Arnheid's](https://anilist.co/character/75590) death, he and Thorfinn agree to create a country of peace in Vinland!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 75590,
+          "name": {
+            "full": "Arnheid"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b75590-grddrcysIfPx.jpg"
+          },
+          "description": "__Height:__ 155cm\n\nOne of Ketil's slaves, serving as his personal maid and concubine. Arnheid is kind, hard-working, honest, and tries her best to get through her slave life without trouble."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 79913,
+          "name": {
+            "full": "Hebi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b79913-FKEmQ3dutqp3.jpg"
+          },
+          "description": "__Height:__ 172 cm\n__Occupation:__ Leader of the Guests\n\nA warrior employed by Ketil as head of his farm's guards. He is an extremely formidable warrior, with Thorfinn attesting that Snake is faster than anyone he has ever fought. ~!Snake was formerly a warrior of Miklagard (the Old Norse name of Constantinople).!~\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 82533,
+          "name": {
+            "full": "Ragnar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b82533-EN57FGoTIHn3.png"
+          },
+          "description": "He is the main adviser for Prince [Canute](https://anilist.co/character/17438). Ragnar is bald apart from very long, black, curly hair on the sides of his head. He has very thick black eyebrows that lie close to his deepset eyes. His wrinkles are also very deep, especially in his cheeks, just above his thick beard.\n\n(Source: Vinland Saga Wiki)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 82535,
+          "name": {
+            "full": "Thorgil"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b82535-xwMqaJpEQQ4n.jpg"
+          },
+          "description": "__Height:__ 176 cm\n\nEldest son of [Ketil](https://anilist.co/character/223346) and brother of [Olmar](https://anilist.co/character/224512). Much like [Thorkell](https://anilist.co/character/17440) he loves a good fight and has no qualms killing anybody who gets in his way. Served as a Thegn under Canute."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 82537,
+          "name": {
+            "full": "Floki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b82537-8WGHoXQcaKNI.jpg"
+          },
+          "description": "A Jomsviking commander whom contracted [Askeladd](https://anilist.co/character/13020) to assassinate [Thors](https://anilist.co/character/13021), Floki's former comrade.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 89269,
+          "name": {
+            "full": "Hild"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b89269-X04rdrY6AcMa.jpg"
+          },
+          "description": "An engineering genius from a young age. ~!Hild seeks revenge against Thorfinn after the death of her father.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 89270,
+          "name": {
+            "full": "Gudrid"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b89270-c4b2dZsLUP8v.jpg"
+          },
+          "description": "A strange woman, given the times, she wishes to be a sailing adventurer, so she stabs her husband, and flees as he is attempting to consummate their marriage. Thorfinn allows her to join them, and they set off together, attempting to outpace her spouse.\n\n~!She later marries Thorfinn.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 140356,
+          "name": {
+            "full": "Halfdan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140356-GtF803Q3VytA.png"
+          },
+          "description": "Halfdan is a wealthy and powerful landowner and moneylender known for his ruthlessness, earning the nickname \"Iron Chain\" for his skilled use of one as a weapon and symbol of his philosophy of chaining others."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 140357,
+          "name": {
+            "full": "Ari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b140357-4RwRiP5fFFhl.png"
+          },
+          "description": "__Height:__ 170 cm\n\nAri is from [Thorfinn](https://anilist.co/character/10138/Thorfinn-Karlsefni)’s village in Iceland.~!He is the husband of [Ylva](https://anilist.co/character/27876) and the father of their four children.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 141589,
+          "name": {
+            "full": "Helga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141589-z9PsqosVAEpr.jpg"
+          },
+          "description": "She is the mother of [Thorfinn](https://anilist.co/character/10138) and [Ylva](https://anilist.co/character/27876), and the wife of [Thors](https://anilist.co/character/13021). ~!She's the daughter of the Jomsviking Chief.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 141590,
+          "name": {
+            "full": "Asgeir"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141590-2XC1g81PDAnu.png"
+          },
+          "description": "__Height:__ 170cm\n\n[Thorkell](https://anilist.co/character/17440)'s first mate. Asgeir is one of the few characters Thorkell outwardly respects, meeting him at eye-level in conversation, listening to his advice, and putting him in charge of strategies and planning. Asgeir is often shown yelling at Thorkell and becoming easily worried and even panicked when Thorkell is in danger."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 141591,
+          "name": {
+            "full": "Torgrim"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141591-N9phXav8yAv5.png"
+          },
+          "description": "He is [Atli](https://anilist.co/character/141592)'s older brother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 141592,
+          "name": {
+            "full": "Atli"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141592-mCB6PhQSb0z0.png"
+          },
+          "description": "He is [Torgrim](https://anilist.co/character/141591)'s younger brother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 141593,
+          "name": {
+            "full": "Mimi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b141593-Yvmnhb2uGwRA.png"
+          },
+          "description": "A member of [Askeladd](https://anilist.co/character/13020)'s band whose remarkable hearing allows him estimate distance and marching speed of enemy troops just by pressing his ear to the ground. He needs complete silence to work, and snow dampens sound enough to severely limit this ability."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 101348,
+          "title": {
+            "romaji": "VINLAND SAGA"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 52527,
+          "title": {
+            "romaji": "Ganso Ylva-chan"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 136430,
+          "title": {
+            "romaji": "VINLAND SAGA SEASON 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 162262,
+          "title": {
+            "romaji": "Animalland Saga"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 162267,
+          "title": {
+            "romaji": "Animalland Saga season 2"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 34307,
+          "title": {
+            "romaji": "Sayonara ga Chikai no de"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 125307,
+          "title": {
+            "romaji": "Assassin's Creed: Valhalla x Vinland Saga"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30002,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 1593
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 46765,
+            "title": {
+              "romaji": "Kingdom"
+            }
+          },
+          "rating": 355
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30583,
+            "title": {
+              "romaji": "CLAYMORE"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30656,
+            "title": {
+              "romaji": "Vagabond"
+            }
+          },
+          "rating": 795
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 55855,
+            "title": {
+              "romaji": "Gunka no Baltzar"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 32924,
+            "title": {
+              "romaji": "Historie"
+            }
+          },
+          "rating": 42
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86559,
+            "title": {
+              "romaji": "Golden Kamuy"
+            }
+          },
+          "rating": 211
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30481,
+            "title": {
+              "romaji": "Planetes"
+            }
+          },
+          "rating": 43
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 53390,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 55
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34307,
+            "title": {
+              "romaji": "Sayonara ga Chikai no de"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30658,
+            "title": {
+              "romaji": "Mugen no Juunin"
+            }
+          },
+          "rating": 26
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 38070,
+            "title": {
+              "romaji": "Sengoku Youko"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 59799,
+            "title": {
+              "romaji": "Ad Astra: Scipio to Hannibal"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 55515,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken: JoJolion"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 81233,
+            "title": {
+              "romaji": "Arslan Senki"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97830,
+            "title": {
+              "romaji": "Fumetsu no Anata e"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31706,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run"
+            }
+          },
+          "rating": 91
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31605,
+            "title": {
+              "romaji": "Shoukoku no Altair"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 112824,
+            "title": {
+              "romaji": "Hakurai no Kishi"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87170,
+            "title": {
+              "romaji": "Fire Punch"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30013,
+            "title": {
+              "romaji": "ONE PIECE"
+            }
+          },
+          "rating": 34
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 41514,
+            "title": {
+              "romaji": "Otoyomegatari"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30861,
+            "title": {
+              "romaji": "Togari"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 135129,
+            "title": {
+              "romaji": "Vagabond: Saigo no Manga-ten"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 44086,
+            "title": {
+              "romaji": "Nomi no Ou"
+            }
+          },
+          "rating": 1
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Pocket Magazine",
+      "url": "https://pocket.shonenmagazine.com/episode/10834108156664007671",
+      "id": 18840
+    },
+    {
+      "site": "Kodansha USA",
+      "url": "https://kodansha.us/series/vinland-saga/",
+      "id": 29632
+    },
+    {
+      "site": "INKR",
+      "url": "https://comics.inkr.com/title/2107-vinland-saga?ref=creator_details_ik-creator-405",
+      "id": 72986
+    },
+    {
+      "site": "MangaPlaza",
+      "url": "https://mangaplaza.com/title/0303001779/",
+      "id": 72987
+    },
+    {
+      "site": "Official Site",
+      "url": "https://afternoon.kodansha.co.jp/c/vinlandsaga/",
+      "id": 75382
+    },
+    {
+      "site": "Comic Days",
+      "url": "https://comic-days.com/episode/13932016480029466292",
+      "id": 75383
+    },
+    {
+      "site": "Coolmic",
+      "url": "https://coolmic.me/titles/623",
+      "id": 75384
+    },
+    {
+      "site": "K MANGA",
+      "url": "https://kmanga.kodansha.com/title/10215/episode/323180",
+      "id": 80594
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.tongli.com.tw/BooksList.aspx?Page=1&B=KD138",
+      "id": 82758
+    },
+    {
+      "site": "Naver Series",
+      "url": "https://series.naver.com/comic/detail.series?productNo=5849261",
+      "id": 137168
+    },
+    {
+      "site": "Piccoma",
+      "url": "https://piccoma.com/web/product/4617?etype=episode",
+      "id": 142391
+    },
+    {
+      "site": "Omoi",
+      "url": "https://www.omoi.com/series/vinland-saga",
+      "id": 142392
+    },
+    {
+      "site": "Carlsen Manga!",
+      "url": "https://www.carlsen.de/reihe/vinland-saga",
+      "id": 158450
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.kodansha.co.jp/titles/1000000195",
+      "id": 161959
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784654104
+}

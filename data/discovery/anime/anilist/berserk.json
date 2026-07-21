@@ -1,0 +1,1298 @@
+{
+  "id": 21560,
+  "idMal": 32379,
+  "title": {
+    "romaji": "Berserk",
+    "english": "Berserk (2016)",
+    "native": "ベルセルク"
+  },
+  "description": "Spurred by the flame raging in his heart, the Black Swordsman Guts continues his seemingly endless quest for revenge. Standing in his path are heinous outlaws, delusional evil spirits, and a devout child of god. Even as it chips away at his life, Guts continues to fight his enemies, who wield repulsive and inhumane power, with nary but his body and sword—his strength as a human. What lies at the end of his travels? The answer is shrouded in the \"night.\" Strain your eyes and stare into the dark! \n<br><br>\n(Source: Crunchyroll)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SUMMER",
+  "seasonYear": 2016,
+  "episodes": 12,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Supernatural"
+  ],
+  "tags": [
+    {
+      "name": "Full CGI",
+      "rank": 97,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "CGI",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Torture",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Swordplay",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Medieval",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rape",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Disability",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Reincarnation",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Gods",
+      "rank": 73,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Religion",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Sadism",
+      "rank": 65,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Nudity",
+      "rank": 65,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ghost",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fugitive",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Elf",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Skeleton",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Military",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Goblin",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Chibi",
+      "rank": 10,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 56,
+  "meanScore": 56,
+  "popularity": 75179,
+  "favourites": 1062,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21560-6iifjdssfebJ.jpg",
+    "color": "#e4a15d"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21560-YHMcjOm7YkbG.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Millepensee",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "LIDENFILMS",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "GEMBA",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Koei",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Ultra Super Pictures",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Docomo Anime Store",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Mainichi Broadcasting System",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "WOWOW",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Hakusensha",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "NBCUniversal Entertainment Japan",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "Supervisor",
+        "node": {
+          "id": 96868,
+          "name": {
+            "full": "Kentarou Miura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96868-R5aBOYlTExZR.jpg"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 96868,
+          "name": {
+            "full": "Kentarou Miura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96868-R5aBOYlTExZR.jpg"
+          }
+        }
+      },
+      {
+        "role": "Series Composition",
+        "node": {
+          "id": 99169,
+          "name": {
+            "full": "Makoto Fukami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/99169-eJ1PYYDb8zlm.jpg"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 1-5, 7, 8, 11, 12)",
+        "node": {
+          "id": 99169,
+          "name": {
+            "full": "Makoto Fukami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/99169-eJ1PYYDb8zlm.jpg"
+          }
+        }
+      },
+      {
+        "role": "Music",
+        "node": {
+          "id": 100147,
+          "name": {
+            "full": "Shirou Sagisu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100147-JKc7Wxo7C58o.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 1-3, 5-12)",
+        "node": {
+          "id": 100652,
+          "name": {
+            "full": "Shin Itagaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100652-RRre8aSZhdF6.png"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 100652,
+          "name": {
+            "full": "Shin Itagaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100652-RRre8aSZhdF6.png"
+          }
+        }
+      },
+      {
+        "role": "Insert Song Composition (\"Hai yo\")",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Composition (ED3)",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Arrangement (ED3)",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Insert Song Performance (\"Hai yo\")",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (ED3)",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Insert Song Arrangement (\"Hai yo\")",
+        "node": {
+          "id": 100750,
+          "name": {
+            "full": "Susumu Hirasawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100750-9SE7NIZv6UmH.jpg"
+          }
+        }
+      },
+      {
+        "role": "Sound Director",
+        "node": {
+          "id": 101016,
+          "name": {
+            "full": "Yoshikazu Iwanami"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101016-H7RaX55ooWr0.png"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer",
+        "node": {
+          "id": 101385,
+          "name": {
+            "full": "Eiichi Kamagata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/6385.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 2, 11)",
+        "node": {
+          "id": 101757,
+          "name": {
+            "full": "Kazuya Ichikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101757-uZJ8jRFHMD8p.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant Director",
+        "node": {
+          "id": 101757,
+          "name": {
+            "full": "Kazuya Ichikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101757-uZJ8jRFHMD8p.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing",
+        "node": {
+          "id": 107384,
+          "name": {
+            "full": "Yuri Tamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Producer",
+        "node": {
+          "id": 107606,
+          "name": {
+            "full": "Hiroaki Takeuchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/12606.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (ED1)",
+        "node": {
+          "id": 109637,
+          "name": {
+            "full": "yanaginagi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n109637-ZNM3LkbZ0leD.png"
+          }
+        }
+      },
+      {
+        "role": "Sound Effects",
+        "node": {
+          "id": 111053,
+          "name": {
+            "full": "Yasumasa Koyama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n111053-JqHbuORNk3e5.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ep 4)",
+        "node": {
+          "id": 118442,
+          "name": {
+            "full": "Kenichi Kawamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118442-o1LwDJCrrZMM.jpg"
+          }
+        }
+      },
+      {
+        "role": "Character Design",
+        "node": {
+          "id": 120045,
+          "name": {
+            "full": "Hisashi Abe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120045-6EC0lrERPXKq.png"
+          }
+        }
+      },
+      {
+        "role": "Main Animator",
+        "node": {
+          "id": 120045,
+          "name": {
+            "full": "Hisashi Abe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120045-6EC0lrERPXKq.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP)",
+        "node": {
+          "id": 126805,
+          "name": {
+            "full": "9mm Parabellum Bullet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n126805-FRPtR3HrL3eY.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 108553,
+            "name": {
+              "full": "Hiroaki Iwanaga"
+            }
+          }
+        ],
+        "node": {
+          "id": 422,
+          "name": {
+            "full": "Guts"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b422-XTaiTuvRohsV.png"
+          },
+          "description": "Guts is the protagonist of Berserk. He is a tall, muscular man that swings a huge sword called the Dragon Slayer, he has a prosthetic left forearm that has a magnetic grip that also conceals a cannon. Renowned as the \"Black Swordsman\", he is a former mercenary and branded wanderer who travels the world in a constant internal struggle between pursuing his own ends and protecting those dear to him."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 108551,
+            "name": {
+              "full": "Toa Yukinari"
+            }
+          }
+        ],
+        "node": {
+          "id": 423,
+          "name": {
+            "full": "Casca"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b423-AmVFCaJJOBsc.png"
+          },
+          "description": "Casca was the only female soldier in the original Band of the Hawk and is behind only to [Guts](https://anilist.co/character/422/Guts) and [Griffith](https://anilist.co/character/424/Griffith) in swordsmanship. Her ambivalent relationship to both of them makes her moody and capricious. Casca joins the Band of the Hawk after Griffith saves her from a sexual assault by a nobleman. \n\n~!After Griffith is imprisoned, she becomes the leader of the Band of the Hawk and, along with Guts, leads the mission to rescue Griffith.!~\n\n~!Upon arriving in Elfheim, Schierke and Farnese take it upon themselves to dive into Casca's mind and restore her mental state. They manage to get the old Casca back but at a price of her still not being able to see Guts, without reliving the Eclipse!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95079,
+            "name": {
+              "full": "Takahiro Sakurai"
+            }
+          }
+        ],
+        "node": {
+          "id": 424,
+          "name": {
+            "full": "Griffith"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b424-Jfrsf8I7zBps.png"
+          },
+          "description": "Griffith was the founder and leader of the mercenary unit known as the Band of the Hawk, named for his helmet which was forged in the shape of a Hawk's head. \n\nExtraordinarily charismatic, intelligent, and handsome, his skill with his sabre and tactics gives him and his band the reputation of invincibility, making him the favored choice of the Midland King, who was locked in a century long war with the Empire of Chuder. Believing that he is destined for greater things than the average man, Griffith is willing to sacrifice everything for the dream of his own kingdom and only values others so far as they are useful to him. The one exception seems to be [Guts](https://anilist.co/character/422/Guts) and [Casca](https://anilist.co/character/423/Casca), both of whom he confides to in private moments. The source of his ambition is a Behelit given to him by a fortune teller she claimed was \"The Egg of the King,\" which could lead an average person to becoming King himself. \n\n~! Griffith eventually used the Behelit during the Eclipse, and sacrificed nearly the entire Band of the Hawk to become Femto, the fifth member of the God Hand !~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 101634,
+            "name": {
+              "full": "Minako Kotobuki"
+            }
+          }
+        ],
+        "node": {
+          "id": 598,
+          "name": {
+            "full": "Rickert"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b598-2r2X1nQmr3qP.jpg"
+          },
+          "description": "Rickert was the youngest in the Band of the Hawk, being merely a child. \n\n~!Now, he is one of the few surviving members of the original Band of the Hawk. After the Eclipse (which he wasn't present at), he lived with Godo, the smith who created Guts' Dragon Slayer, and became his smith apprentice. After Godo's death he takes care of Erica.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 600,
+          "name": {
+            "full": "Zodd"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b600-nLLiWsK0GcVI.png"
+          },
+          "description": "Also known as Nosferatu Zodd, or Zodd the Immortal, an apostle who has lived for three centuries fighting countless battles in search of worthy opponents. Zodd has the ability to transform from his human-like form into a more menacing creature, resembling that of a minotaur with the face and tail of a tiger along with a pair of bat-like wings that he can retract and grow at will. Zodd first encountered and defeated Guts and Griffith during a castle raid, ultimately deciding to spare them upon realizing Griffith's crimson behelit and Guts' inevitable fate. Zodd has had a long standing rivalry with Skull Knight, along with Guts as he increasingly became a more capable opponent.   ~!Zodd eventually found the \"Ultimate Strong One\" in Griffith, instantly being defeated by the Hawk of Light within a dream and costing him his left horn. Afterwards, his search for his ultimate opponent was over, he swore his servitude to Griffith in the new Band of the Hawk. He serves the new Band in many of the same roles that Guts served in the old one, including being Griffith's right hand man, most trusted confidant, and strongest warrior. Zodd's ability to fly made possible both Griffith's rescue of Charlotte and Guts' attack on Ganishka at Vritannis. As both a reminder of his defeat and to make the fact he is a replacement of Guts in this new band of Hawk very clear, his left horn has never regrown like Guts' missing right eye. His reason for joining the band of Hawk is much like Guts' also mainly because he was defeated by Griffith.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102288,
+            "name": {
+              "full": "Kazuyuki Okitsu"
+            }
+          }
+        ],
+        "node": {
+          "id": 5059,
+          "name": {
+            "full": "Serpico"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5059-wWVkoasyfJNk.png"
+          },
+          "description": "Serpico is Farnese's companion and unbeknownst to her, her paternal half-brother. During his time with the Holy See, Serpico was Herald for the Holy Iron Chain Knights.   When aggressive, Serpico belies his meek appearance and is comparable to a fox due to his shrewd observation and speed with a rapier.   Despite Farnese's childhood abuse and her forcing him to burn his own mother at the stake, he cares deeply for his half-sister. Serpico was her servant since she found him beaten on a snowy street over a decade ago.   Serpico's relationship with Guts has forever been plagued with animosity, due in large part to the dangers that inevitably surround Guts and anyone he takes into his Band. After a duel with Guts in the underground pillars of Vritannis, Guts spared his life. Their bond rekindled, and Serpico has since learned to trust Guts to protect Farnese when he can not.   Serpico uses two items blessed by the wind spirit Sylph in order to battle with tolerance alongside Guts: a rapier that can generate razor sharp gusts of wind; and a cloak that constantly generates a swirling vortex around its wearer which can deflect projectiles, assist in jumping, and slow falls from great heights."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95579,
+            "name": {
+              "full": "Kaoru Mizuhara"
+            }
+          }
+        ],
+        "node": {
+          "id": 5060,
+          "name": {
+            "full": "Puck"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b5060-PWn2hc2nBy9J.jpg"
+          },
+          "description": "A wind spirit from Elfhelm, a utopia on the island Skellig in the Western Sea. Elves in Berserk can only be seen by the open-minded; the devoutly religious cannot see Puck at all, though he can play with their face unbeknownst to them.\n\nPuck can secrete a powder from his wings to quickly heal wounds and can emit a bright flash to blind enemies. On occasion, he also resorts to his \"Bloody Needle\" attack, tossing a spiny object resembling a seed pod at someone. It deals no injury, but is painful enough to prompt most victims to cry out. Puck was the first to join [Guts](https://anilist.co/character/422/Guts)'s journey, and is starting to show a strange attachment to the Behelit Guts took upon his battle with the Count.\n\nPuck often serves as comic relief along with [Isidro](https://anilist.co/character/7859/Isidro). The two are frequently drawn in an exaggerated manner. He is very angry when he ever is mixed up with a Pixie or Fairy quick to state the difference. He also seems to have a brother-sister relationship with the newest comic relief character the female elf [Evarella](https://anilist.co/character/7866/Evarella)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 104224,
+            "name": {
+              "full": "Takashi Inagaki"
+            }
+          }
+        ],
+        "node": {
+          "id": 6848,
+          "name": {
+            "full": "Godot"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6848-dRqp8RccRLZN.png"
+          },
+          "description": "The blacksmith who makes and repairs Guts' sword."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102263,
+            "name": {
+              "full": "Youko Hikasa"
+            }
+          }
+        ],
+        "node": {
+          "id": 7857,
+          "name": {
+            "full": "Farnese de Vandimion"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7857-W7WpcGlw2aeH.png"
+          },
+          "description": "Farnese is a noblewoman who led the Holy See's ceremonial guard, the Holy Iron Chain Knights. Since this position has been traditionally held by a woman, Farnese was appointed during her stay at the convent she was sent to by her father, Federico Vandimion.   A bit of a pyromaniac (and possibly a pyrophiliac), Farnese's habit of maniacally burning things she didn't like, along with her lack of empathy due to her poor upbringing provoked her to hunt down and burn supposed witches and pagans at the stake. This fueled a secret sadistic pleasure that she constantly tried to deny.   She and Serpico left their Holy See positions after her faith was shattered during the devastation of Albion and the events surrounding Griffith's reincarnation. She then chose to follow Guts in hopes of learning more about the world and has changed into a more sympathetic human being. Since then, Farnese has begun to study witchcraft under Schierke's tutelage. Farnese also seems to have developed a crush on Guts which becomes evident in chapter 287 and 288 of the manga.  Farnese is primarily Casca's care taker and thus rarely involves herself in battles. She and Casca both received enchanted chainmail shirts made of silver as well as a silver short sword for protection against creatures from the astral plane. During Ganishka's raid on Vritanis, she also received a trio of snake-like homonculi created by Schierke from thorn vines which Farnese remote controls with a vine ring."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95356,
+            "name": {
+              "full": "Hiro Shimono"
+            }
+          }
+        ],
+        "node": {
+          "id": 7859,
+          "name": {
+            "full": "Isidro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7859-ThWoSQUjRlKU.png"
+          },
+          "description": "A runaway brat turned thief, Isidro dreams of becoming a great swordsman, which made him tag along with Guts. Despite his lack of strength and skill, he utilizes his small size and agility to his advantage, along with various tricks and tools. He has a great ego and plans to become the very best; he initially planned to \"observe\" Guts and steal his \"techniques\" to surpass him. But he slowly starts to realize the inconceivable difference in strength between him and Guts, but that there may even be ways for him to become a formidable warrior...  His most important role however, is probably to serve as a comic relief along with Puck."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95061,
+            "name": {
+              "full": "Chiwa Saitou"
+            }
+          }
+        ],
+        "node": {
+          "id": 7864,
+          "name": {
+            "full": "Schierke"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7864-GYAwPktajKmt.png"
+          },
+          "description": "Schierke is a young witch-in-training, a disciple of the witch Flora. She is accompanied by an elf, Evarella. She aided Guts's group with a troll infestation in the nearby village Enoch, where she showed how powerful magic can be in Berserk.   After a series of events, Schierke was forced to leave her home and Flora behind forever when they faced an attack Griffith ordered. Schierke, having lived a sheltered life, doesn't like the Human world or the Holy See's religion, but she finds life outside bearable due to her companions.   Her magic skills and knowledge of the world are impressive for a child her age. One of her most used and handiest spells is the ability to hypnotize or temporarily desensitize others. But due to her youth, she tends to exhibit dangerous overzealousness. Her ability to sense \"Od\" (life force or spirit energy) means she can sense the power, intent, and alignment of all creatures and artifacts.  As she sees Isidro as an incompetent monkey, there is some friction between the two, which frequently lends itself to comic situations. Though she initially couldn't stand Guts, Schierke has developed a slight infatuation with him and both now share a father-daughter relationship. When Sonia gave her an offer to join the Band of the Hawk, Schierke thought of Guts before declining. Their journey together constantly brings them into even deeper understanding."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95513,
+            "name": {
+              "full": "Yuuichi Nakamura"
+            }
+          }
+        ],
+        "node": {
+          "id": 7879,
+          "name": {
+            "full": "Silat"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7879-nleONLu3YqUL.png"
+          },
+          "description": "The Prince of the exiled Bākiraka Clan, Silat serves Emperor Ganishka, hoping to restore the honor of his exiled clan. While only a human, Silat is still a powerful fighter and employs agility and acrobatic skills as well as various exotic weapons. However, after witnessing the Emperor's cruel and demonic nature, he seems to ponder his allegiance."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95146,
+            "name": {
+              "full": "Akio Ootsuka"
+            }
+          }
+        ],
+        "node": {
+          "id": 7881,
+          "name": {
+            "full": "The Skull Knight"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7881-I6JM88ItFsnS.png"
+          },
+          "description": "The Skull Knight is one of the most mysterious and prolific characters introduced in Berserk, a towering warrior dressed in full armor whose ornaments, especially his helmet, are shaped as parts of a human skeleton, hence his moniker, who rides a massive, ghostly black horse. Though ominous and macabre, he is an enemy of the Godhand and its acolytes, hunting down Apostles and devouring their Behelits; especially bitter is his rivalry with Zodd the Immortal, whom he was often showed to overwhelm with ease.   He wields a powerful sword that, when stuck down his throat, becomes a terrible, Behelit-coated blade capable of slashing rifts through reality itself, thus allowing the Skull Knight to move freely around the world or even between different dimensions.   This enigmatic knight saved Guts in more than one occasion, notably during the infamous Eclipse which saw Griffith become a member of the Hand of God or when Slan almost slaughtered him, though he never explained why, simply declaring that the Struggler (the way he calls Guts) has to keep following his fate. He was the wearer of the Berserker's Armor, and knew the witch Flora. During the duel between Griffith and Ganishka he suddenly appeared out of thin air through a dimensional rift, trying to land a fatal blow on the Hawk, only to see it diverted on the writhing body of the Kushan Emperor.\n\n~!It is heavily speculated that, during his life as a mortal, the Skull Knight was in fact Gaiseric, the warlord that unified the Midland and became its first Emperor, notorious for his helmet whose shape was that of a human skull and whose ambitions 'prompted God to send four Angels' (most likely the four members of the Hand of God) to punish him.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95025,
+            "name": {
+              "full": "Hiroki Yasumoto"
+            }
+          }
+        ],
+        "node": {
+          "id": 7882,
+          "name": {
+            "full": "Azan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7882-pTZRwQA6onyf.png"
+          },
+          "description": "Once a member of the Holy Iron Chain Knights, Azan is a chivalrous and religious knight, but eventually left the Holy Knights and became a wandering Knight. After ending up on the same ship as Guts and company, he have even helped Isidro in his training."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95099,
+            "name": {
+              "full": "Miyuki Sawashiro"
+            }
+          }
+        ],
+        "node": {
+          "id": 26394,
+          "name": {
+            "full": "Luca"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b26394-jH9uzZ3ViryM.jpg"
+          },
+          "description": "Luca is the leader of a band of prostitutes at Albion. Red-haired and fiercely loyal to her charges, she is romantically linked to the Holy Iron Chain Knight Jerome. When Jerome gave her a necklace of pearls, she divided them evenly among her girls, believing that they could only survive the hysteria of the heretic hunts by eliminating any cause for jealousy.   Luca took in the wayward Casca, calling the mute former Hawk commander Elaine. She covered Casca's face in bandages, pretending that Casca had contracted syphilis.    ~!When the cowardly prostitute Nina visited the nearby goat worshiping cult, and she threatened to turn Luca over to the worshipers, Luca smacked and then spanked the blond haired girl, causing her to submit. When Pepe, one of her prostitutes, was accused of heresy, Luca came to her defense. Luca and Pepe were saved from arrest by a timely appearance by Guts. When Guts discovered that Luca had seen Casca, Luca attempted to reunite him with Casca, but she could not since Nina had taken the mute girl to the cult. When Casca and Nina were taken to Mozgus, Luca bribed a guard to allow her to enter the monastery. While Guts was looking for Casca, Luca released Nina from her imprisonment. After Isidro challenged Mozgus to release Casca, one of the priest's torturers attacked, causing Luca to fall. Nina grabbed Luca and tried to hold her, but Luca let go. Luca was spared injury because she was caught by the Skull Knight. She then met the Egg of the Perfect World, who explained his purpose to her. When Albion was being overrun by monsters, Luca hid Nina in a barrel and herself in as well. As a result, Luca and Nina survived the carnage.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [],
+        "node": {
+          "id": 29388,
+          "name": {
+            "full": "Flora"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b29388-QmxbfQlqCXMx.jpg"
+          },
+          "description": "Flora is Schierke&#039;s mistress, who taught her in the arts of magic and Od (spirit energy, life force, etc). In addition to being a powerful witch of indeterminate age, she is an old friend of the Skull Knight, whom she sees as &quot;still having a human heart.&quot; This would imply that Flora knew the Skull Knight before he took on his current ghoulish form.     Prior to her living in the woods outside Enoch village, she wandered the land, helping people with her magic until the Holy See&#039;s influence drove her into seclusion.    Flora helped Guts&#039; company, at the request of the Skull Knight, by putting magical seals on Guts&#039; and Casca&#039;s brands, stopping evil spirits from being attracted to them. She also provided them with much needed magical equipments in their fight with the trolls. Flora told Schierke that Guts is the man with whom her destiny is bound, though Schierke did not believe at first.     ~!She dies willingly in a fire when Griffith sends apostles to hunt down any witches powerful enough to oppose him, but not before securing an escape route for Schierke and Guts&#039; companions to flee the destruction of her home.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95113,
+            "name": {
+              "full": "Rikiya Koyama"
+            }
+          }
+        ],
+        "node": {
+          "id": 32488,
+          "name": {
+            "full": "Mozgus"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32488-hvSdwbROg4qc.jpg"
+          },
+          "description": "Mozgus is one of the chief Inquisitors of the Holy See, traveling the world with his group of torturers, sent to root out a violent cult of heretics in the city of St. Albion. He&#039;s the main antagonist in the Tower of Conviction, hindering with his excessive religious zeal Guts&#039; efforts in saving Casca. His symbol are four torture wheels, embodying his willingness to use torture as a way to cleanse people from evil.  \n\n"
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 95357,
+            "name": {
+              "full": "Unshou Ishizuka"
+            }
+          }
+        ],
+        "node": {
+          "id": 36309,
+          "name": {
+            "full": "Narrator"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+          },
+          "description": "This character page is set to represent and list all narrators, which haven't been given a visual representation of themselves in their respective work. \n\nPlease add other narrator characters, which were given a visual representation of themselves, separately from this narrator page."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 106659,
+            "name": {
+              "full": "Natsumi Takamori"
+            }
+          }
+        ],
+        "node": {
+          "id": 55205,
+          "name": {
+            "full": "Nina"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b55205-sdqY1n1LSyqZ.jpg"
+          },
+          "description": "A young, reckless prostitute. Nina is a member of Luca's group of travelling prostitutes. During her time at Albion, she dated Joachim, a young refugee. At one time she was a member of a heretic cult group, who held orgies in a cave, worshipping the Goddess of Fire. During her ordeal in the cave, Nina contracted a disease similar to tuberculosis.  Soon after the Tower of Conviction was destroyed, she apologised to Luca for all the trouble she had caused, but soon left afterwards with Joachim, who survived the fall from the cliffs."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 101996,
+            "name": {
+              "full": "Ayana Taketatsu"
+            }
+          }
+        ],
+        "node": {
+          "id": 73441,
+          "name": {
+            "full": "Erica"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b73441-wRNZJLhF4tCB.png"
+          },
+          "description": "Adopted daughter of Godo. She was in a wagon being chased by trolls when the Band of the Hawk and Irvine saved her."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95183,
+            "name": {
+              "full": "Daisuke Hirakawa"
+            }
+          }
+        ],
+        "node": {
+          "id": 250403,
+          "name": {
+            "full": "Jerome"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95045,
+            "name": {
+              "full": "Kouji Ishii"
+            }
+          }
+        ],
+        "node": {
+          "id": 250404,
+          "name": {
+            "full": "Tapasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg"
+          },
+          "description": null
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30002,
+          "title": {
+            "romaji": "Berserk"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 97643,
+          "title": {
+            "romaji": "Berserk 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 12115,
+          "title": {
+            "romaji": "Berserk: Ougon Jidai-hen III - Kourin"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 155011,
+          "title": {
+            "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101348,
+            "title": {
+              "romaji": "VINLAND SAGA"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101165,
+            "title": {
+              "romaji": "Goblin Slayer"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20605,
+            "title": {
+              "romaji": "Tokyo Ghoul"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5355,
+            "title": {
+              "romaji": "Sengoku BASARA"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110446,
+            "title": {
+              "romaji": "Gibiate"
+            }
+          },
+          "rating": 49
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5041,
+            "title": {
+              "romaji": "Guin Saga"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102351,
+            "title": {
+              "romaji": "Tokyo Ghoul:re 2"
+            }
+          },
+          "rating": 35
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108356,
+            "title": {
+              "romaji": "Dragon’s Dogma"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100408,
+            "title": {
+              "romaji": "Souten no Ken: REGENESIS"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 106503,
+            "title": {
+              "romaji": "EX-ARM"
+            }
+          },
+          "rating": 144
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101347,
+            "title": {
+              "romaji": "Dororo"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 132071,
+            "title": {
+              "romaji": "Tesla Note"
+            }
+          },
+          "rating": 26
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 109820,
+            "title": {
+              "romaji": "Sabiiro no Armor: Reimei"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 12031,
+            "title": {
+              "romaji": "Kingdom"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 131118,
+            "title": {
+              "romaji": "Powerful Pro Yakyuu: Powerful Koukou-hen"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 153845,
+            "title": {
+              "romaji": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 146472,
+            "title": {
+              "romaji": "FLCL: Grunge"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 7257,
+            "title": {
+              "romaji": "Shijin no Shougai"
+            }
+          },
+          "rating": 0
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 153800,
+            "title": {
+              "romaji": "One Punch Man 3"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 187062,
+            "title": {
+              "romaji": "Hikuidori"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 167152,
+            "title": {
+              "romaji": "Yuusha Kei ni Shosu: Choubatsu Yuusha 9004-tai Keimu Kiroku"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": null,
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 169228,
+            "title": {
+              "romaji": "Hokuto no Ken: FIST OF THE NORTH STAR"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113813,
+            "title": {
+              "romaji": "Kanojo, Okarishimasu"
+            }
+          },
+          "rating": 0
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "http://berserk-anime.com/",
+      "id": 2554
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/berserk_anime",
+      "id": 2555
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "http://www.crunchyroll.com/berserk",
+      "id": 3160
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/80146743",
+      "id": 25338
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784655556
+}
