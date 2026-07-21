@@ -4,3 +4,5 @@ psycopg2-binary>=2.9,<2.10
 python-dotenv>=1.0,<1.1
 alembic>=1.13,<1.14
 rapidfuzz>=3.9,<4.0
+jupyter>=1.0,<2.0
+notebook>=7.0,<8.0
