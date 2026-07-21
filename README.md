@@ -14,7 +14,12 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Register Jupyter kernel (so the notebook uses the venv's Python)
+python -m ipykernel install --user --name mbuddy --display-name "MBuddy (venv)"
 ```
+
+> Once the kernel is registered, open any notebook and select **Kernel → Change Kernel → MBuddy (venv)**.
 
 ## Ingestion Pipeline
 
