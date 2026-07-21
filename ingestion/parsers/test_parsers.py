@@ -11,6 +11,16 @@ from ingestion.parsers.parse_mal import parse as parse_mal
 
 
 DISCOVERY_DIR = Path("data/discovery")
+FULL_DIR = Path("data/full")
+
+
+def _resolve_path(relative: Path) -> Path | None:
+    """Check full/ first, then discovery/ fallback."""
+    for base in (FULL_DIR, DISCOVERY_DIR):
+        candidate = base / relative
+        if candidate.exists():
+            return candidate
+    return None
 
 
 def load_json(path: Path) -> dict | None:
@@ -20,11 +30,15 @@ def load_json(path: Path) -> dict | None:
         return json.load(f)
 
 
+def _source_path(slug: str, medium: str, source: str) -> Path | None:
+    return _resolve_path(Path(medium) / source / f"{slug}.json")
+
+
 def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
     results: dict[str, dict | str] = {}
 
-    anilist_path = DISCOVERY_DIR / medium / "anilist" / f"{slug}.json"
-    raw = load_json(anilist_path)
+    anilist_path = _source_path(slug, medium, "anilist")
+    raw = load_json(anilist_path) if anilist_path else None
     if raw:
         try:
             results["anilist"] = parse_anilist(raw)
@@ -34,8 +48,8 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
         results["anilist"] = "NOT_FOUND"
 
     if medium == "manga":
-        mu_path = DISCOVERY_DIR / medium / "mangaupdates" / f"{slug}.json"
-        raw = load_json(mu_path)
+        mu_path = _source_path(slug, medium, "mangaupdates")
+        raw = load_json(mu_path) if mu_path else None
         if raw:
             try:
                 results["mangaupdates"] = parse_mangaupdates(raw)
@@ -44,8 +58,8 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
         else:
             results["mangaupdates"] = "NOT_FOUND"
 
-    kitsu_path = DISCOVERY_DIR / medium / "kitsu" / f"{slug}.json"
-    raw = load_json(kitsu_path)
+    kitsu_path = _source_path(slug, medium, "kitsu")
+    raw = load_json(kitsu_path) if kitsu_path else None
     if raw:
         try:
             results["kitsu"] = parse_kitsu(raw)
@@ -54,8 +68,8 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
     else:
         results["kitsu"] = "NOT_FOUND"
 
-    mal_path = DISCOVERY_DIR / medium / "mal" / f"{slug}.json"
-    raw = load_json(mal_path)
+    mal_path = _source_path(slug, medium, "mal")
+    raw = load_json(mal_path) if mal_path else None
     if raw:
         try:
             results["mal"] = parse_mal(raw)
@@ -165,7 +179,7 @@ def main():
         print(f"  {src}: {count}/{len(results)}")
 
     print("\n=== Manami Coverage (anime entries only) ===")
-    manami_path = Path("data/discovery/anime/manami/anime-offline-database.json")
+    manami_path = Path("data/full/anime/manami/anime-offline-database.json")
     if manami_path.exists():
         import json
         with open(manami_path) as f:
