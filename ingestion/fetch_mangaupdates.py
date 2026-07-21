@@ -1,3 +1,5 @@
+from rapidfuzz.fuzz import token_set_ratio
+
 from ingestion.base import SourceFetcher, logger
 
 MU_API = "https://api.mangaupdates.com/v1"
@@ -44,36 +46,68 @@ class MangaUpdatesFetcher(SourceFetcher):
     async def afetch_by_id(self, series_id: int | str) -> dict | None:
         return await self._arequest("GET", f"{MU_API}/series/{series_id}")
 
+    def _best_match(self, title: str, results: list[dict]) -> dict | None:
+        best_score = 0
+        best_record = None
+        for r in results:
+            candidate = r.get("title", "")
+            score = token_set_ratio(title.lower(), candidate.lower())
+            if score > best_score:
+                best_score = score
+                best_record = r
+        if best_record is None:
+            self._last_error = f"No MangaUpdates results for '{title}'"
+            return None
+        if best_score >= 90:
+            logger.info(f"  MU fuzzy match '{title}' -> '{best_record.get('title')}' (score={best_score})")
+            return best_record
+        if best_score >= 80:
+            logger.warning(
+                f"  MU low-confidence match '{title}' -> "
+                f"'{best_record.get('title')}' (score={best_score})"
+            )
+            return best_record
+        self._last_error = (
+            f"No match above 80 for '{title}' "
+            f"(best='{best_record.get('title')}' score={best_score})"
+        )
+        logger.error(self._last_error)
+        return None
+
     def fetch(self, slug: str, title: str) -> dict | None:
         results = self.search(title)
         if not results:
-            logger.info(f"No MangaUpdates results for '{title}' ({slug})")
+            self._last_error = f"No MangaUpdates results for '{title}' ({slug})"
+            logger.info(self._last_error)
             return None
-        best = results[0]
+        best = self._best_match(title, results)
+        if best is None:
+            return None
         series_id = best.get("series_id")
-        title_match = best.get("title", "")
-        logger.info(f"  Found '{title_match}' (series_id={series_id}) for '{title}' ({slug})")
         if series_id:
             detail = self.fetch_by_id(series_id)
             if detail:
                 self.save_raw(slug, detail)
                 return detail
-            logger.warning(f"  Failed to fetch details for {slug} (series_id={series_id})")
+            self._last_error = f"Failed to fetch details for {slug} (series_id={series_id})"
+            logger.warning(self._last_error)
         return None
 
     async def afetch(self, slug: str, title: str) -> dict | None:
         results = await self.asearch(title)
         if not results:
-            logger.info(f"No MangaUpdates results for '{title}' ({slug})")
+            self._last_error = f"No MangaUpdates results for '{title}' ({slug})"
+            logger.info(self._last_error)
             return None
-        best = results[0]
+        best = self._best_match(title, results)
+        if best is None:
+            return None
         series_id = best.get("series_id")
-        title_match = best.get("title", "")
-        logger.info(f"  Found '{title_match}' (series_id={series_id}) for '{title}' ({slug})")
         if series_id:
             detail = await self.afetch_by_id(series_id)
             if detail:
                 self.save_raw(slug, detail)
                 return detail
-            logger.warning(f"  Failed to fetch details for {slug} (series_id={series_id})")
+            self._last_error = f"Failed to fetch details for {slug} (series_id={series_id})"
+            logger.warning(self._last_error)
         return None
