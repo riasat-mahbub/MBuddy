@@ -30,6 +30,7 @@
 | 026 | [Tag fusion / confidence-weighted merge logic](026-tag-fusion-confidence-weighted-merge-logic.md) | OPEN | ingestion,tag-first,phase-0.5 |
 | 027 | [Kitsu mediaRelationships → cross-medium bridge](027-kitsu-mediarelationships-cross-medium-bridge.md) | OPEN | kitsu,entity-resolution,cross-medium,phase-0.5 |
 | 028 | [Enrichment→tag normalization pipeline](028-enrichment-tag-normalization-pipeline.md) | OPEN | enrichment,tag-first,phase-0.5,llm |
-| 029 | [Ingestion pipeline revamp](029-ingestion-pipeline-revamp.md) | OPEN | ingestion,refactor |
+| 029 | [Ingestion pipeline revamp](029-ingestion-pipeline-revamp.md) | CLOSED | ingestion,refactor |
+| 030 | [Fetch pipeline: checkpointing, resume, notebook, stopgaps](030-fetch-pipeline-checkpointing-resume-notebook-stopgaps.md) | OPEN | checkpointing,resume,logging,notebook,mangaupdates |
 
-**OPEN:** 24  **CLOSED:** 5  **Total:** 29
+**OPEN:** 24  **CLOSED:** 6  **Total:** 30
