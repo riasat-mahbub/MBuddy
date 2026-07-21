@@ -23,8 +23,7 @@ def load_json(path: Path) -> dict | None:
 def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
     results: dict[str, dict | str] = {}
 
-    # AniList
-    anilist_path = DISCOVERY_DIR / "anilist" / f"{slug}_{medium}.json"
+    anilist_path = DISCOVERY_DIR / medium / "anilist" / f"{slug}.json"
     raw = load_json(anilist_path)
     if raw:
         try:
@@ -34,9 +33,8 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
     else:
         results["anilist"] = "NOT_FOUND"
 
-    # MangaUpdates (manga only)
     if medium == "manga":
-        mu_path = DISCOVERY_DIR / "mangaupdates" / f"{slug}.json"
+        mu_path = DISCOVERY_DIR / medium / "mangaupdates" / f"{slug}.json"
         raw = load_json(mu_path)
         if raw:
             try:
@@ -46,8 +44,7 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
         else:
             results["mangaupdates"] = "NOT_FOUND"
 
-    # Kitsu
-    kitsu_path = DISCOVERY_DIR / "kitsu" / f"{slug}_{medium}.json"
+    kitsu_path = DISCOVERY_DIR / medium / "kitsu" / f"{slug}.json"
     raw = load_json(kitsu_path)
     if raw:
         try:
@@ -57,8 +54,7 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
     else:
         results["kitsu"] = "NOT_FOUND"
 
-    # MAL
-    mal_path = DISCOVERY_DIR / "mal" / f"{slug}_{medium}.json"
+    mal_path = DISCOVERY_DIR / medium / "mal" / f"{slug}.json"
     raw = load_json(mal_path)
     if raw:
         try:
@@ -143,14 +139,13 @@ def main():
         parsed = run_parsers(slug, medium)
         results[key] = parsed
 
-    # Print success/failure matrix
     print("\n=== Parser Success/Failure Matrix ===\n")
     sources = ["anilist", "mangaupdates", "kitsu", "mal"]
     header = f"{'Entry':<30}"
     for s in sources:
         header += f" {s:<14}"
     print(header)
-    print("-" * (30 + 15 * len(sources)))  # approximate
+    print("-" * (30 + 15 * len(sources)))
     successes = {s: 0 for s in sources}
     for key, parsed in sorted(results.items()):
         row = f"{key:<30}"
@@ -169,7 +164,24 @@ def main():
     for src, count in successes.items():
         print(f"  {src}: {count}/{len(results)}")
 
-    # Print detailed field comparison
+    print("\n=== Manami Coverage (anime entries only) ===")
+    manami_path = Path("data/discovery/anime/manami/anime-offline-database.json")
+    if manami_path.exists():
+        import json
+        with open(manami_path) as f:
+            raw = json.load(f)
+        manami_data = raw.get("data", [])
+        mal_ids_in_manami = set()
+        for entry in manami_data:
+            for url in entry.get("sources", []):
+                if "myanimelist.net/anime/" in url:
+                    mal_ids_in_manami.add(url.split("/")[-1])
+        anime_entries = [e for e in SEED_ENTRIES if e.medium == "anime" and e.mal_id]
+        found = sum(1 for e in anime_entries if str(e.mal_id) in mal_ids_in_manami)
+        print(f"  Manami coverage: {found}/{len(anime_entries)} anime entries matched by MAL ID")
+    else:
+        print("  Manami data not found — run `python -m ingestion.dataset_seed manami` first")
+
     print_field_matrix(results)
 
 

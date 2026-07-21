@@ -17,22 +17,31 @@ MBuddy/
 │   └── schemas/         # Shared schema definitions
 ├── ingestion/           # Data ingestion & ETL pipeline
 │   ├── parsers/         # Source-specific raw→canonical transformers
-│   ├── base.py          # Shared fetcher base class (rate limiting, retries)
-│   ├── fetch_*.py       # Source-specific fetchers (anilist, jikan, mangaupdates, manami)
-│   ├── fetch_seed_data.py  # Phase 0 orchestration
-│   └── seed_entries.py  # 10 canonical test entries with known IDs
-├── sqlalchemy/          # SQLAlchemy models (source of truth for schema)
-│   ├── models/
-│   │   ├── manga.py     # manga.* tables
-│   │   ├── anime.py     # anime.* tables (future)
-│   │   └── shared.py    # shared.genre, shared.tag
-│   └── __init__.py
-├── alembic/             # Database migrations
-├── data/discovery/      # Phase 0 raw JSON samples (git-tracked)
-│   ├── anilist/         # 20 files (10 anime + 10 manga)
-│   ├── jikan/           # 5 anime files (manga 504s)
-│   ├── mangaupdates/    # 10 files
-│   └── manami/          # 41k entry mapping DB
+│   │   ├── parse_anilist.py / parse_kitsu.py / parse_mal.py
+│   │   ├── parse_mangaupdates.py / parse_manami.py
+│   │   └── test_parsers.py
+│   ├── base.py          # SourceFetcher base: sync/async, rate limiting,
+│   │                      # context managers, medium-based IO paths
+│   ├── fetch_*.py       # Per-source fetchers split by medium:
+│   │                      # AniListAnimeFetcher / AniListMangaFetcher
+│   │                      # KitsuAnimeFetcher / KitsuMangaFetcher (sub-fetch methods + batch helpers + full_fetch)
+│   │                      # MALAnimeFetcher / MALMangaFetcher (requires client_id)
+│   │                      # MangaUpdatesFetcher (manga-only)
+│   │                      # ManamiFetcher (anime-only single file, not SourceFetcher-based)
+│   ├── build_dataset.py # Bulk orchestration: async batch fetching, idempotent skip, CLI
+│   ├── dataset_seed.py  # CLI entry points: seed per-source per-medium, or seed_all
+│   └── seed_entries.py  # SeedEntry dataclass + SEED_ENTRIES list (40 entries)
+├── data/discovery/      # Raw JSON samples organized by medium then source
+│   ├── anime/
+│   │   ├── anilist/     # frieren.json, attack-on-titan.json, ...
+│   │   ├── kitsu/       # frieren.json, attack-on-titan.json, ...
+│   │   ├── mal/         # frieren.json, attack-on-titan.json, ...
+│   │   └── manami/      # anime-offline-database.json (single file)
+│   └── manga/
+│       ├── anilist/     # frieren.json, attack-on-titan.json, ...
+│       ├── kitsu/       # frieren.json, attack-on-titan.json, ...
+│       ├── mal/         # frieren.json, attack-on-titan.json, ...
+│       └── mangaupdates/# frieren.json, attack-on-titan.json, ...
 ├── docs/                # Generated docs
 │   └── field_mapping_matrix.md
 ├── tracker/             # Project tracker (bugs/features/issues)
@@ -49,9 +58,20 @@ MBuddy/
 make up              # Start PostgreSQL + pgvector (docker-compose)
 make down            # Stop services
 make migrate         # Run alembic migrations
-make seed            # Run Phase 0 seed data fetch
-make parse           # Run parsers against seed data
 make api             # Start FastAPI dev server (uvicorn)
+
+# Ingestion
+python -m ingestion.dataset_seed anilist --medium manga          # Seed AniList manga
+python -m ingestion.dataset_seed kitsu --medium anime            # Seed Kitsu anime
+python -m ingestion.dataset_seed mal --medium manga --client-id KEY  # Seed MAL manga
+python -m ingestion.dataset_seed mangaupdates                    # Seed MangaUpdates
+python -m ingestion.dataset_seed manami                          # Download manami
+python -m ingestion.dataset_seed all --client-id KEY             # Seed all sources
+python -m ingestion.build_dataset --medium anime --sources anilist,kitsu,mal
+python -m ingestion.build_dataset --medium manga --sources anilist,kitsu,mal,mangaupdates
+python -m ingestion.parsers.test_parsers                         # Test all parsers
+python scripts/generate_report.py                                # Generate cross-source report
+python scripts/resolve_v2.py                                     # Resolve entry cross-IDs
 
 # Database
 alembic revision --autogenerate -m "msg"   # Create migration
@@ -144,14 +164,15 @@ shared.*          # shared.genre, shared.tag (referenced by both)
 ### Base Fetcher (`ingestion/base.py`)
 - Rate limiting: token bucket per source
 - Retries: 5 attempts, exponential backoff, handles 429/504
-- Raw JSON saved to `data/discovery/{source}/{slug}_{medium}.json`
-- Idempotent upserts via `ON CONFLICT (provider, provider_id)`
+- Raw JSON saved to `data/discovery/{medium}/{source}/{slug}.json`
+- Sync (`_request`) + async (`_arequest`) variants with AsyncClient
+- Context manager support (`__enter__`/`__exit__`, `__aenter__`/`__aexit__`)
 
 ### Parser Contract (`ingestion/parsers/*.py`)
 Each parser: `raw_dict → canonical_dict` with these keys:
 ```python
 {
-    "source": "anilist|jikan|mangaupdates|manami|kitsu|mal",
+    "source": "anilist|mangaupdates|manami|kitsu|mal",
     "source_id": str,
     "media_type": "anime|manga",
     "titles": {"en": ..., "ja": ..., "romaji": ..., "synonyms": [...]},
@@ -213,11 +234,12 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 
 **Current Phase**: Phase 0 (Expanded Discovery) — **COMPLETED**. Moves to Phase 1 (Manga Foundation) next.
 
-### Phase 0 — Completed Deliverables
-- 6 fetchers: AniList, Jikan (anime fallback), MangaUpdates, manami-project, Kitsu, MAL API v2
-- 6 parsers: AniList, Jikan, MangaUpdates, manami, Kitsu, MAL API v2
-- 20 seed entries × 6 sources = 120 raw JSON files saved to `data/discovery/`
-- Field mapping matrix v2 with all 6 sources
+### Current Structure
+- 5 fetchers split by medium: AniList (anime/manga), Kitsu (anime/manga), MAL API v2 (anime/manga), MangaUpdates (manga), manami-project (anime)
+- 5 parsers with medium-specific logic: AniList, Kitsu, MAL, MangaUpdates, manami
+- Fetchers organized by medium: `data/discovery/anime/{source}/` and `data/discovery/manga/{source}/`
+- Seed entries saved without medium suffix in filename (medium is encoded by parent directory)
+- Field mapping matrix v2 with all sources
 - Entity resolution strategy validated with Kitsu `/mappings` + MAL API v2 `id` cross-refs
 
 ---
@@ -227,8 +249,8 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 | File | Purpose |
 |------|---------|
 | `docs/field_mapping_matrix.md` | Source→canonical field mapping |
-| `ingestion/seed_entries.py` | 10 canonical test entries with correct IDs |
+| `ingestion/seed_entries.py` | 40 seed entries with cross-referenced IDs |
 | `ingestion/parsers/test_parsers.py` | Runs all parsers, prints comparison matrix |
-| `sqlalchemy/models/manga.py` | Manga schema (source of truth) |
+| `db/models/manga.py` | Manga schema (source of truth) |
 | `tracker/issues/006-adr-enrichment-quality-metrics.md` | Open ADR: how to measure enrichment quality |
 | `tracker/issues/007-adr-mangaupdates-fuzzy-matching-threshold.md` | Open ADR: MU match thresholds |

@@ -1,39 +1,35 @@
 import logging
 import sys
-sys.path.insert(0, '/home/riasat/Projects/MBuddy')
+from pathlib import Path
 
-from ingestion.fetch_anilist import AniListFetcher
-from ingestion.fetch_kitsu import KitsuFetcher
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from ingestion.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
+from ingestion.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("resolve_v2")
 
-anilist = AniListFetcher()
-kitsu = KitsuFetcher()
+anilist_anime = AniListAnimeFetcher()
+anilist_manga = AniListMangaFetcher()
+kitsu_anime = KitsuAnimeFetcher()
+kitsu_manga = KitsuMangaFetcher()
 
-# Entries needing correction or activation
-# Format: (name, slug, medium, expected_title_check)
 targets = [
-    # Fix 3: 6 wrong entries — re-resolve via title search
     ("Planetes", "planetes", "manga"),
     ("Girls' Last Tour", "girls-last-tour", "manga"),
     ("Dorohedoro", "dorohedoro", "anime"),
     ("Dorohedoro", "dorohedoro", "manga"),
     ("Homunculus", "homunculus", "manga"),
     ("The Climber", "the-climber", "manga"),
-
-    # Fix 5: 3 anime-only entries — activate
     ("Sora yori mo Tooi Basho", "sora-yori", "anime"),
     ("Samurai Champloo", "samurai-champloo", "anime"),
     ("The Tatami Galaxy", "tatami-galaxy", "anime"),
-
-    # Fix 4: 3 obscure entries — add
     ("Yokohama Kaidashi Kikou", "yokohama-kaidashi-kikou", "manga"),
     ("Kuuchuu Buranko", "kuuchuu-buranko", "anime"),
     ("Emma", "emma", "manga"),
 ]
 
-# GraphQL title search query
 TITLE_QUERY = """
 query ($search: String, $type: MediaType) {
   Media(search: $search, type: $type) {
@@ -49,11 +45,12 @@ print("=" * 90)
 
 for name, slug, medium in targets:
     mt = medium.upper()
+    al_fetcher = anilist_anime if medium == "anime" else anilist_manga
+    k_fetcher = kitsu_anime if medium == "anime" else kitsu_manga
 
-    # AniList title search
-    data = anilist._request("POST", "https://graphql.anilist.co", json={
+    data = al_fetcher._request("POST", "https://graphql.anilist.co", json={
         "query": TITLE_QUERY,
-        "variables": {"search": name, "type": mt}
+        "variables": {"search": name, "type": mt},
     })
     anilist_id = None
     mal_id = None
@@ -66,16 +63,15 @@ for name, slug, medium in targets:
         english = (media.get("title") or {}).get("english", "")
         title_match = romaji or english or ""
     else:
-        # Try alternate name
         alt_names = {
             "Sora yori mo Tooi Basho": "Sora yori mo Tooi Basho",
             "Kuuchuu Buranko": "Kuuchuu Buranko",
         }
         alt = alt_names.get(name, name)
         if alt != name:
-            data = anilist._request("POST", "https://graphql.anilist.co", json={
+            data = al_fetcher._request("POST", "https://graphql.anilist.co", json={
                 "query": TITLE_QUERY,
-                "variables": {"search": alt, "type": mt}
+                "variables": {"search": alt, "type": mt},
             })
             if data and data.get("data", {}).get("Media"):
                 media = data["data"]["Media"]
@@ -85,16 +81,15 @@ for name, slug, medium in targets:
                 english = (media.get("title") or {}).get("english", "")
                 title_match = romaji or english or ""
 
-    # Kitsu title search
     kitsu_id = None
-    result = kitsu.search(name, medium)
+    result = k_fetcher.search(name)
     if result and result.get("id"):
         kitsu_id = int(result["id"])
     else:
         if medium == "anime" and name == "Kuuchuu Buranko":
-            result = kitsu.search("Trapeze", medium)
+            result = k_fetcher.search("Trapeze")
         elif medium == "manga" and name == "Yokohama Kaidashi Kikou":
-            result = kitsu.search("Yokohama Shopping Log", medium)
+            result = k_fetcher.search("Yokohama Shopping Log")
         if result and result.get("id"):
             kitsu_id = int(result["id"])
 
