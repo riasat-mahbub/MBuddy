@@ -26,10 +26,12 @@ class SourceFetcher:
         self.data_dir = self.data_root / self.medium / self.name
         self.data_dir.mkdir(parents=True, exist_ok=True)
         self._async = async_mode
+        self._last_error: str | None = None
         if async_mode:
             self.client: httpx.AsyncClient | httpx.Client = httpx.AsyncClient(
                 timeout=30.0, headers=headers or {}
             )
+            self._rate_lock = asyncio.Lock()
         else:
             self.client = httpx.Client(timeout=30.0, headers=headers or {})
         self._request_times: list[float] = []
@@ -48,20 +50,22 @@ class SourceFetcher:
         self._request_times.append(time.time())
 
     async def _arate_limit(self):
-        now = time.time()
-        window = 60.0
-        self._request_times = [t for t in self._request_times if now - t < window]
-        if len(self._request_times) >= self.rate_per_minute:
-            sleep = self._request_times[0] + window - now
-            if sleep > 0:
-                logger.info(f"Rate limit: sleeping {sleep:.1f}s")
-                await asyncio.sleep(sleep)
-        self._request_times.append(time.time())
+        async with self._rate_lock:
+            now = time.time()
+            window = 60.0
+            self._request_times = [t for t in self._request_times if now - t < window]
+            if len(self._request_times) >= self.rate_per_minute:
+                sleep = self._request_times[0] + window - now
+                if sleep > 0:
+                    logger.info(f"Rate limit: sleeping {sleep:.1f}s")
+                    await asyncio.sleep(sleep)
+            self._request_times.append(time.time())
 
     # ── request helpers ────────────────────────────────────────────────
 
     def _request(self, method: str, url: str, **kwargs) -> dict[str, Any] | None:
         self._rate_limit()
+        self._last_error = None
         max_attempts = 5
         for attempt in range(max_attempts):
             try:
@@ -82,6 +86,22 @@ class SourceFetcher:
                     )
                     time.sleep(wait)
                     continue
+                if resp.status_code in (502, 503):
+                    wait = 10 * (attempt + 1)
+                    logger.warning(
+                        f"HTTP {resp.status_code}, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    time.sleep(wait)
+                    continue
+                if resp.status_code == 500:
+                    wait = 5
+                    logger.warning(
+                        f"HTTP 500, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    time.sleep(wait)
+                    continue
                 resp.raise_for_status()
                 return resp.json()
             except httpx.HTTPStatusError as e:
@@ -98,20 +118,41 @@ class SourceFetcher:
                     )
                     time.sleep(wait)
                     continue
+                if status in (502, 503):
+                    wait = 10 * (attempt + 1)
+                    logger.warning(
+                        f"HTTP {status}, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    time.sleep(wait)
+                    continue
+                if status == 500:
+                    wait = 5
+                    logger.warning(
+                        f"HTTP 500, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    time.sleep(wait)
+                    continue
                 if status == 404:
                     body = e.response.text[:500]
+                    self._last_error = f"HTTP 404: {body}"
                     logger.warning(f"HTTP 404 for {url}: {body}")
                     return None
+                self._last_error = f"HTTP {status}: {e}"
                 logger.error(f"HTTP {status} for {url}: {e}")
                 return None
             except httpx.RequestError as e:
+                self._last_error = f"RequestError: {e}"
                 logger.error(f"Request failed for {url}: {e}")
                 time.sleep(5 * (attempt + 1))
+        self._last_error = f"All {max_attempts} retries exhausted"
         logger.error(f"All {max_attempts} retries exhausted for {url}")
         return None
 
     async def _arequest(self, method: str, url: str, **kwargs) -> dict[str, Any] | None:
         await self._arate_limit()
+        self._last_error = None
         max_attempts = 5
         for attempt in range(max_attempts):
             try:
@@ -132,6 +173,22 @@ class SourceFetcher:
                     )
                     await asyncio.sleep(wait)
                     continue
+                if resp.status_code in (502, 503):
+                    wait = 10 * (attempt + 1)
+                    logger.warning(
+                        f"HTTP {resp.status_code}, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    await asyncio.sleep(wait)
+                    continue
+                if resp.status_code == 500:
+                    wait = 5
+                    logger.warning(
+                        f"HTTP 500, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    await asyncio.sleep(wait)
+                    continue
                 resp.raise_for_status()
                 return resp.json()
             except httpx.HTTPStatusError as e:
@@ -148,15 +205,35 @@ class SourceFetcher:
                     )
                     await asyncio.sleep(wait)
                     continue
+                if status in (502, 503):
+                    wait = 10 * (attempt + 1)
+                    logger.warning(
+                        f"HTTP {status}, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    await asyncio.sleep(wait)
+                    continue
+                if status == 500:
+                    wait = 5
+                    logger.warning(
+                        f"HTTP 500, retrying in {wait}s "
+                        f"(attempt {attempt+1}/{max_attempts})"
+                    )
+                    await asyncio.sleep(wait)
+                    continue
                 if status == 404:
                     body = e.response.text[:500]
+                    self._last_error = f"HTTP 404: {body}"
                     logger.warning(f"HTTP 404 for {url}: {body}")
                     return None
+                self._last_error = f"HTTP {status}: {e}"
                 logger.error(f"HTTP {status} for {url}: {e}")
                 return None
             except httpx.RequestError as e:
+                self._last_error = f"RequestError: {e}"
                 logger.error(f"Request failed for {url}: {e}")
                 await asyncio.sleep(5 * (attempt + 1))
+        self._last_error = f"All {max_attempts} retries exhausted"
         logger.error(f"All {max_attempts} retries exhausted for {url}")
         return None
 
