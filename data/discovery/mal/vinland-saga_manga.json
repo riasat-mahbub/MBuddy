@@ -2,8 +2,8 @@
   "id": 642,
   "title": "Vinland Saga",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/manga/2/188925.webp",
-    "large": "https://cdn.myanimelist.net/images/manga/2/188925l.webp"
+    "medium": "https://cdn.myanimelist.net/images/manga/2/188925.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/2/188925l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -23,8 +23,8 @@
   "mean": 9.09,
   "rank": 8,
   "popularity": 16,
-  "num_list_users": 364489,
-  "num_scoring_users": 161533,
+  "num_list_users": 364542,
+  "num_scoring_users": 161554,
   "nsfw": "white",
   "media_type": "manga",
   "status": "finished",
@@ -124,8 +124,8 @@
         "id": 22527,
         "title": "Ganso Ylva-chan",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/36648.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/36648l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/36648.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/36648l.jpg"
         }
       },
       "relation_type": "spin_off",
@@ -138,8 +138,8 @@
         "id": 2,
         "title": "Berserk",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.jpg"
         }
       },
       "num_recommendations": 29
@@ -171,8 +171,8 @@
         "id": 23685,
         "title": "Wolfsmund",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/66147.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/66147l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/66147.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/66147l.webp"
         }
       },
       "num_recommendations": 4
@@ -193,8 +193,8 @@
         "id": 11514,
         "title": "Otoyomegatari",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/188950.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/188950l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/188950.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/188950l.webp"
         }
       },
       "num_recommendations": 3
@@ -204,8 +204,8 @@
         "id": 731,
         "title": "Eden: It's an Endless World!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/63117.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/63117l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/63117.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/63117l.webp"
         }
       },
       "num_recommendations": 2
@@ -237,8 +237,8 @@
         "id": 11701,
         "title": "Shut Hell",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/180153.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/180153l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/180153.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/180153l.jpg"
         }
       },
       "num_recommendations": 2

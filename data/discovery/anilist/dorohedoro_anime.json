@@ -1,0 +1,2078 @@
+{
+  "id": 105228,
+  "idMal": 38668,
+  "title": {
+    "romaji": "Dorohedoro",
+    "english": "Dorohedoro",
+    "native": "ドロヘドロ"
+  },
+  "description": "The story revolves around Kaiman, who does not remember who he was before he was transfigured by a Magic user. This transformation left him with a reptile's head, and a desire to find out the truth about who he really is. Accompanied by Nikaido, his female companion, he tracks down Magic Users in \"The Hole\" and unceremoniously chomps down on their head, hoping to find out who it was that put him in this state. One by one, they witness this \"second man\" inside the head of Kaiman, and after pulling them back out of his mouth he asks them all a question... \"What did the guy inside my head say?\"\n",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "WINTER",
+  "seasonYear": 2020,
+  "episodes": 12,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Fantasy",
+    "Horror",
+    "Mystery"
+  ],
+  "tags": [
+    {
+      "name": "Dystopian",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Monster Boy",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anthropomorphism",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Magic",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "CGI",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Full CGI",
+      "rank": 87,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gore",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Surreal Comedy",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Body Horror",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Curses",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Henshin",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Revenge",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Restaurant",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 69,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Food",
+      "rank": 62,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Body Swapping",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Nudity",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Skeleton",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Class Struggle",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tomboy",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Vore",
+      "rank": 58,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Post-Apocalyptic",
+      "rank": 51,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Zombie",
+      "rank": 48,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gangs",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Drugs",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Baseball",
+      "rank": 37,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Shapeshifting",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 79,
+  "meanScore": 79,
+  "popularity": 186077,
+  "favourites": 8226,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx105228-I4xr84QS9Pvk.jpg",
+    "color": "#6b431a"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/105228-QBAya2q8SP52.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "MAPPA",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Netflix",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Toho",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 98024,
+          "name": {
+            "full": "Q Hayashida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98024-eoyXrkyt29uM.png"
+          }
+        }
+      },
+      {
+        "role": "Series Composition",
+        "node": {
+          "id": 99012,
+          "name": {
+            "full": "Hiroshi Seko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99012-IOasMPctDS6F.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 1-12)",
+        "node": {
+          "id": 99012,
+          "name": {
+            "full": "Hiroshi Seko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99012-IOasMPctDS6F.png"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 100373,
+          "name": {
+            "full": "Shinji Kimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100373-bhOzNVAZztmW.png"
+          }
+        }
+      },
+      {
+        "role": "World Design",
+        "node": {
+          "id": 100373,
+          "name": {
+            "full": "Shinji Kimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100373-bhOzNVAZztmW.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 3)",
+        "node": {
+          "id": 101188,
+          "name": {
+            "full": "Hirofumi Suzuki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101188-pHKGTeDNvlPC.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 3)",
+        "node": {
+          "id": 102136,
+          "name": {
+            "full": "Kou Yoshinari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102136-UJ0xV3z3dgOp.jpg"
+          }
+        }
+      },
+      {
+        "role": "Production",
+        "node": {
+          "id": 103211,
+          "name": {
+            "full": "Masakazu Kubo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103211-PsUILAEMPJTL.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 10)",
+        "node": {
+          "id": 103894,
+          "name": {
+            "full": "Shinji Hashimoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103894-z4hr3AuXZNgb.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 5)",
+        "node": {
+          "id": 104500,
+          "name": {
+            "full": "Kenichi Umemoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Music",
+        "node": {
+          "id": 106037,
+          "name": {
+            "full": "Ryuuta Iida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/11037.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Arrangement (OP, ED1)",
+        "node": {
+          "id": 109497,
+          "name": {
+            "full": "Makoto Miyazaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n109497-jkqmjeZXsLEO.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Composition (OP, ED1)",
+        "node": {
+          "id": 109497,
+          "name": {
+            "full": "Makoto Miyazaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n109497-jkqmjeZXsLEO.png"
+          }
+        }
+      },
+      {
+        "role": "Background Art (eps 1, 2)",
+        "node": {
+          "id": 111457,
+          "name": {
+            "full": "Yuuji Kaneko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n111457-uIBrQSzAppG9.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP, ED1-5, eps 1-12)",
+        "node": {
+          "id": 115016,
+          "name": {
+            "full": "Yuuichirou Hayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n115016-htRke6jznhfn.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP, ED1-5, eps 1, 12)",
+        "node": {
+          "id": 115016,
+          "name": {
+            "full": "Yuuichirou Hayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n115016-htRke6jznhfn.jpg"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 115016,
+          "name": {
+            "full": "Yuuichirou Hayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n115016-htRke6jznhfn.jpg"
+          }
+        }
+      },
+      {
+        "role": "Character Design",
+        "node": {
+          "id": 115568,
+          "name": {
+            "full": "Tomohiro Kishi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n115568-BiqDP55VGRgE.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (ep 4)",
+        "node": {
+          "id": 118904,
+          "name": {
+            "full": "Daisuke Tokudo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118904-yHez6YvhYkt3.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 4)",
+        "node": {
+          "id": 118904,
+          "name": {
+            "full": "Daisuke Tokudo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118904-yHez6YvhYkt3.png"
+          }
+        }
+      },
+      {
+        "role": "Sound Director",
+        "node": {
+          "id": 118972,
+          "name": {
+            "full": "Akiko Fujita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (OP, ep 4)",
+        "node": {
+          "id": 120024,
+          "name": {
+            "full": "Sayaka Koiso"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120024-g5RY265qAjLz.png"
+          }
+        }
+      },
+      {
+        "role": "Chief Animation Director (eps 1, 10, 12)",
+        "node": {
+          "id": 120024,
+          "name": {
+            "full": "Sayaka Koiso"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120024-g5RY265qAjLz.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP, eps 1, 4, 12)",
+        "node": {
+          "id": 120024,
+          "name": {
+            "full": "Sayaka Koiso"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120024-g5RY265qAjLz.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation Assistance (ep 5)",
+        "node": {
+          "id": 120024,
+          "name": {
+            "full": "Sayaka Koiso"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120024-g5RY265qAjLz.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95133,
+            "name": {
+              "full": "Wataru Takagi"
+            }
+          },
+          {
+            "id": 147792,
+            "name": {
+              "full": "Aleks Le"
+            }
+          },
+          {
+            "id": 179919,
+            "name": {
+              "full": "Marcelo Salsicha"
+            }
+          },
+          {
+            "id": 116839,
+            "name": {
+              "full": "Miguel Ángel Ruiz"
+            }
+          },
+          {
+            "id": 140821,
+            "name": {
+              "full": "Martin Bonvicini"
+            }
+          },
+          {
+            "id": 280752,
+            "name": {
+              "full": "Gianluca Cortesi"
+            }
+          },
+          {
+            "id": 218906,
+            "name": {
+              "full": "Jérémie Bedrune"
+            }
+          }
+        ],
+        "node": {
+          "id": 9192,
+          "name": {
+            "full": "Kaiman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9192-Jly0Soaxc6DX.png"
+          },
+          "description": "__Height:__ 216 cm (7'1)\n\nKaiman is a human born in the Hole with an immunity towards magic. He has made it explicitly clear that \"Kaiman\" was not his actual name, but was given to him by [Nikaido](https://anilist.co/character/16057) after he began suffering from amnesia. His lizard head being the result of a Magic User's curse, his main goal is to seek out the one who cursed him in order to change himself back. Because he can't remember who cursed him, due to his amnesia, he instead resorts to clamping his mouth around the head of every magic user he comes across, letting them see the \"little man\" in the back of his head before pulling them back out so he can ask them all the same question: \"What did the guy inside my head say?\"\n\nThroughout most of the series, Kaiman, true to his moniker, takes on the appearance of a lizard-like entity. Though his body is consistently human with a tall and muscular build, his face and head have changed dramatically due to the effects of a Magic User. He most closely resembles a Caiman lizard, (though some think he looks more like an Iguana) his hair being replaced by long, very sharp spikes. It appears that despite having his head chopped off, he can regenerate it in a few days time. He sports small crosses over his eyes and wears gas masks most of the time, though he refrains from wearing them later on in the series.\n\nKaiman usually takes on the personality of someone arrogant and lazy, but deep inside he's rather caring and cares a lot for his best friend, Nikaido. Rude, stubborn and prone to resolve anything with violence, there's a few things in Kaiman's mind and heart, wishing to have his normal head back, eat gyoza and having more money (in that specific order); only caring about subjects related to those three things and showing no regard or concern about anything else. He sees Magic Users as scum, killing them in the spot after interrogating them and showing no remorse for that, he hates them and he even would start a mass slaughter in the middle of their realm to find the one responsible for his head. He has constant nightmares about his creation and death, causing Kaiman to wake up tired, worried, scared and trying to forget them, even if sometimes they have a connection to his past. He has shown to be easily distractible as during both his jobs he finds himself easly distracted by things.\n\n~!Kaiman does eventually get his human face back, along with his lost memories, but the truth about his identity was more than he bargained for. It turns out he was originally a human boy from Hole named Ai Coleman. Ai put himself through surgeries to become an artificial magic user, and his self has since fragmented into several quasi-independent personalities attached to multiple heads, including Aikawa and Kai.  Kaiman actually wore one of Kai's heads for most of his time in Hole, as indicated by the crosses he had around his eyes. He switched to Aikawa's crossless head when he experienced a flashback at the Zagan school of magic. Kaiman was still wearing Aikawa's head during his fight with En when Ebisu's reptilian magic was dispelled, which is why he reverted to the Aikawa personality and not Kai at that time.!~\n"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 124747,
+            "name": {
+              "full": "Reina Kondou"
+            }
+          },
+          {
+            "id": 129416,
+            "name": {
+              "full": "Reba Buhr"
+            }
+          },
+          {
+            "id": 184113,
+            "name": {
+              "full": "Patt Souza"
+            }
+          },
+          {
+            "id": 184118,
+            "name": {
+              "full": "Gabriela Ortiz"
+            }
+          },
+          {
+            "id": 115254,
+            "name": {
+              "full": "Ludovica Bebi"
+            }
+          },
+          {
+            "id": 242612,
+            "name": {
+              "full": "Zina Khakhoulia"
+            }
+          }
+        ],
+        "node": {
+          "id": 16057,
+          "name": {
+            "full": "Nikaido"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16057-eFteZol4cg9t.jpg"
+          },
+          "description": "__Height:__ 169 cm (5'6½)\n\nNikaido is a companion to [Kaiman](https://anilist.co/character/9192), who both hunt Magic Users. She is the owner of a restaurant called the Hungry Bug in the Hole. There she serves primarily gyozas with a few slices of shiso, which Kaiman adores. Nikaido's gyozas are constantly declared as the best in the Hole.\n\n~!As it progresses, it is revealed that Nikaido is also a magic user, and has some ties in the Magic Users' World. When she trains with the ex-devil, [Kawajiri](https://anilist.co/character/40955), she discoveres that her magic is related to Time and that it can only be used a limited amount of times before eventually becoming completely unusable.!~\n\nNikaido has long blond hair, blue eyes, an athletic body build, and a curvy figure (shown mostly after her Devil training). At the beginning of the series, her clothes consisted of dark baggy pants and a black jacket with Chinese design. About midway in the series, she wears a green overalls with combat boots and leather gloves. She has an easy going and friendly attitude, though keeps many of her worries and anxieties to herself. She is confident in her physical abilities and isn't easily frightened."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 100626,
+            "name": {
+              "full": "Yoshimasa Hosoya"
+            }
+          },
+          {
+            "id": 119319,
+            "name": {
+              "full": "Junya Enoki"
+            }
+          },
+          {
+            "id": 129668,
+            "name": {
+              "full": "Sean Chiplock"
+            }
+          },
+          {
+            "id": 177125,
+            "name": {
+              "full": "Francisco Junior"
+            }
+          },
+          {
+            "id": 182237,
+            "name": {
+              "full": "Alfredo Gabriel Basurto"
+            }
+          },
+          {
+            "id": 158618,
+            "name": {
+              "full": "Pedro Alcântara"
+            }
+          },
+          {
+            "id": 112819,
+            "name": {
+              "full": "Pascal Breuer"
+            }
+          },
+          {
+            "id": 278044,
+            "name": {
+              "full": "Sacha Pilara"
+            }
+          },
+          {
+            "id": 249545,
+            "name": {
+              "full": "Anatole de Bodinat"
+            }
+          }
+        ],
+        "node": {
+          "id": 16058,
+          "name": {
+            "full": "Shin"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16058-WGqEK3I9bH7c.jpg"
+          },
+          "description": "__Height:__ 196 cm (6'5)\n\nShin is an elite Magic-User, a cleaner for [En](https://anilist.co/character/16060/En), and the partner and long-time friend of [Noi](https://anilist.co/character/16059/Noi). His magic allows him to cut people up without killing them.\n\nShin is a tall man of muscular build, with short blonde hair, blue eyes, and pale skin. He is often seen in a formal suit while wearing a heart shaped mask backwards. He uses glasses when he isn't wearing his mask. He has stitches running along his arms and hands from his surgery to gain magic powers. He usually uses a hammer to fight, which is his primary weapon of choice besides his magic. Shin has a young looking face without any facial hair, but with a noticeable forehead, which wasn't very obvious at the beginning of the manga, though it became more prominent with the progress in art style. He also had spiky hair, but especially in later chapters his hair is closer to a more realistic or at least shorter hairstyle. As a teenager, Shin used to wear his then very long hair styled in a ponytail. At that time of his life he didn't yet wear glasses, so it can be assumed that with time, Shin's eyesight has gotten progressively worse since then.\n\nDespite his job as En's cleaner, Shin has a very easy-going personality and is rather approachable by all within the En family. He cares deeply for his partner, Noi, and the two share a close bond as a result. Though Shin is seen to be rather modest around Noi, since he is often embarrassed by her displays of affection, he does return it on occasion. He does not kill without reason, though it doesn't seem to detract from his enjoyment of the brutal nature of his job, as he is commonly seen grinning during challenging fights. Between himself and his partner, Shin acts as the more observant of the two, and usually remains calm and collected in order to counteract Noi's impulsiveness. He always eats fast and sleeps with one eye open, this is an old habit from his past life in Hole, which he developed after almost being lynched by people who found out he had Magic User blood in his veins.\n\nShin's magic allows him to slice up anything. He can use this ability to slice up living beings without worrying about the victim bleeding out and dying from organ failure, although their flesh will still rot. If he were to die, any current victim of his magic would immediately suffer the consequences of their wounds. Shin is also capable of projecting his smoke to stop incoming gunfire. His Smoke halting and shattering bullets on impact. Since he was born unable to actually utilize his magic at will, Shin cut off his hands and arms in a self-inflicted surgical procedure in order to find the smoke veins."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95034,
+            "name": {
+              "full": "Yuu Kobayashi"
+            }
+          },
+          {
+            "id": 96650,
+            "name": {
+              "full": "Cherami Leigh"
+            }
+          },
+          {
+            "id": 109483,
+            "name": {
+              "full": "Priscila Franco"
+            }
+          },
+          {
+            "id": 182231,
+            "name": {
+              "full": "Erika Ugalde"
+            }
+          },
+          {
+            "id": 101899,
+            "name": {
+              "full": "Angela Wiederhut"
+            }
+          },
+          {
+            "id": 112719,
+            "name": {
+              "full": "Monica Bertolotti"
+            }
+          },
+          {
+            "id": 167262,
+            "name": {
+              "full": "Catherine Desplaces"
+            }
+          }
+        ],
+        "node": {
+          "id": 16059,
+          "name": {
+            "full": "Noi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16059-mUfErMfV09e5.jpg"
+          },
+          "description": "__Height:__ 209 cm (6'10\")\n\nNoi is an elite Magic-User, and the partner and long-time friend of [Shin](https://anilist.co/character/16058). She works with him as a cleaner for [En](https://anilist.co/character/16060), who is her older cousin.\n\nNoi has pink-white hair and red eyes. She is the fourth tallest character in the series and is very muscular. As a result, other characters are often unsure of her sex at first, until she opens her mouth or takes off her mask. Beneath the mask, she is a beautiful woman with long hair that often looks slightly disheveled. Her ears are pierced multiple times, with five piercings on each ear. Usually, Noi wears a zip-up tracksuit with her name on it in several places, gloves, and sneakers, though she also has other outfits for formal occasions. She wears a blue gimp mask with an exposed \"skeletal\" mouth, looking similar to a cenobite from the Hellraiser movies. The mask appears to have been patched with duct tape on top, similarly to the tracksuit, that seems to have duct tape around both the forearms including wrists and the calves.\n\nNoi is very confident and carefree. So carefree, in fact, that as Shin mentions, later on, she has stopped trying to avoid attacks because she can easily heal herself. Noi enjoys fighting and often competes with her dear senpai to see who can kill the most. Her bold personality can get her into trouble because she doesn't bother to carefully observe her surroundings. The person she shows the greatest affection and respect towards is Shin. She has a large appetite.\n\nNoi's power is healing, which is one of the rarest magic types. Her power is often used in the manga to heal [Ebisu](https://anilist.co/character/16063) or the people that En turns into mushrooms. Thanks to her ability, Noi can heal herself quickly and without physically releasing the smoke. This makes her especially resilient to physical attacks and virtually unkillable.\n\n(Source: Dorohedoro Wiki, edited)"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95262,
+            "name": {
+              "full": "Kenyuu Horiuchi"
+            }
+          },
+          {
+            "id": 100476,
+            "name": {
+              "full": "Keith Silverstein"
+            }
+          },
+          {
+            "id": 106530,
+            "name": {
+              "full": "Alexandre Marconato"
+            }
+          },
+          {
+            "id": 184114,
+            "name": {
+              "full": "Andrés García"
+            }
+          },
+          {
+            "id": 156075,
+            "name": {
+              "full": "Julian Manuel"
+            }
+          },
+          {
+            "id": 280946,
+            "name": {
+              "full": "Stefano Alessandroni"
+            }
+          },
+          {
+            "id": 154153,
+            "name": {
+              "full": "Constantin Pappas"
+            }
+          }
+        ],
+        "node": {
+          "id": 16060,
+          "name": {
+            "full": "En"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16060-d7kczT3iuuWp.png"
+          },
+          "description": "__Height:__ 183 cm (6'0\")\n\nBoss of the En family and is an elite Magic User. He is cousins with Noi and Kikurage's partner. He's also good friends with Chidaruma, who is the most powerful Devil. En controls most of if not all business within the Magic-User realm and is regarded as one of the strongest Magic Users in the world. He's shown to be a man who has a large expansive group of lackeys, and is currently Noi and Shin's boss.\n\nTypically seen in loosely worn formal attire and wears his long, red hair spiked upwards. He has a large forehead and menacing eyes further defined by his lack of eyebrows. His mask consists solely of a mouthpiece resembling something between a gas mask and the mouth of a skull. Beneath the mask, he is revealed to have a thin mustache with a goatee. En is cool and confident in everything he does. He often enjoys quietly drinking tea or tending to his exotic garden of mushrooms. En is very full of himself and his capabilities. The very thought of someone laying a finger on him in a fight, the world's most powerful magic user, can cause him to lose control of his emotions and go berserk, turning everything and everyone caught in the crossfire into mushrooms. Despite being a pretty big narcissist, he has shown that he truly does care about the members of his family. He is especially fond of Kikurage, often worrying about her safety and well being above everyone else. Regardless of what others think or wish, En's desires come first and he'll do anything to get his way, even if that means killing, kidnapping or forcing them to do as he says, forgoing a more diplomatic approach.\n\nEn possesses a powerful transformative type ability that allows the smoke he can exhale from his mouth or fingers to turn whatever it touches into mushrooms. Despite the somewhat silly nature of his magic, by his own admission, most don’t understand the truly terrifying degree to which he has mastered his ability. The various applications of En’s power appear only to be limited by his creativity."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 110477,
+            "name": {
+              "full": "Kengo Takanashi"
+            }
+          },
+          {
+            "id": 95732,
+            "name": {
+              "full": "Bryce Papenbrook"
+            }
+          },
+          {
+            "id": 116463,
+            "name": {
+              "full": "Bruno Marçal"
+            }
+          },
+          {
+            "id": 182451,
+            "name": {
+              "full": "Alfredo Leal"
+            }
+          },
+          {
+            "id": 138058,
+            "name": {
+              "full": "Felix Auer"
+            }
+          },
+          {
+            "id": 138002,
+            "name": {
+              "full": "Alessio Nissolino"
+            }
+          },
+          {
+            "id": 284816,
+            "name": {
+              "full": "Tony Marot"
+            }
+          }
+        ],
+        "node": {
+          "id": 16062,
+          "name": {
+            "full": "Fujita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/16062.jpg"
+          },
+          "description": "Fujita is a magic user residing in the Magic user&rsquo;s domain, working for a company headed by En: a powerful magic user. Fujita isn&rsquo;t a very good magic user at all, himself-- the only times he manages to produce any magical smoke at all are times when he or someone he cares about are in a bit of a bind. For example, when in the Hole (the domain of non-users,) he and a friend of his are stopped by Caiman, a nonuser who is mysteriously unaffected by magic due to his mutations. His friend is killed by Caiman, and in a scurry to get away with his own life he uses his smoke to open a door between the realms-- something that takes a fair bit of skill to do, as remarked by several characters later on.    Wanting to avenge his comrade, Fujita sets out to return to Hole heavily armed but is stopped by a messenger of En, who passes on the message that he&rsquo;s been assigned to find the user who transformed Caiman into a saurian. A bit of research reveals a reptilian transformation specialist-- Ebisu. Fujita recalls passing her while in the Hole with his friend-- and so, goes to find her before Caiman can kill her, too. Fujita&rsquo;s timing is just right, and so he manages to save Ebisu just as she&rsquo;s stuck in the jaws of Caiman, her fingers broken clean off after she attempts to use her smoke on him. Unfortunately, her life comes at the price of her sanity and her face-- En assigns one of the higher-ups, Noi, to heal Ebisu&rsquo;s face and fingers. Although physically in one piece once again, Ebisu is still traumatized by the incident, her personality reverted back to that of a small child and memory obliterated.    Noi and Shin are sent to exterminate Caiman-- Fujita tagging along partially because he wants revenge, partially to watch after Ebisu, of whose memory everyone is waiting on to return."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 119518,
+            "name": {
+              "full": "Miyu Tomita"
+            }
+          },
+          {
+            "id": 95489,
+            "name": {
+              "full": "Cristina Vee"
+            }
+          },
+          {
+            "id": 180509,
+            "name": {
+              "full": "Gaby Milani"
+            }
+          },
+          {
+            "id": 117589,
+            "name": {
+              "full": "Guadalupe Leal"
+            }
+          },
+          {
+            "id": 137970,
+            "name": {
+              "full": "Zina Laus"
+            }
+          },
+          {
+            "id": 238056,
+            "name": {
+              "full": "Veronica Cuscusa"
+            }
+          },
+          {
+            "id": 216175,
+            "name": {
+              "full": "Gwenaëlle Jegou"
+            }
+          }
+        ],
+        "node": {
+          "id": 16063,
+          "name": {
+            "full": "Ebisu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b16063-GIoMZpg8cKd6.jpg"
+          },
+          "description": "Ebisu is a young, androgynous and sullen looking woman who first appears in chapter three, donning a skull shaped mask. She is walking through the Hole, unable to summon a door back to the Magic Users' world due to the barrier between worlds currently in effect. She runs in to [Caiman](https://anilist.co/character/9192/Kaiman) and [Nikaido](https://anilist.co/character/16057/Nikaido), who advance on her in their common fashion. Caiman cuts off Ebisu's fingers to prevent her from using magic, and bites down on her head after removing her mask. Before he can withdraw to ask her his \"question\", a frantic [Fujita](https://anilist.co/character/16062/Fujita) appears from a door behind her and forcefully pulls her out of his clamped down jaws, in to the door. This sudden and jerky movement causes trauma to her face and head, but they both get to safety.   After this incident, Ebisu is shown to be haunted by nightmares - and has become somewhat insane. At [En](https://anilist.co/character/16060/En)'s residence, she is restrained until [Noi](https://anilist.co/character/16059/Noi) can properly heal and restore her fingers and face. Past that point, it is evident her head trauma caused some (supposedly temporary,) brain damage as seen in her suddenly eccentric behavior. She is commonly seen with Fujita in the manga panels, possibly leading to believe that they are 'partners' now.   Her smoke is not seen directly, but records state she is skilled in Reptile transformation. However between panels it shows her having attacked someone with a surplus of power after being fed Black Powder by someone who appeared to have met her before."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 150947,
+            "name": {
+              "full": "SoungDok"
+            }
+          },
+          {
+            "id": 129182,
+            "name": {
+              "full": "Billy Kametz"
+            }
+          },
+          {
+            "id": 109485,
+            "name": {
+              "full": "Thiago Zambrano"
+            }
+          },
+          {
+            "id": 96462,
+            "name": {
+              "full": "Irwin Daayán"
+            }
+          },
+          {
+            "id": 116411,
+            "name": {
+              "full": "Tobias John von Freyend"
+            }
+          },
+          {
+            "id": 234928,
+            "name": {
+              "full": "Federico Bebi"
+            }
+          }
+        ],
+        "node": {
+          "id": 31212,
+          "name": {
+            "full": "Risu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b31212-Y8ZdrqTQ4Od7.png"
+          },
+          "description": "Risu couldn't produce any magic smoke. Believing himself to be one of the many magically-impaired members of sorcerer society, he joined the CrossEyes organization to make a living. ~!Risu later discovered that he actually possessed a very rare magical ability - the power of Curse. Overjoyed, he told his best friend Aikawa the good news. Little did he know that Aikawa was actually the unwilling alter-ego of the CrossEyes Boss.  As soon as the Boss learned of this ability, he murdered Risu and attempted to claim his Curse power, but it would not be so easy. Risu's Curse power activated upon death, releasing an avenging specter that proved too much for even the CrossEyes Boss to handle. Years later, Risu was resurrected and fused with his Curse specter. His Curse power will not let him rest until the one who killed him is dead.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96481,
+            "name": {
+              "full": "Hisao Egawa"
+            }
+          },
+          {
+            "id": 95512,
+            "name": {
+              "full": "Michael Sorich"
+            }
+          },
+          {
+            "id": 175197,
+            "name": {
+              "full": "Glauco Marques"
+            }
+          },
+          {
+            "id": 184116,
+            "name": {
+              "full": "Óscar Rangel"
+            }
+          },
+          {
+            "id": 116891,
+            "name": {
+              "full": "Gerhard Jilka"
+            }
+          },
+          {
+            "id": 245237,
+            "name": {
+              "full": "Fabrizio Russotto"
+            }
+          }
+        ],
+        "node": {
+          "id": 32745,
+          "name": {
+            "full": "Vaux"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/32745.jpg"
+          },
+          "description": "Vaux, more commonly known to everyone in Hole as &quot;Doc&quot;, owns a hospital that treats Magic user victims. His job is morbid and gorey and he doesn&#039;t always manage to save his patients, but without him, many more residents of Hole would die."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [
+          {
+            "id": 289641,
+            "name": {
+              "full": "Cido Tavares"
+            }
+          },
+          {
+            "id": 95133,
+            "name": {
+              "full": "Wataru Takagi"
+            }
+          }
+        ],
+        "node": {
+          "id": 36309,
+          "name": {
+            "full": "Narrator"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+          },
+          "description": "This character page is set to represent and list all narrators, which haven't been given a visual representation of themselves in their respective work. \n\nPlease add other narrator characters, which were given a visual representation of themselves, separately from this narrator page."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95756,
+            "name": {
+              "full": "Anri Katsu"
+            }
+          },
+          {
+            "id": 96547,
+            "name": {
+              "full": "Doug Erholtz"
+            }
+          },
+          {
+            "id": 116197,
+            "name": {
+              "full": "Diego Lima"
+            }
+          },
+          {
+            "id": 182199,
+            "name": {
+              "full": "Alan Fernando Velázquez"
+            }
+          },
+          {
+            "id": 144976,
+            "name": {
+              "full": "Alexander Wohnhaas"
+            }
+          },
+          {
+            "id": 278404,
+            "name": {
+              "full": "Luca Mannocci"
+            }
+          }
+        ],
+        "node": {
+          "id": 40923,
+          "name": {
+            "full": "Chota"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/40923.jpg"
+          },
+          "description": "Chota is an elite Magic-User, one of the \"big brass\" of The En Family, and the most avid fanatic of En. He is completely obsessed with En and ever-hopeful of being his partner. \n\n(Source: Dorohedoro Wiki)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96527,
+            "name": {
+              "full": "Mitsuhiro Ichiki"
+            }
+          },
+          {
+            "id": 127645,
+            "name": {
+              "full": "Griffin Burns"
+            }
+          },
+          {
+            "id": 179914,
+            "name": {
+              "full": "Daniel Figueira"
+            }
+          },
+          {
+            "id": 184117,
+            "name": {
+              "full": "Eduardo Martínez"
+            }
+          },
+          {
+            "id": 130122,
+            "name": {
+              "full": "Felix Mayer"
+            }
+          },
+          {
+            "id": 239572,
+            "name": {
+              "full": "Niccolò Guidi"
+            }
+          }
+        ],
+        "node": {
+          "id": 40926,
+          "name": {
+            "full": "Kasukabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/40926.jpg"
+          },
+          "description": "__Height:__ 155 cm (5'0)\n\nA doctor from the Hole who in the past helped [Shin](https://anilist.co/character/16058/Shin) get to Magic Users world. He has a laboratory where he researches magic users and their magic. He is actually 64 years old and keeps his young appearance thanks to magic smoke he produced.\n\n~!He is married to the Devil and Magic User [Haru](https://anilist.co/character/40984/Haru).!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95936,
+            "name": {
+              "full": "Hozumi Gouda"
+            }
+          },
+          {
+            "id": 95860,
+            "name": {
+              "full": "Todd Haberkorn"
+            }
+          },
+          {
+            "id": 184109,
+            "name": {
+              "full": "Marco Antônio Abreu"
+            }
+          },
+          {
+            "id": 184123,
+            "name": {
+              "full": "Marco Viloria"
+            }
+          },
+          {
+            "id": 134016,
+            "name": {
+              "full": "Leonard Hohm"
+            }
+          },
+          {
+            "id": 183877,
+            "name": {
+              "full": "Massimo Triggiani"
+            }
+          }
+        ],
+        "node": {
+          "id": 40955,
+          "name": {
+            "full": "Asu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40955-e6oMwll0FI9Y.png"
+          },
+          "description": "A magic user who used to take care of Nikaido as a child and her friend Yakumo. He was a devil named Asu. ~!Chidaruma, the strongest and naturally born devil, turned Kawajiri into a magic user again, because he hid information about Nikaido from other devils.!~"
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "voiceActors": [],
+        "node": {
+          "id": 40985,
+          "name": {
+            "full": "Shou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/40985.jpg"
+          },
+          "description": "Member of En&#039;s family, an assassin. His magic ability is becoming invisible whenever he wants."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96762,
+            "name": {
+              "full": "Ryouhei Kimura"
+            }
+          },
+          {
+            "id": 101962,
+            "name": {
+              "full": "Joseph Ochman"
+            }
+          },
+          {
+            "id": 100140,
+            "name": {
+              "full": "Sérgio Corcetti"
+            }
+          },
+          {
+            "id": 182216,
+            "name": {
+              "full": "Miguel Ángel Leal "
+            }
+          }
+        ],
+        "node": {
+          "id": 42321,
+          "name": {
+            "full": "Jonson"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/42321.jpg"
+          },
+          "description": "He's a cockroach, 2 years old, 268 cm tall. Became huge in size because of the rainwater where he lived in.\nPretty much there for comedic effect, as well as part of Dr. Vaux's baseball team. His catch phrase is, \"Shocking!\"."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95672,
+            "name": {
+              "full": "Yuuki Kaji"
+            }
+          },
+          {
+            "id": 95010,
+            "name": {
+              "full": "Johnny Yong Bosch"
+            }
+          },
+          {
+            "id": 179918,
+            "name": {
+              "full": "Michel Di Fiori"
+            }
+          },
+          {
+            "id": 184290,
+            "name": {
+              "full": "Arturo Cataño"
+            }
+          },
+          {
+            "id": 203066,
+            "name": {
+              "full": "Max Schira"
+            }
+          },
+          {
+            "id": 233516,
+            "name": {
+              "full": "Daniele Di Matteo"
+            }
+          }
+        ],
+        "node": {
+          "id": 68585,
+          "name": {
+            "full": "Thirteen"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/68585.jpg"
+          },
+          "description": "Thirteen is an ordinary human from Hole. He is friends with Bauks and has a crush on Nikaido."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95494,
+            "name": {
+              "full": "Takuma Terashima"
+            }
+          },
+          {
+            "id": 174936,
+            "name": {
+              "full": "Michael Chapman"
+            }
+          },
+          {
+            "id": 175195,
+            "name": {
+              "full": "Lipe Volpato"
+            }
+          },
+          {
+            "id": 117179,
+            "name": {
+              "full": "Arturo Castañeda"
+            }
+          },
+          {
+            "id": 134509,
+            "name": {
+              "full": "Henry Engels"
+            }
+          },
+          {
+            "id": 175397,
+            "name": {
+              "full": "Stefano Broccoletti"
+            }
+          },
+          {
+            "id": 167019,
+            "name": {
+              "full": "Benjamin Bollen"
+            }
+          }
+        ],
+        "node": {
+          "id": 79439,
+          "name": {
+            "full": "Fukuyama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/79439.jpg"
+          },
+          "description": "Fukuyama works at Tanba's pie shop. His magical abilities allow him to turn anything and anyone into meat pies."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95395,
+            "name": {
+              "full": "Tetsu Inada"
+            }
+          },
+          {
+            "id": 95353,
+            "name": {
+              "full": "Jamieson Price"
+            }
+          },
+          {
+            "id": 184111,
+            "name": {
+              "full": "Ramon Campos"
+            }
+          },
+          {
+            "id": 184122,
+            "name": {
+              "full": "Alberto Castillo"
+            }
+          },
+          {
+            "id": 168765,
+            "name": {
+              "full": "René Oltmanns"
+            }
+          },
+          {
+            "id": 285763,
+            "name": {
+              "full": "Stefano Thermes"
+            }
+          }
+        ],
+        "node": {
+          "id": 79441,
+          "name": {
+            "full": "Tanba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/79441.jpg"
+          },
+          "description": "Tanba is the company president of a meat pie shop (also called \"Tanba\") in the magic user world. Fukuyama and Kirion are his employees, and Kaiman worked for him for a time."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95255,
+            "name": {
+              "full": "Shigeru Chiba"
+            }
+          },
+          {
+            "id": 101562,
+            "name": {
+              "full": "Christopher Smith"
+            }
+          },
+          {
+            "id": 154552,
+            "name": {
+              "full": "César Marchetti"
+            }
+          },
+          {
+            "id": 184119,
+            "name": {
+              "full": "Gerardo García"
+            }
+          },
+          {
+            "id": 174734,
+            "name": {
+              "full": "Jakob Riedl"
+            }
+          },
+          {
+            "id": 237608,
+            "name": {
+              "full": "Gianluca Solombrino"
+            }
+          }
+        ],
+        "node": {
+          "id": 79443,
+          "name": {
+            "full": "Chidaruma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b79443-lJrwt4yXwOFx.png"
+          },
+          "description": "Chidaruma is leader of the Devils. He is friends with En and is very interested in Ai's tinkering with magical science."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107079,
+            "name": {
+              "full": "Mayu Udono"
+            }
+          },
+          {
+            "id": 106369,
+            "name": {
+              "full": "Cassandra Morris"
+            }
+          },
+          {
+            "id": 184110,
+            "name": {
+              "full": "Thayná Marçal"
+            }
+          },
+          {
+            "id": 184121,
+            "name": {
+              "full": "Denisse Aragón"
+            }
+          },
+          {
+            "id": 138061,
+            "name": {
+              "full": "Bettina Zech"
+            }
+          }
+        ],
+        "node": {
+          "id": 79445,
+          "name": {
+            "full": "Kikurage"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/79445.jpg"
+          },
+          "description": "Kikurage (named after the Judas' Ear mushroom) is a devil animal who En adopted into his Family because she has the very rare magic of resurrection. As long as a sorcerer's devil tumor is intact, Kikurage can bring them back to life. Kikurage has developed a close bond with another member of the En Family, Ebisu."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95022,
+            "name": {
+              "full": "Shinichirou Miki"
+            }
+          },
+          {
+            "id": 101562,
+            "name": {
+              "full": "Christopher Smith"
+            }
+          },
+          {
+            "id": 184112,
+            "name": {
+              "full": "Márcio Marconato"
+            }
+          },
+          {
+            "id": 181979,
+            "name": {
+              "full": "Javier Olguín"
+            }
+          },
+          {
+            "id": 148869,
+            "name": {
+              "full": "Hans-Rainer Müller"
+            }
+          },
+          {
+            "id": 233512,
+            "name": {
+              "full": "Luca Ciarciaglini"
+            }
+          }
+        ],
+        "node": {
+          "id": 79491,
+          "name": {
+            "full": "Turkey"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b79491-EAqLGoXVxTcO.jpg"
+          },
+          "description": "Turkey is a member of the En Family. Her magic allows them to cook up living (though mute) copies of people from pictures or memories. The copies are drawn to the location of the originals, living or dead."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107480,
+            "name": {
+              "full": "Subaru Kimura"
+            }
+          },
+          {
+            "id": 103491,
+            "name": {
+              "full": "Kaiji Tang"
+            }
+          },
+          {
+            "id": 179919,
+            "name": {
+              "full": "Marcelo Salsicha"
+            }
+          },
+          {
+            "id": 106537,
+            "name": {
+              "full": "Ricardo Bautista"
+            }
+          }
+        ],
+        "node": {
+          "id": 79513,
+          "name": {
+            "full": "Aikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/79513.jpg"
+          },
+          "description": "~!Aikawa is one of Ai's several alter-egos. He's an easy going guy who loves good food and always stands up for his friends. However, because he shares a body with the psychopathic Kai, another one of Ai's alter-egos, anyone Aikawa gets close to tends to meet an untimely death. This is because anything Aikawa overhears Kai learns too. Even Aikawa's best friend, Risu, fell victim to Kai after he told Aikawa of his newly-discovered magical abilities. Aikawa hates Kai and tries to sabotage him any way he can, even attempting to kill himself to take Kai down with him. Alas, their body isn't that easy to destroy.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107079,
+            "name": {
+              "full": "Mayu Udono"
+            }
+          },
+          {
+            "id": 184115,
+            "name": {
+              "full": "Ale Pilar"
+            }
+          },
+          {
+            "id": 184110,
+            "name": {
+              "full": "Thayná Marçal"
+            }
+          }
+        ],
+        "node": {
+          "id": 153899,
+          "name": {
+            "full": "Aitake"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b153899-UXeaFvVqYUnb.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96659,
+            "name": {
+              "full": "Tooru Nara"
+            }
+          },
+          {
+            "id": 129415,
+            "name": {
+              "full": "Tony Azzolino"
+            }
+          },
+          {
+            "id": 96830,
+            "name": {
+              "full": "Wendel Bezerra"
+            }
+          },
+          {
+            "id": 184120,
+            "name": {
+              "full": "Diego Becerril"
+            }
+          },
+          {
+            "id": 148863,
+            "name": {
+              "full": "Sebastian Griegel"
+            }
+          }
+        ],
+        "node": {
+          "id": 153900,
+          "name": {
+            "full": "Matsumura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b153900-xkxJEO91rdaV.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107079,
+            "name": {
+              "full": "Mayu Udono"
+            }
+          },
+          {
+            "id": 184121,
+            "name": {
+              "full": "Denisse Aragón"
+            }
+          },
+          {
+            "id": 184110,
+            "name": {
+              "full": "Thayná Marçal"
+            }
+          }
+        ],
+        "node": {
+          "id": 153901,
+          "name": {
+            "full": "Maitake"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b153901-DF8vsrn9izoM.png"
+          },
+          "description": null
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 31133,
+          "title": {
+            "romaji": "Dorohedoro"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 114622,
+          "title": {
+            "romaji": "Dorohedoro: Ma no Omake"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 173172,
+          "title": {
+            "romaji": "Dorohedoro Season 2"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33,
+            "title": {
+              "romaji": "Kenpuu Denki Berserk"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108478,
+            "title": {
+              "romaji": "No Guns Life"
+            }
+          },
+          "rating": 32
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 270,
+            "title": {
+              "romaji": "HELLSING"
+            }
+          },
+          "rating": 47
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 777,
+            "title": {
+              "romaji": "HELLSING OVA"
+            }
+          },
+          "rating": 113
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99699,
+            "title": {
+              "romaji": "Golden Kamuy"
+            }
+          },
+          "rating": 123
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 384,
+            "title": {
+              "romaji": "GANTZ"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20727,
+            "title": {
+              "romaji": "Kekkai Sensen"
+            }
+          },
+          "rating": 143
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97886,
+            "title": {
+              "romaji": "Kekkai Sensen & BEYOND"
+            }
+          },
+          "rating": 61
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1016,
+            "title": {
+              "romaji": "GUNNM"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97922,
+            "title": {
+              "romaji": "Inuyashiki"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98460,
+            "title": {
+              "romaji": "DEVILMAN crybaby"
+            }
+          },
+          "rating": 94
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20772,
+            "title": {
+              "romaji": "Ninja Slayer from Animation"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21507,
+            "title": {
+              "romaji": "Mob Psycho 100"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 112803,
+            "title": {
+              "romaji": "No Guns Life 2"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21311,
+            "title": {
+              "romaji": "Bungou Stray Dogs"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2251,
+            "title": {
+              "romaji": "Baccano!"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6746,
+            "title": {
+              "romaji": "Durarara!!"
+            }
+          },
+          "rating": 21
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 11061,
+            "title": {
+              "romaji": "HUNTER×HUNTER (2011)"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 14719,
+            "title": {
+              "romaji": "JoJo no Kimyou na Bouken (TV)"
+            }
+          },
+          "rating": 35
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 205,
+            "title": {
+              "romaji": "Samurai Champloo"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 889,
+            "title": {
+              "romaji": "BLACK LAGOON"
+            }
+          },
+          "rating": 23
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 47,
+            "title": {
+              "romaji": "AKIRA"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 113415,
+            "title": {
+              "romaji": "Jujutsu Kaisen"
+            }
+          },
+          "rating": 52
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110355,
+            "title": {
+              "romaji": "Golden Kamuy 3rd Season"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 116566,
+            "title": {
+              "romaji": "Akudama Drive"
+            }
+          },
+          "rating": 107
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://dorohedoro.net/sp/",
+      "id": 12011
+    },
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/dorohedoro_PR",
+      "id": 12012
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/80991903",
+      "id": 18034
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/GT00371893/dorohedoro",
+      "id": 151293
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784574087
+}

@@ -328,6 +328,30 @@
     },
     {
       "series_id": 15180124327,
+      "category": "Famous Character/s",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 15180124327,
+      "category": "Famous Female Lead",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 15180124327,
+      "category": "Famous Male Lead",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 15180124327,
       "category": "Fearless Male Lead",
       "votes": 7,
       "votes_plus": 7,
@@ -1161,31 +1185,31 @@
   ],
   "rank": {
     "position": {
-      "week": 29,
-      "month": 25,
-      "three_months": 43,
-      "six_months": 56,
-      "year": 48
+      "week": 24,
+      "month": 21,
+      "three_months": 38,
+      "six_months": 51,
+      "year": 46
     },
     "old_position": {
-      "week": 28,
+      "week": 30,
       "month": 33,
       "three_months": 73,
       "six_months": 72,
       "year": 55
     },
     "lists": {
-      "reading": 5334,
+      "reading": 5335,
       "wish": 701,
-      "complete": 3886,
+      "complete": 3887,
       "unfinished": 144,
       "custom": 670
     }
   },
   "last_updated": {
-    "timestamp": 1781579852,
-    "as_rfc3339": "2026-06-15T20:17:32-07:00",
-    "as_string": "June 15th, 2026 8:17pm PDT"
+    "timestamp": 1784535868,
+    "as_rfc3339": "2026-07-20T01:24:28-07:00",
+    "as_string": "July 20th, 2026 1:24am PDT"
   },
   "admin": {
     "approved": true

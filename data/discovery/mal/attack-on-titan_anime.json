@@ -16,11 +16,11 @@
   "start_date": "2013-04-07",
   "end_date": "2013-09-29",
   "synopsis": "Centuries ago, mankind was slaughtered to near extinction by monstrous humanoid creatures called Titans, forcing humans to hide in fear behind enormous concentric walls. What makes these giants truly terrifying is that their taste for human flesh is not born out of hunger but what appears to be out of pleasure. To ensure their survival, the remnants of humanity began living within defensive barriers, resulting in one hundred years without a single titan encounter. However, that fragile calm is soon shattered when a colossal Titan manages to breach the supposedly impregnable outer wall, reigniting the fight for survival against the man-eating abominations.\n\nAfter witnessing a horrific personal loss at the hands of the invading creatures, Eren Yeager dedicates his life to their eradication by enlisting into the Survey Corps, an elite military unit that combats the merciless humanoids outside the protection of the walls. Eren, his adopted sister Mikasa Ackerman, and his childhood friend Armin Arlert join the brutal war against the Titans and race to discover a way of defeating them before the last walls are breached.\n\n[Written by MAL Rewrite]",
-  "mean": 8.57,
-  "rank": 125,
+  "mean": 8.58,
+  "rank": 123,
   "popularity": 1,
-  "num_list_users": 4399516,
-  "num_scoring_users": 3092488,
+  "num_list_users": 4400045,
+  "num_scoring_users": 3092827,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -175,8 +175,8 @@
         "id": 25777,
         "title": "Shingeki no Kyojin Season 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/4/84177.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/4/84177l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/4/84177.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/4/84177l.jpg"
         }
       },
       "relation_type": "sequel",
@@ -223,8 +223,8 @@
         "id": 36106,
         "title": "Shingeki no Kyojin: Lost Girls",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/3/89417.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/3/89417l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/3/89417.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/3/89417l.jpg"
         }
       },
       "relation_type": "spin_off",
@@ -317,8 +317,8 @@
         "id": 20787,
         "title": "Black Bullet",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1292/94693.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1292/94693l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1292/94693.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1292/94693l.jpg"
         }
       },
       "num_recommendations": 45
@@ -328,8 +328,8 @@
         "id": 37521,
         "title": "Vinland Saga",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.webp"
         }
       },
       "num_recommendations": 43
@@ -339,8 +339,8 @@
         "id": 22319,
         "title": "Tokyo Ghoul",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1498/134443.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1498/134443l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1498/134443.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1498/134443l.webp"
         }
       },
       "num_recommendations": 43
@@ -350,8 +350,8 @@
         "id": 19775,
         "title": "Sidonia no Kishi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/53257.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/12/53257l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/53257.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/12/53257l.jpg"
         }
       },
       "num_recommendations": 36
@@ -376,12 +376,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "219524",
-      "completed": "3866132",
-      "on_hold": "55182",
-      "dropped": "67069",
-      "plan_to_watch": "191191"
+      "watching": "219534",
+      "completed": "3866378",
+      "on_hold": "55186",
+      "dropped": "67072",
+      "plan_to_watch": "191208"
     },
-    "num_list_users": 4399098
+    "num_list_users": 4399378
   }
 }

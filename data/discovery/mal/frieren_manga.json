@@ -2,8 +2,8 @@
   "id": 126287,
   "title": "Sousou no Frieren",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/manga/3/232121.webp",
-    "large": "https://cdn.myanimelist.net/images/manga/3/232121l.webp"
+    "medium": "https://cdn.myanimelist.net/images/manga/3/232121.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/232121l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -18,8 +18,8 @@
   "mean": 8.87,
   "rank": 32,
   "popularity": 73,
-  "num_list_users": 176235,
-  "num_scoring_users": 58197,
+  "num_list_users": 176290,
+  "num_scoring_users": 58218,
   "nsfw": "white",
   "media_type": "manga",
   "status": "currently_publishing",
@@ -153,8 +153,8 @@
         "id": 100035,
         "title": "Tongari Boushi no Atelier",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/190005.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/190005l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/190005.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/190005l.webp"
         }
       },
       "num_recommendations": 6
@@ -197,8 +197,8 @@
         "id": 109339,
         "title": "Saihate no Paladin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/208057.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/208057l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/208057.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/208057l.webp"
         }
       },
       "num_recommendations": 4
@@ -208,8 +208,8 @@
         "id": 102343,
         "title": "Fumetsu no Anata e",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/189781.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/189781l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/189781.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/189781l.jpg"
         }
       },
       "num_recommendations": 4
@@ -219,8 +219,8 @@
         "id": 114754,
         "title": "Yuusha Goikkou no Kaerimichi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/224032.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/224032l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/224032.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/224032l.webp"
         }
       },
       "num_recommendations": 3
@@ -241,8 +241,8 @@
         "id": 26,
         "title": "Hunter x Hunter",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.jpg"
         }
       },
       "num_recommendations": 2

@@ -1,0 +1,1619 @@
+{
+  "id": 329,
+  "idMal": 329,
+  "title": {
+    "romaji": "Planetes",
+    "english": "Planetes",
+    "native": "プラネテス"
+  },
+  "description": "In the year 2075, mankind has reached a point where journeying between Earth, the moon and the space stations is part of daily life. However, the progression of technology in space has also resulted in the problem of the space debris, which can cause excessive and even catastrophic damage to spacecrafts and equipment. This is the story of Technora's Debris Collecting section, its EVA worker, Hachirota \"Hachimaki\" Hoshino, and the newcomer to the group, Ai Tanabe.\n<br><br>\n(Source: Anime News Network)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "FALL",
+  "seasonYear": 2003,
+  "episodes": 26,
+  "duration": 25,
+  "source": "MANGA",
+  "genres": [
+    "Drama",
+    "Romance",
+    "Sci-Fi",
+    "Slice of Life"
+  ],
+  "tags": [
+    {
+      "name": "Space",
+      "rank": 97,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Work",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 94,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Iyashikei",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 74,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Terrorism",
+      "rank": 72,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Denpa",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cult",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Episodic",
+      "rank": 56,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tanned Skin",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Love Triangle",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Unrequited Love",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 80,
+  "meanScore": 80,
+  "popularity": 63833,
+  "favourites": 1448,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx329-4xwXdazRA7Ph.png",
+    "color": "#5086c9"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/329-BwJy0rauT2k4.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Sunrise",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Bandai Visual",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Bandai Entertainment",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 95654,
+          "name": {
+            "full": "Tony Oliver"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95654-iX4zn8eYCaRS.png"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 97034,
+          "name": {
+            "full": "Makoto Yukimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97034-MZ2ExmRHhXtb.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP, ED, eps 1, 4, 24, 26)",
+        "node": {
+          "id": 98066,
+          "name": {
+            "full": "Gorou Taniguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98066-bTTfUD2v3dVh.png"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 98066,
+          "name": {
+            "full": "Gorou Taniguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98066-bTTfUD2v3dVh.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (eps 1, 26)",
+        "node": {
+          "id": 98066,
+          "name": {
+            "full": "Gorou Taniguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98066-bTTfUD2v3dVh.png"
+          }
+        }
+      },
+      {
+        "role": "Script (eps 1-26)",
+        "node": {
+          "id": 98067,
+          "name": {
+            "full": "Ichirou Ookouchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98067-KbqUnjiNOfiq.png"
+          }
+        }
+      },
+      {
+        "role": "Series Composition",
+        "node": {
+          "id": 98067,
+          "name": {
+            "full": "Ichirou Ookouchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n98067-KbqUnjiNOfiq.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Lyrics (ED; ep 26)",
+        "node": {
+          "id": 99634,
+          "name": {
+            "full": "Hitomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99634-sX04fqfNGWuv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Arrangement (ED; ep 26)",
+        "node": {
+          "id": 99634,
+          "name": {
+            "full": "Hitomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99634-sX04fqfNGWuv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Composition (ED; ep 26)",
+        "node": {
+          "id": 99634,
+          "name": {
+            "full": "Hitomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99634-sX04fqfNGWuv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (ED; ep 26)",
+        "node": {
+          "id": 99634,
+          "name": {
+            "full": "Hitomi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n99634-sX04fqfNGWuv.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 5, 15)",
+        "node": {
+          "id": 100650,
+          "name": {
+            "full": "Kunihisa Sugishima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100650-asYPTs9nRlFA.png"
+          }
+        }
+      },
+      {
+        "role": "Animation (OP)",
+        "node": {
+          "id": 100981,
+          "name": {
+            "full": "Hisashi Saitou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100981-Qzj2CvEVu7k7.png"
+          }
+        }
+      },
+      {
+        "role": "Design Assistance",
+        "node": {
+          "id": 100981,
+          "name": {
+            "full": "Hisashi Saitou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100981-Qzj2CvEVu7k7.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 1, 9, 15, 23, 26)",
+        "node": {
+          "id": 100981,
+          "name": {
+            "full": "Hisashi Saitou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100981-Qzj2CvEVu7k7.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 4, 9, 15, 20, 25)",
+        "node": {
+          "id": 100981,
+          "name": {
+            "full": "Hisashi Saitou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100981-Qzj2CvEVu7k7.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 4, 9, 15, 20, 25)",
+        "node": {
+          "id": 101013,
+          "name": {
+            "full": "Masakazu Ishikawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Animation (OP)",
+        "node": {
+          "id": 101398,
+          "name": {
+            "full": "Takahiro Kimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101398-FmHd80JhhLJS.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 16, 21)",
+        "node": {
+          "id": 101717,
+          "name": {
+            "full": "Hiroyuki Morita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101717-Q3I668yepvXo.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 5, 13)",
+        "node": {
+          "id": 101887,
+          "name": {
+            "full": "Shinji Takeuchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101887-GTT28h8x5B72.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 6, 11, 15, 20, 25)",
+        "node": {
+          "id": 101891,
+          "name": {
+            "full": "Masashi Kudou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101891-aqzjPfHuh3E9.png"
+          }
+        }
+      },
+      {
+        "role": "Design Assistance",
+        "node": {
+          "id": 101891,
+          "name": {
+            "full": "Masashi Kudou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101891-aqzjPfHuh3E9.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant Animation Director (ep 7)",
+        "node": {
+          "id": 101891,
+          "name": {
+            "full": "Masashi Kudou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101891-aqzjPfHuh3E9.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 1, 4, 6, 15, 20, 26)",
+        "node": {
+          "id": 101891,
+          "name": {
+            "full": "Masashi Kudou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101891-aqzjPfHuh3E9.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 5)",
+        "node": {
+          "id": 101946,
+          "name": {
+            "full": "Kazuhiko Shibuya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95232,
+            "name": {
+              "full": "Kirk Thornton"
+            }
+          },
+          {
+            "id": 95738,
+            "name": {
+              "full": "Kazunari Tanaka"
+            }
+          },
+          {
+            "id": 96239,
+            "name": {
+              "full": "Lorenzo Scattorin"
+            }
+          },
+          {
+            "id": 102453,
+            "name": {
+              "full": "Constantin von Jascheroff"
+            }
+          }
+        ],
+        "node": {
+          "id": 5105,
+          "name": {
+            "full": "Hachirota Hoshino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n5105-OOUsvCxhK8un.png"
+          },
+          "description": "Hachirota Hoshino is the protagonist of the series. Everyone simply calls him &quot;Hachi&quot; (Japanese for &quot;eight&quot; or &quot;eighth&quot;) or &quot;Hachimaki&quot; ([ハチマキ, &quot;Headband&quot;], because he wears one during his EVAs). His dream has always been to own his own spaceship, but between the cost of purchasing one and his low-paying, seemingly dead-end job, Hachi struggles with even deciding whether or not to pursue his dream. Hachi&#039;s father is a renowned engineer, a source of much ambivalence to Hachimaki. Much of Hachi&#039;s drive is summed up in &quot;bigger, faster, and further&quot;. However, this drive makes him conflicted about his own relationship with space. Loud and brash, Hachi has difficulty expressing himself adequately, especially in romantic matters.      It should be noted that Hachirota&#039;s back-story is portrayed slightly differently in the anime than in the manga."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95003,
+            "name": {
+              "full": "Satsuki Yukino"
+            }
+          },
+          {
+            "id": 95069,
+            "name": {
+              "full": "Julie Ann Taylor"
+            }
+          },
+          {
+            "id": 96088,
+            "name": {
+              "full": "Debora Magnaghi"
+            }
+          },
+          {
+            "id": 140337,
+            "name": {
+              "full": "Jill Böttcher"
+            }
+          }
+        ],
+        "node": {
+          "id": 5263,
+          "name": {
+            "full": "Ai Tanabe"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n5263-TBftxnLhMiuz.png"
+          },
+          "description": "She is the newest member of the Debris Section. She is the adopted daughter of a death metal band leader turned engineer and an elementary school teacher. Tanabe did not speak until she was three years old. She is bright and earnest, but mostly unsure of herself. As a newcomer to space, the Debris Section and to extra-vehicular activity all at the same time, she has to slowly learn the ropes from everyone else. She believes that love, or &quot;ai&quot; (possibly a pun intended on her name being the Japanese word for love) is the solution to every problem. Kind and sweet, she is willing to do almost anything to help others. However, her kind spirit also masks a drive to become better than she is.    (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95160,
+            "name": {
+              "full": "Takehito Koyasu"
+            }
+          },
+          {
+            "id": 95353,
+            "name": {
+              "full": "Jamieson Price"
+            }
+          },
+          {
+            "id": 96087,
+            "name": {
+              "full": "Gianluca Iacono"
+            }
+          },
+          {
+            "id": 139860,
+            "name": {
+              "full": "Oliver Feld"
+            }
+          }
+        ],
+        "node": {
+          "id": 7572,
+          "name": {
+            "full": "Yuri Mihalkov"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7572-e4ALrBizAWR6.png"
+          },
+          "description": "Yuri Mihalkov is the Russian member of the Debris team of Planetes. Calm, stoic, kind and compassionate, Yuri often acts as the level head of the group. It is often speculated that Yuri&#039;s name is a reference to Yuri Gagarin and Nikita Mihalkov. In the anime, Yuri and the Debris Section Office Staff are responsible for looking after the ISPV 7&#039;s resident animals.    ~!Several years before the events of the story, he and his wife were in a low-orbit craft traveling to England when a small bolt slammed into one of the ship&#039;s windows at high velocity, causing the plane to depressurize and make an emergency landing. Many died in the highly publicized incident, including Yuri&#039;s wife, who was never found. The incident and Yuri&#039;s desire to recover his wife&#039;s lost keepsake, a compass she wore around her neck, drives him to collect more debris. !~ (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95036,
+            "name": {
+              "full": "Wendee Lee"
+            }
+          },
+          {
+            "id": 95208,
+            "name": {
+              "full": "Ai Orikasa"
+            }
+          },
+          {
+            "id": 100999,
+            "name": {
+              "full": "Pascale Chemin"
+            }
+          },
+          {
+            "id": 104985,
+            "name": {
+              "full": "Cinzia Massironi"
+            }
+          },
+          {
+            "id": 145367,
+            "name": {
+              "full": "Arianne Borbach"
+            }
+          }
+        ],
+        "node": {
+          "id": 7573,
+          "name": {
+            "full": "Fee Carmichael"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7573-SM03FPlDjLuM.png"
+          },
+          "description": "Fee Carmichael is the American pilot of the &quot;Toy Box&quot;, the debris-collecting ship used by the main characters of PlanetES. She was born in Richmond, Virginia, and the daughter of a prominent lawyer. Even more loud and brash than Hachi, Fee often becomes violent at others&#039; actions and inaction, but she always means well. Being a heavy (and slightly ashamed) smoker, she has difficulty finding places to indulge her habit in space, as smoking is a strain on life support systems and is thereby restricted to designated smoking rooms. This often makes her quite irritable, especially after all smoking rooms are shut down as the SDF began planting bombs in them. In the anime, she is able to get around this with an enclosed personal &quot;smoker&#039;s seat&quot; (which is prone to inadvertent sabotage). Married with a young son, Fee lives in Florida when not in space, which is not very often."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95248,
+            "name": {
+              "full": "Kumiko Watanabe"
+            }
+          },
+          {
+            "id": 95835,
+            "name": {
+              "full": "Lia Sargent"
+            }
+          },
+          {
+            "id": 105878,
+            "name": {
+              "full": "Dania Cericola"
+            }
+          },
+          {
+            "id": 117373,
+            "name": {
+              "full": "Cathlen Gawlich"
+            }
+          }
+        ],
+        "node": {
+          "id": 7592,
+          "name": {
+            "full": "Claire Rondo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7592-NueI3MTwHzVe.png"
+          },
+          "description": "A member of the Control Section, a combination of mission control and air traffic control for spacecraft around or based in the ISPV 7 Space Station. She was raised in the United States, but born in the impoverished South American nation of El Tanika. She makes a fateful friendship with Hakim, of the Orbital Security Agency and later, a Jupiter Mission candidate.    Gigalt gave her a nickname too - &quot;The Swan&quot;. He gave his reasoning for this nickname to Tanabe: Claire&#039;s personality is, on the surface, serene and relaxed. But below the surface, she is working (paddling) very hard just to keep pace with the world around her. In this way, Claire&#039;s career-driven personality is well described, very penetratingly by Gigalt.     Source: Wikipedia"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95318,
+            "name": {
+              "full": "Kate Higgins"
+            }
+          },
+          {
+            "id": 100537,
+            "name": {
+              "full": "Maiko Itou"
+            }
+          },
+          {
+            "id": 138552,
+            "name": {
+              "full": "Maria Sumner"
+            }
+          },
+          {
+            "id": 152876,
+            "name": {
+              "full": "Daniela Fava"
+            }
+          }
+        ],
+        "node": {
+          "id": 7593,
+          "name": {
+            "full": "Edelgard Rivera"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n7593-hzUVvdsnLOQB.png"
+          },
+          "description": "Birthday: November 4    \n\nThe contracted office employee and the only one in the Debris Section office to ever be seen consistently doing any office work. Has been previously married."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96358,
+            "name": {
+              "full": "Tetsuo Gotou"
+            }
+          },
+          {
+            "id": 112089,
+            "name": {
+              "full": "Santiago Ziesmer"
+            }
+          },
+          {
+            "id": 115236,
+            "name": {
+              "full": "Daniele Demma"
+            }
+          },
+          {
+            "id": 113875,
+            "name": {
+              "full": "Thierry Kazazian"
+            }
+          },
+          {
+            "id": 144641,
+            "name": {
+              "full": "Steve Schatzberg"
+            }
+          }
+        ],
+        "node": {
+          "id": 7594,
+          "name": {
+            "full": "Arvind Lavie"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7594-oYRDXR96zbyH.jpg"
+          },
+          "description": "The Supervisor assistant of the Debris Section. He is survived by his wife seven kids, who live in his homeland, India.  (Source: AnimeDB)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96035,
+            "name": {
+              "full": "Doug Stone"
+            }
+          },
+          {
+            "id": 131400,
+            "name": {
+              "full": "Aikou Ogata"
+            }
+          },
+          {
+            "id": 139109,
+            "name": {
+              "full": "Roland Hemmo"
+            }
+          },
+          {
+            "id": 96091,
+            "name": {
+              "full": "Enrico Bertorelli"
+            }
+          }
+        ],
+        "node": {
+          "id": 7595,
+          "name": {
+            "full": "Philippe Myers"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7595-x14iOC4oLsR5.jpg"
+          },
+          "description": "Assistant section manager for Debris Section. Called &#039;sachou&#039; (meaning &#039;chief&#039;) thoughout the series. He believes he is good for nothing. He is very fond of crisps and cakes.    (Source: AniDB)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95012,
+            "name": {
+              "full": "Steven Blum"
+            }
+          },
+          {
+            "id": 95257,
+            "name": {
+              "full": "Nobuyuki Hiyama"
+            }
+          },
+          {
+            "id": 106920,
+            "name": {
+              "full": "Luca Bottale"
+            }
+          }
+        ],
+        "node": {
+          "id": 7596,
+          "name": {
+            "full": "Kho Cheng-Shin"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7596-KHrVf5NhBFTO.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95726,
+            "name": {
+              "full": "Shouzou Iizuka"
+            }
+          },
+          {
+            "id": 96498,
+            "name": {
+              "full": "Tom Wyner"
+            }
+          },
+          {
+            "id": 137929,
+            "name": {
+              "full": "Rainer Doering"
+            }
+          },
+          {
+            "id": 96276,
+            "name": {
+              "full": "Giovanni Battezzato"
+            }
+          }
+        ],
+        "node": {
+          "id": 7597,
+          "name": {
+            "full": "Goro Hoshino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7597-lNVg8RfNLHTX.jpg"
+          },
+          "description": "The Chief Engineer of the Von Braun Jupiter Exploration Spacecraft of PlanetES and Hachimaki&#039;s father. He is portrayed as an eccentric genius, and seeks to constantly irritate his eldest son. Plays the part of the &quot;dirty old man&quot;. He was a pioneer in space exploration, as he was on a mission to build a human settlement on Mars.    source: Wikipedia"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95357,
+            "name": {
+              "full": "Unshou Ishizuka"
+            }
+          },
+          {
+            "id": 96828,
+            "name": {
+              "full": "Dave Mallow"
+            }
+          },
+          {
+            "id": 96218,
+            "name": {
+              "full": "Matthias Klages"
+            }
+          }
+        ],
+        "node": {
+          "id": 7599,
+          "name": {
+            "full": "Werner Locksmith"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7599-DylfN6zlSCLT.jpg"
+          },
+          "description": "The CEO of the Jupiter Mission and Chief Designer of the Von Braun Jupiter Exploration Spacecraft. Seemingly cold and heartless, he is portrayed in the anime and manga as someone without sympathy and believes that the ends justify the means. This implies getting the Von Braun to Jupiter no matter what the cost is, human or monetary.    source: Wikipedia"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95836,
+            "name": {
+              "full": "Ryuuzaburou Ootomo"
+            }
+          },
+          {
+            "id": 96274,
+            "name": {
+              "full": "Peter Spellos"
+            }
+          },
+          {
+            "id": 96293,
+            "name": {
+              "full": "Gabriele Calindri"
+            }
+          },
+          {
+            "id": 138740,
+            "name": {
+              "full": "Klaus Lochthove"
+            }
+          }
+        ],
+        "node": {
+          "id": 7600,
+          "name": {
+            "full": "Hakim Ashmead"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/7600.jpg"
+          },
+          "description": "A member of the Orbital Security Agency (OSA). Hakim and Hachimaki had the same EVA instructor, and have some personal connection with each other.  ~!He is a Jupiter mission candidate. It turns out that he is a member of the Space Defence Front, the terrorist organization that threatened to initiate the Kessler Syndrome in Earth's orbit.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95084,
+            "name": {
+              "full": "Norio Wakamoto"
+            }
+          },
+          {
+            "id": 96562,
+            "name": {
+              "full": "Paul St. Peter"
+            }
+          },
+          {
+            "id": 115260,
+            "name": {
+              "full": "Maurizio Scattorin"
+            }
+          }
+        ],
+        "node": {
+          "id": 7604,
+          "name": {
+            "full": "Gigalt Gangaragash"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7604-dcs0fcucos34.jpg"
+          },
+          "description": "A veteran astronaut, formerly of Technora Corporation&#039;s Debris Section, and currently with the Orbital Security Agency. He is Hachimaki and Hakim&#039;s EVA instructor. Gigalt contracted cancer (most probably lung cancer) from prolongued exposure to radiation from his many EVA missions. Gigalt only appears in the anime. Gigalt has a habit of bestowing nicknames on work partners, including Hachimaki&#039;s nickname of &#039;Hachi&#039;, which is the only one which stuck. The last two nicknames he bestows are &#039;Angel&#039; to Ai Tanabe, and &#039;Artemis&#039; to Nono while she keeps him company at Tranquility City Hospital.    \n\n(Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95634,
+            "name": {
+              "full": "Yousuke Akimoto"
+            }
+          },
+          {
+            "id": 95834,
+            "name": {
+              "full": "Michael Forest"
+            }
+          },
+          {
+            "id": 96091,
+            "name": {
+              "full": "Enrico Bertorelli"
+            }
+          }
+        ],
+        "node": {
+          "id": 7605,
+          "name": {
+            "full": "Harry Roland"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n7605-FhKgiM9NTzXV.jpg"
+          },
+          "description": "Roland is a legendary astronaut and Hachi's room mate on his time on the moon, after breaking his leg after saving a woman from a fire. Roland appears as a typical old man who thinks the youth gets things too easily, and is often seen crunching a squeezer.  He was also Mr. Gigalt's sensei and teacher.   ~!He committed suicide by staying too long outside on the moon in a compression suit, because he believed his leukemia was going to keep him from going out in space again.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95010,
+            "name": {
+              "full": "Johnny Yong Bosch"
+            }
+          },
+          {
+            "id": 95030,
+            "name": {
+              "full": "Souichirou Hoshi"
+            }
+          },
+          {
+            "id": 96160,
+            "name": {
+              "full": "Davide Garbolino"
+            }
+          },
+          {
+            "id": 101124,
+            "name": {
+              "full": "Nico Sablik"
+            }
+          }
+        ],
+        "node": {
+          "id": 7606,
+          "name": {
+            "full": "Kyutaro Hoshino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7606-6lOhazomL6xZ.jpg"
+          },
+          "description": "Hachirota Hoshino's younger brother, he also displays a strong interest in space travel, and hence spends most of his time attempting to construct a working, miniature rocket, so as to prove his talent in that particular field.    He maintains a shaky relationship with Hachirota, openly displaying disrespect for him. However he develops significantly throughout the series, especially after encountering Yuri Mihailokov."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95470,
+            "name": {
+              "full": "Satomi Koorogi"
+            }
+          },
+          {
+            "id": 96015,
+            "name": {
+              "full": "Lara Miller"
+            }
+          },
+          {
+            "id": 101106,
+            "name": {
+              "full": "Rubina Kuraoka"
+            }
+          },
+          {
+            "id": 156696,
+            "name": {
+              "full": "Giulia Franzoso"
+            }
+          }
+        ],
+        "node": {
+          "id": 7607,
+          "name": {
+            "full": "Nono"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7607-QYHxDyXpBviS.jpg"
+          },
+          "description": "A 12-year-old girl who, along with three other children, is a &quot;Lunarian&quot;, born and has lived her whole life on the Moon. Due to the effects of lower gravity, she appears to be twice her age due to her height. Her physiology is always examined as part of a study on the effect of being born and raised on the Moon. Once the study is finished, she wishes to only visit the Earth because she considers the Moon to be her home."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 138736,
+            "name": {
+              "full": "Uwe Büschken"
+            }
+          },
+          {
+            "id": 164199,
+            "name": {
+              "full": "Kyouji Kobayashi"
+            }
+          },
+          {
+            "id": 96828,
+            "name": {
+              "full": "Dave Mallow"
+            }
+          },
+          {
+            "id": 96240,
+            "name": {
+              "full": "Mario Scarabelli"
+            }
+          }
+        ],
+        "node": {
+          "id": 36309,
+          "name": {
+            "full": "Narrator"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36309-6KM0riV4lqfN.jpg"
+          },
+          "description": "This character page is set to represent and list all narrators, which haven't been given a visual representation of themselves in their respective work. \n\nPlease add other narrator characters, which were given a visual representation of themselves, separately from this narrator page."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95342,
+            "name": {
+              "full": "Masako Katsuki"
+            }
+          },
+          {
+            "id": 96045,
+            "name": {
+              "full": "Megan Hollingshead"
+            }
+          },
+          {
+            "id": 96284,
+            "name": {
+              "full": "Jolanda Granato"
+            }
+          }
+        ],
+        "node": {
+          "id": 56989,
+          "name": {
+            "full": "Sally Silverstone"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/56989.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95616,
+            "name": {
+              "full": "Masayo Kurata"
+            }
+          },
+          {
+            "id": 95085,
+            "name": {
+              "full": "Michelle Ruff"
+            }
+          },
+          {
+            "id": 106918,
+            "name": {
+              "full": "Jenny De Cesarei"
+            }
+          }
+        ],
+        "node": {
+          "id": 144636,
+          "name": {
+            "full": "Lucie Ascham"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b144636-xstdwLcjxZpi.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 107493,
+            "name": {
+              "full": "Kazuo Oka"
+            }
+          },
+          {
+            "id": 144638,
+            "name": {
+              "full": "Jeffrey Stackhouse"
+            }
+          }
+        ],
+        "node": {
+          "id": 144637,
+          "name": {
+            "full": "Chad"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b144637-oIYbVLnXuMsw.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95560,
+            "name": {
+              "full": "Atsushi Kisaichi"
+            }
+          },
+          {
+            "id": 95019,
+            "name": {
+              "full": "Crispin Freeman"
+            }
+          },
+          {
+            "id": 105706,
+            "name": {
+              "full": "Dirk Petrick"
+            }
+          },
+          {
+            "id": 96090,
+            "name": {
+              "full": "Emanuela Pacotto"
+            }
+          }
+        ],
+        "node": {
+          "id": 144639,
+          "name": {
+            "full": "Colin Clifford"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b144639-6VKms8VH0kpk.jpg"
+          },
+          "description": "Son of INTO's director."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95096,
+            "name": {
+              "full": "Nobutoshi Kanna"
+            }
+          },
+          {
+            "id": 96508,
+            "name": {
+              "full": "Erik Davies"
+            }
+          },
+          {
+            "id": 96667,
+            "name": {
+              "full": "Tilo Schmitz"
+            }
+          }
+        ],
+        "node": {
+          "id": 144640,
+          "name": {
+            "full": "Howard"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b144640-lplKdaBcBOoO.jpg"
+          },
+          "description": "From Bruder Communications."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 96447,
+            "name": {
+              "full": "Tomoyuki Dan"
+            }
+          },
+          {
+            "id": 105565,
+            "name": {
+              "full": "Joe Cappelletti"
+            }
+          },
+          {
+            "id": 96656,
+            "name": {
+              "full": "Sebastian Schulz"
+            }
+          },
+          {
+            "id": 95774,
+            "name": {
+              "full": "Simone D'Andrea"
+            }
+          }
+        ],
+        "node": {
+          "id": 144644,
+          "name": {
+            "full": "Sasha"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b144644-6iWfbGxst2e6.jpg"
+          },
+          "description": null
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 30481,
+          "title": {
+            "romaji": "Planetes"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 10735,
+          "title": {
+            "romaji": "Planetes Picture Drama"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1,
+            "title": {
+              "romaji": "Cowboy Bebop"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1299,
+            "title": {
+              "romaji": "FLAG"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 12431,
+            "title": {
+              "romaji": "Uchuu Kyoudai"
+            }
+          },
+          "rating": 92
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1034,
+            "title": {
+              "romaji": "Ouritsu Uchuugun: Honneamise no Tsubasa"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 324,
+            "title": {
+              "romaji": "Kidou Keisatsu Patlabor ON TELEVISION"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1288,
+            "title": {
+              "romaji": "Kidou Keisatsu Patlabor"
+            }
+          },
+          "rating": 36
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1289,
+            "title": {
+              "romaji": "Kidou Keisatsu Patlabor: NEW OVA"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1462,
+            "title": {
+              "romaji": "MEMORIES"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 107663,
+            "title": {
+              "romaji": "Kanata no Astra"
+            }
+          },
+          "rating": 64
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20628,
+            "title": {
+              "romaji": "Ginga Eiyuu Densetsu: Die Neue These - Kaikou"
+            }
+          },
+          "rating": 0
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20812,
+            "title": {
+              "romaji": "SHIROBAKO"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1662,
+            "title": {
+              "romaji": "Space Fantasia 2001 Nights"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1747,
+            "title": {
+              "romaji": "FREEDOM"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1942,
+            "title": {
+              "romaji": "Rocket Girls"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1941,
+            "title": {
+              "romaji": "MOONLIGHT MILE 1st Season -Lift off-"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1210,
+            "title": {
+              "romaji": "NHK ni Youkoso!"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 168,
+            "title": {
+              "romaji": "Scryed"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 411,
+            "title": {
+              "romaji": "Gun x Sword"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1095,
+            "title": {
+              "romaji": "Kidou Keisatsu Patlabor: The Movie"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21823,
+            "title": {
+              "romaji": "ACCA: 13-ku Kansatsu-ka"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1312,
+            "title": {
+              "romaji": "Chikyuu Bouei Kigyou Dai-Guard"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 344,
+            "title": {
+              "romaji": "Futatsu no Spica"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2929,
+            "title": {
+              "romaji": "MOONLIGHT MILE 2nd Season -Touch down-"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 131019,
+            "title": {
+              "romaji": "Tsuki to Laika to Nosferatu"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": null,
+          "rating": 1
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/series/G9VHN9Q14/planetes?utm_source=editorial_cr&utm_medium=news&utm_campaign=article_driven&referrer=editorial_cr_news_article_driven",
+      "id": 101542
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784566970
+}

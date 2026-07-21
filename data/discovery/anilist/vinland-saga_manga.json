@@ -226,8 +226,8 @@
   ],
   "averageScore": 90,
   "meanScore": 90,
-  "popularity": 135767,
-  "favourites": 18483,
+  "popularity": 135807,
+  "favourites": 18486,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30642-0mjRDkf4THpo.jpg",
     "color": "#f16b43"
@@ -883,7 +883,7 @@
               "romaji": "CLAYMORE"
             }
           },
-          "rating": 28
+          "rating": 29
         }
       },
       {
@@ -1204,5 +1204,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784480441
+  "updatedAt": 1784574043
 }

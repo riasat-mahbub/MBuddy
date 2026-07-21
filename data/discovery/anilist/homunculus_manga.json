@@ -1,0 +1,564 @@
+{
+  "id": 30936,
+  "idMal": 936,
+  "title": {
+    "romaji": "Homunculus",
+    "english": "Homunculus",
+    "native": "ホムンクルス"
+  },
+  "description": "Nakoshi Susumu, age 34, is living out of his car. Between spending his days with the homeless and his nights in his vehicle, he has little to his name–but not so little that he’ll agree to be the subject of a scientific experiment. An unnerving medical student is stalking him and offering to pay Nakoshi a significant sum to test trepanation: the ability to draw out a sixth sense by drilling into the skull. Nakoshi refuses. When Nakoshi’s beloved car is towed, though, he finally agrees to cash and the operating table. At first, the experiment seems to bear no fruit, and Nakoshi’s life is unchanged. That is, until Nakoshi realizes his vision has warped in his left eye…showing him the twisted homunculus inside every human.\n<br><br>\n(Source: Seven Seas Entertainment)",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 166,
+  "volumes": 15,
+  "genres": [
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Supernatural"
+  ],
+  "tags": [
+    {
+      "name": "Philosophy",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Psychosexual",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 88,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 87,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Denpa",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 85,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Body Horror",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Homeless",
+      "rank": 74,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Transgender",
+      "rank": 68,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Gore",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "LGBTQ+ Themes",
+      "rank": 61,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Masturbation",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Crossdressing",
+      "rank": 59,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 57,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Class Struggle",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Economics",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Rape",
+      "rank": 45,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Suicide",
+      "rank": 30,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 83,
+  "meanScore": 83,
+  "popularity": 70918,
+  "favourites": 4902,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30936-P55KMUW1sgLN.jpg",
+    "color": null
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/30936-2JwXy6PK3gT0.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 97751,
+          "name": {
+            "full": "Hideo Yamamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97751-WtiLRTsBaC7O.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 214048,
+          "name": {
+            "full": "Rina Mapa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214048-HmfpqwQ9fR0e.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 220675,
+          "name": {
+            "full": "Drik Sada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n220675-UiZ1LedAUzTi.png"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 291273,
+          "name": {
+            "full": "Cerridwyn Graffham"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n291273-xFyXHWcWMPYl.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 8278,
+          "name": {
+            "full": "Susumu Nakoshi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8278-Fakx1GON3oGD.png"
+          },
+          "description": "Susumu Nakoshi is a middle-aged man living in his car. Spending his time between a park full of homeless people and upper-class complex hotel, he is chosen by Manabu Ito to be an experimental guinea pig because he is neither an egocentric wealthy guy, nor a pitiful homeless man. He is \"just between\".  After the Trepanation he is able to see the \"monster\" in each human being, things that frighten or obsess people. By studying the human nature and facing the other's fear, he'll try to understand his own person thanks to this strange and worrying 6th sense. When he is stressed or depressed he jerks off and eats his own semen to prove if he is still \"alive\"."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 8279,
+          "name": {
+            "full": "Ito Manabu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b8279-4L42iG3wdsgq.png"
+          },
+          "description": "Manabu Ito is a rich medical student who is well-versed in the matters of human psychology and physiology. However, his greatest concern is in performing a surgery known as trepanation. To do this, he seeks the ideal patient, Nakoshi, who lives a life of balance. Nakoshi accepts to be his experimental guinea pig for money. Ito claims that the procedure involves drilling a small hole into the skull, and allows for a sixth sense to develop, ~!though later maintains that his goal was to expose the idea as suggestive development (the placebo effect).!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 80971,
+          "name": {
+            "full": "Nanako Nanase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/80971.jpg"
+          },
+          "description": "Nakoshi's former lover from long ago. She was ugly, but he loved her more than any other woman he has ever met. According to him she was able to see homunculus too, albeit differently then him. Her drawings showed a person's true heart; Nakoshi's looked a pure white cloud.    ~! She becomes a slut, under the name \"Nanami\" who sleeps with many men although she lies to Nakoshi and claims that it is business related. Like Nakoshi she had plastic surgery done. When Nakoshi looks at her homunclus, it appears as faces that continually changes to people he has met before and a faceless ghost form. He theorizes when her face changes, she is lying.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 81037,
+          "name": {
+            "full": "Ken"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/81037.jpg"
+          },
+          "description": "One of the homeless who live in the park across the hotel. He is aware that Nakoshi is a pathological liar and believes he will live the homeless group soon as Nakohsi is stuck between two worlds.   Ken also knows that Nakoshi has a habit of driving off somewhere in his car and returning satisfied. He appears to care for Nakoshi's well being as he confronts him when he sees him \"looking downward\", a sign Nakoshi has given up. Ken tries to help by telling him its too early for him to do that."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 81429,
+          "name": {
+            "full": "Yukari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/81429.jpg"
+          },
+          "description": "A high school senior going through a difficult phase in her life. A young underwear display girl, she likes karaoke and movies. Yukari is prone to shoplifting. She is part of a underwear peep show that also sells her underwear. Yukari and her mother do not get along. Nakoshi sees her homunculus as a symbolic sand monster, with the sand actually being words that relate to how she is feeling. She is addicted to drinking her own blood."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 81475,
+          "name": {
+            "full": "Ita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/81475.jpg"
+          },
+          "description": "A homeless man who lives in the park across the hotel. If the group ever has food Mr. Ita personally cooks it for them. It  is explained that before he came to the park, Mr. Ita was a chef, which is why he is such a good cook. Nakoshi regularly sees him feeding pigeons. He appears to have a fondness for them, because if another animal other then a pigeon eats the food Mr. Ita will throw a rock at them. Nakoshi sees his homunculus as himself (Mr. Ita) encased in a egg."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": []
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 44440,
+            "title": {
+              "romaji": "I Am a Hero"
+            }
+          },
+          "rating": 56
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30932,
+            "title": {
+              "romaji": "Koroshiya 1"
+            }
+          },
+          "rating": 52
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34553,
+            "title": {
+              "romaji": "Himizu"
+            }
+          },
+          "rating": 19
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34632,
+            "title": {
+              "romaji": "Oyasumi Punpun"
+            }
+          },
+          "rating": 168
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 32179,
+            "title": {
+              "romaji": "Heads"
+            }
+          },
+          "rating": 42
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30344,
+            "title": {
+              "romaji": "ES: Eternal Sabbath"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 43290,
+            "title": {
+              "romaji": "Ningen Shikkaku"
+            }
+          },
+          "rating": 58
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100098,
+            "title": {
+              "romaji": "Rain Man"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31474,
+            "title": {
+              "romaji": "Devilman"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 41558,
+            "title": {
+              "romaji": "Genkaku Picasso"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30001,
+            "title": {
+              "romaji": "MONSTER"
+            }
+          },
+          "rating": 113
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 48570,
+            "title": {
+              "romaji": "Ultra Heaven"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31415,
+            "title": {
+              "romaji": "Manhole"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98397,
+            "title": {
+              "romaji": "Chi no Wadachi"
+            }
+          },
+          "rating": 65
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 107790,
+            "title": {
+              "romaji": "Ningen Shikkaku"
+            }
+          },
+          "rating": 38
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": null,
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31373,
+            "title": {
+              "romaji": "Nijigahara Holograph"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31131,
+            "title": {
+              "romaji": "Freesia"
+            }
+          },
+          "rating": 36
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98328,
+            "title": {
+              "romaji": "Jagaaaaaan"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 115261,
+            "title": {
+              "romaji": "Jigoku Kurayami Hana mo Naki"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31408,
+            "title": {
+              "romaji": "The World Is Mine"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85198,
+            "title": {
+              "romaji": "Kasane"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30495,
+            "title": {
+              "romaji": "Rakuen"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101311,
+            "title": {
+              "romaji": "Bakemonogatari"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 94107,
+            "title": {
+              "romaji": "Pet"
+            }
+          },
+          "rating": 6
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Seven Seas Entertainment",
+      "url": "https://sevenseasentertainment.com/series/homunculus-omnibus/",
+      "id": 94180
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784574082
+}

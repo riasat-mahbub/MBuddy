@@ -16,8 +16,8 @@
   "mean": 8.62,
   "rank": 101,
   "popularity": 90,
-  "num_list_users": 1566354,
-  "num_scoring_users": 843991,
+  "num_list_users": 1566533,
+  "num_scoring_users": 844079,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -84,8 +84,8 @@
         "id": 36862,
         "title": "Made in Abyss Movie 3: Fukaki Tamashii no Reimei",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1803/117183.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1803/117183l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1803/117183.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1803/117183l.jpg"
         }
       },
       "relation_type": "sequel",
@@ -96,8 +96,8 @@
         "id": 37514,
         "title": "Made in Abyss Movie 1: Tabidachi no Yoake",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1173/95167.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1173/95167l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1173/95167.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1173/95167l.jpg"
         }
       },
       "relation_type": "summary",
@@ -145,8 +145,8 @@
         "id": 9756,
         "title": "Mahou Shoujo Madoka★Magica",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/11/55225.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/11/55225l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/11/55225.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/11/55225l.webp"
         }
       },
       "num_recommendations": 30
@@ -156,8 +156,8 @@
         "id": 11061,
         "title": "Hunter x Hunter (2011)",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.webp"
         }
       },
       "num_recommendations": 29
@@ -178,8 +178,8 @@
         "id": 35839,
         "title": "Sora yori mo Tooi Basho",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/89879.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/6/89879l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/89879.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/6/89879l.jpg"
         }
       },
       "num_recommendations": 12
@@ -211,8 +211,8 @@
         "id": 40221,
         "title": "Kami no Tou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1702/106229.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1702/106229l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1702/106229.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1702/106229l.webp"
         }
       },
       "num_recommendations": 8
@@ -222,8 +222,8 @@
         "id": 3701,
         "title": "Kaiba",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1959/147908.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1959/147908l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1959/147908.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1959/147908l.jpg"
         }
       },
       "num_recommendations": 7
@@ -238,11 +238,11 @@
   "statistics": {
     "status": {
       "watching": "93395",
-      "completed": "1023301",
-      "on_hold": "36369",
-      "dropped": "25583",
-      "plan_to_watch": "387108"
+      "completed": "1023422",
+      "on_hold": "36378",
+      "dropped": "25588",
+      "plan_to_watch": "387152"
     },
-    "num_list_users": 1565756
+    "num_list_users": 1565935
   }
 }

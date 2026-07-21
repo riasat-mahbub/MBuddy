@@ -21,12 +21,12 @@ def parse(raw: dict) -> dict:
         for t in (raw.get("tags") or [])
     ]
     c["score"] = raw.get("averageScore")
+    c["raw_score"] = raw.get("averageScore")
     c["popularity"] = raw.get("popularity")
     c["image_url"] = (raw.get("coverImage") or {}).get("large")
     c["adult"] = raw.get("isAdult", False)
     c["country"] = raw.get("countryOfOrigin") or "JP"
 
-    # Type-specific fields
     if c["media_type"] == "anime":
         c["episodes"] = raw.get("episodes")
         c["duration"] = raw.get("duration")
@@ -40,24 +40,30 @@ def parse(raw: dict) -> dict:
     elif c["media_type"] == "manga":
         c["chapters"] = raw.get("chapters")
         c["volumes"] = raw.get("volumes")
-        c["year"] = None  # Not directly available, may come from startDate
+        c["year"] = None
 
-    # External IDs
     c["external_ids"] = {"anilist": str(raw["id"])}
     if raw.get("idMal"):
         c["external_ids"]["mal"] = str(raw["idMal"])
     for link in raw.get("externalLinks") or []:
         site = (link.get("site") or "").lower().replace(" ", "")
         if site == "mangaupdates":
-            c["external_ids"]["mangaupdates"] = str(link.get("id") or "")
+            eid = link.get("id")
+            if eid is not None:
+                c["external_ids"]["mangaupdates"] = str(eid)
         elif site == "anidb":
-            c["external_ids"]["anidb"] = str(link.get("id") or "")
+            eid = link.get("id")
+            if eid is not None:
+                c["external_ids"]["anidb"] = str(eid)
         elif site == "animeplanet":
-            c["external_ids"]["animeplanet"] = str(link.get("url") or "")
+            url = link.get("url")
+            if url:
+                c["external_ids"]["animeplanet"] = url
         elif site == "kitsu":
-            c["external_ids"]["kitsu"] = str(link.get("id") or "")
+            eid = link.get("id")
+            if eid is not None:
+                c["external_ids"]["kitsu"] = str(eid)
 
-    # Staff
     staff_list = []
     for edge in (raw.get("staff") or {}).get("edges") or []:
         node = edge.get("node") or {}
@@ -70,7 +76,6 @@ def parse(raw: dict) -> dict:
         })
     c["staff"] = staff_list
 
-    # Characters
     char_list = []
     for edge in (raw.get("characters") or {}).get("edges") or []:
         node = edge.get("node") or {}
@@ -84,7 +89,6 @@ def parse(raw: dict) -> dict:
         })
     c["characters"] = char_list
 
-    # Relations
     rel_list = []
     for edge in (raw.get("relations") or {}).get("edges") or []:
         node = edge.get("node") or {}

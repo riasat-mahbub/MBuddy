@@ -1,0 +1,234 @@
+{
+  "id": 72467,
+  "title": "Shoujo Shuumatsu Ryokou",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/1/185918.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/1/185918l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "The End Girl Trip"
+    ],
+    "en": "Girls' Last Tour",
+    "ja": "少女終末旅行"
+  },
+  "start_date": "2014-02-21",
+  "end_date": "2018-01-12",
+  "synopsis": "Amidst a post-apocalyptic world, Chito and Yuuri seem to be the final survivors of the war that brought civilization to its demise. No longer having a place to live, the girls roam around the city on their half-track motorcycle, ever in search of resources to sustain their vagabond lifestyle. Despite the bleak future ahead of them, the duo still finds ways to entertain themselves throughout this melancholic journey. \n\nAs the happy-go-lucky Yuuri and the serious Chito hopelessly search for a sign of civilization in a barren world during the harsh winter season, their expedition may in fact become humanity's last tour.\n\n[Written by MAL Rewrite]",
+  "mean": 8.74,
+  "rank": 60,
+  "popularity": 195,
+  "num_list_users": 92309,
+  "num_scoring_users": 36474,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "finished",
+  "genres": [
+    {
+      "id": 2,
+      "name": "Adventure"
+    },
+    {
+      "id": 46,
+      "name": "Award Winning"
+    },
+    {
+      "id": 63,
+      "name": "Iyashikei"
+    },
+    {
+      "id": 36,
+      "name": "Slice of Life"
+    }
+  ],
+  "num_volumes": 6,
+  "num_chapters": 47,
+  "authors": [
+    {
+      "node": {
+        "id": 8886,
+        "first_name": "",
+        "last_name": "Tsukumizu"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/125649.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/125649l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/185918.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/185918l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/205560.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/205560l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/207505.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/207505l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/260208.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/260208l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/260209.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/260209l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/260210.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/260210l.jpg"
+    }
+  ],
+  "background": "Shoujo Shuumatsu Ryokou won the 50th Seiun Award in the Best Comic category in 2019.\n\nThe series was published in English as Girls' Last Tour by Yen Press from May 23, 2017, to February 19, 2019. It was also released in Brazilian Portuguese by Baú Editora since April 2025.",
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 112638,
+        "title": "Shoujo Shuumatsu Ryokou: Koushiki Anthology Comic",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/206701.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/206701l.jpg"
+        }
+      },
+      "relation_type": "other",
+      "relation_type_formatted": "Other"
+    },
+    {
+      "node": {
+        "id": 194095,
+        "title": "Kaisou Toshi Danpenshuu",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/346860.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/346860l.jpg"
+        }
+      },
+      "relation_type": "prequel",
+      "relation_type_formatted": "Prequel"
+    }
+  ],
+  "recommendations": [
+    {
+      "node": {
+        "id": 149,
+        "title": "Blame!",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/174389.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/174389l.webp"
+        }
+      },
+      "num_recommendations": 10
+    },
+    {
+      "node": {
+        "id": 4,
+        "title": "Yokohama Kaidashi Kikou",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/171813.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/171813l.jpg"
+        }
+      },
+      "num_recommendations": 7
+    },
+    {
+      "node": {
+        "id": 117851,
+        "title": "Shimeji Simulation",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/227584.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/227584l.jpg"
+        }
+      },
+      "num_recommendations": 5
+    },
+    {
+      "node": {
+        "id": 125036,
+        "title": "The Horizon",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/229331.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/229331l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 44489,
+        "title": "Houseki no Kuni",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/115443.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/115443l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 146207,
+        "title": "Usuzumi no Hate",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/280024.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/280024l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 55163,
+        "title": "Gakkougurashi!",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/188787.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/188787l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 115230,
+        "title": "Ginga no Shinanai Kodomotachi e",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/221731.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/221731l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 4453,
+        "title": "Hitsugikatsugi no Kuro.: Kaichu Tabi no Wa",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/181391.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/181391l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 100448,
+        "title": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/5/260043.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/5/260043l.webp"
+        }
+      },
+      "num_recommendations": 2
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 1063,
+        "name": "Kurage Bunch"
+      }
+    }
+  ]
+}

@@ -2,8 +2,8 @@
   "id": 21,
   "title": "Death Note",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/manga/1/258245.webp",
-    "large": "https://cdn.myanimelist.net/images/manga/1/258245l.webp"
+    "medium": "https://cdn.myanimelist.net/images/manga/1/258245.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/1/258245l.jpg"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -16,8 +16,8 @@
   "mean": 8.68,
   "rank": 78,
   "popularity": 14,
-  "num_list_users": 432058,
-  "num_scoring_users": 245445,
+  "num_list_users": 432096,
+  "num_scoring_users": 245460,
   "nsfw": "white",
   "media_type": "manga",
   "status": "finished",
@@ -145,8 +145,8 @@
         "id": 132335,
         "title": "Death Note Tanpenshuu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/240669.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/240669l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/240669.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/240669l.jpg"
         }
       },
       "relation_type": "other",
@@ -159,8 +159,8 @@
         "id": 1649,
         "title": "Liar Game",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/149018.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/149018l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/149018.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/149018l.jpg"
         }
       },
       "num_recommendations": 19
@@ -170,8 +170,8 @@
         "id": 5802,
         "title": "Lost+Brain",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/11468.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/11468l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/11468.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/11468l.jpg"
         }
       },
       "num_recommendations": 15
@@ -181,8 +181,8 @@
         "id": 100128,
         "title": "Yakusoku no Neverland",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.jpg"
         }
       },
       "num_recommendations": 13
@@ -214,8 +214,8 @@
         "id": 8967,
         "title": "Onanie Master Kurosawa",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/212092.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/212092l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/212092.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/212092l.webp"
         }
       },
       "num_recommendations": 8
@@ -225,8 +225,8 @@
         "id": 1101,
         "title": "Akumetsu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/183734.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/183734l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/183734.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/183734l.webp"
         }
       },
       "num_recommendations": 7
@@ -247,8 +247,8 @@
         "id": 740,
         "title": "Tajuu Jinkaku Tantei Psycho",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/143117.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/143117l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/143117.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/143117l.webp"
         }
       },
       "num_recommendations": 5

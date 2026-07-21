@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -26,27 +25,47 @@ ANIME_FIELDS = (
 )
 
 
-class MALFetcher(SourceFetcher):
+class MALFetcherBase(SourceFetcher):
     name = "mal"
     rate_per_minute = 45
+    FIELDS: str = ""
+    URL_PART: str = ""
 
-    def __init__(self, data_dir: str = "data/discovery"):
-        super().__init__(data_dir)
-        client_id = os.getenv("MAL_CLIENT_ID")
-        if not client_id:
-            raise ValueError(
-                "MAL_CLIENT_ID not set. Create a .env file with MAL_CLIENT_ID=<your client id>\n"
-                "Get one at https://myanimelist.net/apiconfig"
-            )
-        self.client.headers.update({"X-MAL-CLIENT-ID": client_id})
+    def __init__(
+        self,
+        client_id: str,
+        data_dir: str = "data/discovery",
+        async_mode: bool = False,
+    ):
+        headers = {"X-MAL-CLIENT-ID": client_id}
+        super().__init__(data_dir=data_dir, headers=headers, async_mode=async_mode)
 
-    def fetch(self, slug: str, mal_id: int, media_type: str) -> dict | None:
-        fields = MANGA_FIELDS if media_type == "manga" else ANIME_FIELDS
-        endpoint = f"{MAL_API}/{'manga' if media_type == 'manga' else 'anime'}/{mal_id}"
-        data = self._request("GET", endpoint, params={"fields": fields})
+    def fetch(self, slug: str, source_id: int) -> dict | None:
+        endpoint = f"{MAL_API}/{self.URL_PART}/{source_id}"
+        data = self._request("GET", endpoint, params={"fields": self.FIELDS})
         if data:
-            file_slug = f"{slug}_{media_type}"
-            self.save_raw(file_slug, data)
+            self.save_raw(slug, data)
             return data
-        logger.warning(f"No MAL data for {slug} (mal_id={mal_id}, type={media_type})")
+        logger.warning(f"No MAL data for {slug} (mal_id={source_id})")
         return None
+
+    async def afetch(self, slug: str, source_id: int) -> dict | None:
+        endpoint = f"{MAL_API}/{self.URL_PART}/{source_id}"
+        data = await self._arequest("GET", endpoint, params={"fields": self.FIELDS})
+        if data:
+            self.save_raw(slug, data)
+            return data
+        logger.warning(f"No MAL data for {slug} (mal_id={source_id})")
+        return None
+
+
+class MALAnimeFetcher(MALFetcherBase):
+    medium = "anime"
+    FIELDS = ANIME_FIELDS
+    URL_PART = "anime"
+
+
+class MALMangaFetcher(MALFetcherBase):
+    medium = "manga"
+    FIELDS = MANGA_FIELDS
+    URL_PART = "manga"

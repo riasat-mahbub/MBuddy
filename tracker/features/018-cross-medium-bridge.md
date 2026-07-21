@@ -10,4 +10,4 @@ LINKS:
 
 ## Description
 
-Create shared.media_relation table linking manga UUIDs to anime UUIDs. Primary relation: adaptation (manga → anime). Data sources: AniList relations edges where type='MANGA' source is adapted to anime; manami-project relatedAnime URLs for cross-medium links. Endpoints: GET /manga/{id}/adaptations, GET /anime/{id}/source.
+Create shared.media_relation table linking manga UUIDs to anime UUIDs. Primary relation: adaptation (manga → anime). TAG-FIRST EXTENSION: Add similarity_type column (adaptation/tag_computed/user_recommendation). Store tag-computed cross-medium similarity scores alongside explicit adaptation links — enables recommending "if you like the vibe of this manga, try this anime" even without an adaptation link. Data sources: AniList relations edges, Kitsu mediaRelationships endpoint (already wired in fetcher), manami-project relatedAnime URLs. Endpoints: GET /{medium}/{id}/adaptations, GET /{medium}/{id}/cross-medium-recs (tag-similar items in other medium).

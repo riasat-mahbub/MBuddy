@@ -1,0 +1,1385 @@
+{
+  "data": {
+    "id": "4710",
+    "type": "anime",
+    "links": {
+      "self": "https://kitsu.io/api/edge/anime/4710"
+    },
+    "attributes": {
+      "createdAt": "2013-02-20T17:12:26.354Z",
+      "updatedAt": "2026-07-20T18:00:14.030Z",
+      "slug": "kuuchuu-buranko",
+      "synopsis": "Many patients with different problems visit the psychiatric ward of Irabu General Hospital; a trapeze artist suffering from insomnia after suddenly failing his jumps, a gangster afraid of knives and sharp objects and a business man who has an erection 24 hours a day. They undergo counseling by Dr. Ichiro Irabu, who is the child-like son of the hospital director. His assistant is the sullen faced sexy nurse Mayumi. With his mysterious injections, and advice that does not make sense, Dr. Irabu confuses his patients. But at the end of his unique treatments, the patients are lead to digging further into their souls to find peace of mind.\n(Source: fujicreative.co.jp)",
+      "description": "Many patients with different problems visit the psychiatric ward of Irabu General Hospital; a trapeze artist suffering from insomnia after suddenly failing his jumps, a gangster afraid of knives and sharp objects and a business man who has an erection 24 hours a day. They undergo counseling by Dr. Ichiro Irabu, who is the child-like son of the hospital director. His assistant is the sullen faced sexy nurse Mayumi. With his mysterious injections, and advice that does not make sense, Dr. Irabu confuses his patients. But at the end of his unique treatments, the patients are lead to digging further into their souls to find peace of mind.\n(Source: fujicreative.co.jp)",
+      "coverImageTopOffset": 200,
+      "titles": {
+        "en": "Welcome to Irabu's Office",
+        "en_jp": "Kuuchuu Buranko",
+        "en_us": "Welcome to Irabu's Office",
+        "ja_jp": "空中ブランコ"
+      },
+      "canonicalTitle": "Kuuchuu Buranko",
+      "abbreviatedTitles": [
+        "Kuchu Buranko",
+        "Trapeze",
+        "Flying Trapeze"
+      ],
+      "averageRating": "78.16",
+      "ratingFrequencies": {
+        "2": "45",
+        "3": "0",
+        "4": "19",
+        "5": "0",
+        "6": "24",
+        "7": "0",
+        "8": "53",
+        "9": "1",
+        "10": "115",
+        "11": "2",
+        "12": "214",
+        "13": "8",
+        "14": "483",
+        "15": "19",
+        "16": "915",
+        "17": "13",
+        "18": "570",
+        "19": "13",
+        "20": "444"
+      },
+      "userCount": 10245,
+      "favoritesCount": 144,
+      "startDate": "2009-10-15",
+      "endDate": "2009-12-24",
+      "nextRelease": null,
+      "popularityRank": 1622,
+      "ratingRank": 1293,
+      "ageRating": "R",
+      "ageRatingGuide": "17+ (violence & profanity)",
+      "subtype": "TV",
+      "status": "finished",
+      "tba": null,
+      "posterImage": {
+        "tiny": "https://media.kitsu.app/anime/poster_images/4710/tiny.jpg",
+        "large": "https://media.kitsu.app/anime/poster_images/4710/large.jpg",
+        "small": "https://media.kitsu.app/anime/poster_images/4710/small.jpg",
+        "medium": "https://media.kitsu.app/anime/poster_images/4710/medium.jpg",
+        "original": "https://media.kitsu.app/anime/poster_images/4710/original.jpg",
+        "meta": {
+          "dimensions": {
+            "tiny": {
+              "width": 110,
+              "height": 156
+            },
+            "large": {
+              "width": 550,
+              "height": 780
+            },
+            "small": {
+              "width": 284,
+              "height": 402
+            },
+            "medium": {
+              "width": 390,
+              "height": 554
+            }
+          }
+        }
+      },
+      "coverImage": {
+        "tiny": "https://media.kitsu.app/anime/cover_images/4710/tiny.jpg",
+        "large": "https://media.kitsu.app/anime/cover_images/4710/large.jpg",
+        "small": "https://media.kitsu.app/anime/cover_images/4710/small.jpg",
+        "original": "https://media.kitsu.app/anime/cover_images/4710/original.jpg",
+        "meta": {
+          "dimensions": {
+            "tiny": {
+              "width": 840,
+              "height": 200
+            },
+            "large": {
+              "width": 3360,
+              "height": 800
+            },
+            "small": {
+              "width": 1680,
+              "height": 400
+            }
+          }
+        }
+      },
+      "episodeCount": 11,
+      "episodeLength": 23,
+      "totalLength": 253,
+      "youtubeVideoId": null,
+      "showType": "TV",
+      "nsfw": false
+    },
+    "relationships": {
+      "genres": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/genres",
+          "related": "https://kitsu.io/api/edge/anime/4710/genres"
+        },
+        "data": [
+          {
+            "type": "genres",
+            "id": "3"
+          },
+          {
+            "type": "genres",
+            "id": "20"
+          },
+          {
+            "type": "genres",
+            "id": "4"
+          }
+        ]
+      },
+      "categories": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/categories",
+          "related": "https://kitsu.io/api/edge/anime/4710/categories"
+        },
+        "data": [
+          {
+            "type": "categories",
+            "id": "81"
+          },
+          {
+            "type": "categories",
+            "id": "144"
+          },
+          {
+            "type": "categories",
+            "id": "54"
+          },
+          {
+            "type": "categories",
+            "id": "160"
+          },
+          {
+            "type": "categories",
+            "id": "153"
+          },
+          {
+            "type": "categories",
+            "id": "36"
+          },
+          {
+            "type": "categories",
+            "id": "48"
+          },
+          {
+            "type": "categories",
+            "id": "232"
+          }
+        ]
+      },
+      "castings": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/castings",
+          "related": "https://kitsu.io/api/edge/anime/4710/castings"
+        }
+      },
+      "installments": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/installments",
+          "related": "https://kitsu.io/api/edge/anime/4710/installments"
+        }
+      },
+      "mappings": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/mappings",
+          "related": "https://kitsu.io/api/edge/anime/4710/mappings"
+        }
+      },
+      "reviews": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/reviews",
+          "related": "https://kitsu.io/api/edge/anime/4710/reviews"
+        }
+      },
+      "mediaRelationships": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/media-relationships",
+          "related": "https://kitsu.io/api/edge/anime/4710/media-relationships"
+        }
+      },
+      "characters": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/characters",
+          "related": "https://kitsu.io/api/edge/anime/4710/characters"
+        }
+      },
+      "staff": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/staff",
+          "related": "https://kitsu.io/api/edge/anime/4710/staff"
+        }
+      },
+      "productions": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/productions",
+          "related": "https://kitsu.io/api/edge/anime/4710/productions"
+        }
+      },
+      "quotes": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/quotes",
+          "related": "https://kitsu.io/api/edge/anime/4710/quotes"
+        }
+      },
+      "episodes": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/episodes",
+          "related": "https://kitsu.io/api/edge/anime/4710/episodes"
+        }
+      },
+      "streamingLinks": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/streaming-links",
+          "related": "https://kitsu.io/api/edge/anime/4710/streaming-links"
+        }
+      },
+      "animeProductions": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/anime-productions",
+          "related": "https://kitsu.io/api/edge/anime/4710/anime-productions"
+        }
+      },
+      "animeCharacters": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/anime-characters",
+          "related": "https://kitsu.io/api/edge/anime/4710/anime-characters"
+        }
+      },
+      "animeStaff": {
+        "links": {
+          "self": "https://kitsu.io/api/edge/anime/4710/relationships/anime-staff",
+          "related": "https://kitsu.io/api/edge/anime/4710/anime-staff"
+        }
+      }
+    }
+  },
+  "included": [
+    {
+      "id": "3",
+      "type": "genres",
+      "links": {
+        "self": "https://kitsu.io/api/edge/genres/3"
+      },
+      "attributes": {
+        "createdAt": "2013-02-20T16:00:15.671Z",
+        "updatedAt": "2013-02-20T16:00:15.671Z",
+        "name": "Comedy",
+        "slug": "comedy",
+        "description": null
+      }
+    },
+    {
+      "id": "20",
+      "type": "genres",
+      "links": {
+        "self": "https://kitsu.io/api/edge/genres/20"
+      },
+      "attributes": {
+        "createdAt": "2013-02-20T16:00:24.673Z",
+        "updatedAt": "2013-02-20T16:00:24.673Z",
+        "name": "Psychological",
+        "slug": "psychological",
+        "description": null
+      }
+    },
+    {
+      "id": "4",
+      "type": "genres",
+      "links": {
+        "self": "https://kitsu.io/api/edge/genres/4"
+      },
+      "attributes": {
+        "createdAt": "2013-02-20T16:00:15.686Z",
+        "updatedAt": "2016-06-10T11:23:00.431Z",
+        "name": "Drama",
+        "slug": "drama",
+        "description": ""
+      }
+    },
+    {
+      "id": "81",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/81"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:38:50.904Z",
+        "updatedAt": "2021-10-02T01:31:00.874Z",
+        "title": "Japan",
+        "description": "Last stronghold for humanity. If Tokyo falls, it's all over. Tokyo Tower will undoubtedly fall anyway.",
+        "totalMediaCount": 3149,
+        "slug": "japan",
+        "nsfw": false,
+        "childCount": 2
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/81/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/81/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/81/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/81/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/81/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/81/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/81/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/81/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "144",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/144"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:39:18.931Z",
+        "updatedAt": "2021-10-02T01:31:00.854Z",
+        "title": "Asia",
+        "description": "Asia is Earth's largest and most populous continent, located primarily in the eastern and northern hemispheres and sharing the continental landmass of Eurasia with the continent of Europe. Asia covers an area of 44,579,000 square kilometers, about 30% of Earth's total land area and 8.7% of the Earth's total surface area. The continent, which has long been home to the majority of the human population, was the site of many of the first civilizations. Asia is notable for not only its overall large size and population, but also dense and large settlements as well as vast barely populated regions within the continent of 4.4 billion people.\n\nSource: Wikipedia",
+        "totalMediaCount": 2255,
+        "slug": "asia",
+        "nsfw": false,
+        "childCount": 3
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/144/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/144/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/144/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/144/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/144/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/144/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/144/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/144/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "54",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/54"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:38:48.575Z",
+        "updatedAt": "2021-10-02T01:31:00.586Z",
+        "title": "Earth",
+        "description": "The Earth is the third planet from the Sun, and the densest and fifth-largest of the eight planets in the Solar System. It is in effect a ball of hot mud, but on the surface it's cold enough, so most of us live on it (or are supposed to). It is circa 4.5 billion years old, and, unless we humans succeed in destroying it over the next couple of centuries, it is expected to last for quite another while, though the changes in the Sun's emissions due to its aging will likely cause the extinction of everything; the species of earthlings are guaranteed to die, even if we fail to kill them -- unless, of course, we find ourselves another planet and figure out a way to take everything there. Our little planet on a corner of this galaxy may mean nothing in the grand scheme of things, but to its inhabitants it is their home, so, as a species, we cherish it dearly, to the point many cultures even to this day deify it. Being the home to the human civilizations, the Earth is the main setting of most fiction, be it anime or otherwise, but not only are many titles set in other places, such as unrelated fantasy worlds, in a considerable number of fictional titles the Earth is actually destroyed by aggressive alien invaders.",
+        "totalMediaCount": 2754,
+        "slug": "earth",
+        "nsfw": false,
+        "childCount": 5
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/54/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/54/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/54/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/54/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/54/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/54/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/54/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/54/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "160",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/160"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:39:23.938Z",
+        "updatedAt": "2021-10-02T01:30:59.176Z",
+        "title": "Comedy",
+        "description": "Anime whose central struggle causes hilarious results. These stories are built upon funny characters, situations and events. A comedy anime is laced with humour and sets out to provoke laughter from the audience.\n\nJapanese humour can be a bit strange to westerners, so if you're new to this type of humour, just bear with it; it'll most likely grow on you if you're a fan of other kinds of comedy.",
+        "totalMediaCount": 25805,
+        "slug": "comedy",
+        "nsfw": false,
+        "childCount": 6
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/160/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/160/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/160/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/160/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/160/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/160/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/160/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/160/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "153",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/153"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:39:20.439Z",
+        "updatedAt": "2021-10-02T01:30:58.589Z",
+        "title": "Angst",
+        "description": "A feeling of general discomfort and uneasiness is present due to either trivial or more serious reasons, often accompanied by depression.\n\nWarning: may contain copious amounts of brooding and sighing.\n\nEtymology: \"Angst\" is a German word meaning fear or anxiety.",
+        "totalMediaCount": 310,
+        "slug": "angst",
+        "nsfw": false,
+        "childCount": 0
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/153/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/153/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/153/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/153/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/153/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/153/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/153/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/153/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "36",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/36"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:38:41.497Z",
+        "updatedAt": "2021-10-02T01:30:59.755Z",
+        "title": "Nurse",
+        "description": "For hentai shows, it's enough if a nurse costume is worn without the female character actually working as a nurse.\n\nFor ecchi shows, the nurse profession must play a big enough part in the overall setting.\n\nAlmost completely exclusive to hentai animations.",
+        "totalMediaCount": 53,
+        "slug": "nurse",
+        "nsfw": false,
+        "childCount": 0
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/36/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/36/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/36/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/36/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/36/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/36/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/36/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/36/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "48",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/48"
+      },
+      "attributes": {
+        "createdAt": "2017-05-31T06:38:46.987Z",
+        "updatedAt": "2021-10-02T01:31:00.157Z",
+        "title": "Present",
+        "description": "Somewhere between past and future",
+        "totalMediaCount": 2452,
+        "slug": "present",
+        "nsfw": false,
+        "childCount": 1
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/48/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/48/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/48/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/48/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/48/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/48/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/48/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/48/manga"
+          }
+        }
+      }
+    },
+    {
+      "id": "232",
+      "type": "categories",
+      "links": {
+        "self": "https://kitsu.io/api/edge/categories/232"
+      },
+      "attributes": {
+        "createdAt": "2017-06-07T19:38:10.577Z",
+        "updatedAt": "2021-10-02T01:30:59.608Z",
+        "title": "Psychological",
+        "description": "Psychological media delve into mental or emotional states of a character in the midst of a difficult situation, letting you observe them change as tension increases. Internal monologues are a key feature, allowing narration to delve into a character's mind, revealing their innermost ideas and motivations - even as they may be driven to the brink of sanity.",
+        "totalMediaCount": 3495,
+        "slug": "psychological",
+        "nsfw": false,
+        "childCount": 2
+      },
+      "relationships": {
+        "parent": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/232/relationships/parent",
+            "related": "https://kitsu.io/api/edge/categories/232/parent"
+          }
+        },
+        "anime": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/232/relationships/anime",
+            "related": "https://kitsu.io/api/edge/categories/232/anime"
+          }
+        },
+        "drama": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/232/relationships/drama",
+            "related": "https://kitsu.io/api/edge/categories/232/drama"
+          }
+        },
+        "manga": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/categories/232/relationships/manga",
+            "related": "https://kitsu.io/api/edge/categories/232/manga"
+          }
+        }
+      }
+    }
+  ],
+  "_mappings": [
+    {
+      "id": "3114",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/3114"
+      },
+      "attributes": {
+        "createdAt": null,
+        "updatedAt": null,
+        "externalSite": "myanimelist/anime",
+        "externalId": "6774"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/3114/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/3114/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "13286",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/13286"
+      },
+      "attributes": {
+        "createdAt": null,
+        "updatedAt": null,
+        "externalSite": "thetvdb/series",
+        "externalId": "121391"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/13286/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/13286/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "59193",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/59193"
+      },
+      "attributes": {
+        "createdAt": null,
+        "updatedAt": null,
+        "externalSite": "anidb",
+        "externalId": "6677"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/59193/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/59193/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "64891",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/64891"
+      },
+      "attributes": {
+        "createdAt": "2017-09-09T07:02:29.662Z",
+        "updatedAt": "2017-09-09T07:02:29.662Z",
+        "externalSite": "thetvdb",
+        "externalId": "121391/1"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/64891/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/64891/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "78116",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/78116"
+      },
+      "attributes": {
+        "createdAt": "2018-01-24T03:59:44.657Z",
+        "updatedAt": "2018-01-24T03:59:44.657Z",
+        "externalSite": "aozora",
+        "externalId": "1bccWPCHhI"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/78116/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/78116/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "78117",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/78117"
+      },
+      "attributes": {
+        "createdAt": "2018-01-24T03:59:44.673Z",
+        "updatedAt": "2018-01-24T03:59:44.673Z",
+        "externalSite": "trakt",
+        "externalId": "61496"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/78117/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/78117/item"
+          }
+        }
+      }
+    },
+    {
+      "id": "256968",
+      "type": "mappings",
+      "links": {
+        "self": "https://kitsu.io/api/edge/mappings/256968"
+      },
+      "attributes": {
+        "createdAt": "2020-05-02T16:28:35.628Z",
+        "updatedAt": "2020-05-02T16:28:35.628Z",
+        "externalSite": "anilist/anime",
+        "externalId": "6774"
+      },
+      "relationships": {
+        "item": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/mappings/256968/relationships/item",
+            "related": "https://kitsu.io/api/edge/mappings/256968/item"
+          }
+        }
+      }
+    }
+  ],
+  "_characters": [
+    {
+      "id": "62417",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62417"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-08-02T19:06:24.068Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62417/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62417/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62417/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62417/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62417/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62417/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62418",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62418"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62418/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62418/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62418/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62418/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62418/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62418/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62419",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62419"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62419/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62419/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62419/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62419/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62419/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62419/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62420",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62420"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62420/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62420/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62420/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62420/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62420/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62420/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62421",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62421"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62421/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62421/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62421/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62421/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62421/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62421/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62422",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62422"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62422/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62422/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62422/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62422/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62422/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62422/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62423",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62423"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62423/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62423/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62423/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62423/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62423/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62423/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62424",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62424"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62424/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62424/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62424/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62424/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62424/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62424/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62425",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62425"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62425/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62425/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62425/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62425/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62425/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62425/voices"
+          }
+        }
+      }
+    },
+    {
+      "id": "62426",
+      "type": "mediaCharacters",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-characters/62426"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "supporting"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62426/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-characters/62426/media"
+          }
+        },
+        "character": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62426/relationships/character",
+            "related": "https://kitsu.io/api/edge/media-characters/62426/character"
+          }
+        },
+        "voices": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-characters/62426/relationships/voices",
+            "related": "https://kitsu.io/api/edge/media-characters/62426/voices"
+          }
+        }
+      }
+    }
+  ],
+  "_staff": [
+    {
+      "id": "49426",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49426"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Producer"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49426/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49426/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49426/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49426/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49427",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49427"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Producer"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49427/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49427/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49427/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49427/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49428",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49428"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Director, Episode Director, Storyboard"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49428/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49428/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49428/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49428/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49429",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49429"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Sound Director"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49429/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49429/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49429/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49429/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49430",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49430"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Episode Director, Storyboard, Assistant Director"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49430/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49430/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49430/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49430/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49431",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49431"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Episode Director, Storyboard"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49431/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49431/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49431/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49431/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49432",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49432"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Episode Director, Storyboard"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49432/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49432/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49432/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49432/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49433",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49433"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Episode Director, Storyboard"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49433/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49433/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49433/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49433/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49434",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49434"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Key Animation"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49434/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49434/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49434/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49434/person"
+          }
+        }
+      }
+    },
+    {
+      "id": "49435",
+      "type": "mediaStaff",
+      "links": {
+        "self": "https://kitsu.io/api/edge/media-staff/49435"
+      },
+      "attributes": {
+        "createdAt": "2018-07-26T03:46:02.374Z",
+        "updatedAt": "2018-07-26T03:46:02.374Z",
+        "role": "Key Animation"
+      },
+      "relationships": {
+        "media": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49435/relationships/media",
+            "related": "https://kitsu.io/api/edge/media-staff/49435/media"
+          }
+        },
+        "person": {
+          "links": {
+            "self": "https://kitsu.io/api/edge/media-staff/49435/relationships/person",
+            "related": "https://kitsu.io/api/edge/media-staff/49435/person"
+          }
+        }
+      }
+    }
+  ]
+}

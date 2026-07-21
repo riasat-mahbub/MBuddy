@@ -43,7 +43,7 @@
   "type": "Manga",
   "year": "1994",
   "bayesian_rating": 8.76,
-  "rating_votes": 2027,
+  "rating_votes": 2028,
   "genres": [
     {
       "genre": "Drama"
@@ -1259,6 +1259,20 @@
       "weight": 24290
     },
     {
+      "series_name": "Kusuriya no Hitorigoto (Novel)",
+      "series_url": "https://www.mangaupdates.com/series/zw7k3xp/kusuriya-no-hitorigoto-novel",
+      "series_id": 78134994925,
+      "series_image": {
+        "url": {
+          "original": "https://cdn.mangaupdates.com/image/i447823.png",
+          "thumb": "https://cdn.mangaupdates.com/image/thumb/i447823.png"
+        },
+        "height": 231,
+        "width": 160
+      },
+      "weight": 24231
+    },
+    {
       "series_name": "Incubus Banishment ~I Was Banished From the Capital. But the More I Get Along With the Girls, the Stronger I Get~ (Novel)",
       "series_url": "https://www.mangaupdates.com/series/zt1oyci/incubus-banishment-i-was-banished-from-the-capital-but-the-more-i-get-along-with-the-girls-the-stronger-i-get-novel",
       "series_id": 77943744738,
@@ -1271,20 +1285,6 @@
         "width": 280
       },
       "weight": 24104
-    },
-    {
-      "series_name": "Kusuriya no Hitorigoto (Novel)",
-      "series_url": "https://www.mangaupdates.com/series/zw7k3xp/kusuriya-no-hitorigoto-novel",
-      "series_id": 78134994925,
-      "series_image": {
-        "url": {
-          "original": "https://cdn.mangaupdates.com/image/i447823.png",
-          "thumb": "https://cdn.mangaupdates.com/image/thumb/i447823.png"
-        },
-        "height": 231,
-        "width": 160
-      },
-      "weight": 23634
     },
     {
       "series_name": "Grasping the Evil (Novel)",
@@ -1303,14 +1303,14 @@
   ],
   "rank": {
     "position": {
-      "week": 260,
-      "month": 355,
-      "three_months": 534,
-      "six_months": 642,
-      "year": 620
+      "week": 234,
+      "month": 336,
+      "three_months": 504,
+      "six_months": 623,
+      "year": 601
     },
     "old_position": {
-      "week": 277,
+      "week": 262,
       "month": 320,
       "three_months": 620,
       "six_months": 733,
@@ -1319,7 +1319,7 @@
     "lists": {
       "reading": 1317,
       "wish": 2063,
-      "complete": 4003,
+      "complete": 4004,
       "unfinished": 118,
       "custom": 724
     }

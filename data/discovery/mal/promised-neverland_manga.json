@@ -1,0 +1,356 @@
+{
+  "id": 100128,
+  "title": "Yakusoku no Neverland",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/186922l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "The Promised Neverland",
+    "ja": "約束のネバーランド"
+  },
+  "start_date": "2016-08-01",
+  "end_date": "2020-06-15",
+  "synopsis": "At Grace Field House, life could not be better for the orphans! Though they have no parents, together with the other kids and a kind \"Mama\" who cares for them, they form one big happy family. No child is ever overlooked, especially since they are all adopted by the age of 12. Their daily lives involve rigorous tests, but afterward, they are allowed to play outside.\n\nThere is only one rule they must obey: do not leave the orphanage. But one day, two top-scoring orphans, Emma and Norman, venture past the gate and unearth the harrowing secret behind their entire existence. Utilizing their quick-wittedness, the children must work together to somehow change their predetermined fate.\n\n[Written by MAL Rewrite]",
+  "mean": 8.14,
+  "rank": 597,
+  "popularity": 19,
+  "num_list_users": 338169,
+  "num_scoring_users": 172279,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "finished",
+  "genres": [
+    {
+      "id": 46,
+      "name": "Award Winning"
+    },
+    {
+      "id": 7,
+      "name": "Mystery"
+    },
+    {
+      "id": 40,
+      "name": "Psychological"
+    },
+    {
+      "id": 27,
+      "name": "Shounen"
+    },
+    {
+      "id": 77,
+      "name": "Survival"
+    },
+    {
+      "id": 45,
+      "name": "Suspense"
+    }
+  ],
+  "num_volumes": 20,
+  "num_chapters": 181,
+  "authors": [
+    {
+      "node": {
+        "id": 30777,
+        "first_name": "Posuka",
+        "last_name": "Demizu"
+      },
+      "role": "Art"
+    },
+    {
+      "node": {
+        "id": 41738,
+        "first_name": "Kaiu",
+        "last_name": "Shirai"
+      },
+      "role": "Story"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/181394.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/181394l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/181395.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/181395l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/5/185500.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/5/185500l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/186922l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/196824.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/196824l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/197190.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/197190l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/307495.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/307495l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/307496.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/307496l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/307497.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/307497l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/307498.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/307498l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/307499.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/307499l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/307500.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/307500l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/307501.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/307501l.jpg"
+    }
+  ],
+  "background": "Yakusoku no Neverland ranked first in the 2018 Kono Manga ga Sugoi! for the Male Readers division. It won the 63rd Shougakukan Manga Award in the Shounen category. In 2017, the manga was nominated for the 11th Manga Taisho Award and placed 11th in the final ranking.\n\nAs a part of the JUMP START initiative, the first three chapters of the series were published in English as The Promised Neverland in VIZ Media's digital Weekly Shonen Jump on the same day as the Japanese release. After, the series was added to VIZ Media's Weekly Shonen Jump lineup and it was simulpub through MANGA Plus. The volumes were published by VIZ Media from December 5, 2017, to August 3, 2021. The series was also released in Polish by Waneko; in Spanish by Norma Editorial; in Portuguese by Devir; in Brazilian Portuguese by Panini Comics; and in Czech by Crew.",
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 117065,
+        "title": "Oyakusoku no Neverland",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/226717.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/226717l.jpg"
+        }
+      },
+      "relation_type": "spin_off",
+      "relation_type_formatted": "Spin-off"
+    },
+    {
+      "node": {
+        "id": 114086,
+        "title": "Yakusoku no Neverland: Norman kara no Tegami",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/229482.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/229482l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 118427,
+        "title": "Yakusoku no Neverland: Mama-tachi no Tsuisoukyoku",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/229483.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/229483l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 129685,
+        "title": "Yakusoku no Neverland: Senyuu-tachi no Record",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/235267.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/235267l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 130292,
+        "title": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Hajimari no Isshi",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/236799.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/236799l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 131755,
+        "title": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Jijyuu no Sora wo Motomete",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/4/238272.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/4/238272l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 131969,
+        "title": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Haha no Ketsui",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/238453.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/238453l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 140090,
+        "title": "Shirai Kaiu x Demizu Posuka Tenpenshuu",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/249839.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/249839l.jpg"
+        }
+      },
+      "relation_type": "other",
+      "relation_type_formatted": "Other"
+    },
+    {
+      "node": {
+        "id": 133059,
+        "title": "Yakusoku no Neverland: Omoide no Film-tachi",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/306386.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/306386l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    }
+  ],
+  "recommendations": [
+    {
+      "node": {
+        "id": 23390,
+        "title": "Shingeki no Kyojin",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/37846.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/37846l.webp"
+        }
+      },
+      "num_recommendations": 13
+    },
+    {
+      "node": {
+        "id": 21,
+        "title": "Death Note",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/258245.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/258245l.jpg"
+        }
+      },
+      "num_recommendations": 13
+    },
+    {
+      "node": {
+        "id": 115730,
+        "title": "Shadows House",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/215750.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/215750l.jpg"
+        }
+      },
+      "num_recommendations": 9
+    },
+    {
+      "node": {
+        "id": 91941,
+        "title": "Made in Abyss",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/161645.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/161645l.jpg"
+        }
+      },
+      "num_recommendations": 5
+    },
+    {
+      "node": {
+        "id": 26,
+        "title": "Hunter x Hunter",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 105541,
+        "title": "Shokuryou Jinrui",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/193329.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/193329l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 111213,
+        "title": "Bastard",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/205549.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/205549l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 96792,
+        "title": "Kimetsu no Yaiba",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/179023.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/179023l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 14909,
+        "title": "Senrei",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/205379.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/205379l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 25,
+        "title": "Fullmetal Alchemist",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/243675.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/243675l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 83,
+        "name": "Shounen Jump (Weekly)"
+      }
+    }
+  ]
+}

@@ -3,8 +3,8 @@ from ingestion.base import SourceFetcher, logger
 ANILIST_API = "https://graphql.anilist.co"
 
 ANIME_QUERY = """
-query ($id: Int) {
-  Media(id: $id, type: ANIME) {
+query ($id: Int, $idMal: Int, $search: String) {
+  Media(id: $id, idMal: $idMal, search: $search, type: ANIME) {
     id
     idMal
     title { romaji english native }
@@ -39,8 +39,8 @@ query ($id: Int) {
 """
 
 MANGA_QUERY = """
-query ($id: Int) {
-  Media(id: $id, type: MANGA) {
+query ($id: Int, $idMal: Int, $search: String) {
+  Media(id: $id, idMal: $idMal, search: $search, type: MANGA) {
     id
     idMal
     title { romaji english native }
@@ -71,30 +71,69 @@ query ($id: Int) {
 """
 
 
-class AniListFetcher(SourceFetcher):
+class AniListFetcherBase(SourceFetcher):
     name = "anilist"
     rate_per_minute = 90
+    QUERY: str = ""
 
-    def search_by_mal_id(self, mal_id: int, media_type: str) -> dict | None:
-        query = ANIME_QUERY if media_type == "anime" else MANGA_QUERY
+    def _run_query(self, variables: dict) -> dict | None:
         data = self._request("POST", ANILIST_API, json={
-            "query": query,
-            "variables": {"idMal": mal_id}
+            "query": self.QUERY,
+            "variables": variables,
         })
         if data and data.get("data", {}).get("Media"):
             return data["data"]["Media"]
         return None
 
-    def fetch(self, slug: str, media_id: int, media_type: str) -> dict | None:
-        query = ANIME_QUERY if media_type == "anime" else MANGA_QUERY
-        data = self._request("POST", ANILIST_API, json={
-            "query": query,
-            "variables": {"id": media_id}
+    async def _arun_query(self, variables: dict) -> dict | None:
+        data = await self._arequest("POST", ANILIST_API, json={
+            "query": self.QUERY,
+            "variables": variables,
         })
         if data and data.get("data", {}).get("Media"):
-            media_data = data["data"]["Media"]
-            file_slug = f"{slug}_{media_type}"
-            self.save_raw(file_slug, media_data)
-            return media_data
-        logger.warning(f"No AniList data for {slug} (id={media_id}, type={media_type})")
+            return data["data"]["Media"]
         return None
+
+    def fetch_by_id(self, media_id: int) -> dict | None:
+        return self._run_query({"id": media_id})
+
+    async def afetch_by_id(self, media_id: int) -> dict | None:
+        return await self._arun_query({"id": media_id})
+
+    def search_by_mal_id(self, mal_id: int) -> dict | None:
+        return self._run_query({"idMal": mal_id})
+
+    async def asearch_by_mal_id(self, mal_id: int) -> dict | None:
+        return await self._arun_query({"idMal": mal_id})
+
+    def search_by_title(self, title: str) -> dict | None:
+        return self._run_query({"search": title})
+
+    async def asearch_by_title(self, title: str) -> dict | None:
+        return await self._arun_query({"search": title})
+
+    def fetch(self, slug: str, source_id: int) -> dict | None:
+        data = self.fetch_by_id(source_id)
+        if data:
+            self.save_raw(slug, data)
+            return data
+        logger.warning(f"No AniList data for {slug} (id={source_id})")
+        return None
+
+    async def afetch(self, slug: str, source_id: int) -> dict | None:
+        data = await self.afetch_by_id(source_id)
+        if data:
+            self.save_raw(slug, data)
+            return data
+        logger.warning(f"No AniList data for {slug} (id={source_id})")
+        return None
+
+
+class AniListAnimeFetcher(AniListFetcherBase):
+    medium = "anime"
+    QUERY = ANIME_QUERY
+
+
+class AniListMangaFetcher(AniListFetcherBase):
+    medium = "manga"
+    QUERY = MANGA_QUERY

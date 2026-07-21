@@ -16,8 +16,8 @@
   "mean": 8.56,
   "rank": 131,
   "popularity": 4,
-  "num_list_users": 696204,
-  "num_scoring_users": 432578,
+  "num_list_users": 696252,
+  "num_scoring_users": 432606,
   "nsfw": "white",
   "media_type": "manga",
   "status": "finished",
@@ -137,8 +137,8 @@
         "id": 43999,
         "title": "Shingeki no Kyojin: Before the Fall",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/275284.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/275284l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/275284.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/275284l.webp"
         }
       },
       "relation_type": "spin_off",
@@ -149,8 +149,8 @@
         "id": 58007,
         "title": "Shingeki no Kyojin: Kuinaki Sentaku",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/121101.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/121101l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/121101.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/121101l.jpg"
         }
       },
       "relation_type": "spin_off",
@@ -220,6 +220,17 @@
   "recommendations": [
     {
       "node": {
+        "id": 2,
+        "title": "Berserk",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.jpg"
+        }
+      },
+      "num_recommendations": 15
+    },
+    {
+      "node": {
         "id": 44489,
         "title": "Houseki no Kuni",
         "main_picture": {
@@ -234,30 +245,19 @@
         "id": 583,
         "title": "Claymore",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/255378.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/255378l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/255378.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/255378l.jpg"
         }
       },
       "num_recommendations": 15
     },
     {
       "node": {
-        "id": 2,
-        "title": "Berserk",
-        "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.webp"
-        }
-      },
-      "num_recommendations": 14
-    },
-    {
-      "node": {
         "id": 100128,
         "title": "Yakusoku no Neverland",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.jpg"
         }
       },
       "num_recommendations": 13
@@ -267,8 +267,8 @@
         "id": 564,
         "title": "Gantz",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/278020.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/278020l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/278020.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/278020l.webp"
         }
       },
       "num_recommendations": 7
@@ -278,8 +278,8 @@
         "id": 25132,
         "title": "Akame ga Kill!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/260104.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/260104l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/260104.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/260104l.webp"
         }
       },
       "num_recommendations": 7
@@ -289,8 +289,8 @@
         "id": 43661,
         "title": "Owari no Seraph",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/137573.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/137573l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/137573.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/137573l.webp"
         }
       },
       "num_recommendations": 7
@@ -300,8 +300,8 @@
         "id": 33327,
         "title": "Tokyo Ghoul",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/114037.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/114037l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/114037.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/114037l.webp"
         }
       },
       "num_recommendations": 7
@@ -311,8 +311,8 @@
         "id": 13723,
         "title": "Sidonia no Kishi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/286578.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/286578l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/286578.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/286578l.jpg"
         }
       },
       "num_recommendations": 5

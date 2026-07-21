@@ -277,8 +277,8 @@
   ],
   "averageScore": 84,
   "meanScore": 84,
-  "popularity": 224653,
-  "favourites": 24461,
+  "popularity": 224699,
+  "favourites": 24467,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx53390-1RsuABC34P9D.jpg",
     "color": "#d6431a"
@@ -1375,5 +1375,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484117
+  "updatedAt": 1784574136
 }

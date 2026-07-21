@@ -2,8 +2,8 @@
   "id": 52299,
   "title": "Ore dake Level Up na Ken",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1801/142390.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1801/142390l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1801/142390.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1801/142390l.webp"
   },
   "alternative_titles": {
     "synonyms": [
@@ -20,8 +20,8 @@
   "mean": 8.14,
   "rank": 540,
   "popularity": 147,
-  "num_list_users": 1168694,
-  "num_scoring_users": 726891,
+  "num_list_users": 1169139,
+  "num_scoring_users": 727175,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -132,8 +132,8 @@
         "id": 59841,
         "title": "Ore dake Level Up na Ken: ReAwakening",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1983/146190.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1983/146190l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1983/146190.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1983/146190l.jpg"
         }
       },
       "relation_type": "summary",
@@ -147,8 +147,8 @@
         "id": 11757,
         "title": "Sword Art Online",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/11/39717.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/11/39717l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/11/39717.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/11/39717l.webp"
         }
       },
       "num_recommendations": 9
@@ -169,8 +169,8 @@
         "id": 52347,
         "title": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1500/139931.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1500/139931l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1500/139931.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1500/139931l.jpg"
         }
       },
       "num_recommendations": 4
@@ -180,8 +180,8 @@
         "id": 57646,
         "title": "Mob kara Hajimaru Tansaku Eiyuutan",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1578/143664.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1578/143664l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1578/143664.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1578/143664l.jpg"
         }
       },
       "num_recommendations": 3
@@ -224,8 +224,8 @@
         "id": 44406,
         "title": "Da Wang Rao Ming",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1417/153842.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1417/153842l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1417/153842.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1417/153842l.jpg"
         }
       },
       "num_recommendations": 2
@@ -246,8 +246,8 @@
         "id": 35790,
         "title": "Tate no Yuusha no Nariagari",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1490/101365.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1490/101365l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1490/101365.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1490/101365l.webp"
         }
       },
       "num_recommendations": 2
@@ -261,12 +261,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "106870",
-      "completed": "906317",
+      "watching": "106880",
+      "completed": "906730",
       "on_hold": "9070",
-      "dropped": "16778",
-      "plan_to_watch": "129212"
+      "dropped": "16792",
+      "plan_to_watch": "129220"
     },
-    "num_list_users": 1168247
+    "num_list_users": 1168692
   }
 }

@@ -1,0 +1,223 @@
+{
+  "id": 7375,
+  "title": "Kokou no Hito",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/1/324690.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/1/324690l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [],
+    "en": "The Climber",
+    "ja": "孤高の人"
+  },
+  "start_date": "2007-11-01",
+  "end_date": "2011-10-27",
+  "synopsis": "Through pain and arduous effort, one can reach the top of the world. Standing where no man has ever set foot before, there is an exhilarating feeling of success. This is what Mori Buntarou trains, works, and lives for.\n\nHis climb to the top starts when he transfers to a new high school. Despite his lonesome and solitary nature, Mori's classmates persuade him to climb the school building. Without a harness or hesitation, he begins his scale to reach the top. Edging past the point of no return, he halts when he is faced with a final intimidating obstacle—a horizontal overhang. Adrenaline courses through him, and Mori jumps for the final hold at the summit.\n\nFrom there, he casts his eyes upon something that he normally would not have seen—another peak, another goal. With an awakened passion and newfound purpose in life, Mori explores the breathtaking sport of rock climbing.\n\n[Written by MAL Rewrite]",
+  "mean": 8.84,
+  "rank": 37,
+  "popularity": 87,
+  "num_list_users": 157986,
+  "num_scoring_users": 52982,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "finished",
+  "genres": [
+    {
+      "id": 46,
+      "name": "Award Winning"
+    },
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 40,
+      "name": "Psychological"
+    },
+    {
+      "id": 41,
+      "name": "Seinen"
+    },
+    {
+      "id": 30,
+      "name": "Sports"
+    }
+  ],
+  "num_volumes": 17,
+  "num_chapters": 170,
+  "authors": [
+    {
+      "node": {
+        "id": 5215,
+        "first_name": "Shinichi",
+        "last_name": "Sakamoto"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324690.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324690l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324691.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324691l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324692.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324692l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/324693.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/324693l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324694.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324694l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/324695.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/324695l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/324696.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/324696l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324697.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324697l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/324698.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/324698l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/324699.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/324699l.jpg"
+    }
+  ],
+  "background": "Kokou no Hito won an Excellence Prize at the 14th Japan Media Arts Festival in 2010.\n\nThe series has been published in English as The Climber by VIZ Media under the VIZ Signature imprint as 2-in-1 omnibus volumes since April 15, 2025.",
+  "related_anime": [],
+  "related_manga": [],
+  "recommendations": [
+    {
+      "node": {
+        "id": 656,
+        "title": "Vagabond",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/259070.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/259070l.jpg"
+        }
+      },
+      "num_recommendations": 13
+    },
+    {
+      "node": {
+        "id": 657,
+        "title": "Real",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/115969.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/115969l.jpg"
+        }
+      },
+      "num_recommendations": 6
+    },
+    {
+      "node": {
+        "id": 4632,
+        "title": "Oyasumi Punpun",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/266834.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/266834l.jpg"
+        }
+      },
+      "num_recommendations": 6
+    },
+    {
+      "node": {
+        "id": 6946,
+        "title": "Glaucos",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/212670.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/212670l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 936,
+        "title": "Homunculus",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/318.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/318l.webp"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 727,
+        "title": "Shamo",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/148319.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/148319l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 3285,
+        "title": "Holyland",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/258962.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/258962l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 41237,
+        "title": "Peak",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/78763.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/78763l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 107931,
+        "title": "Blue Period",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/204827.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/204827l.webp"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 1303,
+        "title": "Ashita no Joe",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/268827.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/268827l.webp"
+        }
+      },
+      "num_recommendations": 2
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 87,
+        "name": "Young Jump"
+      }
+    }
+  ]
+}

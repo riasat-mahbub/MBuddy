@@ -15,8 +15,8 @@
   "mean": 8.71,
   "rank": 68,
   "popularity": 62,
-  "num_list_users": 185798,
-  "num_scoring_users": 60947,
+  "num_list_users": 185824,
+  "num_scoring_users": 60952,
   "nsfw": "white",
   "media_type": "manga",
   "status": "currently_publishing",
@@ -100,8 +100,8 @@
         "id": 130512,
         "title": "Made in Abyss: Koushiki Anthology",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/236911.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/236911l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/236911.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/236911l.jpg"
         }
       },
       "relation_type": "other",
@@ -114,8 +114,8 @@
         "id": 100128,
         "title": "Yakusoku no Neverland",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/186922.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/186922l.jpg"
         }
       },
       "num_recommendations": 5
@@ -180,8 +180,8 @@
         "id": 2,
         "title": "Berserk",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.jpg"
         }
       },
       "num_recommendations": 2
@@ -191,8 +191,8 @@
         "id": 26,
         "title": "Hunter x Hunter",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.jpg"
         }
       },
       "num_recommendations": 2
@@ -202,8 +202,8 @@
         "id": 1075,
         "title": "7 Seeds",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/196607.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/196607l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/196607.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/196607l.webp"
         }
       },
       "num_recommendations": 2

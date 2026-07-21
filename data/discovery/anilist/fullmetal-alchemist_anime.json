@@ -280,8 +280,8 @@
   ],
   "averageScore": 90,
   "meanScore": 90,
-  "popularity": 712942,
-  "favourites": 71109,
+  "popularity": 713299,
+  "favourites": 71143,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx5114-nSWCgQlmOMtj.jpg",
     "color": "#e4c993"
@@ -2434,7 +2434,7 @@
               "romaji": "HUNTER×HUNTER (2011)"
             }
           },
-          "rating": 3555
+          "rating": 3561
         }
       },
       {
@@ -2720,5 +2720,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484023
+  "updatedAt": 1784574040
 }

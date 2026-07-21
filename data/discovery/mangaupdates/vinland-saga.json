@@ -1267,14 +1267,14 @@
   ],
   "rank": {
     "position": {
-      "week": 162,
-      "month": 188,
-      "three_months": 221,
-      "six_months": 226,
-      "year": 250
+      "week": 151,
+      "month": 180,
+      "three_months": 217,
+      "six_months": 221,
+      "year": 246
     },
     "old_position": {
-      "week": 158,
+      "week": 159,
       "month": 149,
       "three_months": 200,
       "six_months": 304,
@@ -1282,16 +1282,16 @@
     },
     "lists": {
       "reading": 7542,
-      "wish": 2548,
-      "complete": 633,
+      "wish": 2549,
+      "complete": 634,
       "unfinished": 196,
       "custom": 881
     }
   },
   "last_updated": {
-    "timestamp": 1782237883,
-    "as_rfc3339": "2026-06-23T11:04:43-07:00",
-    "as_string": "June 23rd, 2026 11:04am PDT"
+    "timestamp": 1784536230,
+    "as_rfc3339": "2026-07-20T01:30:30-07:00",
+    "as_string": "July 20th, 2026 1:30am PDT"
   },
   "admin": {
     "approved": true

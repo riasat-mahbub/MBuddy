@@ -2,8 +2,8 @@
   "id": 19,
   "title": "Monster",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/10/18793.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/10/18793.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/10/18793l.webp"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -16,8 +16,8 @@
   "mean": 8.89,
   "rank": 26,
   "popularity": 115,
-  "num_list_users": 1347689,
-  "num_scoring_users": 519693,
+  "num_list_users": 1347950,
+  "num_scoring_users": 519811,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -88,8 +88,8 @@
         "id": 1109,
         "title": "Monster Extra: Hottan",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/10372.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/10372l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/10372.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/10372l.jpg"
         }
       },
       "relation_type": "summary",
@@ -137,8 +137,8 @@
         "id": 23283,
         "title": "Zankyou no Terror",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1417/117422.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1417/117422l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1417/117422.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1417/117422l.jpg"
         }
       },
       "num_recommendations": 13
@@ -159,8 +159,8 @@
         "id": 35737,
         "title": "Pluto",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1021/138568.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1021/138568l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1021/138568.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1021/138568l.jpg"
         }
       },
       "num_recommendations": 12
@@ -181,8 +181,8 @@
         "id": 33,
         "title": "Kenpuu Denki Berserk",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.webp"
         }
       },
       "num_recommendations": 10
@@ -203,8 +203,8 @@
         "id": 3002,
         "title": "Gyakkyou Burai Kaiji: Ultimate Survivor",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/80032.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/12/80032l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/80032.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/12/80032l.webp"
         }
       },
       "num_recommendations": 8
@@ -214,8 +214,8 @@
         "id": 6114,
         "title": "Rainbow: Nisha Rokubou no Shichinin",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/72697.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/9/72697l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/72697.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/9/72697l.jpg"
         }
       },
       "num_recommendations": 6
@@ -229,12 +229,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "180932",
-      "completed": "517676",
-      "on_hold": "96871",
-      "dropped": "45011",
-      "plan_to_watch": "506565"
+      "watching": "180960",
+      "completed": "517809",
+      "on_hold": "96887",
+      "dropped": "45023",
+      "plan_to_watch": "506637"
     },
-    "num_list_users": 1347055
+    "num_list_users": 1347316
   }
 }

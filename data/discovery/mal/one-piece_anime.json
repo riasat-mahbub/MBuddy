@@ -17,8 +17,8 @@
   "mean": 8.73,
   "rank": 54,
   "popularity": 17,
-  "num_list_users": 2708521,
-  "num_scoring_users": 1546238,
+  "num_list_users": 2708888,
+  "num_scoring_users": 1546449,
   "nsfw": "white",
   "media_type": "tv",
   "status": "currently_airing",
@@ -189,8 +189,8 @@
         "id": 463,
         "title": "One Piece Movie 05: Norowareta Seiken",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/2/25413.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/2/25413l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/2/25413.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/2/25413l.webp"
         }
       },
       "relation_type": "side_story",
@@ -237,8 +237,8 @@
         "id": 813,
         "title": "Dragon Ball Z",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
         }
       },
       "relation_type": "character",
@@ -249,8 +249,8 @@
         "id": 1094,
         "title": "One Piece: Umi no Heso no Daibouken-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/6/20923.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/6/20923l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/6/20923.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/6/20923l.webp"
         }
       },
       "relation_type": "side_story",
@@ -285,8 +285,8 @@
         "id": 2020,
         "title": "One Piece: Nenmatsu Tokubetsu Kikaku! Mugiwara no Luffy Oyabun Torimonochou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1888/146083.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1888/146083l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1888/146083.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1888/146083l.jpg"
         }
       },
       "relation_type": "side_story",
@@ -321,8 +321,8 @@
         "id": 2386,
         "title": "One Piece: Yume no Soccer Ou!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1065/145480.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1065/145480l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1065/145480.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1065/145480l.webp"
         }
       },
       "relation_type": "side_story",
@@ -333,8 +333,8 @@
         "id": 2490,
         "title": "One Piece: Mezase! Kaizoku Yakyuu Ou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1961/145481.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1961/145481l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1961/145481.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1961/145481l.jpg"
         }
       },
       "relation_type": "side_story",
@@ -345,8 +345,8 @@
         "id": 3848,
         "title": "One Piece Movie 09: Episode of Chopper Plus - Fuyu ni Saku, Kiseki no Sakura",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1709/135258.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1709/135258l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1709/135258.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1709/135258l.jpg"
         }
       },
       "relation_type": "alternative_version",
@@ -357,8 +357,8 @@
         "id": 4155,
         "title": "One Piece Film: Strong World",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1192/116784.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1192/116784l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1192/116784.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1192/116784l.jpg"
         }
       },
       "relation_type": "side_story",
@@ -369,8 +369,8 @@
         "id": 5252,
         "title": "One Piece: Romance Dawn Story",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1400/138596.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1400/138596l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1400/138596.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1400/138596l.webp"
         }
       },
       "relation_type": "side_story",
@@ -477,8 +477,8 @@
         "id": 16239,
         "title": "One Piece: Episode of Luffy - Hand Island no Bouken",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/8/52463.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/8/52463l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/8/52463.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/8/52463l.webp"
         }
       },
       "relation_type": "side_story",
@@ -525,8 +525,8 @@
         "id": 23933,
         "title": "Kyutai Panic Adventure!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/9/62123.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/9/62123l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/9/62123.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/9/62123l.webp"
         }
       },
       "relation_type": "character",
@@ -609,8 +609,8 @@
         "id": 32437,
         "title": "One Piece: Long Ring Long Land-hen",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/12/83503.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/12/83503l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/12/83503.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/12/83503l.webp"
         }
       },
       "relation_type": "summary",
@@ -681,8 +681,8 @@
         "id": 37902,
         "title": "One Piece: Episode of Sorajima",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1533/92968.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1533/92968l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1533/92968.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1533/92968l.jpg"
         }
       },
       "relation_type": "summary",
@@ -753,8 +753,8 @@
         "id": 50410,
         "title": "One Piece Film: Red",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1668/125323.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1668/125323l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1668/125323.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1668/125323l.webp"
         }
       },
       "relation_type": "side_story",
@@ -957,8 +957,8 @@
         "id": 57557,
         "title": "The One Piece",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1569/157298.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1569/157298l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1569/157298.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1569/157298l.jpg"
         }
       },
       "relation_type": "alternative_version",
@@ -1065,8 +1065,8 @@
         "id": 59908,
         "title": "One Piece: Yuruganu Seigi! Kaigun no Hokoritakaki Log!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1754/145686.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1754/145686l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1754/145686.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1754/145686l.jpg"
         }
       },
       "relation_type": "summary",
@@ -1089,8 +1089,8 @@
         "id": 60022,
         "title": "One Piece Fan Letter",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1455/146229.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1455/146229l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1455/146229.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1455/146229l.jpg"
         }
       },
       "relation_type": "side_story",
@@ -1235,8 +1235,8 @@
         "id": 11061,
         "title": "Hunter x Hunter (2011)",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.webp"
         }
       },
       "num_recommendations": 65
@@ -1257,8 +1257,8 @@
         "id": 918,
         "title": "Gintama",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/10/73274.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/10/73274l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/10/73274.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/10/73274l.webp"
         }
       },
       "num_recommendations": 24
@@ -1290,8 +1290,8 @@
         "id": 813,
         "title": "Dragon Ball Z",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1277/142022.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1277/142022l.jpg"
         }
       },
       "num_recommendations": 17
@@ -1301,8 +1301,8 @@
         "id": 34572,
         "title": "Black Clover",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/2/88336.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/2/88336l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/2/88336.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/2/88336l.webp"
         }
       },
       "num_recommendations": 16
@@ -1323,8 +1323,8 @@
         "id": 269,
         "title": "Bleach",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1541/147774.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1541/147774l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1541/147774.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1541/147774l.webp"
         }
       },
       "num_recommendations": 13
@@ -1338,12 +1338,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "1929730",
-      "completed": "29",
-      "on_hold": "325404",
-      "dropped": "218552",
-      "plan_to_watch": "234383"
+      "watching": "1930002",
+      "completed": "30",
+      "on_hold": "325451",
+      "dropped": "218597",
+      "plan_to_watch": "234391"
     },
-    "num_list_users": 2708098
+    "num_list_users": 2708471
   }
 }

@@ -26,6 +26,7 @@ def parse(raw: dict) -> dict:
 
     score = raw.get("mean")
     c["score"] = int(score * 10) if score else None
+    c["raw_score"] = score
     c["popularity"] = raw.get("popularity")
     c["rank"] = raw.get("rank")
     c["image_url"] = (raw.get("main_picture") or {}).get("large")

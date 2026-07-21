@@ -9,5 +9,6 @@
 | 005 | [Phase 4: WebUI](005-phase-4-webui.md) | OPEN | phase-4,webui |
 | 006 | [ADR: Enrichment quality metrics](006-adr-enrichment-quality-metrics.md) | OPEN | adr,enrichment,quality |
 | 007 | [ADR: MangaUpdates fuzzy matching threshold](007-adr-mangaupdates-fuzzy-matching-threshold.md) | OPEN | adr,entity-resolution,mangaupdates |
+| 008 | [Sample bias in 10 seed titles — add low-popularity entries in Phase 1](008-sample-bias-in-10-seed-titles-add-low-popularity-entries-in-phase-1.md) | OPEN | data-quality,methodology,phase-1 |
 
-**OPEN:** 6  **CLOSED:** 1  **Total:** 7
+**OPEN:** 7  **CLOSED:** 1  **Total:** 8

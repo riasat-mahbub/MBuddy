@@ -21,8 +21,8 @@
   "mean": 9.11,
   "rank": 3,
   "popularity": 3,
-  "num_list_users": 3713943,
-  "num_scoring_users": 2328713,
+  "num_list_users": 3714151,
+  "num_scoring_users": 2328815,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -129,8 +129,8 @@
         "id": 6421,
         "title": "Fullmetal Alchemist: Brotherhood Specials",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1493/91571.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1493/91571l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1493/91571.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1493/91571l.jpg"
         }
       },
       "relation_type": "side_story",
@@ -168,8 +168,8 @@
         "id": 11061,
         "title": "Hunter x Hunter (2011)",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1337/99013.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1337/99013l.webp"
         }
       },
       "num_recommendations": 78
@@ -282,12 +282,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "290555",
-      "completed": "2683569",
-      "on_hold": "122496",
-      "dropped": "65821",
-      "plan_to_watch": "550661"
+      "watching": "290590",
+      "completed": "2683913",
+      "on_hold": "122510",
+      "dropped": "65827",
+      "plan_to_watch": "550732"
     },
-    "num_list_users": 3713102
+    "num_list_users": 3713572
   }
 }

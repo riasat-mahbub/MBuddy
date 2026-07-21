@@ -1,0 +1,2169 @@
+{
+  "id": 20605,
+  "idMal": 22319,
+  "title": {
+    "romaji": "Tokyo Ghoul",
+    "english": "Tokyo Ghoul",
+    "native": "東京喰種 トーキョーグール"
+  },
+  "description": "The suspense horror/dark fantasy story is set in Tokyo, which is haunted by mysterious \"ghouls\" who are devouring humans. People are gripped by the fear of these ghouls whose identities are masked in mystery. An ordinary college student named Kaneki encounters Rize, a girl who is an avid reader like him, at the café he frequents. Little does he realize that his fate will change overnight.\n<br><br>\n(Source: Anime News Network)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SUMMER",
+  "seasonYear": 2014,
+  "episodes": 12,
+  "duration": 24,
+  "source": "MANGA",
+  "genres": [
+    "Action",
+    "Drama",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Supernatural"
+  ],
+  "tags": [
+    {
+      "name": "Gore",
+      "rank": 90,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban Fantasy",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 87,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Survival",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Human Experimentation",
+      "rank": 79,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Body Horror",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Torture",
+      "rank": 78,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Henshin",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cannibalism",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Police",
+      "rank": 69,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Urban",
+      "rank": 69,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Detective",
+      "rank": 67,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Crime",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mythology",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Military",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Terrorism",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "College",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Femboy",
+      "rank": 26,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 76,
+  "meanScore": 76,
+  "popularity": 725743,
+  "favourites": 26712,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b20605-k665mVkSug8D.jpg",
+    "color": "#ff6b35"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20605-RCJ7M71zLmrh.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "Studio Pierrot",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Marvelous",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "TC Entertainment",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Studio Pierrot",
+        "isAnimationStudio": true
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 95159,
+          "name": {
+            "full": "Monica Rial"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95159-iTd65o5LhA62.png"
+          }
+        }
+      },
+      {
+        "role": "ADR Director (English)",
+        "node": {
+          "id": 95202,
+          "name": {
+            "full": "Mike McFarland"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/202.jpg"
+          }
+        }
+      },
+      {
+        "role": "Producer (English)",
+        "node": {
+          "id": 95203,
+          "name": {
+            "full": "Justin Cook"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95203-S3aCVxUoYwJl.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 95254,
+          "name": {
+            "full": "Aaron Dismuke"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/95254-xJ1ehSZtmMsE.jpg"
+          }
+        }
+      },
+      {
+        "role": "ADR Script (English)",
+        "node": {
+          "id": 96047,
+          "name": {
+            "full": "Jessie James Grelle"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96047-PAkCylpWEiK4.jpg"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer (English)",
+        "node": {
+          "id": 100316,
+          "name": {
+            "full": "Gen Fukunaga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100316-tG6FdGzqgxli.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 3, 8)",
+        "node": {
+          "id": 100653,
+          "name": {
+            "full": "Yuuki Kinoshita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100653-LpKc3EUAxTL7.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (eps 1, 12)",
+        "node": {
+          "id": 101564,
+          "name": {
+            "full": "Shuuhei Morita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101564-xMj1Llx0Lfrq.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (eps 1, 12)",
+        "node": {
+          "id": 101564,
+          "name": {
+            "full": "Shuuhei Morita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101564-xMj1Llx0Lfrq.png"
+          }
+        }
+      },
+      {
+        "role": "Director",
+        "node": {
+          "id": 101564,
+          "name": {
+            "full": "Shuuhei Morita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101564-xMj1Llx0Lfrq.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 1, 5-8)",
+        "node": {
+          "id": 103979,
+          "name": {
+            "full": "Hironori Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
+          }
+        }
+      },
+      {
+        "role": "Quinque Kagune Design",
+        "node": {
+          "id": 103979,
+          "name": {
+            "full": "Hironori Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (eps 5, 9)",
+        "node": {
+          "id": 104464,
+          "name": {
+            "full": "Tadahito Matsubayashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n104464-F2016Kzwfwi2.jpg"
+          }
+        }
+      },
+      {
+        "role": "Executive Producer",
+        "node": {
+          "id": 106496,
+          "name": {
+            "full": "Haruki Nakayama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106496-o8balH8usuTl.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (OP, eps 1, 6, 8, 12)",
+        "node": {
+          "id": 110749,
+          "name": {
+            "full": "Yuuichi Takahashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n110749-Q0N5So5adxnb.png"
+          }
+        }
+      },
+      {
+        "role": "Original Creator",
+        "node": {
+          "id": 110753,
+          "name": {
+            "full": "Sui Ishida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n110753-i3h3Ehgf7DJ5.png"
+          }
+        }
+      },
+      {
+        "role": "Director of Photography",
+        "node": {
+          "id": 118430,
+          "name": {
+            "full": "Katsufumi Satou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118430-4N366HmMSvLg.jpg"
+          }
+        }
+      },
+      {
+        "role": "In-Between Animation (eps 2, 9)",
+        "node": {
+          "id": 118950,
+          "name": {
+            "full": "Nana Okamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP, eps 3, 6)",
+        "node": {
+          "id": 119413,
+          "name": {
+            "full": "Souichi Shimada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119413-HnjuWtwPcN74.jpg"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP, eps 3, 6)",
+        "node": {
+          "id": 119413,
+          "name": {
+            "full": "Souichi Shimada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119413-HnjuWtwPcN74.jpg"
+          }
+        }
+      },
+      {
+        "role": "Music",
+        "node": {
+          "id": 119414,
+          "name": {
+            "full": "Yutaka Yamada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119414-gUDVHoYRk0Eg.png"
+          }
+        }
+      },
+      {
+        "role": "Music Piano Performance (ep 12)",
+        "node": {
+          "id": 119414,
+          "name": {
+            "full": "Yutaka Yamada"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119414-gUDVHoYRk0Eg.png"
+          }
+        }
+      },
+      {
+        "role": "Weapon Design (eps 3-11)",
+        "node": {
+          "id": 119713,
+          "name": {
+            "full": "Takayuki Yanase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119713-owsJ2IwdVyuw.png"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 120033,
+          "name": {
+            "full": "Masatoshi Mutou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120033-uv0RyHBj0NvT.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP)",
+        "node": {
+          "id": 120249,
+          "name": {
+            "full": "Tooru Kitajima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120249-D0gxDBdyt67W.png"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 111635,
+            "name": {
+              "full": "Natsuki Hanae"
+            }
+          },
+          {
+            "id": 111641,
+            "name": {
+              "full": "Austin Tindle"
+            }
+          },
+          {
+            "id": 106332,
+            "name": {
+              "full": "Ricardo Richter"
+            }
+          },
+          {
+            "id": 116937,
+            "name": {
+              "full": "Alex Minei"
+            }
+          },
+          {
+            "id": 192666,
+            "name": {
+              "full": "David Jenner"
+            }
+          },
+          {
+            "id": 182216,
+            "name": {
+              "full": "Miguel Ángel Leal "
+            }
+          },
+          {
+            "id": 102303,
+            "name": {
+              "full": "Adrien Solis"
+            }
+          },
+          {
+            "id": 115092,
+            "name": {
+              "full": "Manuel Meli"
+            }
+          }
+        ],
+        "node": {
+          "id": 87275,
+          "name": {
+            "full": "Ken Kaneki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b87275-mb13EWZBdbh3.png"
+          },
+          "description": "__Height:__ 169 cm (5'6\")\n\nKen Kaneki was originally a human and a normal college student until he encountered a female ghoul named [Rize](https://anilist.co/character/88413/Rize-Kamishiro) who was posing as a human at the time. Rize, using Kaneki's crush on her as leverage, managed to lure him into an alley and tried to eat him but ended up dying when construction beams fell on top of her. Kaneki, already in a half-dead state from Rize's attempts at killing him, ends up in a hospital and has some of Rize's organs transplanted into his body. This results in him absorbing some of Rize's powers and characteristics, such as a ghoul eye, powers of regeneration, and the inability to stomach human food.\n\nTerrified and lost, Kaneki's life takes a dramatic turn from then on as he tries to find a place for himself in the world, realizing he now belongs to neither the human nor ghoul world and refusing to eat humans to sustain himself. Meeting some of the ​other ghouls, as well as humans, makes him realize that things aren't just black and white and that there are more to ghouls and humans than originally thought."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 116517,
+            "name": {
+              "full": "Sora Amamiya"
+            }
+          },
+          {
+            "id": 95659,
+            "name": {
+              "full": "Brina Palencia"
+            }
+          },
+          {
+            "id": 138295,
+            "name": {
+              "full": "Sarah Alles"
+            }
+          },
+          {
+            "id": 192708,
+            "name": {
+              "full": "Eva Bau"
+            }
+          },
+          {
+            "id": 201032,
+            "name": {
+              "full": "Karen Hernández"
+            }
+          },
+          {
+            "id": 213617,
+            "name": {
+              "full": "Tuty Nonato"
+            }
+          },
+          {
+            "id": 116893,
+            "name": {
+              "full": "Marie Nonnenmacher"
+            }
+          },
+          {
+            "id": 115254,
+            "name": {
+              "full": "Ludovica Bebi"
+            }
+          }
+        ],
+        "node": {
+          "id": 87277,
+          "name": {
+            "full": "Touka Kirishima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b87277-oUaqrI1iBzu6.png"
+          },
+          "description": "__Height:__ 156 cm (5'1\")\n\nTouka is a ghoul successfully posing as a human and working as a waitress at a cafe which serves as a gathering place for other ghouls, as well as a food resource.\n\nShe saves [Kaneki](https://anilist.co/character/87275/Kaneki-Ken)'s life at one point and acts as a reluctant guide to him and his adaptation to the ghoul society. She doesn't like Kaneki much and has no qualms about expressing her dislike for him. She is very serious, tough and hard-working, trying to keep their district as safe for ghouls and humans as possible. Her powers and strength are also quite great and she makes for a formidable opponent."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 106404,
+            "name": {
+              "full": "Sumire Morohoshi"
+            }
+          },
+          {
+            "id": 110441,
+            "name": {
+              "full": "Lara Woodhull"
+            }
+          },
+          {
+            "id": 141337,
+            "name": {
+              "full": "Sarah Tkotsch"
+            }
+          },
+          {
+            "id": 201438,
+            "name": {
+              "full": "Zoe Salgado"
+            }
+          },
+          {
+            "id": 248555,
+            "name": {
+              "full": "Azumi Botsu"
+            }
+          },
+          {
+            "id": 216177,
+            "name": {
+              "full": "Lucille Boudonnat"
+            }
+          },
+          {
+            "id": 176758,
+            "name": {
+              "full": "Vittoria Bartolomei"
+            }
+          }
+        ],
+        "node": {
+          "id": 88293,
+          "name": {
+            "full": "Hinami Fueguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88293-4J36uyflNWvb.png"
+          },
+          "description": "__Height:__ 148 cm - 152 cm (4'10\" - 4'11\")\n\nHinami is a child ghoul whose parents were killed by ghoul investigators. Before, she and her mother seek help from the owner of the Antique Cafe to acquire food. Hinami is initially quite shy, but when she opens up, she is cheerful and earnest. [Ken](https://anilist.co/character/87275/Kaneki-Ken) helps her learn kanji, as she cannot attend school, and is very eager to learn. Currently, she is living together with [Touka Kirishima](https://anilist.co/character/87277/Kirishima-Touka)."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95020,
+            "name": {
+              "full": "Katsuyuki Konishi"
+            }
+          },
+          {
+            "id": 95202,
+            "name": {
+              "full": "Mike McFarland"
+            }
+          },
+          {
+            "id": 117921,
+            "name": {
+              "full": "Florian Hoffmann"
+            }
+          },
+          {
+            "id": 192669,
+            "name": {
+              "full": "Arthur Machado"
+            }
+          },
+          {
+            "id": 201034,
+            "name": {
+              "full": "Carlos Reynoso"
+            }
+          },
+          {
+            "id": 155419,
+            "name": {
+              "full": "Bruno Méyère"
+            }
+          },
+          {
+            "id": 183877,
+            "name": {
+              "full": "Massimo Triggiani"
+            }
+          }
+        ],
+        "node": {
+          "id": 88407,
+          "name": {
+            "full": "Koutarou Amon"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88407-YwE6D75Xskxl.png"
+          },
+          "description": "__Height:__ 191 cm (6'3\")\n\nA first class police investigator who investigates Ghouls, also known as a Dove. He comes to the 20th ward with his mentor, [Mado Kureo](https://anilist.co/character/88423), to investigate Ghoul incidents in the area. He has a strong sense of justice, fervently believing it is the right and moral thing to do to exterminate the Ghouls. He hunts the Ghouls in order to prevent more human children from becoming orphaned like himself, and he often works after hours to achieve his goals.\n\nHe wields a \"Quinque\" (a weapon made from the \"Kagune\" of a Ghoul) that has the appearance of a pole-arm with a large cylindrical bludgeon at the end."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102260,
+            "name": {
+              "full": "Yutaka Nakano"
+            }
+          },
+          {
+            "id": 95611,
+            "name": {
+              "full": "Brandon Potter"
+            }
+          },
+          {
+            "id": 140947,
+            "name": {
+              "full": "Uwe Jellinek"
+            }
+          },
+          {
+            "id": 182189,
+            "name": {
+              "full": "Víctor Covarrubias"
+            }
+          },
+          {
+            "id": 301044,
+            "name": {
+              "full": "Mauro Medeiros"
+            }
+          }
+        ],
+        "node": {
+          "id": 88408,
+          "name": {
+            "full": "Yukinori Shinohara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88408-zezMB3WoVXd3.png"
+          },
+          "description": "A Special Class Ghoul Investigator. In the past, he acted as Koutarou Amon's instructor at the Academy."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95186,
+            "name": {
+              "full": "Shintarou Asanuma"
+            }
+          },
+          {
+            "id": 95312,
+            "name": {
+              "full": "Eric Vale"
+            }
+          },
+          {
+            "id": 105706,
+            "name": {
+              "full": "Dirk Petrick"
+            }
+          },
+          {
+            "id": 192709,
+            "name": {
+              "full": "Dario Torrent"
+            }
+          },
+          {
+            "id": 197596,
+            "name": {
+              "full": "Bruno  Casemiro"
+            }
+          },
+          {
+            "id": 201439,
+            "name": {
+              "full": "César Echeverría"
+            }
+          },
+          {
+            "id": 139131,
+            "name": {
+              "full": "Jean-Marco Montalto"
+            }
+          },
+          {
+            "id": 165550,
+            "name": {
+              "full": "Emiliano Reggente"
+            }
+          }
+        ],
+        "node": {
+          "id": 88409,
+          "name": {
+            "full": "Nishiki Nishio"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88409-rOaEex2Ml2ah.png"
+          },
+          "description": "__Height:__ 177 cm (5'9\")\n\nNishiki Nishio is a ghoul whose original feeding ground was taken from Rize. He is a sophomore in the Pharmaceutical Department of Kamii University and Kimi Nishino's boyfriend."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 109321,
+            "name": {
+              "full": "Yurie Kobori"
+            }
+          },
+          {
+            "id": 95313,
+            "name": {
+              "full": "Caitlin Glass"
+            }
+          },
+          {
+            "id": 140227,
+            "name": {
+              "full": "Franca Orlia"
+            }
+          },
+          {
+            "id": 205025,
+            "name": {
+              "full": "Nadia Lujambio"
+            }
+          },
+          {
+            "id": 252886,
+            "name": {
+              "full": "Suelen Targin"
+            }
+          }
+        ],
+        "node": {
+          "id": 88410,
+          "name": {
+            "full": "Kimi Nishino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88410.jpg"
+          },
+          "description": "Kimi Nishino is a assistant for Akihiro Kanou who aids in his ghoulification experiments, the previous human lover of Nishiki Nishio and a medical student at Kamii University.~!Although she is aware of his ghoul nature, she remained loyal to him and kept his secret. After the Owl Suppression Operation, he left her in order to keep her safe.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95672,
+            "name": {
+              "full": "Yuuki Kaji"
+            }
+          },
+          {
+            "id": 95860,
+            "name": {
+              "full": "Todd Haberkorn"
+            }
+          },
+          {
+            "id": 103757,
+            "name": {
+              "full": "René Dawn-Claude"
+            }
+          },
+          {
+            "id": 143680,
+            "name": {
+              "full": "Cesc Martínez"
+            }
+          },
+          {
+            "id": 201031,
+            "name": {
+              "full": "Víctor Kuri"
+            }
+          },
+          {
+            "id": 236691,
+            "name": {
+              "full": "Gab Romúti"
+            }
+          },
+          {
+            "id": 139130,
+            "name": {
+              "full": "Christophe Seugnet"
+            }
+          },
+          {
+            "id": 278404,
+            "name": {
+              "full": "Luca Mannocci"
+            }
+          }
+        ],
+        "node": {
+          "id": 88411,
+          "name": {
+            "full": "Ayato Kirishima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88411-dI6vqLy4pvHK.png"
+          },
+          "description": "__Height:__ 159 cm (5'2\")\n\nAyato Kirishima is [Touka Kirishima](https://anilist.co/character/87277/Touka-Kirishima)'s younger brother. He grew up with his sister in the 20th ward but at some point of time, he disappeared. Currently, he is an executive of Aogiri Tree. An arrogant youth with a similar harsh attitude that resembles his sister. Other than physical looks, he shares many similarities with Touka such as his cold, hotblooded attitude and a habit for kicking people. However, he's more harsh compared to her and surprisingly nicer than his Aogiri superiors."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95008,
+            "name": {
+              "full": "Rie Kugimiya"
+            }
+          },
+          {
+            "id": 103722,
+            "name": {
+              "full": "Maxey Whitehead"
+            }
+          },
+          {
+            "id": 101141,
+            "name": {
+              "full": "Katrin Zimmermann"
+            }
+          },
+          {
+            "id": 198583,
+            "name": {
+              "full": "Matheus  Azri"
+            }
+          },
+          {
+            "id": 197588,
+            "name": {
+              "full": "Denisse Leguizamo"
+            }
+          },
+          {
+            "id": 100999,
+            "name": {
+              "full": "Pascale Chemin"
+            }
+          },
+          {
+            "id": 234183,
+            "name": {
+              "full": "Fabrizio Valezano"
+            }
+          }
+        ],
+        "node": {
+          "id": 88412,
+          "name": {
+            "full": "Juuzou Suzuya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88412-sIOJUnIkyFRe.png"
+          },
+          "description": "__Height:__ 160 cm (5'3\")\n\nA Rank 3 Ghoul Investigator. In the past, he went by the name Rei Suzuya. He is the partner of [Yukinori Shinohara](https://anilist.co/character/88408). He is a young man with androgynous appearance. He has many stitches used as both first-aid and fashion. His hair is tied with a stitching string in a roman numeral 13 pattern, with large pupils that leaves an eerie and frightening impression."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95185,
+            "name": {
+              "full": "Kana Hanazawa"
+            }
+          },
+          {
+            "id": 95159,
+            "name": {
+              "full": "Monica Rial"
+            }
+          },
+          {
+            "id": 101100,
+            "name": {
+              "full": "Giuliana Jakobeit"
+            }
+          },
+          {
+            "id": 180553,
+            "name": {
+              "full": "Silvia Cabrera"
+            }
+          },
+          {
+            "id": 185302,
+            "name": {
+              "full": "Gláucia Franchi"
+            }
+          },
+          {
+            "id": 201029,
+            "name": {
+              "full": "Gabriela Pérez"
+            }
+          },
+          {
+            "id": 104886,
+            "name": {
+              "full": "Nathalie Bienaimé"
+            }
+          },
+          {
+            "id": 115328,
+            "name": {
+              "full": "Eleonora Reti"
+            }
+          }
+        ],
+        "node": {
+          "id": 88413,
+          "name": {
+            "full": "Rize Kamishiro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88413-FmAvV0hGSljG.png"
+          },
+          "description": "__Height:__ 164 cm\n\nRize Kamishiro is a ghoul that was hanging out at Anteiku. She set her eyes on [Ken Kaneki](https://anilist.co/character/87275/Kaneki-Ken), but moments before eating him, she died in an accident and her organs were transplanted in Ken Kaneki, making him half-ghoul."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95079,
+            "name": {
+              "full": "Takahiro Sakurai"
+            }
+          },
+          {
+            "id": 114283,
+            "name": {
+              "full": "Aaron Roberts"
+            }
+          },
+          {
+            "id": 142856,
+            "name": {
+              "full": "Daniel Gärtner"
+            }
+          },
+          {
+            "id": 202431,
+            "name": {
+              "full": "Guilherme Conradi"
+            }
+          },
+          {
+            "id": 201437,
+            "name": {
+              "full": "Samuel  Oseguera"
+            }
+          },
+          {
+            "id": 172903,
+            "name": {
+              "full": "Gabriele Lopez"
+            }
+          }
+        ],
+        "node": {
+          "id": 88414,
+          "name": {
+            "full": "Uta"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88414-r2Xd7jJeMrvR.jpg"
+          },
+          "description": "__Height:__ 177 cm\n\nA ghoul that has his own art studio where he makes masks for other ghouls. He has a lot of piercings and tattoos on his body, making him look pretty intimidating, even as a normal-looking human. He's the one who also made a mask for Kaneki."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95823,
+            "name": {
+              "full": "Ayahi Takagaki"
+            }
+          },
+          {
+            "id": 95891,
+            "name": {
+              "full": "Jamie Marchi"
+            }
+          },
+          {
+            "id": 105034,
+            "name": {
+              "full": "Kaya Marie Möller"
+            }
+          },
+          {
+            "id": 197595,
+            "name": {
+              "full": "Bianca Lua"
+            }
+          },
+          {
+            "id": 201441,
+            "name": {
+              "full": "Brenda Portillo"
+            }
+          }
+        ],
+        "node": {
+          "id": 88415,
+          "name": {
+            "full": "Itori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88415.jpg"
+          },
+          "description": "Itori is an old friend of Yomo and Uta. She can be found in Helter Skelter bar, where she makes her share in the information web of the underworld. Itori is over friendly and talkative. She likes having fun and even doing pranks. Her bad point might be her using people like toys to get the information she wants."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95756,
+            "name": {
+              "full": "Anri Katsu"
+            }
+          },
+          {
+            "id": 114069,
+            "name": {
+              "full": "Tyson Rinehart"
+            }
+          },
+          {
+            "id": 201440,
+            "name": {
+              "full": "Sebastián Rosas"
+            }
+          },
+          {
+            "id": 262675,
+            "name": {
+              "full": "César Tunas"
+            }
+          }
+        ],
+        "node": {
+          "id": 88416,
+          "name": {
+            "full": "Enji Koma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88416.jpg"
+          },
+          "description": "Enji Koma is a ghoul and a waiter at Anteiku. He is an expert coffee brewer.\nIn his youth, he was known as the Devil Ape and led the Apes ghoul gang."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 101165,
+            "name": {
+              "full": "Taketora"
+            }
+          },
+          {
+            "id": 107567,
+            "name": {
+              "full": "Jonathan C. Osborne"
+            }
+          },
+          {
+            "id": 135842,
+            "name": {
+              "full": "Sven Gerhardt"
+            }
+          },
+          {
+            "id": 180554,
+            "name": {
+              "full": "Cesar Lechiguero"
+            }
+          },
+          {
+            "id": 201028,
+            "name": {
+              "full": "Luba Flores"
+            }
+          },
+          {
+            "id": 275358,
+            "name": {
+              "full": "Paulo Carvalho"
+            }
+          }
+        ],
+        "node": {
+          "id": 88417,
+          "name": {
+            "full": "Taro-chan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88417.jpg"
+          },
+          "description": "Taro is a scrapper of the Ghoul Restaurant and owned by Madam A."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95068,
+            "name": {
+              "full": "Kouji Yusa"
+            }
+          },
+          {
+            "id": 117629,
+            "name": {
+              "full": "Christopher Wehkamp"
+            }
+          },
+          {
+            "id": 201028,
+            "name": {
+              "full": "Luba Flores"
+            }
+          },
+          {
+            "id": 104870,
+            "name": {
+              "full": "Jochen Haegele"
+            }
+          },
+          {
+            "id": 302668,
+            "name": {
+              "full": "Daniel Ortega"
+            }
+          }
+        ],
+        "node": {
+          "id": 88418,
+          "name": {
+            "full": "Tatara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88418-OyaEfoP3tf1e.png"
+          },
+          "description": "A direct subordinate of the One-Eyed King and one of Aogiri Tree's leaders. He was a former member of the Chinese ghoul organization Chi She Lian. \n\nAs one of the Aogiri Tree leaders and a trusted subordinate working under the One-Eyed King, Tatara comes off as a rather loyal individual. He is portrayed as composed and stoic mostly. He often monitors the activities of the Aogiri executives, but kills in cold-blood when embarking on a mission. He is also proud of his immense stamina when fighting and the accuracy of his calculations as well. Tatara seems to have a taste for precision; as shown when he turns down Kaneki considering he's an artificial one-eyed ghoul. He appears to hold a grudge against Houji, to the extent that even the Quinque associated with him, is enough to make him enraged and lose his near unflappable composure.\n\nAs the second-in-command of Aogiri, it can be inferred that he is quite powerful."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95591,
+            "name": {
+              "full": "Kenjirou Tsuda"
+            }
+          },
+          {
+            "id": 95610,
+            "name": {
+              "full": "Christopher Bevins"
+            }
+          },
+          {
+            "id": 132509,
+            "name": {
+              "full": "Valentin Stilu"
+            }
+          },
+          {
+            "id": 154552,
+            "name": {
+              "full": "César Marchetti"
+            }
+          },
+          {
+            "id": 235063,
+            "name": {
+              "full": "Daniel Valladares"
+            }
+          },
+          {
+            "id": 138010,
+            "name": {
+              "full": "Jean-Pierre Leblan"
+            }
+          },
+          {
+            "id": 167039,
+            "name": {
+              "full": "Alberto Caneva"
+            }
+          }
+        ],
+        "node": {
+          "id": 88419,
+          "name": {
+            "full": "Nico"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88419.jpg"
+          },
+          "description": "__Species:__ Ghoul\n__Height:__ 175 cm\n__Affiliations:__ Clown Mask Ghoul Gang\n\nA gay ghoul (okama) in love. He was once acting together with Yamori and participating in Aogiri Tree."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95600,
+            "name": {
+              "full": "Toshiyuki Toyonaga"
+            }
+          },
+          {
+            "id": 119609,
+            "name": {
+              "full": "Clifford Chapin"
+            }
+          },
+          {
+            "id": 135843,
+            "name": {
+              "full": "Jeffrey Wipprecht"
+            }
+          },
+          {
+            "id": 197973,
+            "name": {
+              "full": "Victor Moreno"
+            }
+          },
+          {
+            "id": 201027,
+            "name": {
+              "full": "Erick Padilla"
+            }
+          },
+          {
+            "id": 104910,
+            "name": {
+              "full": "Arnaud Laurent"
+            }
+          },
+          {
+            "id": 95776,
+            "name": {
+              "full": "Daniele Raffaeli"
+            }
+          }
+        ],
+        "node": {
+          "id": 88421,
+          "name": {
+            "full": "Hideyoshi Nagachika"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88421-F8yaeVfHjwYn.png"
+          },
+          "description": "__Race:__ Human\n\nHideyoshi is a normal human and the best friend of [Ken Kaneki](https://anilist.co/character/87275/Kaneki-Ken). Hide is incredibly observant and can figure things out about people in a almost sherlock-like manner. He also becomes interested in things and works hard on them until he finds something else to interest him."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95152,
+            "name": {
+              "full": "Fumiko Orikasa"
+            }
+          },
+          {
+            "id": 95472,
+            "name": {
+              "full": "Colleen Clinkenbeard"
+            }
+          },
+          {
+            "id": 105701,
+            "name": {
+              "full": "Nicole Hannak"
+            }
+          },
+          {
+            "id": 180553,
+            "name": {
+              "full": "Silvia Cabrera"
+            }
+          },
+          {
+            "id": 165971,
+            "name": {
+              "full": "Roberta De Roberto"
+            }
+          },
+          {
+            "id": 315046,
+            "name": {
+              "full": "Rennata Airoldi"
+            }
+          }
+        ],
+        "node": {
+          "id": 88422,
+          "name": {
+            "full": "Ryouko Fueguchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88422.jpg"
+          },
+          "description": "[Hinami](https://anilist.co/character/88293/Hinami-Fueguchi)'s mother."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95243,
+            "name": {
+              "full": "Tooru Ookawa"
+            }
+          },
+          {
+            "id": 104978,
+            "name": {
+              "full": "Kenny Green"
+            }
+          },
+          {
+            "id": 138580,
+            "name": {
+              "full": "Axel Lutter"
+            }
+          },
+          {
+            "id": 180550,
+            "name": {
+              "full": "Rafael Ordonez Arrieta"
+            }
+          },
+          {
+            "id": 190009,
+            "name": {
+              "full": "Arturo Mercado"
+            }
+          },
+          {
+            "id": 261663,
+            "name": {
+              "full": "Marco Faustino"
+            }
+          },
+          {
+            "id": 138010,
+            "name": {
+              "full": "Jean-Pierre Leblan"
+            }
+          },
+          {
+            "id": 234145,
+            "name": {
+              "full": "Stefano Santerini"
+            }
+          }
+        ],
+        "node": {
+          "id": 88423,
+          "name": {
+            "full": "Kureo Mado"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88423-H6fFZMWeFj25.png"
+          },
+          "description": "__Height:__ 177 cm\n\nA senior first class investigator, or a \"Dove,\" who hunts Ghouls. He is Amon's mentor and partner. He hunts Ghouls with a maniacal glee, and believes that all Ghouls are lesser than humans, calling them \"trash,\" and mocking them for trying to \"imitate\" human behavior. Mado is a fanatic about collecting Ghoul's \"Kagune\" (their extra limbs) and making them into \"Quinque,\" or weapons that Doves use to kill Ghouls."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95065,
+            "name": {
+              "full": "Mamoru Miyano"
+            }
+          },
+          {
+            "id": 96602,
+            "name": {
+              "full": "J. Michael Tatum"
+            }
+          },
+          {
+            "id": 102378,
+            "name": {
+              "full": "Dirk Stollberg"
+            }
+          },
+          {
+            "id": 153004,
+            "name": {
+              "full": "Felipe Grinnan"
+            }
+          },
+          {
+            "id": 117161,
+            "name": {
+              "full": "Arturo Mercado Jr."
+            }
+          },
+          {
+            "id": 151643,
+            "name": {
+              "full": "Federico Di Pofi"
+            }
+          }
+        ],
+        "node": {
+          "id": 88424,
+          "name": {
+            "full": "Shuu Tsukiyama"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88424-mFPgcZlCuODC.png"
+          },
+          "description": "__Height:__ 180 cm\n\nShuu Tsukiyama was the infamous Gourmet ghoul of the 20th ward. He was a fourth-year student studying Social Welfare at the Department of Human Sciences at Seinan Gakuin University. He comes from the extremely wealthy and influential Tsukiyama family which his father, Mirumo Tsukiyama was the head of. Tsukiyama himself became the head of his family after the Tsukiyama Family Extermination Operation. He was also a member of the Ghoul Restaurant, known as MM until he betrayed them.\n\nHe joined Kaneki's group with the hidden intention of eating Ken Kaneki, obsessed with his scent and taste but eventually came to genuinely care for Kaneki. Two years later, his severe depression and anorexia after Kaneki's apparent demise left him emaciated and required constant care from his family servants. After finding out Kaneki was alive and meeting him, he recovers, being able to walk and eat on his own as well as take measures to help Kaneki regain his memories."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 100928,
+            "name": {
+              "full": "Rintarou Nishi"
+            }
+          },
+          {
+            "id": 95253,
+            "name": {
+              "full": "Christopher Sabat"
+            }
+          },
+          {
+            "id": 149195,
+            "name": {
+              "full": "Joachim Kaps"
+            }
+          },
+          {
+            "id": 197831,
+            "name": {
+              "full": "Caio César Oliveira"
+            }
+          },
+          {
+            "id": 201035,
+            "name": {
+              "full": "Mauricio Vázquez"
+            }
+          },
+          {
+            "id": 104868,
+            "name": {
+              "full": "Frédéric Souterelle"
+            }
+          },
+          {
+            "id": 245237,
+            "name": {
+              "full": "Fabrizio Russotto"
+            }
+          }
+        ],
+        "node": {
+          "id": 88428,
+          "name": {
+            "full": "Yakumo Oomori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/88428.jpg"
+          },
+          "description": "A white-haired brute with sharp lizard eyes. Yamori is ghoul who is as scary as he looks. Normally in a entirely white suit and black dress shirt, he resembles a typical gangster."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 106787,
+            "name": {
+              "full": "Asami Seto"
+            }
+          },
+          {
+            "id": 113057,
+            "name": {
+              "full": "Morgan Lauré"
+            }
+          },
+          {
+            "id": 137082,
+            "name": {
+              "full": "Antje Thiele"
+            }
+          },
+          {
+            "id": 182192,
+            "name": {
+              "full": "Leyla Rangel"
+            }
+          },
+          {
+            "id": 253291,
+            "name": {
+              "full": "Adriana Chiovatto"
+            }
+          }
+        ],
+        "node": {
+          "id": 88838,
+          "name": {
+            "full": "Akira Mado"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88838-LWDgYMTqb1pd.png"
+          },
+          "description": "__Species:__ Human\n__Height:__ 164 cm\n__Affiliations:__ CCG\n__Quinque:__ Amatsu (Koukaku/Bikaku)\n__Likes:__ making quinques, solving puzzles and cats\n\nAkira Mado is a Rank 2 Ghoul Investigator and Kureo's daughter. She is currently partnered with Koutarou Amon.\n\nShe is an intelligent woman and seems to be always serious about work and her daily routine in general. Like her father, she has deep insight and intuition that helps her in investigation and determining what is going on around her while on the field. She shares her father's \"quinque-mania,\" but it is not as extreme as his was.\n\nAkira remains professional in most situations, no matter who she is faced with, and she isn't one to admit her own feelings on a subject unless provoked to a certain degree. Seen through her interactions with others, it is most likely that she would prefer to make a quinque rather than to interact with someone else."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95087,
+            "name": {
+              "full": "Daisuke Namikawa"
+            }
+          },
+          {
+            "id": 108235,
+            "name": {
+              "full": "Alex Organ"
+            }
+          },
+          {
+            "id": 182551,
+            "name": {
+              "full": "Ricardo Tejedo"
+            }
+          },
+          {
+            "id": 198591,
+            "name": {
+              "full": "Guilherme de Barros"
+            }
+          }
+        ],
+        "node": {
+          "id": 88946,
+          "name": {
+            "full": "Kishou Arima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b88946-YbTQAGJAdpoH.jpg"
+          },
+          "description": "__Height:__ 180 cm\n__Quinque:__ IXA (Koukaku), Narukami (Ukaku), Yukimura 1/3 (Koukaku) \n\nKishou Arima is a famed Special Class Ghoul Investigator known as the CCG's Reaper. He is undefeated as a Ghoul Investigator and at some point was formerly partnered with Take Hirako.\n\nHis investigative skills and prowess in combat has led many investigators such as [Koutarou Amon](https://anilist.co/character/88407/Koutarou-Amon) to admire him.\n\n__Tokyo Ghoul:Re__\n\n~!He later passes down his Yukimura 1/3 (Koukaku) quinque to [Sasaki Haise](https://anilist.co/character/87275/Ken-Kaneki), a rank 1 investigator and mentor of Quinx squad.\n\nAlong with [Akira Mado](https://anilist.co/character/88838/Akira-Mado), he is the overseer of the Quinx squad and keeps a check on Sasaki Haise along with the Quinx members.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95371,
+            "name": {
+              "full": "Kenji Hamada"
+            }
+          },
+          {
+            "id": 266731,
+            "name": {
+              "full": "Andrei Scafi"
+            }
+          }
+        ],
+        "node": {
+          "id": 125567,
+          "name": {
+            "full": "Noro"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/125567-V8XLbbHt8xis.jpg"
+          },
+          "description": "He is one of the direct subordinates of the King of an Eye and one of the leaders of the Aogiri Tree, next to Tatara.\nIn the past he was called Noroi and was responsible for raising Eto, when Kuzen surrendered in District 24.\n\nHe is a giant who intimidates with an overwhelming silence, seems to communicate only through actions, not words."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95792,
+            "name": {
+              "full": "Shinnosuke Tachibana"
+            }
+          },
+          {
+            "id": 103686,
+            "name": {
+              "full": "Micah Solusod"
+            }
+          },
+          {
+            "id": 137561,
+            "name": {
+              "full": "Alessandro Campaiola"
+            }
+          },
+          {
+            "id": 139697,
+            "name": {
+              "full": "Heiko Akrap"
+            }
+          },
+          {
+            "id": 180561,
+            "name": {
+              "full": "Hector Navarro"
+            }
+          },
+          {
+            "id": 179920,
+            "name": {
+              "full": "Rodolfo Novaes"
+            }
+          },
+          {
+            "id": 194029,
+            "name": {
+              "full": "Elliot Leguizamo"
+            }
+          }
+        ],
+        "node": {
+          "id": 125884,
+          "name": {
+            "full": "Seidou Takizawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b125884-x9UNA2Lp31pf.jpg"
+          },
+          "description": "__Height:__ 171 cm\n\nTakizawa is a Rank 2 Ghoul Investigator. A classmate of [Akira Mado](https://anilist.co/character/88838/Akira-Mado) at the Academy, he is partnered with Kousuke Houji and assigned to the 20th ward to investigate the Gourmet. He greatly respects [Kishou Arima](https://anilist.co/character/88946/Kishou-Arima) and [Koutarou Amon](https://anilist.co/character/88407/Koutarou-Amon) and admires their achievements.\n\n~!Though he was declared among the casualties of the raid in the 20th Ward, it is revealed that he had actually survived as artificial one-eyed ghoul. He is now a member of Aogiri Tree. As an artificial one-eyed ghoul, he is known as Owl. After betraying Aogiri and killing [Tatara](https://anilist.co/character/88418/Tatara), Takizawa reunited with Akira Mado, and became a member of Ken Kaneki's organization, Goat. !~"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 63327,
+          "title": {
+            "romaji": "Tokyo Ghoul"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 21326,
+          "title": {
+            "romaji": "Tokyo Ghoul: [PINTO]"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "SEQUEL",
+        "node": {
+          "id": 20850,
+          "title": {
+            "romaji": "Tokyo Ghoul √A"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "PREQUEL",
+        "node": {
+          "id": 21132,
+          "title": {
+            "romaji": "Tokyo Ghoul: [JACK]"
+          },
+          "type": "ANIME",
+          "format": "OVA"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 195457,
+          "title": {
+            "romaji": "「unravel」×『Tokyo Ghoul』TV Animation 10th Anniversary Collaboration MV"
+          },
+          "type": "ANIME",
+          "format": "MUSIC"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33,
+            "title": {
+              "romaji": "Kenpuu Denki Berserk"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20958,
+            "title": {
+              "romaji": "Shingeki no Kyojin Season 2"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20623,
+            "title": {
+              "romaji": "Kiseijuu: Sei no Kakuritsu"
+            }
+          },
+          "rating": 709
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21341,
+            "title": {
+              "romaji": "Ajin"
+            }
+          },
+          "rating": 102
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 7724,
+            "title": {
+              "romaji": "Shiki"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 16498,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 40
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 777,
+            "title": {
+              "romaji": "HELLSING OVA"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101915,
+            "title": {
+              "romaji": "Mecha-ude"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6880,
+            "title": {
+              "romaji": "Deadman Wonderland"
+            }
+          },
+          "rating": 94
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21799,
+            "title": {
+              "romaji": "Ajin 2"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 10620,
+            "title": {
+              "romaji": "Mirai Nikki"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99531,
+            "title": {
+              "romaji": "Devils' Line"
+            }
+          },
+          "rating": 64
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 226,
+            "title": {
+              "romaji": "Elfen Lied"
+            }
+          },
+          "rating": 123
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97995,
+            "title": {
+              "romaji": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 18153,
+            "title": {
+              "romaji": "Kyoukai no Kanata"
+            }
+          },
+          "rating": 21
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 18277,
+            "title": {
+              "romaji": "Strike the Blood"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1860,
+            "title": {
+              "romaji": "Tokyo Majin Gakuen Kenpucho: Tou"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21560,
+            "title": {
+              "romaji": "Berserk"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101759,
+            "title": {
+              "romaji": "Yakusoku no Neverland"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 11111,
+            "title": {
+              "romaji": "Another"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108241,
+            "title": {
+              "romaji": "Gleipnir"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21665,
+            "title": {
+              "romaji": "B: The Beginning"
+            }
+          },
+          "rating": 32
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 19315,
+            "title": {
+              "romaji": "Pupa"
+            }
+          },
+          "rating": 27
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100240,
+            "title": {
+              "romaji": "Tokyo Ghoul:re"
+            }
+          },
+          "rating": 43
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 9919,
+            "title": {
+              "romaji": "Ao no Exorcist"
+            }
+          },
+          "rating": 13
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "http://www.marv.jp/special/tokyoghoul/",
+      "id": 546
+    },
+    {
+      "site": "Hulu",
+      "url": "http://www.hulu.com/tokyo-ghoul",
+      "id": 1880
+    },
+    {
+      "site": "Amazon Prime Video",
+      "url": "https://www.amazon.com/gp/video/detail/B015O6OK4G/",
+      "id": 12753
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/en-gb/tokyo-ghoul",
+      "id": 24418
+    },
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/80023687",
+      "id": 26807
+    },
+    {
+      "site": "Twitter",
+      "url": "https://x.com/tkg_anime",
+      "id": 154928
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784574049
+}

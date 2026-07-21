@@ -2425,11 +2425,11 @@
   ],
   "rank": {
     "position": {
-      "week": 15,
-      "month": 11,
-      "three_months": 31,
-      "six_months": 46,
-      "year": 59
+      "week": 11,
+      "month": 10,
+      "three_months": 28,
+      "six_months": 44,
+      "year": 54
     },
     "old_position": {
       "week": 15,
@@ -2439,7 +2439,7 @@
       "year": 124
     },
     "lists": {
-      "reading": 11294,
+      "reading": 11295,
       "wish": 2254,
       "complete": 640,
       "unfinished": 362,

@@ -1,0 +1,1118 @@
+{
+  "id": 7785,
+  "idMal": 7785,
+  "title": {
+    "romaji": "Yojouhan Shinwa Taikei",
+    "english": "The Tatami Galaxy",
+    "native": "四畳半神話大系"
+  },
+  "description": "When a college dropout stops for a late night bite at a mysterious ramen stand, he crosses paths with a self-proclaimed deity of matrimony. This bizarre meeting sends the young man hurtling through a horrifying flashback to his not-so-glorious college days when the influence of a cruel new friend turned him from a hopeless romantic into a mischievous “black cupid.”<br><br>\r\n(Source: Funimation)",
+  "type": "ANIME",
+  "format": "TV",
+  "status": "FINISHED",
+  "season": "SPRING",
+  "seasonYear": 2010,
+  "episodes": 11,
+  "duration": 23,
+  "source": "OTHER",
+  "genres": [
+    "Comedy",
+    "Mystery",
+    "Psychological",
+    "Romance"
+  ],
+  "tags": [
+    {
+      "name": "Coming of Age",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "College",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Loop",
+      "rank": 91,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Surreal Comedy",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 89,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Alternate Universe",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 83,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Episodic",
+      "rank": 82,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "School Club",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Manipulation",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Achronological Order",
+      "rank": 77,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Hikikomori",
+      "rank": 73,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Meta",
+      "rank": 71,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mixed Media",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cult",
+      "rank": 70,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Satire",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 63,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Mythology",
+      "rank": 44,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Proxy Battle",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cowboys",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cycling",
+      "rank": 38,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tennis",
+      "rank": 37,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Gods",
+      "rank": 36,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "LGBTQ+ Themes",
+      "rank": 30,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 85,
+  "meanScore": 85,
+  "popularity": 146385,
+  "favourites": 9713,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx7785-aTjIhsYva8cJ.jpg",
+    "color": "#2886a1"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7785.jpg",
+  "studios": {
+    "nodes": [
+      {
+        "name": "MADHOUSE",
+        "isAnimationStudio": true
+      },
+      {
+        "name": "Funimation",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Sony Music Entertainment",
+        "isAnimationStudio": false
+      },
+      {
+        "name": "Fujipacific Music",
+        "isAnimationStudio": false
+      }
+    ]
+  },
+  "staff": {
+    "edges": [
+      {
+        "role": "Director",
+        "node": {
+          "id": 100068,
+          "name": {
+            "full": "Masaaki Yuasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100068-6DCiwXuyBESm.png"
+          }
+        }
+      },
+      {
+        "role": "Episode Director (OP, eps 1, 11)",
+        "node": {
+          "id": 100068,
+          "name": {
+            "full": "Masaaki Yuasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100068-6DCiwXuyBESm.png"
+          }
+        }
+      },
+      {
+        "role": "Script",
+        "node": {
+          "id": 100068,
+          "name": {
+            "full": "Masaaki Yuasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100068-6DCiwXuyBESm.png"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (OP, eps 1, 11)",
+        "node": {
+          "id": 100068,
+          "name": {
+            "full": "Masaaki Yuasa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100068-6DCiwXuyBESm.png"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (OP)",
+        "node": {
+          "id": 100251,
+          "name": {
+            "full": "ASIAN KUNG-FU GENERATION"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/100251-RpI5ZqF3B7Ej.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Arrangement (OP)",
+        "node": {
+          "id": 100251,
+          "name": {
+            "full": "ASIAN KUNG-FU GENERATION"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/100251-RpI5ZqF3B7Ej.jpg"
+          }
+        }
+      },
+      {
+        "role": "Music",
+        "node": {
+          "id": 100951,
+          "name": {
+            "full": "Michiru Ooshima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100951-tQz9yR6xYP58.jpg"
+          }
+        }
+      },
+      {
+        "role": "2nd Key Animation (ep 6)",
+        "node": {
+          "id": 100956,
+          "name": {
+            "full": "Akira Amemiya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/5956.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 2)",
+        "node": {
+          "id": 100991,
+          "name": {
+            "full": "Norio Matsumoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100991-8AO0oAXEInu0.jpg"
+          }
+        }
+      },
+      {
+        "role": "Storyboard (ep 5)",
+        "node": {
+          "id": 101369,
+          "name": {
+            "full": "Hiroshi Hamasaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101369-dZfq9Mi676sd.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 5)",
+        "node": {
+          "id": 102673,
+          "name": {
+            "full": "Tokuyuki Matsutake"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102673-bzMCG1CxP5sQ.png"
+          }
+        }
+      },
+      {
+        "role": "Original Character Design",
+        "node": {
+          "id": 102883,
+          "name": {
+            "full": "Yuusuke Nakamura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102883-rgUSmIxO4UkX.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant Animation Director (ep 4)",
+        "node": {
+          "id": 103979,
+          "name": {
+            "full": "Hironori Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (eps 2, 4)",
+        "node": {
+          "id": 103979,
+          "name": {
+            "full": "Hironori Tanaka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n103979-iNgo68ikjKgx.jpg"
+          }
+        }
+      },
+      {
+        "role": "Theme Song Performance (ED)",
+        "node": {
+          "id": 105127,
+          "name": {
+            "full": "Etsuko Yakushimaru"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105127-fy4Jf5MpQYDD.png"
+          }
+        }
+      },
+      {
+        "role": "Character Design",
+        "node": {
+          "id": 105136,
+          "name": {
+            "full": "Nobutake Itou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105136-wN3MwmoAj0rc.png"
+          }
+        }
+      },
+      {
+        "role": "Animation Director (eps 1, 4, 8, 10, 11)",
+        "node": {
+          "id": 105136,
+          "name": {
+            "full": "Nobutake Itou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105136-wN3MwmoAj0rc.png"
+          }
+        }
+      },
+      {
+        "role": "Chief Animation Director (eps 2, 3, 5-7)",
+        "node": {
+          "id": 105136,
+          "name": {
+            "full": "Nobutake Itou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105136-wN3MwmoAj0rc.png"
+          }
+        }
+      },
+      {
+        "role": "Key Animation (ep 11)",
+        "node": {
+          "id": 105136,
+          "name": {
+            "full": "Nobutake Itou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105136-wN3MwmoAj0rc.png"
+          }
+        }
+      },
+      {
+        "role": "Art Director",
+        "node": {
+          "id": 105137,
+          "name": {
+            "full": "Shinichi Uehara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Art (eps 1-11)",
+        "node": {
+          "id": 105137,
+          "name": {
+            "full": "Shinichi Uehara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Sound Director",
+        "node": {
+          "id": 105138,
+          "name": {
+            "full": "Eriko Kimura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105138-cXrOWqCxNB4h.png"
+          }
+        }
+      },
+      {
+        "role": "Color Design",
+        "node": {
+          "id": 105139,
+          "name": {
+            "full": "Kunio Tsujita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105139-Q9WvKiNsxY6P.jpg"
+          }
+        }
+      },
+      {
+        "role": "Finishing Check (ep 1)",
+        "node": {
+          "id": 105139,
+          "name": {
+            "full": "Kunio Tsujita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105139-Q9WvKiNsxY6P.jpg"
+          }
+        }
+      },
+      {
+        "role": "Color Coordination (OP, ep 1)",
+        "node": {
+          "id": 105139,
+          "name": {
+            "full": "Kunio Tsujita"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105139-Q9WvKiNsxY6P.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95186,
+            "name": {
+              "full": "Shintarou Asanuma"
+            }
+          },
+          {
+            "id": 175626,
+            "name": {
+              "full": "Julien Dutel"
+            }
+          }
+        ],
+        "node": {
+          "id": 30579,
+          "name": {
+            "full": "Watashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b30579-Idk9XLwfnYft.png"
+          },
+          "description": "An unnamed (his name translates to \"me\" or \"I\") college student in Kyoto who is recollecting his past two years of college life. He entered college dreaming of the \"rosy campus life\" that must surely be his. He wants to meet the raven-haired girl of his dreams, which is why he joins a new social circle in each episode. He is quite shy, and easily manipulated by the other characters. Even though he is the central character, he seems to be the most powerless and normal person in the roster."
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95090,
+            "name": {
+              "full": "Maaya Sakamoto"
+            }
+          },
+          {
+            "id": 155759,
+            "name": {
+              "full": "Dany Benedito"
+            }
+          }
+        ],
+        "node": {
+          "id": 31522,
+          "name": {
+            "full": "Akashi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b31522-Nkfqv7px3MAv.png"
+          },
+          "description": "Akashi has a very icy personality and is hard to approach. She appears to be slightly less harsh to the main character.\n\nA freshman student who is commonly (but not always) the center of the protagonist's affections. She acts rationally and even coldly towards most people, but often shows hints of affection (or helpfulness) to the protagonist. Her fear of moths also contrasts with her normally calm demeanor.\n~!She often appears in the same club that the protagonist joins, she is a student of the engineering department and a member of Birdman circle.!~"
+        }
+      },
+      {
+        "role": "MAIN",
+        "voiceActors": [
+          {
+            "id": 95283,
+            "name": {
+              "full": "Hiroyuki Yoshino"
+            }
+          },
+          {
+            "id": 158511,
+            "name": {
+              "full": "Marc Wilhelm"
+            }
+          }
+        ],
+        "node": {
+          "id": 32556,
+          "name": {
+            "full": "Ozu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32556-zXSKPVT6WLHU.png"
+          },
+          "description": "The main character's mischievous friend, tied to him by \"the black thread of fate.\" Ozu also appears as a child in The Night is Short, Walk on Girl. His ghastly appearance is due to his refusal to eat vegetables or anything of that nature, rather, he subsists off of instant foods and ramen."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 100929,
+            "name": {
+              "full": "Ako Mayama"
+            }
+          }
+        ],
+        "node": {
+          "id": 32645,
+          "name": {
+            "full": "Uranai-baba"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32645-vdrSOsO9PM1Z.png"
+          },
+          "description": "She is a stingy fortune teller."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95063,
+            "name": {
+              "full": "Keiji Fujiwara"
+            }
+          }
+        ],
+        "node": {
+          "id": 32647,
+          "name": {
+            "full": "Seitarou Higuchi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32647-RiwUrmtfZkeT.jpg"
+          },
+          "description": "Originally introduced as a deity of matrimony in the first episode, Higuchi Seitarou (his full name given in episode four, though he is more commonly referred to simply as Master) appears to be an eighth year student at the university living in the same dorm as the protagonist. He always wears a yukata and has a wise, distant, nonchalant air about him. He often aids the protagonist most directly, though the protagonist may not see it that way."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95095,
+            "name": {
+              "full": "Junichi Suwabe"
+            }
+          },
+          {
+            "id": 155758,
+            "name": {
+              "full": "Damien Laquet"
+            }
+          }
+        ],
+        "node": {
+          "id": 32650,
+          "name": {
+            "full": "Masaki Jougasaki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32650-221Mk9iUrlQh.png"
+          },
+          "description": "An eighth year student at the University who leads the Film Circle Misogi. He harbors a secret fetish for breasts, and keeps a love-doll (Kaori). He often takes an antagonistic role of sorts relative to the protagonist, and Ozu often assists Jougasaki in some way, usually a way detrimental to the protagonist&#039;s progress, in spite of the fact that Ozu is helping the protagonist at the same time."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 100222,
+            "name": {
+              "full": "Setsuji Satou"
+            }
+          }
+        ],
+        "node": {
+          "id": 32653,
+          "name": {
+            "full": "Aijima"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32653-ZrRSzKE7PAVV.png"
+          },
+          "description": "Jougasaki-senpai&#039;s right hand man."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95428,
+            "name": {
+              "full": "Yuuko Kaida"
+            }
+          },
+          {
+            "id": 198280,
+            "name": {
+              "full": "Justine Hostekint"
+            }
+          }
+        ],
+        "node": {
+          "id": 33023,
+          "name": {
+            "full": "Ryouko Hanuki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b33023-egRZFEqFYSHp.png"
+          },
+          "description": "A student at the university studying dentistry. She likes getting inebriated, at which point she drastically loses her sense of judgement and flirts with whoever is around. Aware of this, she is cautious about choosing who she goes drinking with. She is very good at speaking in English.   ~!She serves as a formal love interest for the protagonist in episodes 6-8.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95257,
+            "name": {
+              "full": "Nobuyuki Hiyama"
+            }
+          },
+          {
+            "id": 155758,
+            "name": {
+              "full": "Damien Laquet"
+            }
+          }
+        ],
+        "node": {
+          "id": 33452,
+          "name": {
+            "full": "Johnny"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/33452.jpg"
+          },
+          "description": "The personification of &quot;Watashi&#039;s&quot; sex drive."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95092,
+            "name": {
+              "full": "Sayaka Oohara"
+            }
+          }
+        ],
+        "node": {
+          "id": 35361,
+          "name": {
+            "full": "Keiko-san"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/35361.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 95186,
+            "name": {
+              "full": "Shintarou Asanuma"
+            }
+          },
+          {
+            "id": 95257,
+            "name": {
+              "full": "Nobuyuki Hiyama"
+            }
+          }
+        ],
+        "node": {
+          "id": 36433,
+          "name": {
+            "full": "Kaori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/36433.jpg"
+          },
+          "description": "A love doll secretly owned by Jougasaki. She becomes one of the protagonist&#039;s love interests in episodes 6-8."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "voiceActors": [
+          {
+            "id": 102699,
+            "name": {
+              "full": "Atsushi Miyauchi"
+            }
+          }
+        ],
+        "node": {
+          "id": 216441,
+          "name": {
+            "full": "Neko Ramen Tenshu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b216441-7aYUfTVu93Rl.jpg"
+          },
+          "description": "The owner of the Neko Ramen shop the protagonist favors. He is mostly silent, occasionally putting in a short, new insight into the protagonist's current conversations or problems. He occasionally takes on a more active role in the protagonist's adventures, always on a helpful note. The rumor is that he uses actual cats to make the broth, but whether that's true or not cannot be ascertained. However, the taste is unmatched.\n\n~!In the 11th episode he was revealed to be a former student who used to be in the same year as Higuchi, Jougasaki, and Ryoko.!~"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 8985,
+          "title": {
+            "romaji": "Yojouhan Shinwa Taikei Specials"
+          },
+          "type": "ANIME",
+          "format": "SPECIAL"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 97917,
+          "title": {
+            "romaji": "Yoru wa Mijikashi Arukeyo Otome"
+          },
+          "type": "ANIME",
+          "format": "MOVIE"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 137819,
+          "title": {
+            "romaji": "Yojouhan Time Machine Blues"
+          },
+          "type": "ANIME",
+          "format": "ONA"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 5081,
+            "title": {
+              "romaji": "Bakemonogatari"
+            }
+          },
+          "rating": 494
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 17909,
+            "title": {
+              "romaji": "Uchouten Kazoku"
+            }
+          },
+          "rating": 88
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20607,
+            "title": {
+              "romaji": "Ping Pong THE ANIMATION"
+            }
+          },
+          "rating": 479
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 1210,
+            "title": {
+              "romaji": "NHK ni Youkoso!"
+            }
+          },
+          "rating": 372
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 875,
+            "title": {
+              "romaji": "Mind Game"
+            }
+          },
+          "rating": 86
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 20972,
+            "title": {
+              "romaji": "Shouwa Genroku Rakugo Shinjuu"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 3701,
+            "title": {
+              "romaji": "Kaiba"
+            }
+          },
+          "rating": 44
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6774,
+            "title": {
+              "romaji": "Kuuchuu Buranko"
+            }
+          },
+          "rating": 70
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2246,
+            "title": {
+              "romaji": "Mononoke"
+            }
+          },
+          "rating": 99
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 9253,
+            "title": {
+              "romaji": "Steins;Gate"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 10721,
+            "title": {
+              "romaji": "Mawaru Penguindrum"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 6594,
+            "title": {
+              "romaji": "Katanagatari"
+            }
+          },
+          "rating": 25
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 7647,
+            "title": {
+              "romaji": "Arakawa Under the Bridge"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 109298,
+            "title": {
+              "romaji": "Eizouken ni wa Te wo Dasu na!"
+            }
+          },
+          "rating": 155
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 861,
+            "title": {
+              "romaji": "xxxHOLiC"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101249,
+            "title": {
+              "romaji": "Penguin Highway"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 227,
+            "title": {
+              "romaji": "FLCL"
+            }
+          },
+          "rating": 107
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 7311,
+            "title": {
+              "romaji": "Suzumiya Haruhi no Shoushitsu"
+            }
+          },
+          "rating": 21
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101261,
+            "title": {
+              "romaji": "Sarazanmai"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 21049,
+            "title": {
+              "romaji": "ReLIFE"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2605,
+            "title": {
+              "romaji": "Sayonara Zetsubou Sensei"
+            }
+          },
+          "rating": 53
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98460,
+            "title": {
+              "romaji": "DEVILMAN crybaby"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 8129,
+            "title": {
+              "romaji": "Kuragehime"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 10357,
+            "title": {
+              "romaji": "Jinrui wa Suitai Shimashita"
+            }
+          },
+          "rating": 29
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 2236,
+            "title": {
+              "romaji": "Toki wo Kakeru Shoujo"
+            }
+          },
+          "rating": 16
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Netflix",
+      "url": "https://www.netflix.com/title/80169679",
+      "id": 21677
+    },
+    {
+      "site": "Crunchyroll",
+      "url": "https://www.crunchyroll.com/the-tatami-galaxy",
+      "id": 34945
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784566936
+}

@@ -1,0 +1,888 @@
+{
+  "id": 37375,
+  "idMal": 7375,
+  "title": {
+    "romaji": "Kokou no Hito",
+    "english": "The Climber",
+    "native": "孤高の人"
+  },
+  "description": "Transfer student Buntaro Mori starts his first day at his new school already on the administration’s radar. He’s withdrawn and sullen, and the teachers are just waiting for him to explode. When his annoying classmate Miyamoto promises to leave him alone forever if he climbs to the top of the school, Mori eagerly takes up the challenge and shocks everyone when he makes it all the way to the roof. Flushed with the victory of his first successful climb, Mori can’t resist the lure of the local peak, despite warnings from more experienced climbers about the risks of climbing alone. But Mori doesn’t care. A little danger is nothing in the face of his new obsession.\n<BR><BR>\n(Source: VIZ Media)\n",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 170,
+  "volumes": 17,
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Psychological",
+    "Sports"
+  ],
+  "tags": [
+    {
+      "name": "Mountaineering",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 95,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Outdoor Activities",
+      "rank": 93,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Tragedy",
+      "rank": 91,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 86,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Wilderness",
+      "rank": 85,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Male Cast",
+      "rank": 84,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 81,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Survival",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Hikikomori",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Snowscape",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Philosophy",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Classic Literature",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Time Skip",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Fitness",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Suicide",
+      "rank": 60,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 55,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Foreign",
+      "rank": 49,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Dissociative Identities",
+      "rank": 46,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Delinquents",
+      "rank": 46,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "School",
+      "rank": 44,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "School Club",
+      "rank": 38,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Pregnancy",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Marriage",
+      "rank": 20,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 87,
+  "meanScore": 87,
+  "popularity": 69917,
+  "favourites": 5973,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx37375-wkgev4kXhamw.png",
+    "color": "#5daee4"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/37375-CWUiMtQsmdJI.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 100215,
+          "name": {
+            "full": "Shinichi Sakamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100215-ViTajHdyI6et.png"
+          }
+        }
+      },
+      {
+        "role": "Story (vols 3, 4)",
+        "node": {
+          "id": 111469,
+          "name": {
+            "full": "Hiroshi Takano"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 115420,
+          "name": {
+            "full": "Shinya Komi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n115420-6KEuU3kpKM3X.jpg"
+          }
+        }
+      },
+      {
+        "role": "Original Story",
+        "node": {
+          "id": 117313,
+          "name": {
+            "full": "Jirou Nitta"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n117313-AlC46gGUqvfw.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 217969,
+          "name": {
+            "full": "John Werry"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n217969-Am0lyzl84aeb.jpg"
+          }
+        }
+      },
+      {
+        "role": "Touch-up Art & Lettering (English)",
+        "node": {
+          "id": 221187,
+          "name": {
+            "full": "Joanna Estep"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Story (vols 1, 2)",
+        "node": {
+          "id": 221397,
+          "name": {
+            "full": "Yoshio Nabeta"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n221397-qzwAwAHxqxWk.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (English)",
+        "node": {
+          "id": 369570,
+          "name": {
+            "full": "Maria Diaz"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n369570-TEzKQXFabzPt.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 35510,
+          "name": {
+            "full": "Buntarou Mori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b35510-qMAnMK0udakL.jpg"
+          },
+          "description": "A transfer student, who after being talked into climbing the school building, discovered a sense of fulfillment upon reaching the top. After which he became interested in rock-climbing. He is a loner who says he doesn&#039;t need friends, and seems to have gone through something in the past. He would rather climb a mountain alone than with a partner."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 36838,
+          "name": {
+            "full": "Yumi Shirai"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36838-lQQ4H44eVGnz.png"
+          },
+          "description": "Yumi is [Mori](https://anilist.co/character/35510/Buntarou-Mori)'s classmate in his new high school."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 36840,
+          "name": {
+            "full": "Masao Oonishi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36840-Vq3OxOWQVggI.png"
+          },
+          "description": "[Mori's](https://anilist.co/character/35510/Buntarou-Mori) teacher at school."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 36841,
+          "name": {
+            "full": "Hajime Miyamoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b36841-Lah6GMoXagNM.png"
+          },
+          "description": "A classmate of [Mori](https://anilist.co/character/35510/Buntarou-Mori) who also is fond of climbing mountains."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67535,
+          "name": {
+            "full": "Ayumu Takemura"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67535-WpEhgYqNjSJP.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67537,
+          "name": {
+            "full": "Isao Adachi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67537-NNrG1LRZiiov.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67539,
+          "name": {
+            "full": "Hana Katou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67539-HD3euz81nOu4.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67541,
+          "name": {
+            "full": "Tatsuji Komatsu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/67541.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67543,
+          "name": {
+            "full": "Akihiko Kase"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67543-HkGoTgR6IHr3.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67545,
+          "name": {
+            "full": "Taku Niimi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67545-xWG7Pq8fJPsB.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67547,
+          "name": {
+            "full": "Yasufumi Murata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b67547-nNNdzzMk0VuA.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 67549,
+          "name": {
+            "full": "Yuusuke Ninomiya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/67549.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 382278,
+          "name": {
+            "full": "Aoi Maezono"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b382278-4hdK70ibFO4A.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383325,
+          "name": {
+            "full": "Ishida"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383325-vfb537PRKbms.png"
+          },
+          "description": "[Mori's](https://anilist.co/character/35510/) homeroom teacher."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383326,
+          "name": {
+            "full": "Keito Hara"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383326-b1dkwANgPRk8.png"
+          },
+          "description": "Keito Hara is a solitary climber. ~!After dying from hypothermia on K2, his body was later found on the mountain by [Buntarou Mori](https://anilist.co/character/35510/Buntarou-Mori).!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383327,
+          "name": {
+            "full": "Fukumoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383327-l48NpI3Gb42l.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383328,
+          "name": {
+            "full": "Mutsumi Kurosawa"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383328-A569SoG9GIR3.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 383329,
+          "name": {
+            "full": "Reiko Shindou"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383329-Fv1XVz3UTDQX.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 383371,
+          "name": {
+            "full": "Mizuki"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383371-xsNOhBC5GNfE.png"
+          },
+          "description": "Mizuki is [Mori's](https://anilist.co/character/35510/) classmate from his former school. His attempted suicide after jumping from the school rooftop deeply affects Mori and becomes the main reason why Mori closes off his heart and changes his personality."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383372,
+          "name": {
+            "full": "Kayo Kobori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383372-fI9JuEonJDOW.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383373,
+          "name": {
+            "full": "Obana"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383373-IpWbMbbX7YBV.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 383374,
+          "name": {
+            "full": "Momo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b383374-N1L1XmHZNuGP.png"
+          },
+          "description": "Momo is [Taku's](https://anilist.co/character/67545/Taku-Niimi) girlfriend."
+        }
+      },
+      {
+        "role": "BACKGROUND",
+        "node": {
+          "id": 386978,
+          "name": {
+            "full": "Mika"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b386978-1ERJez9LoxNq.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 386979,
+          "name": {
+            "full": "Keiji"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b386979-zfOvmyoyVsRi.png"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 386980,
+          "name": {
+            "full": "Rokka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b386980-C1pZzBgGxZEV.png"
+          },
+          "description": "~!Rokka is the daughter of [Buntarou Mori](https://anilist.co/character/35510/Buntarou-Mori) and [Hana Katou](https://anilist.co/character/67539/Hana-Katou).!~"
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": []
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85165,
+            "title": {
+              "romaji": "Innocent"
+            }
+          },
+          "rating": 75
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34632,
+            "title": {
+              "romaji": "Oyasumi Punpun"
+            }
+          },
+          "rating": 54
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30656,
+            "title": {
+              "romaji": "Vagabond"
+            }
+          },
+          "rating": 160
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34625,
+            "title": {
+              "romaji": "Kamigami no Itadaki"
+            }
+          },
+          "rating": 126
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33285,
+            "title": {
+              "romaji": "Holyland"
+            }
+          },
+          "rating": 33
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30727,
+            "title": {
+              "romaji": "Shamo"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 35744,
+            "title": {
+              "romaji": "Ping Pong"
+            }
+          },
+          "rating": 36
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30657,
+            "title": {
+              "romaji": "Real"
+            }
+          },
+          "rating": 167
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 71361,
+            "title": {
+              "romaji": "K"
+            }
+          },
+          "rating": 10
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 36946,
+            "title": {
+              "romaji": "Glaucos"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 54705,
+            "title": {
+              "romaji": "Aku no Hana"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33731,
+            "title": {
+              "romaji": "Solanin"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31224,
+            "title": {
+              "romaji": "3-gatsu no Lion"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30463,
+            "title": {
+              "romaji": "NHK ni Youkoso!"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 43358,
+            "title": {
+              "romaji": "Gaku: Minna no Yama"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 71499,
+            "title": {
+              "romaji": "Climber Retsuden"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31303,
+            "title": {
+              "romaji": "Ashita no Joe"
+            }
+          },
+          "rating": 15
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87217,
+            "title": {
+              "romaji": "Innocent Rouge"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 126543,
+            "title": {
+              "romaji": "#DRCL midnight children"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 107237,
+            "title": {
+              "romaji": "Blue Period"
+            }
+          },
+          "rating": 20
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30149,
+            "title": {
+              "romaji": "BLAME!"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30481,
+            "title": {
+              "romaji": "Planetes"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 71049,
+            "title": {
+              "romaji": "Yama no Susume"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 144973,
+            "title": {
+              "romaji": "Miboujin Tozan"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 120383,
+            "title": {
+              "romaji": "Yama wo Wataru: Santamadai Gakuburoku"
+            }
+          },
+          "rating": 1
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/climber",
+      "id": 112696
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784574151
+}

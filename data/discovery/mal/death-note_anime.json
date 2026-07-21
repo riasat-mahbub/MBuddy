@@ -18,8 +18,8 @@
   "mean": 8.62,
   "rank": 99,
   "popularity": 2,
-  "num_list_users": 4337170,
-  "num_scoring_users": 3030911,
+  "num_list_users": 4337730,
+  "num_scoring_users": 3031298,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -124,8 +124,8 @@
         "id": 19,
         "title": "Monster",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/10/18793.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/10/18793l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/10/18793.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/10/18793l.webp"
         }
       },
       "num_recommendations": 117
@@ -135,8 +135,8 @@
         "id": 23283,
         "title": "Zankyou no Terror",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1417/117422.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1417/117422l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1417/117422.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1417/117422l.jpg"
         }
       },
       "num_recommendations": 95
@@ -168,8 +168,8 @@
         "id": 40911,
         "title": "Yuukoku no Moriarty",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1464/108330.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1464/108330l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1464/108330.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1464/108330l.webp"
         }
       },
       "num_recommendations": 53
@@ -179,8 +179,8 @@
         "id": 2904,
         "title": "Code Geass: Hangyaku no Lelouch R2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1088/135089.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1088/135089l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1088/135089.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1088/135089l.webp"
         }
       },
       "num_recommendations": 53
@@ -227,12 +227,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "216520",
-      "completed": "3615483",
-      "on_hold": "118143",
-      "dropped": "130612",
-      "plan_to_watch": "255990"
+      "watching": "216554",
+      "completed": "3615962",
+      "on_hold": "118152",
+      "dropped": "130623",
+      "plan_to_watch": "256017"
     },
-    "num_list_users": 4336748
+    "num_list_users": 4337308
   }
 }

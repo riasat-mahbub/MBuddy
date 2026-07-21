@@ -15,8 +15,8 @@
   "mean": 9.21,
   "rank": 4,
   "popularity": 3,
-  "num_list_users": 702992,
-  "num_scoring_users": 423795,
+  "num_list_users": 703050,
+  "num_scoring_users": 423821,
   "nsfw": "white",
   "media_type": "manga",
   "status": "currently_publishing",
@@ -156,8 +156,8 @@
         "id": 17152,
         "title": "One Piece: Strong World",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/25743.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/25743l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/25743.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/25743l.webp"
         }
       },
       "relation_type": "side_story",
@@ -204,8 +204,8 @@
         "id": 25146,
         "title": "Jisshoku! Akuma no Mi!!",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/40484.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/40484l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/40484.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/40484l.webp"
         }
       },
       "relation_type": "other",
@@ -288,8 +288,8 @@
         "id": 120401,
         "title": "Koisuru One Piece",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/222841.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/222841l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/222841.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/222841l.webp"
         }
       },
       "relation_type": "other",
@@ -480,8 +480,8 @@
         "id": 26,
         "title": "Hunter x Hunter",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/253119.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/253119l.jpg"
         }
       },
       "num_recommendations": 12
@@ -513,8 +513,8 @@
         "id": 42,
         "title": "Dragon Ball",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/267793.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/267793l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/267793.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/267793l.webp"
         }
       },
       "num_recommendations": 8
@@ -524,8 +524,8 @@
         "id": 44485,
         "title": "Nanatsu no Taizai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/153111.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/153111l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/153111.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/153111l.jpg"
         }
       },
       "num_recommendations": 7
@@ -535,8 +535,8 @@
         "id": 122663,
         "title": "Tower of God",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.webp"
         }
       },
       "num_recommendations": 7
@@ -546,8 +546,8 @@
         "id": 114548,
         "title": "Edens Zero",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/212094.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/212094l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/212094.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/212094l.webp"
         }
       },
       "num_recommendations": 6

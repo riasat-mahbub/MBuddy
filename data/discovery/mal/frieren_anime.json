@@ -2,8 +2,8 @@
   "id": 52991,
   "title": "Sousou no Frieren",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1015/138006.webp",
-    "large": "https://cdn.myanimelist.net/images/anime/1015/138006l.webp"
+    "medium": "https://cdn.myanimelist.net/images/anime/1015/138006.jpg",
+    "large": "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -19,8 +19,8 @@
   "mean": 9.26,
   "rank": 1,
   "popularity": 102,
-  "num_list_users": 1483887,
-  "num_scoring_users": 914580,
+  "num_list_users": 1484528,
+  "num_scoring_users": 915004,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -163,8 +163,8 @@
         "id": 59978,
         "title": "Sousou no Frieren 2nd Season",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1921/154528.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1921/154528l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1921/154528.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1921/154528l.webp"
         }
       },
       "relation_type": "sequel",
@@ -200,8 +200,8 @@
         "id": 35851,
         "title": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/11/89556.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/11/89556l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/11/89556.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/11/89556l.jpg"
         }
       },
       "num_recommendations": 15
@@ -222,8 +222,8 @@
         "id": 40571,
         "title": "Majo no Tabitabi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1802/108501.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1802/108501l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1802/108501.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1802/108501l.webp"
         }
       },
       "num_recommendations": 11
@@ -233,8 +233,8 @@
         "id": 457,
         "title": "Mushishi",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/2/73862.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/2/73862l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/2/73862.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/2/73862l.jpg"
         }
       },
       "num_recommendations": 9
@@ -244,8 +244,8 @@
         "id": 486,
         "title": "Kino no Tabi: The Beautiful World",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1763/95397.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1763/95397l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1763/95397.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1763/95397l.jpg"
         }
       },
       "num_recommendations": 8
@@ -255,8 +255,8 @@
         "id": 39535,
         "title": "Mushoku Tensei: Isekai Ittara Honki Dasu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1530/117776.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1530/117776l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1530/117776.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1530/117776l.webp"
         }
       },
       "num_recommendations": 7
@@ -266,8 +266,8 @@
         "id": 2966,
         "title": "Ookami to Koushinryou",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/5/59401.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/5/59401l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/5/59401.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/5/59401l.jpg"
         }
       },
       "num_recommendations": 7
@@ -277,8 +277,8 @@
         "id": 59459,
         "title": "Silent Witch: Chinmoku no Majo no Kakushigoto",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1669/149732.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1669/149732l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1669/149732.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1669/149732l.webp"
         }
       },
       "num_recommendations": 6
@@ -292,12 +292,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "239972",
-      "completed": "974266",
-      "on_hold": "30004",
-      "dropped": "24560",
-      "plan_to_watch": "214240"
+      "watching": "239989",
+      "completed": "974784",
+      "on_hold": "30034",
+      "dropped": "24562",
+      "plan_to_watch": "214315"
     },
-    "num_list_users": 1483042
+    "num_list_users": 1483684
   }
 }

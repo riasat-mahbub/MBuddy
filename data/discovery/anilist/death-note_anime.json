@@ -165,8 +165,8 @@
   ],
   "averageScore": 84,
   "meanScore": 84,
-  "popularity": 939081,
-  "favourites": 64524,
+  "popularity": 939585,
+  "favourites": 64567,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx1535-kUgkcrfOrkUM.jpg",
     "color": null
@@ -2174,7 +2174,7 @@
               "romaji": "Code Geass: Hangyaku no Lelouch"
             }
           },
-          "rating": 3489
+          "rating": 3491
         }
       },
       {
@@ -2426,5 +2426,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484015
+  "updatedAt": 1784574051
 }

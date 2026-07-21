@@ -739,21 +739,21 @@
   ],
   "rank": {
     "position": {
-      "week": 77,
-      "month": 74,
-      "three_months": 96,
-      "six_months": 32,
+      "week": 76,
+      "month": 73,
+      "three_months": 94,
+      "six_months": 31,
       "year": 37
     },
     "old_position": {
-      "week": 68,
+      "week": 78,
       "month": 92,
       "three_months": 58,
       "six_months": 38,
       "year": 50
     },
     "lists": {
-      "reading": 3763,
+      "reading": 3764,
       "wish": 892,
       "complete": 41,
       "unfinished": 81,

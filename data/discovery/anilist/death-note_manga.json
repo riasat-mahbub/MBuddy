@@ -113,8 +113,8 @@
   ],
   "averageScore": 84,
   "meanScore": 84,
-  "popularity": 98037,
-  "favourites": 6580,
+  "popularity": 98065,
+  "favourites": 6582,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx30021-FE6kmrfpuKyb.jpg",
     "color": "#f1e4ae"
@@ -1108,7 +1108,7 @@
               "romaji": "Munou na Nana"
             }
           },
-          "rating": 42
+          "rating": 43
         }
       },
       {
@@ -1178,5 +1178,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484103
+  "updatedAt": 1784574137
 }

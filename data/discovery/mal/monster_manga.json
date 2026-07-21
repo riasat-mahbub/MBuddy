@@ -16,8 +16,8 @@
   "mean": 9.16,
   "rank": 6,
   "popularity": 27,
-  "num_list_users": 292600,
-  "num_scoring_users": 118024,
+  "num_list_users": 292651,
+  "num_scoring_users": 118045,
   "nsfw": "white",
   "media_type": "manga",
   "status": "finished",
@@ -123,8 +123,8 @@
         "id": 21,
         "title": "Death Note",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/258245.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/258245l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/258245.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/258245l.jpg"
         }
       },
       "num_recommendations": 12
@@ -134,8 +134,8 @@
         "id": 3,
         "title": "20th Century Boys",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/5/260006.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/5/260006l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/5/260006.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/5/260006l.jpg"
         }
       },
       "num_recommendations": 12
@@ -167,8 +167,8 @@
         "id": 11054,
         "title": "Billy Bat",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/181197.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/181197l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/181197.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/181197l.jpg"
         }
       },
       "num_recommendations": 5
@@ -178,8 +178,8 @@
         "id": 111213,
         "title": "Bastard",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/205549.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/1/205549l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/205549.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/205549l.jpg"
         }
       },
       "num_recommendations": 4
@@ -200,8 +200,8 @@
         "id": 344,
         "title": "ES: Eternal Sabbath",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/174740.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/174740l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/174740.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/174740l.jpg"
         }
       },
       "num_recommendations": 3
@@ -222,8 +222,8 @@
         "id": 936,
         "title": "Homunculus",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/318.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/318l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/318.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/318l.webp"
         }
       },
       "num_recommendations": 2

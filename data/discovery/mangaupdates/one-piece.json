@@ -849,6 +849,30 @@
     },
     {
       "series_id": 55099564912,
+      "category": "Famous Character/s",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 55099564912,
+      "category": "Famous Female Lead",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 55099564912,
+      "category": "Famous Male Lead",
+      "votes": 0,
+      "votes_plus": 0,
+      "votes_minus": 0,
+      "added_by": 14356439938
+    },
+    {
+      "series_id": 55099564912,
       "category": "Fantasy Creature/s",
       "votes": 19,
       "votes_plus": 17,
@@ -3217,21 +3241,21 @@
   ],
   "rank": {
     "position": {
-      "week": 13,
-      "month": 7,
-      "three_months": 10,
-      "six_months": 13,
+      "week": 12,
+      "month": 6,
+      "three_months": 11,
+      "six_months": 11,
       "year": 13
     },
     "old_position": {
-      "week": 12,
+      "week": 13,
       "month": 6,
       "three_months": 12,
       "six_months": 23,
       "year": 13
     },
     "lists": {
-      "reading": 16701,
+      "reading": 16702,
       "wish": 1137,
       "complete": 446,
       "unfinished": 508,
@@ -3239,9 +3263,9 @@
     }
   },
   "last_updated": {
-    "timestamp": 1783002508,
-    "as_rfc3339": "2026-07-02T07:28:28-07:00",
-    "as_string": "July 2nd, 2026 7:28am PDT"
+    "timestamp": 1784534797,
+    "as_rfc3339": "2026-07-20T01:06:37-07:00",
+    "as_string": "July 20th, 2026 1:06am PDT"
   },
   "admin": {
     "approved": true

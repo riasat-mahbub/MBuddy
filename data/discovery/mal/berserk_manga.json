@@ -2,8 +2,8 @@
   "id": 2,
   "title": "Berserk",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/manga/1/157897.webp",
-    "large": "https://cdn.myanimelist.net/images/manga/1/157897l.webp"
+    "medium": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/1/157897l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -17,8 +17,8 @@
   "mean": 9.46,
   "rank": 1,
   "popularity": 1,
-  "num_list_users": 803694,
-  "num_scoring_users": 402164,
+  "num_list_users": 803801,
+  "num_scoring_users": 402211,
   "nsfw": "white",
   "media_type": "manga",
   "status": "currently_publishing",
@@ -200,8 +200,8 @@
         "id": 583,
         "title": "Claymore",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/255378.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/255378l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/255378.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/255378l.jpg"
         }
       },
       "num_recommendations": 43
@@ -222,8 +222,8 @@
         "id": 642,
         "title": "Vinland Saga",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/188925.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/188925l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/188925.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/188925l.jpg"
         }
       },
       "num_recommendations": 29
@@ -237,15 +237,15 @@
           "large": "https://cdn.myanimelist.net/images/manga/2/37846l.webp"
         }
       },
-      "num_recommendations": 14
+      "num_recommendations": 15
     },
     {
       "node": {
         "id": 564,
         "title": "Gantz",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/278020.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/278020l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/278020.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/278020l.webp"
         }
       },
       "num_recommendations": 12
@@ -288,8 +288,8 @@
         "id": 116778,
         "title": "Chainsaw Man",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/216464.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/216464l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/216464.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/216464l.jpg"
         }
       },
       "num_recommendations": 9
@@ -299,8 +299,8 @@
         "id": 98270,
         "title": "Fire Punch",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/180430.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/180430l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/180430.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/180430l.jpg"
         }
       },
       "num_recommendations": 8

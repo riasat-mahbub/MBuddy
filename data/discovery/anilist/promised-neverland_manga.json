@@ -1,0 +1,1203 @@
+{
+  "id": 87423,
+  "idMal": 100128,
+  "title": {
+    "romaji": "Yakusoku no Neverland",
+    "english": "The Promised Neverland",
+    "native": "約束のネバーランド"
+  },
+  "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing.\n<br><br>\n(Source: VIZ Media)\n<br><br>\n<i>Note: Nominated to the 22nd, 23rd, and 25th Annual Tezuka Osamu Cultural Prize.</i>",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 181,
+  "volumes": 20,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror",
+    "Mystery",
+    "Psychological",
+    "Thriller"
+  ],
+  "tags": [
+    {
+      "name": "Survival",
+      "rank": 97,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Child Cast",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Demons",
+      "rank": 91,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Body Horror",
+      "rank": 91,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Found Family",
+      "rank": 88,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "War",
+      "rank": 86,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Dystopian",
+      "rank": 85,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Alternate Universe",
+      "rank": 80,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Coming of Age",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Guns",
+      "rank": 78,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 78,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Politics",
+      "rank": 76,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Shounen",
+      "rank": 76,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 76,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ensemble Cast",
+      "rank": 72,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Prison",
+      "rank": 70,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Philosophy",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Conspiracy",
+      "rank": 67,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Time Skip",
+      "rank": 66,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Anti-Hero",
+      "rank": 66,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Gore",
+      "rank": 64,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Male Protagonist",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Amnesia",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Rural",
+      "rank": 47,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Augmented Reality",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Isekai",
+      "rank": 20,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Suicide",
+      "rank": 15,
+      "isMediaSpoiler": true
+    }
+  ],
+  "averageScore": 79,
+  "meanScore": 79,
+  "popularity": 132112,
+  "favourites": 8864,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/bx87423-gPNtu8QbGped.jpg",
+    "color": "#e4d650"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/n87423-n5n0LZu9Gs5H.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Art",
+        "node": {
+          "id": 120216,
+          "name": {
+            "full": "Posuka Demizu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/120216-d7zvAXJy9KjD.jpg"
+          }
+        }
+      },
+      {
+        "role": "Story",
+        "node": {
+          "id": 120217,
+          "name": {
+            "full": "Kaiu Shirai"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n120217-p9HWNlzZ1y7Q.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 216335,
+          "name": {
+            "full": "Carlos Mingo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n216335-EX6mxVrPdVDe.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 221189,
+          "name": {
+            "full": "Sylvain Chollet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 225321,
+          "name": {
+            "full": "Luise Steggewentz"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n225321-WMw3X3NxA92P.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Italian)",
+        "node": {
+          "id": 225328,
+          "name": {
+            "full": "Massimiliano Lucidi"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Portuguese)",
+        "node": {
+          "id": 225420,
+          "name": {
+            "full": "Erika Abreu"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Italian)",
+        "node": {
+          "id": 233612,
+          "name": {
+            "full": "Carlotta Spiga"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 233613,
+          "name": {
+            "full": "Irene Telleria"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n233613-NgRhY8x1351j.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (Portuguese)",
+        "node": {
+          "id": 242269,
+          "name": {
+            "full": "Gustavo Figueiredo"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 250109,
+          "name": {
+            "full": "Kyou Tanimoto"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n250109-286bICI69Vuf.png"
+          }
+        }
+      },
+      {
+        "role": "Touch-up Art & Lettering (French)",
+        "node": {
+          "id": 260303,
+          "name": {
+            "full": "Hinoko"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n260303-o8uOBTVkOD2I.png"
+          }
+        }
+      },
+      {
+        "role": "Assistant",
+        "node": {
+          "id": 263605,
+          "name": {
+            "full": "Taichi Mugino"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n263605-BxBs4f288DTl.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Vietnamese)",
+        "node": {
+          "id": 270293,
+          "name": {
+            "full": "Quỳnh"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish: vols 5-20)",
+        "node": {
+          "id": 277601,
+          "name": {
+            "full": "Wojciech Gęszczak"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n277601-a3OZ4cfOc64V.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Polish: vols 1-4)",
+        "node": {
+          "id": 323208,
+          "name": {
+            "full": "Katarzyna Podlipska"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Editing (Portuguese)",
+        "node": {
+          "id": 331323,
+          "name": {
+            "full": "Diógenes Dih"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n331323-YjwnH1Ps7914.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 121700,
+          "name": {
+            "full": "Norman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121700-CRwKIlcBcjbv.jpg"
+          },
+          "description": "__Height:__ 145 cm\n__Farm Identifier:__ 22194\n\nNorman seems to be logical, well-meaning, and devoted, with a slightly naive side. He can easily plan his actions in advance and he anticipates on other's actions. He is one of the top 3 ranking orphans, along with [Emma](https://anilist.co/character/121725/Emma) and [Ray](https://anilist.co/character/121724/Ray). Norman loves Emma and he is helpful and loyal towards her."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 121701,
+          "name": {
+            "full": "Isabella"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121701-hP5hanKRUH9u.png"
+          },
+          "description": "__Height:__ 170 cm\n__Farm Identifier:__ 73584\n\nIsabella worked as a Mama at Grace Field House, taking care of the orphans that reside within."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 121702,
+          "name": {
+            "full": "Krone"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121702-yOmK9dyvOvVL.png"
+          },
+          "description": "Sister Krone runs the Grace Field House orphanage with [Madam Isabella](https://anilist.co/character/121701/Isabella). She has the desire to usurp the position of \"Mama\" from Isabella."
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 121724,
+          "name": {
+            "full": "Ray"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121724-SJTdODjeO7e6.jpg"
+          },
+          "description": "__Height:__ 150 cm\n__Farm Identifier:__ 81194\n\nAs one of the three perfect students at the orphanage, Ray is very logical, smart, cunning, extremely patient and is usually shown to read books by himself. Although he is extremely book smart he says that he never liked to study. According to data obtained by sister [Krone](https://anilist.co/character/121702/Krone), his weakness is that he gives up easily. \n\n"
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 121725,
+          "name": {
+            "full": "Emma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b121725-LQciVJOjnMVh.png"
+          },
+          "description": "__Height:__ 145 cm\n__Farm Identifier:__ 63194\n\nEmma acts as an older sister to the other children and loves her family very intensely. She is sweet, heroic, caring, and has a big heart. She can also be naive and reckless, and doesn't hesitate to put herself at risk to ensure the safety of the group. The other kids describe her as having monster reflexes and an astounding ability to learn, which enables her to think fast in difficult situations and makes her a very good strategist. She could be considered a beacon of hope for the rest of the children.\n"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126454,
+          "name": {
+            "full": "Don"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126454-TI3LXk2oN7WV.jpg"
+          },
+          "description": "__Age (2045):__ 10 yo\n__Farm Identifier:__ 16194\n__D.O.B:__ 2035/7/4\n__Height (2045-2049):__ 155 - 174 cm\n\nDon has dark skin and a tall and slender appearance. He has short, messy black hair with an undercut and brown eyes. He wears the standard white uniform. Like [Emma](https://anilist.co/character/121725/Emma), Don cares deeply about his siblings. Don is portrayed as a cheerful and slightly careless boy, however, he too is fairly intelligent, coming around 5th place in the everyday test, after [Gilda](https://anilist.co/character/126455/Gilda). He also has talents in pick pocketing. His physical ability is also fairly strong."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126455,
+          "name": {
+            "full": "Gilda"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126455-ki6wpr5Un4fF.png"
+          },
+          "description": "__Farm Identifier:__ 65194\n__Height (2045-2049):__ 138 - 155 cm\n\nGilda has short olive drab hair kept in a Chinese bob hairstyle and wears circular-lensed glasses. Gilda is an intuitive young girl. She also has a caring personality. She seems to be an introvert, however she also has her moments of bravery. She can also be quite threatening."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126475,
+          "name": {
+            "full": "Phil"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126475-EqxsU9P6ajKE.jpg"
+          },
+          "description": "__Height:__ 100 cm\n__Farm Identifier:__ 34394 (Grace Field House)\n__D.O.B:__ 2041\n\nPhil is very active and can always be seen running around. \n~!He is also shown to be very mature and intelligent for his age, even suspecting something was wrong when Emma and the other older orphans were trying to find out ways to escape.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126490,
+          "name": {
+            "full": "Violet"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126490-LiJ8zsJPrVf9.png"
+          },
+          "description": "__Farm Identifier:__ DIV332-198 (Grand Valley)\n__D.O.B:__ Unknown\n__Hair Color:__ Purple\n__Eye Color:__ Purple\n\nViolet is a former orphan from the Grand Valley orphanage and a member of the Goldy Pond Resistance. Violet is the first person to encounter Emma at Goldy Pond."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126491,
+          "name": {
+            "full": "Leuvis"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126491-d8pEZVlkg9Qe.jpg"
+          },
+          "description": "One of the antagonists of The Promised Neverland. He belonged to the group of Demons called the Poachers. It was later revealed that he served as a purveyor for the Grand Valley orphanage who delivers the children to Goldy Pond.\n\nLewis was a tall and slender demon with three fingers on each hand, and three toes on each foot. His entire body is clothed and he wears a high collar cape over it. He also wears a matching top hat decorated with rope-like looms. Just like most other demons, his face is covered with a mask with four holes on top of each other with the upper three allowing him to see, and the bottom one which revealed his sharp canines.\n\nHe also owns a pet named Parvus which is often seen on his shoulder. It has two eyes (one on top and a much bigger one below) and the physical features of a monkey, and it wears a tiny crown on top of its head.\n\n~!It was revealed that he is also the older brother of Sonju.!~\n\n~!The features that lies under his mask were revealed when the man successfully shot and broke his mask. He bears the appearance of other demons of his kind, with 3 vertically positioned eyes on his face, and sharp canines.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126492,
+          "name": {
+            "full": "Nouma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126492-L9JqMwhiO7Kl.png"
+          },
+          "description": "Sometime in the past, she and Nous moved to Goldy Pond, where they became a part of the famous hunting group called the Poachers.\nNouma has a black-colored humanoid body and has a mask. Nouma appears to have a rather large cleavage and she can be seen wielding a large spear.\nLike Nous, she is a really sadistic demon who enjoys to hunt on little children and to kill them in cold blood."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126493,
+          "name": {
+            "full": "Nous"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126493-qTl3J3j4hlxJ.png"
+          },
+          "description": "Nous is a black demon, with a tall, slender humanoid body. On his face he has a bulletproof mask, which protects his eyes\n\n~!Nous is one of the antagonists during the Goldy Pond Arc. He belongs to the group of \"Poachers\", who organized illegal hunting trips inside the secret garden of Goldy Pond. He very often hunted in pairs with his sister [Nouma](https://anilist.co/character/126492/Nouma). He was killed in chapter 86, \"Battle power\" by a gunshot to the eye, fired by Yuugo.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126494,
+          "name": {
+            "full": "James Ratri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126494-WL5id6tHPrJZ.jpg"
+          },
+          "description": "James Latley is the 35th descendant of the Latley Clan who sealed the promise between humans and demons 1000 years ago. After seeing the horrors that humans has been through, he decided to give them a chance to live.\n\nHe put several codes inside his books so the kids could escape the plantations.\n\n~!The elevator inside Golden Pond is not working anymore, so he said that others can be used, including the one in the Grace Field house. He was betrayed by a person, and so, the Village is not a safe place anymore. The last recording that Emma and Lucas found said that it was the 20th of March, 2031. He is presumed dead.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126495,
+          "name": {
+            "full": "Peter Ratri"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126495-rOG3lcE3GBfD.jpg"
+          },
+          "description": "Peter Ratri is the 36th and current head of the famous Ratri Clan and the younger brother of James Ratri."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126496,
+          "name": {
+            "full": "Luce"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126496-z7E33xsE2Xxv.png"
+          },
+          "description": "Luce lived in Goldy Pond were he belonged to the group of demons called the Poachers.\nLuce was a tiny, white-coloured demon. He had over 20 eyes and razor-sharp teeth. He wore a mask which displayed 6 of his eyes. The mask had two horns on top of it before it was shattered by Gillian."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126497,
+          "name": {
+            "full": "Sonju"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126497-tzUtqWwy3Mkf.jpg"
+          },
+          "description": "__Age:__ At-Least 1000\n__Hair Color:__ Red\n__Eye Color:__ Black\n\nSonju (or Sung-Joo) is a demon that lives outside Grace Field House. ~!He saved Ray just before he was captured by his demon-hound pursuers. He and Mujika were suspected to be demons by Ray.\nSonju believes in the same religion as Mujika, hence is strongly against the practice of eating humans. However, Sonju remained reluctant and was eager to resume his intention of eating humans once their population increased.!~ Sonju retains a stoic and composed personality, as he sometimes refrained himself from interacting with the orphans, and during the times when he does, he was known to intimidate them due to his appearance. Nevertheless, Sonju on a certain degree still care for the orphans' safety and have faith in them being able to break the promise."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126498,
+          "name": {
+            "full": "Mujika"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126498-w5eif6lqQLoC.jpg"
+          },
+          "description": "Mujika (or Musica) is a demon descent traveling in the forest outside the Grace Field House. ~!She saved Emma and the other orphans of Grace Field House from the pursuing demons. She, together with Sonju believe in a religious principle to not eat humans.!~\n\n~!She is considered the \"Evil Blooded Girl\" because if her blood is consumed by a demon, it will make them be able to not eat humans and still keep their form!~\n\nMujika has long, purple hair braided pigtails covering parts of her horns, and wears a mask with two holes positioned vertically. She has a pale complexion and wears a bluish-white cloak.\n\n~!She later is crowned as the new Demon Queen!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126499,
+          "name": {
+            "full": "Sonya"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126499-GoV99bL3sqvl.png"
+          },
+          "description": "__Farm Identifier:__ EIV019-270 (Grand Valley)\n__D.O.B:__ Unknown\n__Hair Color:__ Blue\n__Eye Color:__ Gray\n\nSonya is a former orphan from the Grand Valley orphanage and the Second-in-Command of the Goldy Pond Resistance. She wears glasses and has blue hair done up in pigtails."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126500,
+          "name": {
+            "full": "Bayon"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126500-bS10dD4ztyN2.jpg"
+          },
+          "description": "Bayon  is one of the antagonists of The Promised Neverland. He belongs to the group of Demons known as the \"Poachers\" and is the owner of the secret human hunting reserve Goldy Pond.\nHe likes to play and hunt and has his attendants carry him."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126501,
+          "name": {
+            "full": "Jake"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126501-ib70Yh0hFKFR.png"
+          },
+          "description": "__Farm Identifier:__ Unknown (Grand Valley)\n\nJake was a former orphan from the Grand Valley orphanage that was found in Goldy Pond."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126502,
+          "name": {
+            "full": "Lucas"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/126502-vAOZ7lG12F9v.png"
+          },
+          "description": "__Age:__ Around 29\n__Farm Identifier:__ KGX2A7 (Glory Bell)\n__D.O.B:__ Unknown\n\nLucas is an escapee from Glory Bell and a friend of Shelter B06-32 Unnamed Man (Yuugo). He was captured by the Poachers in Goldy Pond when he and his friends traveled to the human reserve in hope of finding William Minerva. He then seemingly died at the hands of the Poachers."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126503,
+          "name": {
+            "full": "Ojisan"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126503-vyui6Y5ErkVL.png"
+          },
+          "description": "__Farm Identifier:__ ETR3M8 (Glory Bell)\n\n~!He is one of the escapees from the Glory Bell orphanage which he escaped 13 years ago. He now lives in an isolated shelter that was formerly owned by William Minerva. He is also the presumed sole survivor of Goldy Pond.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126504,
+          "name": {
+            "full": "Anna"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/n126504-xHMVYY9uEfkh.png"
+          },
+          "description": "__Age (2045):__ 9 yo\n__Farm Identifier:__ 48194 (Grace Field House)\n__D.O.B:__ 2036/4/25\n__Height (2045-2049):__ 135 - 162 cm \n\nJust like every other orphans of Grace Field, she wears the standard Grace Field Orphanage uniform. Anna grows to be a surprisingly big boned, tall girl. She has blonde hair tied into twin braids. \n~!Later, she cuts her hair in order to help with the escape.!~~!During her time at the B06-32 shelter, she spends a lot of time studying medicine in order to help her family.!~"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 126830,
+          "name": {
+            "full": "Gillian"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b126830-ZH8niuAeKStN.jpg"
+          },
+          "description": "\nGillian is an orphan from the Grand Valley orphanage. She was transferred to the Goldy Pond hunting ground as potential prey, where she witnessed the death of her beloved sister by the hands of the Poachers. Determined for vengeance, Gillian joined the Goldy Pond Resistance, where she ended up in charge of the provisions.\n\nGillian is a high-spirited and outgoing teenage girl, which thus made her stood out from the rest of the members of the Goldy Pond Resistance, whom are mostly serious in nature. This was evident when she and Sandy are the liveliest among the team members when [Violet](https://anilist.co/character/126490/Violet) introduced them to [Emma](https://anilist.co/character/121725/Emma).\n\n(Source: The Promised Neverland Wiki)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 129783,
+          "name": {
+            "full": "Lannion"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b129783-6KAMdcOzkmCv.jpg"
+          },
+          "description": "__Age (2045):__ 7 yo\n__Farm Identifier:__ 54294 (Grace Field House)\n__D.O.B:__ 2038/4/28\n__Height (2045-2049):__ 125 - 144 cm \n\nLani is a mischievous and resourceful boy, who enjoys pulling pranks with his best friend, [Thoma](https://anilist.co/character/129784/Thoma). He is a bit cowardly, but also blunt and straightforward."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 101759,
+          "title": {
+            "romaji": "Yakusoku no Neverland"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 106613,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Norman kara no Tegami"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 107620,
+          "title": {
+            "romaji": "Oyakusoku no Neverland"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 108725,
+          "title": {
+            "romaji": "Yakusoku no Neverland 2"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 115454,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Mama-tachi no Tsuisoukyoku"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 125499,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Senyuutachi no Record"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 126408,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Hajimari no Isshi"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 127073,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Jijyuu no Sora wo Motomete"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 127267,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Tokubetsu Bangai-hen - Hahaoya no Ketsui"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "ALTERNATIVE",
+        "node": {
+          "id": 128295,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Tokubetsu Yomikiri - We Were Born"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 128793,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Bangai-hen - Dreams Come True"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      },
+      {
+        "relationType": "SIDE_STORY",
+        "node": {
+          "id": 140203,
+          "title": {
+            "romaji": "Yakusoku no Neverland: Omoide no Film-tachi"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      },
+      {
+        "relationType": "OTHER",
+        "node": {
+          "id": 138817,
+          "title": {
+            "romaji": "Shirai Kaiu x Demizu Posuka Tanhenshuu"
+          },
+          "type": "MANGA",
+          "format": "MANGA"
+        }
+      },
+      {
+        "relationType": "SPIN_OFF",
+        "node": {
+          "id": 186394,
+          "title": {
+            "romaji": "Oyakusoku no Neverland"
+          },
+          "type": "MANGA",
+          "format": "ONE_SHOT"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30021,
+            "title": {
+              "romaji": "DEATH NOTE"
+            }
+          },
+          "rating": 75
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 53390,
+            "title": {
+              "romaji": "Shingeki no Kyojin"
+            }
+          },
+          "rating": 266
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 73661,
+            "title": {
+              "romaji": "Owari no Seraph"
+            }
+          },
+          "rating": 56
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86551,
+            "title": {
+              "romaji": "Made in Abyss"
+            }
+          },
+          "rating": 207
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87216,
+            "title": {
+              "romaji": "Kimetsu no Yaiba"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108199,
+            "title": {
+              "romaji": "Tate no Kuni"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98740,
+            "title": {
+              "romaji": "Hengoku no Schwester"
+            }
+          },
+          "rating": 8
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 86742,
+            "title": {
+              "romaji": "Kujira no Kora wa Sajou ni Utau"
+            }
+          },
+          "rating": 18
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 97764,
+            "title": {
+              "romaji": "Shokuryou Jinrui: Starving Anonymous"
+            }
+          },
+          "rating": 28
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101942,
+            "title": {
+              "romaji": "Tengoku Daimakyou"
+            }
+          },
+          "rating": 94
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85235,
+            "title": {
+              "romaji": "Gakkou Gurashi!"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31153,
+            "title": {
+              "romaji": "Narutaru"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104045,
+            "title": {
+              "romaji": "Kimi ga Shinu made Koi wo Shitai"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 85335,
+            "title": {
+              "romaji": "Dolls Fall"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 122683,
+            "title": {
+              "romaji": "Shinrei Shashin-shi: Kouno Saburou"
+            }
+          },
+          "rating": 22
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 95450,
+            "title": {
+              "romaji": "Yoku Oni"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 108911,
+            "title": {
+              "romaji": "Kekkai no Noah"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104063,
+            "title": {
+              "romaji": "Shadows House"
+            }
+          },
+          "rating": 161
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98466,
+            "title": {
+              "romaji": "Kemono Jihen"
+            }
+          },
+          "rating": 6
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99536,
+            "title": {
+              "romaji": "Munou na Nana"
+            }
+          },
+          "rating": 17
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 38997,
+            "title": {
+              "romaji": "Bradherley no Basha"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 102583,
+            "title": {
+              "romaji": "Sayonara Peter Pan"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 63043,
+            "title": {
+              "romaji": "Asamiya-san no Imouto"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 100463,
+            "title": {
+              "romaji": "Poppy no Negai"
+            }
+          },
+          "rating": 7
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98842,
+            "title": {
+              "romaji": "Jibaku Shounen Hanako-kun"
+            }
+          },
+          "rating": 7
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Twitter",
+      "url": "https://twitter.com/yakuneba_staff",
+      "id": 5752
+    },
+    {
+      "site": "MANGA Plus",
+      "url": "https://mangaplus.shueisha.co.jp/titles/100026",
+      "id": 9974
+    },
+    {
+      "site": "MANGA Plus",
+      "url": "https://mangaplus.shueisha.co.jp/titles/200017",
+      "id": 60980
+    },
+    {
+      "site": "Shonen Jump",
+      "url": "https://www.shonenjump.com/j/rensai/neverland.html",
+      "id": 100645
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/the-promised-neverland",
+      "id": 102362
+    },
+    {
+      "site": "VIZ",
+      "url": "https://www.viz.com/shonenjump/chapters/the-promised-neverland",
+      "id": 102536
+    },
+    {
+      "site": "Mangas.io",
+      "url": "https://www.mangas.io/lire/the-promised-neverland",
+      "id": 125754
+    },
+    {
+      "site": "Shonen Jump Plus",
+      "url": "https://shonenjumpplus.com/episode/13932016480029012521",
+      "id": 141204
+    },
+    {
+      "site": "Official Site",
+      "url": "https://www.shueisha.co.jp/books/search/search.html?seriesid=37198",
+      "id": 152773
+    },
+    {
+      "site": "Piccoma",
+      "url": "https://piccoma.com/web/product/4419?etype=episode",
+      "id": 162006
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784574187
+}

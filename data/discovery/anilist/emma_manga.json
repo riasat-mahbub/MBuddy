@@ -1,0 +1,825 @@
+{
+  "id": 30729,
+  "idMal": 729,
+  "title": {
+    "romaji": "Emma",
+    "english": "Emma",
+    "native": "エマ"
+  },
+  "description": "Calling upon his former governess, William Jones, gentleman, is startled when his knock is answered by an uncommonly beautiful servant, the soft-spoken Emma. Throughout his visit, William's eyes drift to the maid whenever she enters the room, and he contrives to meet Emma socially as she goes about her errands. But London society is a web of strict codes and divisions. For the son of a wealthy merchant, seeking out a working-class girl is simply not done! William's father plans for his son to marry into the peerage and elevate the Jones family to greater heights, but although William says and does what is expected of him, he longs only for Emma's company...<br><br>\n(Source: Yen Press)",
+  "type": "MANGA",
+  "format": "MANGA",
+  "status": "FINISHED",
+  "chapters": 72,
+  "volumes": 10,
+  "genres": [
+    "Romance",
+    "Slice of Life"
+  ],
+  "tags": [
+    {
+      "name": "Foreign",
+      "rank": 97,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Historical",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Maids",
+      "rank": 96,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Work",
+      "rank": 92,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Heterosexual",
+      "rank": 80,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Educational",
+      "rank": 79,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Female Protagonist",
+      "rank": 75,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Adoption",
+      "rank": 70,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Primarily Adult Cast",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Seinen",
+      "rank": 68,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Travel",
+      "rank": 60,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ojou-sama",
+      "rank": 53,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Butler",
+      "rank": 50,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Orphan",
+      "rank": 50,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Time Skip",
+      "rank": 46,
+      "isMediaSpoiler": true
+    },
+    {
+      "name": "Teacher",
+      "rank": 45,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Nudity",
+      "rank": 42,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Marriage",
+      "rank": 40,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Cars",
+      "rank": 30,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Trains",
+      "rank": 20,
+      "isMediaSpoiler": false
+    },
+    {
+      "name": "Ships",
+      "rank": 20,
+      "isMediaSpoiler": false
+    }
+  ],
+  "averageScore": 80,
+  "meanScore": 81,
+  "popularity": 11112,
+  "favourites": 441,
+  "coverImage": {
+    "large": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/nx30729-oBQFQX1m4QXK.jpg",
+    "color": "#f1bba1"
+  },
+  "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/manga/banner/n30729-YpPLNF0xoDId.jpg",
+  "staff": {
+    "edges": [
+      {
+        "role": "Story & Art",
+        "node": {
+          "id": 97575,
+          "name": {
+            "full": "Kaoru Mori"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n97575-OqDJAXftIMK0.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (English)",
+        "node": {
+          "id": 214176,
+          "name": {
+            "full": "Sheldon Drzka"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n214176-8F1HCvf7lqBq.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 225310,
+          "name": {
+            "full": "Abigail Blackman"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n225310-X2kEcfrIZDRS.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (French)",
+        "node": {
+          "id": 225331,
+          "name": {
+            "full": "Eve Chauviré"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 225332,
+          "name": {
+            "full": "Marta Gallego"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Lettering (English)",
+        "node": {
+          "id": 225333,
+          "name": {
+            "full": "Janice Chiang"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 225334,
+          "name": {
+            "full": "Nacha Medrano"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Spanish)",
+        "node": {
+          "id": 225335,
+          "name": {
+            "full": "Tatsuji Ohikata"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (German)",
+        "node": {
+          "id": 225336,
+          "name": {
+            "full": "Cora Hartwig"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg"
+          }
+        }
+      },
+      {
+        "role": "Translator (Swedish)",
+        "node": {
+          "id": 281706,
+          "name": {
+            "full": "Simon Hammar"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n281706-WwAKBpwxneQA.jpg"
+          }
+        }
+      }
+    ]
+  },
+  "characters": {
+    "edges": [
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 3196,
+          "name": {
+            "full": "William Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/3196.jpg"
+          },
+          "description": "The male protagonist of the story. He is the eldest son of the \"House of Jones\", a very wealthy merchant middle class family that is attempting to rise into the gentry. As his father's heir, he is under tremendous stress to not only take over the family business but also marry a girl from another wealthy family, preferably into the peerage. He developed feelings for Emma after their first meeting. He often intercepts her coming from Covent Garden on Regent Street. In the manga, William had told his father about Emma but his father had never seen Emma (different with the anime).      After Emma's departure, William changed drastically. He began to work very hard, attending social meetings and took care of his family's business. In his own perspectives, he never stopped regretting losing Emma, but he would live his life in the 'upper class side' as his father expected him to be. His change affected everyone around him, including Hakim.   (From: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 4275,
+          "name": {
+            "full": "Hakim Atawari"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/4275.jpg"
+          },
+          "description": "William Jones' best friend, who is a prince from India, and acts as a foil for William. He and William both attended Eton College. Somewhat of a womanizer, Hakim's straightforwardness and outgoingness is a clear departure from William's reservedness and dislike for social events. Hakim usually has his servant harem accompanying him and travels with a full complement of servants and elephants. Like William, Hakim was captivated with Emma the first time he saw her.  His stay in England was prolonged simply because he wanted to see how the relationship between Emma and William progressed. Once he found out that Emma was in love with William, he tried to encourage their relationship into something further, but he let go Emma when she said that she would go back to her hometown, and made no efforts to prevent her from leaving. When William finally proposed to Eleanor, Hakim finally said that he would go back home. To him, there was no more excitement seeing William surrender to the pressure of the society.  According to Mori, Hakim was originally intended to be a pure rival to William, but his role in the story changed as it progressed.  (Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "MAIN",
+        "node": {
+          "id": 6751,
+          "name": {
+            "full": "Emma"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b6751-VlUGJO6iv7UX.jpg"
+          },
+          "description": "Emma is quite an anomaly for her time; her glasses -- something a person of her station would never have afforded -- is symbolic of her character traits as well.  She can read, is educated somewhat, is reserved and even naturally refined, though this is often misread as \"quiet\" or \"shy\".  She is shy as well however, and speaks little of herself or indeed at all.    Orphaned, she started life on her own as a flower girl -- someone who sells flowers that they could find underfoot near the flower seller's stalls.  No living was remotely possible on what even a successful flower girl could make and most of them turned to prostitution as soon as they were remotely old enough.  Kelly Stownar rescued Emma from this fate, or worse, by taking her in as a maid-of-all-work.  Mrs. Stownar taught Emma all she needed to know to have a trade in life and survive."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 7334,
+          "name": {
+            "full": "Eleanor Campbell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7334-rzcqugq3eHiB.png"
+          },
+          "description": "The young daughter of a viscount who falls in love with William. Her feelings for William are often reinforced by misunderstandings from William's courtesy and accommodation. Though her family is of the peerage, her family's financial situation is deteriorating. Due to this, her father very much wants Eleanor to marry into the wealthier, but lower class, Jones family.        Eleanor is a very shy girl, yet in the same time she always tries to catch William's attention, for example by inviting him into a tea-party in her mansion, and visiting to William's mansion for 'seeing the rose blooming'. She is very shy whenever William is around, yet finally she was able to tell him her feelings when they were watching opera. She is (almost) always accompanied by her faithful servant Annie, who takes care of her since she was a child (in the 4th volume of the manga, it was shown that since Eleanor was still a child Annie has been serving her.)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 7335,
+          "name": {
+            "full": "Dorothea Mölders"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7335-zUljxgwd82M6.jpg"
+          },
+          "description": "Emma&#039;s employer in the second season. She has two children, one boy and one girl.  She has a house in London but lives in the countryside. She is originally from Germany."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 7336,
+          "name": {
+            "full": "Hans"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7336-SfCWgkFxJxLM.png"
+          },
+          "description": "A sullen young footman in the employment of the M&ouml;lders household. His father was a wandering clockmaker who passed on his mechanical skills to his son. His taciturn behavior may be as a result of his regretting his father's rebellious nature, which eventually lead to a nomadic and impoverished lifestyle. The unstable lifestyle of his childhood leads him to appreciate the quiet security of his current profession. He respects Emma for her strong, quiet spirit and grows protective of her as and when he notices her in her vulnerable moments. \n\n(Source: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 7338,
+          "name": {
+            "full": "Tasha"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/7338.jpg"
+          },
+          "description": "Housemaid of the Mölders household, who Emma considers as her closest friend. Emma first met Tasha at King's Cross railway station where she was leaving for Haworth along with her mistress Dorothea Mölders. Tasha later shared the same carriage as Emma, after learning that Emma was a maid, she suggested to her to apply for employment at Mölders household in Haworth, which was short of staff. After Emma is employed there, she and Tasha shared a servant's quarter and they became close friends."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 7340,
+          "name": {
+            "full": "Kelly Stowner"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7340-8XepcGffF3jH.png"
+          },
+          "description": "Emma's employer and William Jones' former governess. She married at the age of 18, but lost her husband two years into the marriage, and did not have any children. Young and educated, Mrs. Stowner decided to become a governess, and tutored William and his siblings with an iron fist. Right before retiring, she met Emma, and took her in as her maid.        Kelly was the one who taught Emma to do the household chores, to read, and to write. It was also Kelly who acted as a 'bridge' between Emma and William, although she realized that the relationship between Emma and William would never work out smoothly.    (From: Wikipedia)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 10142,
+          "name": {
+            "full": "Richard Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10142-RzLGBekZTmRb.png"
+          },
+          "description": "Richard Jones is William's stern father. He is very conscious of his place in the class system - rich, yes, but it's &quot;new money&quot; (earned through business success) rather than &quot;old money&quot; (inherited from aristocrat ancestors). While he wants to overcome this distinction by having William &quot;marry up&quot;, he has no tolerance whatsoever for the idea of Emma &quot;marrying up&quot; into his family. This despite some uncomfortable facts about his own history.     Source: http://hellsing.comicgenesis.com/emma/"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 10144,
+          "name": {
+            "full": "Grace Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10144-xnCQRumTSANE.png"
+          },
+          "description": "William&#039;s oldest younger sister. She&#039;s a graceful and classy young woman. Calmer and more mature than her siblings, she often acts like a mother figure, especially when it comes to calming Colin."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 10145,
+          "name": {
+            "full": "Arthur Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b10145-HGeCqq0yMqTC.png"
+          },
+          "description": "Arthur is William&#039;s younger brother and is about to graduate from Eton. He&#039;s practical and somewhat grumpy, and objects very sternly to William&#039;s relationship with Emma. He also hints at the fact that he has to work since William will inherit the family estate."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 13708,
+          "name": {
+            "full": "Collin Jones"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b13708-tGNGMbiKNGHP.png"
+          },
+          "description": "William&#039;s youngest brother, a timid and shy kid. He always seems on the verge of bursting into tears, and the slightest jar can make him start to whimper."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 20150,
+          "name": {
+            "full": "Adèle"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b20150-O935hjJ3Rajw.png"
+          },
+          "description": "A cool and dark-haired beauty, Ad&egrave;le is the head maid of the Molders household. She is a member of the staff retained from the original household in Germany. Though quick to bring the rest of the staff into line, Ad&egrave;le is also quick to appreciate the quality of Emma's work.    (Reference: Wikipedia Japan)"
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 39921,
+          "name": {
+            "full": "Monica Mildrake"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/39921.jpg"
+          },
+          "description": "Quite the opposite of her younger sister, Monica is an assertive, straightforward and unpredictable young woman who tends to tell others what is on her mind, disregarding how others may take what she says. Unlike many other women of her upbringing and social status, she is rather masculine: she is skilled in horseback riding, while others usually sidesaddle; she walks around in a top hat and carries a cane and overall she is far from being a lady.     She is married to Frederick Mildrake - a clueless and naive man. She doesn&#039;t have feelings for him, but as she stated herself, Frederick was more passionate than the other admirers, which is why she decided to marry him. Nevertheless, despite her self-centered attitude she has a softer side as well, which she usually shows exclusively to her younger sister, whom she is fiercely protective of.     She started having a strong dislike for William after learning that he is a potential suitor for Eleanor. Monica believed that William is not the right person for Eleanor, because he wasn&#039;t able to value her more than Monica herself does. She also thought that William&#039;s ultimate desire was to profit from the marriage, and therefore - his behavior was shameless and insulting to Eleanor and the Campbell family.     After witnessing William&#039;s proposal to Eleanor she becomes distressed and decides to go on a trip to India. During the trip, Monica takes a liking in traditional clothing and accessories. Even after she comes home to England, she continues to wear a sari and various accessories such as bracelets, armlets and earrings. Her father insists that she should move out if she wants to continue walking around in such clothes. At that time it also becomes apparent that Monica has a particular aversion towards her father who openly has affairs with numerous women."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 149808,
+          "name": {
+            "full": "Viscount Campbell"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b149808-zWIXsFUrrTBI.jpg"
+          },
+          "description": "A member of the \"old money\" rich people, whose wealth stemmed from aristocracy before them, Viscount Campbell was vehemently opposed to the Jones family, considered to be the \"Nouveau Rich\" or New Money, getting into high society by earning the money. This is evidenced when he shakes Mr. Jones's hand at a party and as soon as he is out of sight, promptly throws the glove he was wearing away. Apparently, there is a problem with their wealth, as passing remarks made by other partygoers hinted at a family \"only able to serve oysters at their parties\"."
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 149815,
+          "name": {
+            "full": "Ilse Mölders"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b149815-TcPHYMKGnqpO.jpg"
+          },
+          "description": null
+        }
+      },
+      {
+        "role": "SUPPORTING",
+        "node": {
+          "id": 149818,
+          "name": {
+            "full": "Erich Mölders"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b149818-GceZC5GeapDk.jpg"
+          },
+          "description": "Son of Dorothea and Wilhelm Mölders. Has a pet squirrel Theo."
+        }
+      }
+    ]
+  },
+  "relations": {
+    "edges": [
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 345,
+          "title": {
+            "romaji": "Eikoku Koi Monogatari Emma"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 2035,
+          "title": {
+            "romaji": "Eikoku Koi Monogatari Emma: Molders-hen"
+          },
+          "type": "ANIME",
+          "format": "TV"
+        }
+      },
+      {
+        "relationType": "ADAPTATION",
+        "node": {
+          "id": 40156,
+          "title": {
+            "romaji": "Shousetsu Emma"
+          },
+          "type": "MANGA",
+          "format": "NOVEL"
+        }
+      }
+    ]
+  },
+  "recommendations": {
+    "edges": [
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 30004,
+            "title": {
+              "romaji": "Yokohama Kaidashi Kikou"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 41514,
+            "title": {
+              "romaji": "Otoyomegatari"
+            }
+          },
+          "rating": 76
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 45241,
+            "title": {
+              "romaji": "Gisèle Alain"
+            }
+          },
+          "rating": 16
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98890,
+            "title": {
+              "romaji": "Chirori"
+            }
+          },
+          "rating": 12
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98210,
+            "title": {
+              "romaji": "Fushigi no Kuni no Bird"
+            }
+          },
+          "rating": 13
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 87466,
+            "title": {
+              "romaji": "Arte"
+            }
+          },
+          "rating": 24
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 74671,
+            "title": {
+              "romaji": "Madame Petit"
+            }
+          },
+          "rating": 11
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 31440,
+            "title": {
+              "romaji": "Shirley"
+            }
+          },
+          "rating": 28
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 33866,
+            "title": {
+              "romaji": "Kuroshitsuji"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 111970,
+            "title": {
+              "romaji": "Sayonara Rose Garden"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 101642,
+            "title": {
+              "romaji": "Hokuou Kizoku to Moukinzuma no Yukiguni Karigurashi"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 119715,
+            "title": {
+              "romaji": "Jijo Nanoni… Seiken wo Nuite shimatta!"
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 110965,
+            "title": {
+              "romaji": "Tensei Shimashite, Genzai wa Jijo de Gozaimasu."
+            }
+          },
+          "rating": 1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 116170,
+            "title": {
+              "romaji": "Veil"
+            }
+          },
+          "rating": 14
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 96754,
+            "title": {
+              "romaji": "Taishou Otome Otogibanashi"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 104233,
+            "title": {
+              "romaji": "Namida Ame to Serenade"
+            }
+          },
+          "rating": 9
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 137840,
+            "title": {
+              "romaji": "Kkamagwi Gongjang Buin"
+            }
+          },
+          "rating": -1
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 122055,
+            "title": {
+              "romaji": "Sinyeoro Saranamgi"
+            }
+          },
+          "rating": -2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 162599,
+            "title": {
+              "romaji": "Elf Otto to Dwarf Yome"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 99022,
+            "title": {
+              "romaji": "Kusuriya no Hitorigoto"
+            }
+          },
+          "rating": 5
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 106531,
+            "title": {
+              "romaji": "Watashi no Shiawase na Kekkon"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 34571,
+            "title": {
+              "romaji": "Akagami no Shirayuki-hime"
+            }
+          },
+          "rating": 3
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 98264,
+            "title": {
+              "romaji": "Enidewi"
+            }
+          },
+          "rating": 4
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 116901,
+            "title": {
+              "romaji": "Grün Bæla"
+            }
+          },
+          "rating": 2
+        }
+      },
+      {
+        "node": {
+          "mediaRecommendation": {
+            "id": 181512,
+            "title": {
+              "romaji": "Nokbitjajeongui Yeonin"
+            }
+          },
+          "rating": 0
+        }
+      }
+    ]
+  },
+  "externalLinks": [
+    {
+      "site": "Official Site",
+      "url": "https://www.kadokawa.co.jp/product/301407000933/",
+      "id": 71831
+    },
+    {
+      "site": "Yen Press",
+      "url": "https://yenpress.com/series/emma",
+      "id": 87691
+    },
+    {
+      "site": "Naver Series",
+      "url": "https://series.naver.com/comic/detail.series?productNo=3337742",
+      "id": 135692
+    },
+    {
+      "site": "KakaoPage",
+      "url": "https://page.kakao.com/content/51131651",
+      "id": 135693
+    }
+  ],
+  "isAdult": false,
+  "countryOfOrigin": "JP",
+  "updatedAt": 1784563699
+}

@@ -1,9 +1,8 @@
 import logging
 import sys
 
-from ingestion.seed_entries import SEED_ENTRIES, get_anilist_ids, get_mal_ids, get_mangaupdates_titles
+from ingestion.seed_entries import SEED_ENTRIES, get_anilist_ids, get_mal_ids, get_kitsu_ids, get_mangaupdates_titles
 from ingestion.fetch_anilist import AniListFetcher
-from ingestion.fetch_jikan import JikanFetcher
 from ingestion.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.fetch_manami import ManamiFetcher
 from ingestion.fetch_kitsu import KitsuFetcher
@@ -19,8 +18,8 @@ logger = logging.getLogger("fetch_seed_data")
 
 def fetch_all():
     fetchers = {}
-    results = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "manami": 0, "kitsu": 0, "mal": 0}
-    failures = {"anilist": 0, "jikan": 0, "mangaupdates": 0, "kitsu": 0, "mal": 0}
+    results = {"anilist": 0, "mangaupdates": 0, "manami": 0, "kitsu": 0, "mal": 0}
+    failures = {"anilist": 0, "mangaupdates": 0, "kitsu": 0, "mal": 0}
 
     # 1. AniList
     logger.info("=== Fetching from AniList ===")
@@ -47,17 +46,7 @@ def fetch_all():
             else:
                 failures["anilist"] += 1
 
-    # 2. Jikan / MAL
-    logger.info("=== Fetching from Jikan/MAL ===")
-    fetchers["jikan"] = JikanFetcher()
-    for slug, mal_id, media_type in get_mal_ids():
-        data = fetchers["jikan"].fetch(slug, mal_id, media_type)
-        if data:
-            results["jikan"] += 1
-            logger.info(f"  ✓ {slug} ({media_type})")
-        else:
-            failures["jikan"] += 1
-            logger.warning(f"  ✗ {slug} ({media_type})")
+    # 2. Jikan — REMOVED (shut down Oct 2026, all endpoints returned 504)
 
     # 3. MangaUpdates
     logger.info("=== Fetching from MangaUpdates ===")
@@ -71,33 +60,46 @@ def fetch_all():
             failures["mangaupdates"] += 1
             logger.warning(f"  ✗ {slug}")
 
-    # 4. manami-project
+    # 4. manami-project (anime-only, skip manga to avoid ID collisions)
     logger.info("=== Fetching from manami-project ===")
     try:
         fetchers["manami"] = ManamiFetcher()
         fetchers["manami"].load_local()
         for entry in SEED_ENTRIES:
-            if entry.mal_id:
+            if entry.mal_id and entry.medium == "anime":
                 found = fetchers["manami"].find_by_mal_id(entry.mal_id)
                 if found:
                     results["manami"] += 1
                     logger.info(f"  ✓ {entry.slug} ({entry.medium}) found in manami (mal_id={entry.mal_id})")
-                # Also extract and save IDs for this entry
-        logger.info(f"  manami-project: {results['manami']} entries matched from {len(fetchers['manami'].data)} total")
+            elif entry.mal_id:
+                logger.info(f"  Skipping {entry.slug} ({entry.medium}) - manami is anime-only")
+        logger.info(f"  manami-project: {results['manami']} anime entries matched from {len(fetchers['manami'].data)} total")
     except Exception as e:
         logger.error(f"  manami-project failed: {e}")
 
-    # 5. Kitsu (via MAL ID lookup)
+    # 5. Kitsu (via direct Kitsu ID, then MAL ID fallback, then title search)
     logger.info("=== Fetching from Kitsu ===")
     try:
         fetchers["kitsu"] = KitsuFetcher()
+        for slug, kitsu_id, media_type in get_kitsu_ids():
+            data = fetchers["kitsu"].fetch(slug, kitsu_id, media_type)
+            if data:
+                results["kitsu"] += 1
+                logger.info(f"  ✓ {slug} ({media_type}) via Kitsu ID {kitsu_id}")
+            else:
+                failures["kitsu"] += 1
+                logger.warning(f"  ✗ {slug} ({media_type}) - Kitsu fetch failed")
+
+        # Fallback for entries without Kitsu ID: try MAL→Kitsu mapping
         for slug, mal_id, media_type in get_mal_ids():
+            if slug in [e.slug for e in SEED_ENTRIES if e.kitsu_id]:
+                continue  # already fetched via direct ID
             data = fetchers["kitsu"].fetch_by_mal_id(mal_id, media_type)
             if data:
                 file_slug = f"{slug}_{media_type}"
                 fetchers["kitsu"].save_raw(file_slug, data)
                 results["kitsu"] += 1
-                logger.info(f"  ✓ {slug} ({media_type})")
+                logger.info(f"  ✓ {slug} ({media_type}) via MAL→Kitsu mapping")
             else:
                 logger.info(f"  Trying title search for {slug} ({media_type})")
                 entry = next((e for e in SEED_ENTRIES if e.slug == slug and e.medium == media_type), None)

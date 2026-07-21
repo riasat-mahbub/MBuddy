@@ -19,8 +19,8 @@
   "mean": 8.56,
   "rank": 127,
   "popularity": 5,
-  "num_list_users": 623421,
-  "num_scoring_users": 372131,
+  "num_list_users": 623523,
+  "num_scoring_users": 372189,
   "nsfw": "white",
   "media_type": "manhwa",
   "status": "finished",
@@ -122,8 +122,8 @@
         "id": 132214,
         "title": "Omniscient Reader's Viewpoint",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/238873.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/2/238873l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/238873.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/238873l.jpg"
         }
       },
       "num_recommendations": 17
@@ -155,8 +155,8 @@
         "id": 122663,
         "title": "Tower of God",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/2/223694.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/223694l.webp"
         }
       },
       "num_recommendations": 8
@@ -177,8 +177,8 @@
         "id": 147450,
         "title": "The Lone Necromancer",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/261510.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/261510l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/261510.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/261510l.jpg"
         }
       },
       "num_recommendations": 4
@@ -199,8 +199,8 @@
         "id": 81669,
         "title": "Overlord",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/1/160558.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/1/160558l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/1/160558.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/160558l.webp"
         }
       },
       "num_recommendations": 4

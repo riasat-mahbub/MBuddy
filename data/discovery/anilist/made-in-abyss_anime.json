@@ -212,8 +212,8 @@
   ],
   "averageScore": 84,
   "meanScore": 84,
-  "popularity": 397743,
-  "favourites": 22890,
+  "popularity": 397868,
+  "favourites": 22895,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97986-TQ7dCgbS3y5s.jpg",
     "color": "#e4c9ae"
@@ -1513,7 +1513,7 @@
               "romaji": "Houseki no Kuni"
             }
           },
-          "rating": 396
+          "rating": 397
         }
       },
       {
@@ -1535,7 +1535,7 @@
               "romaji": "Alien 9"
             }
           },
-          "rating": 52
+          "rating": 53
         }
       },
       {
@@ -1546,7 +1546,7 @@
               "romaji": "Yakusoku no Neverland"
             }
           },
-          "rating": 2257
+          "rating": 2260
         }
       },
       {
@@ -1623,7 +1623,7 @@
               "romaji": "Mahou Shoujo Madoka☆Magica"
             }
           },
-          "rating": 477
+          "rating": 478
         }
       },
       {
@@ -1826,5 +1826,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484041
+  "updatedAt": 1784574053
 }

@@ -4,7 +4,6 @@ from pathlib import Path
 
 from ingestion.seed_entries import SEED_ENTRIES
 from ingestion.parsers.parse_anilist import parse as parse_anilist
-from ingestion.parsers.parse_jikan import parse as parse_jikan
 from ingestion.parsers.parse_mangaupdates import parse as parse_mangaupdates
 from ingestion.parsers.parse_manami import parse as parse_manami
 from ingestion.parsers.parse_kitsu import parse as parse_kitsu
@@ -34,17 +33,6 @@ def run_parsers(slug: str, medium: str) -> dict[str, dict | str]:
             results["anilist"] = f"ERROR: {e}"
     else:
         results["anilist"] = "NOT_FOUND"
-
-    # Jikan
-    jikan_path = DISCOVERY_DIR / "jikan" / f"{slug}.json"
-    raw = load_json(jikan_path)
-    if raw:
-        try:
-            results["jikan"] = parse_jikan(raw)
-        except Exception as e:
-            results["jikan"] = f"ERROR: {e}"
-    else:
-        results["jikan"] = "NOT_FOUND"
 
     # MangaUpdates (manga only)
     if medium == "manga":
@@ -157,7 +145,7 @@ def main():
 
     # Print success/failure matrix
     print("\n=== Parser Success/Failure Matrix ===\n")
-    sources = ["anilist", "jikan", "mangaupdates", "kitsu", "mal"]
+    sources = ["anilist", "mangaupdates", "kitsu", "mal"]
     header = f"{'Entry':<30}"
     for s in sources:
         header += f" {s:<14}"

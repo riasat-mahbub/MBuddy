@@ -1,0 +1,290 @@
+{
+  "id": 33327,
+  "title": "Tokyo Ghoul",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/3/114037.webp",
+    "large": "https://cdn.myanimelist.net/images/manga/3/114037l.webp"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Toukyou Kushu"
+    ],
+    "en": "Tokyo Ghoul",
+    "ja": "東京喰種トーキョーグール"
+  },
+  "start_date": "2011-09-08",
+  "end_date": "2014-09-18",
+  "synopsis": "Lurking within the shadows of Tokyo are frightening beings known as ghouls, who satisfy their hunger by feeding on humans once night falls. An organization known as the Commission of Counter Ghoul (CCG) has been established in response to the constant attacks on citizens and as a means of purging these creatures. However, the problem lies in identifying ghouls as they disguise themselves as humans, living amongst the masses so that hunting prey will be easier. Ken Kaneki, an unsuspecting university freshman, finds himself caught in a world between humans and ghouls when his date turns out to be a ghoul after his flesh.\n\nBarely surviving this encounter after being taken to a hospital, he discovers that he has turned into a half-ghoul as a result of the surgery he received. Unable to satisfy his intense craving for human meat through conventional means, Kaneki is taken in by friendly ghouls who run a coffee shop in order to help him with his transition. As he begins what he thinks will be a peaceful new life, little does he know that he is about to find himself at the center of a war between his new comrades and the forces of the CCG, and that his new existence has caught the attention of ghouls all over Tokyo.\n\n[Written by MAL Rewrite]",
+  "mean": 8.56,
+  "rank": 132,
+  "popularity": 6,
+  "num_list_users": 572789,
+  "num_scoring_users": 312574,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "finished",
+  "genres": [
+    {
+      "id": 1,
+      "name": "Action"
+    },
+    {
+      "id": 10,
+      "name": "Fantasy"
+    },
+    {
+      "id": 58,
+      "name": "Gore"
+    },
+    {
+      "id": 14,
+      "name": "Horror"
+    },
+    {
+      "id": 40,
+      "name": "Psychological"
+    },
+    {
+      "id": 41,
+      "name": "Seinen"
+    },
+    {
+      "id": 83,
+      "name": "Urban Fantasy"
+    }
+  ],
+  "num_volumes": 14,
+  "num_chapters": 144,
+  "authors": [
+    {
+      "node": {
+        "id": 15753,
+        "first_name": "Sui",
+        "last_name": "Ishida"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/114037.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/114037l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/4/190951.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/4/190951l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/293559.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/293559l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/310448.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/310448l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/310449.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/310449l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/310450.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/310450l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/310451.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/310451l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/310452.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/310452l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/310453.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/310453l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/310454.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/310454l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/310455.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/310455l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/310456.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/310456l.jpg"
+    }
+  ],
+  "background": "Tokyo Ghoul was nominated for the 38th Kodansha Manga Award in the General category in 2014. The manga ranked 12th in the 2015 Kono Manga ga Sugoi! for the Male Readers division.\n\nThe series was published in English by VIZ Media under the VIZ Signature imprint from June 16, 2015, to August 15, 2017. It was also released in German by Kazé Manga from May 2, 2014, to July 2016; in Spanish by Norma Editorial from March 20, 2015, to June 23, 2016; in Polish by Waneko from April 15, 2015, to May 15, 2017; in Brazilian Portuguese by Panini Comics from July 2015 to September 2017; in Czech by CREW from August 31, 2016, to April 17, 2019; and in Argentina by Editorial Ivrea since December 9, 2016, to March 9, 2018.\n\nAn artbook for the manga titled Tokyo Ghoul [zakki] was released on October 17, 2014. The series was adapted into two Japanese live-action films; the first was released on July 29, 2017. A sequel film was released on July 19, 2019.",
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 74847,
+        "title": "Tokyo Ghoul",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/194456.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/194456l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 77815,
+        "title": "Tokyo Ghoul: \"Jack\"",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/134713.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/134713l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    },
+    {
+      "node": {
+        "id": 80909,
+        "title": "Tokyo Ghoul",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/140109.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/140109l.jpg"
+        }
+      },
+      "relation_type": "alternative_version",
+      "relation_type_formatted": "Alternative version"
+    },
+    {
+      "node": {
+        "id": 81117,
+        "title": "Tokyo Ghoul:re",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/145997.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/145997l.webp"
+        }
+      },
+      "relation_type": "sequel",
+      "relation_type_formatted": "Sequel"
+    }
+  ],
+  "recommendations": [
+    {
+      "node": {
+        "id": 49865,
+        "title": "Ajin",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/307700.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/307700l.jpg"
+        }
+      },
+      "num_recommendations": 18
+    },
+    {
+      "node": {
+        "id": 401,
+        "title": "Kiseijuu",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/188928.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/188928l.jpg"
+        }
+      },
+      "num_recommendations": 14
+    },
+    {
+      "node": {
+        "id": 116778,
+        "title": "Chainsaw Man",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/216464.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/216464l.jpg"
+        }
+      },
+      "num_recommendations": 14
+    },
+    {
+      "node": {
+        "id": 85173,
+        "title": "Happiness",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/161562.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/161562l.jpg"
+        }
+      },
+      "num_recommendations": 10
+    },
+    {
+      "node": {
+        "id": 3986,
+        "title": "Deadman Wonderland",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/4/271990.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/4/271990l.webp"
+        }
+      },
+      "num_recommendations": 9
+    },
+    {
+      "node": {
+        "id": 131403,
+        "title": "Choujin X",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/253495.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/253495l.jpg"
+        }
+      },
+      "num_recommendations": 8
+    },
+    {
+      "node": {
+        "id": 23390,
+        "title": "Shingeki no Kyojin",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/37846.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/2/37846l.webp"
+        }
+      },
+      "num_recommendations": 7
+    },
+    {
+      "node": {
+        "id": 2,
+        "title": "Berserk",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/157897.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/157897l.jpg"
+        }
+      },
+      "num_recommendations": 5
+    },
+    {
+      "node": {
+        "id": 8586,
+        "title": "The Breaker",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/270151.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/270151l.jpg"
+        }
+      },
+      "num_recommendations": 4
+    },
+    {
+      "node": {
+        "id": 1133,
+        "title": "Dorohedoro",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/258246.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/258246l.webp"
+        }
+      },
+      "num_recommendations": 4
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 87,
+        "name": "Young Jump"
+      }
+    }
+  ]
+}

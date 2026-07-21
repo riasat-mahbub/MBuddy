@@ -7,10 +7,10 @@ CANONICAL_KEYS = [
     "genres", "tags",
     "staff", "characters",
     "relations", "external_ids",
-    "chapters", "volumes",
+    "chapters", "volumes", "last_released_chapter",
     "episodes", "duration", "season", "year",
     "studios", "producers", "source_material",
-    "score", "popularity", "rank",
+    "score", "raw_score", "popularity", "rank",
     "image_url", "adult", "country",
     "demographic",
 ]

@@ -2,8 +2,8 @@
   "id": 25,
   "title": "Fullmetal Alchemist",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/manga/3/243675.webp",
-    "large": "https://cdn.myanimelist.net/images/manga/3/243675l.webp"
+    "medium": "https://cdn.myanimelist.net/images/manga/3/243675.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/243675l.jpg"
   },
   "alternative_titles": {
     "synonyms": [
@@ -22,8 +22,8 @@
   "mean": 9.05,
   "rank": 10,
   "popularity": 22,
-  "num_list_users": 325527,
-  "num_scoring_users": 171313,
+  "num_list_users": 325554,
+  "num_scoring_users": 171320,
   "nsfw": "white",
   "media_type": "manga",
   "status": "finished",
@@ -243,8 +243,8 @@
         "id": 24,
         "title": "D.Gray-man",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/240470.webp",
-          "large": "https://cdn.myanimelist.net/images/manga/3/240470l.webp"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/240470.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/240470l.jpg"
         }
       },
       "num_recommendations": 7
@@ -254,8 +254,8 @@
         "id": 100035,
         "title": "Tongari Boushi no Atelier",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/190005.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/190005l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/190005.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/190005l.webp"
         }
       },
       "num_recommendations": 4
@@ -309,8 +309,8 @@
         "id": 1652,
         "title": "Shanghai Youma Kikai",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/manga/3/268891.jpg",
-          "large": "https://cdn.myanimelist.net/images/manga/3/268891l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/manga/3/268891.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/3/268891l.webp"
         }
       },
       "num_recommendations": 2

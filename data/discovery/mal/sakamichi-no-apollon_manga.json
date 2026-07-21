@@ -1,0 +1,251 @@
+{
+  "id": 28393,
+  "title": "Sakamichi no Apollon",
+  "main_picture": {
+    "medium": "https://cdn.myanimelist.net/images/manga/3/254787.jpg",
+    "large": "https://cdn.myanimelist.net/images/manga/3/254787l.jpg"
+  },
+  "alternative_titles": {
+    "synonyms": [
+      "Sakamichi no Aporon",
+      "Kids on the Slope"
+    ],
+    "en": "",
+    "ja": "坂道のアポロン"
+  },
+  "start_date": "2007-09-28",
+  "end_date": "2012-01-28",
+  "synopsis": "Constantly transferring schools since childhood, Kaoru Nishimi has always been seen as a social outcast when he transfers due to his intellectual nature and wealthy background. But after moving to Kyushu for his first year of high school, things begin to change. Kaoru befriends the class president, Ritsuko Mukae, and, unexpectedly, the notorious school delinquent, Sentarou Kawabuchi. While Kaoru is an honors student, Sentarou is constantly getting into fights and skipping class. However, these two opposites find a common ground in one thing—music.\n\nOne day, Kaoru is invited by Ritsuko to visit her family's record store, where he finds Sentarou in the basement showcasing his skill in jazz drumming. Kaoru, being a classical pianist, knows nothing about jazz. But inspired by the performance, he begins to open his mind to the genre alongside Sentarou. The duo begin to practice in after-school jazz sessions in the record store's basement. As he spends more time improving his skills in jazz, Kaoru finds a person whom he can truly call his friend and comes to learn the joys of playing music.\n\n[Written by MAL Rewrite]",
+  "mean": 8.51,
+  "rank": 159,
+  "popularity": 620,
+  "num_list_users": 34043,
+  "num_scoring_users": 11844,
+  "nsfw": "white",
+  "media_type": "manga",
+  "status": "finished",
+  "genres": [
+    {
+      "id": 46,
+      "name": "Award Winning"
+    },
+    {
+      "id": 8,
+      "name": "Drama"
+    },
+    {
+      "id": 42,
+      "name": "Josei"
+    },
+    {
+      "id": 64,
+      "name": "Love Polygon"
+    },
+    {
+      "id": 19,
+      "name": "Music"
+    },
+    {
+      "id": 22,
+      "name": "Romance"
+    },
+    {
+      "id": 23,
+      "name": "School"
+    }
+  ],
+  "num_volumes": 9,
+  "num_chapters": 45,
+  "authors": [
+    {
+      "node": {
+        "id": 8494,
+        "first_name": "Yuki",
+        "last_name": "Kodama"
+      },
+      "role": "Story & Art"
+    }
+  ],
+  "pictures": [
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/62627.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/62627l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/62631.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/62631l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/254787.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/254787l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/302152.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/302152l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/2/302153.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/2/302153l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/302154.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/302154l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/302155.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/302155l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/302156.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/302156l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/3/302157.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/3/302157l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/302158.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/302158l.jpg"
+    },
+    {
+      "medium": "https://cdn.myanimelist.net/images/manga/1/302159.jpg",
+      "large": "https://cdn.myanimelist.net/images/manga/1/302159l.jpg"
+    }
+  ],
+  "background": "Sakamichi no Apollon won the 57th Shogakukan Manga Award in the General category in 2011.\n\nThe series was published in Polish by J.P. Fantastica from July 2, 2015, to April 20, 2017; and in Spanish by Milky Way Ediciones from September 29, 2015, to June 28, 2016.",
+  "related_anime": [],
+  "related_manga": [
+    {
+      "node": {
+        "id": 47022,
+        "title": "Sakamichi no Apollon: Bonus Track",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/82944.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/82944l.jpg"
+        }
+      },
+      "relation_type": "side_story",
+      "relation_type_formatted": "Side story"
+    }
+  ],
+  "recommendations": [
+    {
+      "node": {
+        "id": 85719,
+        "title": "Blue Giant",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/148869.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/148869l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 2895,
+        "title": "Piano no Mori",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/263148.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/263148l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 145,
+        "title": "Beck",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/253274.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/253274l.jpg"
+        }
+      },
+      "num_recommendations": 3
+    },
+    {
+      "node": {
+        "id": 419,
+        "title": "Nodame Cantabile",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/2/153962.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/2/153962l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 103942,
+        "title": "Ao no Flag",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/194070.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/194070l.jpg"
+        }
+      },
+      "num_recommendations": 2
+    },
+    {
+      "node": {
+        "id": 17,
+        "title": "Kareshi Kanojo no Jijou",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/267780.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/267780l.jpg"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 25096,
+        "title": "Gin no Saji",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/231500.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/1/231500l.jpg"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 56955,
+        "title": "Sakurasaku Syndrome",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/98955.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/98955l.jpg"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 5454,
+        "title": "Golden Days",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/3/270289.jpg",
+          "large": "https://cdn.myanimelist.net/images/manga/3/270289l.jpg"
+        }
+      },
+      "num_recommendations": 1
+    },
+    {
+      "node": {
+        "id": 13245,
+        "title": "Chihayafuru",
+        "main_picture": {
+          "medium": "https://cdn.myanimelist.net/images/manga/1/245072.webp",
+          "large": "https://cdn.myanimelist.net/images/manga/1/245072l.webp"
+        }
+      },
+      "num_recommendations": 1
+    }
+  ],
+  "serialization": [
+    {
+      "node": {
+        "id": 121,
+        "name": "Flowers (Monthly)"
+      }
+    }
+  ]
+}

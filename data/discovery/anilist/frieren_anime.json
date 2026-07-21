@@ -164,8 +164,8 @@
   ],
   "averageScore": 91,
   "meanScore": 91,
-  "popularity": 460227,
-  "favourites": 54324,
+  "popularity": 460654,
+  "favourites": 54365,
   "coverImage": {
     "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx154587-qQTzQnEJJ3oB.jpg",
     "color": "#bbf1a1"
@@ -1995,7 +1995,7 @@
               "romaji": "Fumetsu no Anata e"
             }
           },
-          "rating": 415
+          "rating": 416
         }
       },
       {
@@ -2280,5 +2280,5 @@
   ],
   "isAdult": false,
   "countryOfOrigin": "JP",
-  "updatedAt": 1784484036
+  "updatedAt": 1784574017
 }

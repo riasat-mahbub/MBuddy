@@ -2,8 +2,8 @@
   "id": 37521,
   "title": "Vinland Saga",
   "main_picture": {
-    "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.jpg",
-    "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.jpg"
+    "medium": "https://cdn.myanimelist.net/images/anime/1500/103005.webp",
+    "large": "https://cdn.myanimelist.net/images/anime/1500/103005l.webp"
   },
   "alternative_titles": {
     "synonyms": [],
@@ -16,8 +16,8 @@
   "mean": 8.78,
   "rank": 44,
   "popularity": 61,
-  "num_list_users": 1849338,
-  "num_scoring_users": 1079740,
+  "num_list_users": 1849730,
+  "num_scoring_users": 1079994,
   "nsfw": "white",
   "media_type": "tv",
   "status": "finished_airing",
@@ -132,8 +132,8 @@
         "id": 49387,
         "title": "Vinland Saga Season 2",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1170/124312.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1170/124312l.webp"
         }
       },
       "relation_type": "sequel",
@@ -169,8 +169,8 @@
         "id": 33,
         "title": "Kenpuu Denki Berserk",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/1384/119988.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/1384/119988l.webp"
         }
       },
       "num_recommendations": 16
@@ -202,8 +202,8 @@
         "id": 2199,
         "title": "Chirin no Suzu",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/1391/156459.webp",
-          "large": "https://cdn.myanimelist.net/images/anime/1391/156459l.webp"
+          "medium": "https://cdn.myanimelist.net/images/anime/1391/156459.jpg",
+          "large": "https://cdn.myanimelist.net/images/anime/1391/156459l.jpg"
         }
       },
       "num_recommendations": 7
@@ -235,8 +235,8 @@
         "id": 12031,
         "title": "Kingdom",
         "main_picture": {
-          "medium": "https://cdn.myanimelist.net/images/anime/13/39511.jpg",
-          "large": "https://cdn.myanimelist.net/images/anime/13/39511l.jpg"
+          "medium": "https://cdn.myanimelist.net/images/anime/13/39511.webp",
+          "large": "https://cdn.myanimelist.net/images/anime/13/39511l.webp"
         }
       },
       "num_recommendations": 6
@@ -261,12 +261,12 @@
   ],
   "statistics": {
     "status": {
-      "watching": "155705",
-      "completed": "1280883",
-      "on_hold": "46907",
-      "dropped": "27391",
-      "plan_to_watch": "337878"
+      "watching": "155721",
+      "completed": "1281201",
+      "on_hold": "46920",
+      "dropped": "27397",
+      "plan_to_watch": "337917"
     },
-    "num_list_users": 1848764
+    "num_list_users": 1849156
   }
 }

@@ -777,24 +777,24 @@
   ],
   "rank": {
     "position": {
-      "week": 436,
-      "month": 365,
-      "three_months": 346,
-      "six_months": 346,
-      "year": 295
+      "week": 358,
+      "month": 391,
+      "three_months": 354,
+      "six_months": 345,
+      "year": 293
     },
     "old_position": {
-      "week": 375,
+      "week": 440,
       "month": 285,
       "three_months": 310,
       "six_months": 290,
       "year": 243
     },
     "lists": {
-      "reading": 2394,
+      "reading": 2393,
       "wish": 842,
       "complete": 47,
-      "unfinished": 70,
+      "unfinished": 71,
       "custom": 364
     }
   },

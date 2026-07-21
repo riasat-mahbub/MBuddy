@@ -2,6 +2,6 @@
 
 | ID | Name | Status | Tags |
 |----|------|--------|------|
-| — | *(no entries yet)* | | |
+| 001 | [Media-type guard on manami lookups](001-media-type-guard-on-manami-lookups.md) | OPEN | entity-resolution,mapping,manami |
 
-**OPEN:** 0  **CLOSED:** 0  **Total:** 0
+**OPEN:** 1  **CLOSED:** 0  **Total:** 1
