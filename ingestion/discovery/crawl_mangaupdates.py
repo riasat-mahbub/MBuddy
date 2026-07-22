@@ -28,13 +28,15 @@ def _handle_sig(signum, frame):
     _shutdown = True
 
 
-async def _fetch_genres(client: httpx.AsyncClient) -> list[dict]:
+async def _fetch_genres(client: httpx.AsyncClient, rate_limiter: RateLimiter) -> list[dict]:
+    await rate_limiter.wait()
     r = await client.get(f"{MU_API}/genres")
     r.raise_for_status()
     return sorted(r.json(), key=lambda g: g["stats"]["series"], reverse=True)
 
 
-async def _fetch_total(client: httpx.AsyncClient, genre: str, mu_type: str) -> int | None:
+async def _fetch_total(client: httpx.AsyncClient, rate_limiter: RateLimiter, genre: str, mu_type: str) -> int | None:
+    await rate_limiter.wait()
     body = {"search": SEARCH_LETTER, "page": 1, "perPage": 1, "genre": [genre], "type": mu_type}
     r = await client.post(f"{MU_API}/series/search", json=body)
     if r.status_code != 200:
@@ -68,7 +70,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
 
     try:
         async with httpx.AsyncClient(timeout=30) as client:
-            genres = await _fetch_genres(client)
+            genres = await _fetch_genres(client, rate_limiter)
 
             genre_idx = state["genre_idx"]
 
@@ -88,7 +90,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
 
                     mu_type = MU_TYPES[type_idx]
 
-                    total_hits = await _fetch_total(client, genre_name, mu_type)
+                    total_hits = await _fetch_total(client, rate_limiter, genre_name, mu_type)
                     if total_hits is None:
                         logger.debug("Skipping %s/%s — no results", genre_name, mu_type)
                         break
