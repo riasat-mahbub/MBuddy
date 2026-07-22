@@ -1,7 +1,6 @@
 import asyncio
 import logging
 import signal
-import time
 
 import httpx
 
@@ -11,17 +10,16 @@ from ingestion.database import (
     crawl_state_save,
     get_db,
 )
+from ingestion.retry import RateLimiter, retry_request_async
+
+logger = logging.getLogger(__name__)
 
 MU_API = "https://api.mangaupdates.com/v1"
 
 SEARCH_LETTER = "a"
 EFFECTIVE_PER_PAGE = 25
-MU_RPM = 15
-
 MU_TYPES = ["Manga", "Manhwa", "Manhua", "Novel", "Doujinshi"]
 CRAWLER_ID = "mangaupdates_sweep"
-
-logger = logging.getLogger(__name__)
 _shutdown = False
 
 
@@ -51,6 +49,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
     signal.signal(signal.SIGTERM, _handle_sig)
 
     db = get_db(db_path)
+    rate_limiter = RateLimiter(15)
 
     if resume:
         saved_state = crawl_state_load(db, CRAWLER_ID)
@@ -64,20 +63,6 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
     if state.get("finished"):
         logger.info("Sweep already finished. Clear crawl_state to re-run.")
         return {"total_saved": 0, "genres_processed": 0}
-
-    request_times: list[float] = []
-    rate_lock = asyncio.Lock()
-
-    async def rate_cap():
-        async with rate_lock:
-            now = time.monotonic()
-            while request_times and request_times[0] < now - 60:
-                request_times.pop(0)
-            if len(request_times) >= MU_RPM:
-                wait = request_times[0] + 60 - now
-                if wait > 0:
-                    await asyncio.sleep(wait)
-            request_times.append(time.monotonic())
 
     total_saved = 0
 
@@ -118,8 +103,6 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                         if _shutdown:
                             break
 
-                        await rate_cap()
-
                         body = {
                             "search": SEARCH_LETTER,
                             "page": page,
@@ -128,24 +111,14 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                             "type": mu_type,
                         }
 
-                        for attempt in range(5):
-                            resp = await client.post(f"{MU_API}/series/search", json=body)
-                            if resp.status_code == 429:
-                                wait = int(resp.headers.get("Retry-After", "5"))
-                                logger.warning("429 — sleeping %ss", wait)
-                                await asyncio.sleep(wait)
-                                continue
-                            if resp.status_code in (502, 503, 504):
-                                wait = 10 * (attempt + 1)
-                                await asyncio.sleep(wait)
-                                continue
-                            break
-                        else:
+                        data = await retry_request_async(
+                            client, "POST", f"{MU_API}/series/search",
+                            rate_limiter=rate_limiter,
+                            json=body,
+                        )
+                        if data is None:
                             logger.error("Retries exhausted for %s/%s pg %s", genre_name, mu_type, page)
                             break
-
-                        resp.raise_for_status()
-                        data = resp.json()
 
                         if not data.get("results"):
                             break

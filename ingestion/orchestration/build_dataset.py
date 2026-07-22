@@ -23,15 +23,14 @@ def build_medium(
     *,
     client_id=None,
     entries=None,
-    data_dir="data/discovery",
     db_path=None,
 ):
     results = {}
     for source in sources:
         fn = _SOURCE_FNS[source][0]
-        kwargs = dict(entries=entries, data_dir=data_dir, db_path=db_path)
+        kwargs = dict(entries=entries, db_path=db_path)
         if source == "manami":
-            ok, fail = fn(data_dir=data_dir)
+            ok, fail = fn()
         elif source == "mal":
             if not client_id:
                 raise ValueError("client_id required for mal source")
@@ -50,7 +49,6 @@ async def build_medium_async(
     *,
     client_id=None,
     entries=None,
-    data_dir="data/discovery",
     db_path=None,
 ):
     results = {}
@@ -58,9 +56,9 @@ async def build_medium_async(
         fn = _SOURCE_FNS[source][1]
         if fn is None:
             raise ValueError(f"No async variant for source '{source}'")
-        kwargs = dict(entries=entries, data_dir=data_dir, db_path=db_path)
+        kwargs = dict(entries=entries, db_path=db_path)
         if source == "manami":
-            ok, fail = await fn(data_dir=data_dir)
+            ok, fail = await fn()
         elif source == "mal":
             if not client_id:
                 raise ValueError("client_id required for mal source")
