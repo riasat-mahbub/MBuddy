@@ -33,5 +33,6 @@
 | 029 | [Ingestion pipeline revamp](029-ingestion-pipeline-revamp.md) | CLOSED | ingestion,refactor |
 | 030 | [Fetch pipeline: checkpointing, resume, notebook, stopgaps](030-fetch-pipeline-checkpointing-resume-notebook-stopgaps.md) | OPEN | checkpointing,resume,logging,notebook,mangaupdates |
 | 031 | [Manga discovery pipeline](031-manga-discovery-pipeline.md) | OPEN | discovery,manga,phase-1,anilist,kitsu,mangaupdates |
+| 032 | [Decouple fetchers from base class](032-decouple-fetchers-from-base-class.md) | CLOSED | refactor,fetchers,retry |
 
-**OPEN:** 25  **CLOSED:** 6  **Total:** 31
+**OPEN:** 25  **CLOSED:** 7  **Total:** 32
