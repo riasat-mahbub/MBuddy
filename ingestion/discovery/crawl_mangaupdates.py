@@ -54,18 +54,19 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
 
     if resume:
         saved_state = crawl_state_load(db, CRAWLER_ID)
-        state = saved_state or {"genre_idx": 0, "type_idx": 0, "page": 1, "finished": False}
+        state = saved_state or {"genre_idx": 0, "type_idx": 0, "page": 1, "page_num": 0, "finished": False}
         if saved_state:
-            logger.info("Resumed from genre_idx=%s type_idx=%s page=%s",
-                        state.get("genre_idx"), state.get("type_idx"), state.get("page"))
+            logger.info("Resumed from genre_idx=%s type_idx=%s page=%s page_num=%s",
+                        state.get("genre_idx"), state.get("type_idx"), state.get("page"), state.get("page_num", 0))
     else:
-        state = {"genre_idx": 0, "type_idx": 0, "page": 1, "finished": False}
+        state = {"genre_idx": 0, "type_idx": 0, "page": 1, "page_num": 0, "finished": False}
 
     if state.get("finished"):
         logger.info("Sweep already finished. Clear crawl_state to re-run.")
         return {"total_saved": 0, "genres_processed": 0}
 
     total_saved = 0
+    page_num = state.get("page_num", 0)
 
     try:
         async with httpx.AsyncClient(timeout=30) as client:
@@ -129,7 +130,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                         if not data.get("results"):
                             break
 
-                        crawl_page_save(db, "mangaupdates", "manga", page, data)
+                        crawl_page_save(db, "mangaupdates", "manga", page_num, data)
 
                         count = len(data["results"])
                         total_saved += count
@@ -140,7 +141,8 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                             progress.update(count)
 
                         page += 1
-                        state.update({"genre_idx": genre_idx, "type_idx": type_idx, "page": page})
+                        page_num += 1
+                        state.update({"genre_idx": genre_idx, "type_idx": type_idx, "page": page, "page_num": page_num})
                         crawl_state_save(db, CRAWLER_ID, state)
 
                     type_idx += 1
