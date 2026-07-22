@@ -16,31 +16,25 @@ MBuddy/
 │   ├── routes/          # API endpoints
 │   └── schemas/         # Shared schema definitions
 ├── ingestion/           # Data ingestion & ETL pipeline
+│   ├── database.py      # SQLite-backed raw_data + crawl_state tables
+│   ├── retry.py         # RateLimiter + retry_request (sync/async) utilities
 │   ├── parsers/         # Source-specific raw→canonical transformers
 │   │   ├── parse_anilist.py / parse_kitsu.py / parse_mal.py
 │   │   ├── parse_mangaupdates.py / parse_manami.py
 │   │   └── test_parsers.py
-│   ├── base.py          # SourceFetcher base: sync/async, rate limiting,
-│   │                      # context managers, medium-based IO paths
-│   ├── fetchers/        # Per-source HTTP fetchers split by medium
+│   ├── fetchers/        # Self-contained HTTP fetchers (no base class)
 │   │   ├── fetch_anilist.py / fetch_kitsu.py / fetch_mal.py
 │   │   ├── fetch_mangaupdates.py / fetch_manami.py
+│   ├── discovery/       # Discovery crawlers (bulk paginated)
+│   │   └── crawl_mangaupdates.py
 │   ├── orchestration/   # Exportable seed/build functions (no CLI)
 │   │   ├── dataset_seed.py  # Per-source seed functions + seed_all
 │   │   ├── build_dataset.py # Convenience multi-source builder
 │   │   └── logging_config.py
 │   └── seed_entries.py  # SeedEntry dataclass + SEED_ENTRIES list (40 entries)
-├── data/discovery/      # Raw JSON samples organized by medium then source
-│   ├── anime/
-│   │   ├── anilist/     # frieren.json, attack-on-titan.json, ...
-│   │   ├── kitsu/       # frieren.json, attack-on-titan.json, ...
-│   │   ├── mal/         # frieren.json, attack-on-titan.json, ...
-│   │   └── manami/      # anime-offline-database.json (single file)
-│   └── manga/
-│       ├── anilist/     # frieren.json, attack-on-titan.json, ...
-│       ├── kitsu/       # frieren.json, attack-on-titan.json, ...
-│       ├── mal/         # frieren.json, attack-on-titan.json, ...
-│       └── mangaupdates/# frieren.json, attack-on-titan.json, ...
+├── data/
+│   ├── ingestion.db     # SQLite DB (raw_data, crawl_pages, crawl_state, ...)
+│   └── full/            # Large static datasets (manami full dump)
 ├── docs/                # Generated docs
 │   └── field_mapping_matrix.md
 ├── tracker/             # Project tracker (bugs/features/issues)
@@ -160,12 +154,18 @@ shared.*          # shared.genre, shared.tag (referenced by both)
 
 ## Ingestion Pipeline Patterns
 
-### Base Fetcher (`ingestion/base.py`)
-- Rate limiting: token bucket per source
-- Retries: 5 attempts, exponential backoff, handles 429/504
-- Raw JSON saved to `data/discovery/{medium}/{source}/{slug}.json`
-- Sync (`_request`) + async (`_arequest`) variants with AsyncClient
-- Context manager support (`__enter__`/`__exit__`, `__aenter__`/`__aexit__`)
+### Retry Utilities (`ingestion/retry.py`)
+- `RateLimiter` class: per-source `rate_per_minute`, sync (`wait_if_needed`) + async (`await_if_needed`)
+- `retry_request()` / `retry_request_async()`: standalone functions wrapping httpx with 5-attempt backoff (429, 5xx, RequestError)
+- All constants named: `RATE_WINDOW`, `MAX_RETRIES`, `RETRYABLE_STATUSES`, `BACKOFF_429_DEFAULT`, `BACKOFF_5XX_BASE`, `BACKOFF_500`, `BACKOFF_REQUEST_ERROR_BASE`
+
+### Fetcher Pattern (self-contained, no base class)
+Each fetcher owns its own `httpx.Client`/`AsyncClient` + composes `RateLimiter` from `retry.py`:
+- Pure data methods (`fetch_by_id`, `search_by_mal_id`, `full_fetch`, etc.) — no DB coupling
+- AniList/Kitsu: `crawl_all()` / `acrawl_all()` for paginated discovery (writes to `crawl_pages` + `crawl_state` via `database.py`)
+- Explicit `close()` / `aclose()` — no context manager protocol
+- `MangaUpdatesFetcher` stays in `discovery/` (real discovery queue pattern, uses `retry.py`)
+- No `data_dir` or `db_path` params — DB calls are handled by seed functions via `database.py` directly
 
 ### Parser Contract (`ingestion/parsers/*.py`)
 Each parser: `raw_dict → canonical_dict` with these keys:
@@ -239,8 +239,8 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 - Per-source seed functions in `orchestration/dataset_seed.py` (exportable, no CLI)
 - Multi-source convenience builder in `orchestration/build_dataset.py` (exportable, no CLI)
 - No `FetchOrchestrator` class — explicit fetch/parse/inspect pattern in notebook
-- Fetchers organized by medium: `data/discovery/anime/{source}/` and `data/discovery/manga/{source}/`
-- Seed entries saved without medium suffix in filename (medium is encoded by parent directory)
+- Fetchers organized by medium with crawl_all on each class (writes to `crawl_pages` + `crawl_state` via `database.py`)
+- Raw data stored in SQLite `raw_data` table (no filesystem IO)
 - Field mapping matrix v2 with all sources
 - Entity resolution strategy validated with Kitsu `/mappings` + MAL API v2 `id` cross-refs
 
