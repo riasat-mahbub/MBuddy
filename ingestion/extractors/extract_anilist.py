@@ -46,7 +46,7 @@ async def extract_anilist(
     count = state["count"]
     last_page = state["last_page"]
 
-    if progress:
+    if progress is not None:
         progress.reset(total=len(rows))
 
     for row in rows:
@@ -73,7 +73,7 @@ async def extract_anilist(
         state = {"last_page": last_page, "count": count}
         crawl_state_save(db, EXTRACTOR_ID, state)
 
-        if progress:
+        if progress is not None:
             progress.update(1)
 
     state["finished"] = True

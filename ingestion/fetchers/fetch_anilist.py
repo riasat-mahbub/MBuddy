@@ -259,7 +259,7 @@ class AniListFetcherBase:
                 page_info = data.get("data", {}).get("Page", {}).get("pageInfo", {})
                 media = data.get("data", {}).get("Page", {}).get("media") or []
 
-                if progress and not total_known:
+                if progress is not None and not total_known:
                     total = page_info.get("total")
                     if total:
                         progress.reset(total=total)
@@ -271,7 +271,7 @@ class AniListFetcherBase:
                 total_saved += count
                 has_next = page_info.get("hasNextPage")
 
-                if progress:
+                if progress is not None:
                     progress.update(count)
 
                 state["page"] = page

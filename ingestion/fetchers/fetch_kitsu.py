@@ -179,14 +179,14 @@ class KitsuFetcherBase:
                 if total is None:
                     total = data.get("meta", {}).get("count", 0)
                     state["total"] = total
-                    if progress:
+                    if progress is not None:
                         progress.reset(total=total)
 
                 entries = data.get("data", [])
                 count = len(entries)
                 total_saved += count
 
-                if progress:
+                if progress is not None:
                     progress.update(count)
 
                 crawl_page_save(db, "kitsu", self.medium, offset, data)

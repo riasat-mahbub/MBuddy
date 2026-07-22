@@ -137,7 +137,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                         logger.info("%s/%s pg %s/%s: %s entries (total %s)",
                                     genre_name, mu_type, page, max_pages, count, total_saved)
 
-                        if progress:
+                        if progress is not None:
                             progress.update(count)
 
                         page += 1

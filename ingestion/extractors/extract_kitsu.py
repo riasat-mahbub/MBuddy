@@ -120,7 +120,7 @@ async def extract_kitsu(
     count = state["count"]
     last_page_num = state["last_page_num"]
 
-    if progress:
+    if progress is not None:
         progress.reset(total=len(rows))
 
     for row in rows:
@@ -130,7 +130,7 @@ async def extract_kitsu(
         raw_included = page_data.get("included") or []
 
         if not entries:
-            if progress:
+            if progress is not None:
                 progress.update(1)
             continue
 
@@ -158,7 +158,7 @@ async def extract_kitsu(
         state = {"last_page_num": last_page_num, "count": count}
         crawl_state_save(db, EXTRACTOR_ID, state)
 
-        if progress:
+        if progress is not None:
             progress.update(1)
 
     state["finished"] = True
