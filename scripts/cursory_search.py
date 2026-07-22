@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.retry import retry_request
-from ingestion.seed_entries import SEED_ENTRIES
+from legacy.ingestion.seed_entries import SEED_ENTRIES
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")
 

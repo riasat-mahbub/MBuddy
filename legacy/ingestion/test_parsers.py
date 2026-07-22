@@ -2,7 +2,7 @@ import json
 import sys
 from pathlib import Path
 
-from ingestion.seed_entries import SEED_ENTRIES
+from legacy.ingestion.seed_entries import SEED_ENTRIES
 from ingestion.parsers.parse_anilist import parse as parse_anilist
 from ingestion.parsers.parse_mangaupdates import parse as parse_mangaupdates
 from ingestion.parsers.parse_manami import parse as parse_manami

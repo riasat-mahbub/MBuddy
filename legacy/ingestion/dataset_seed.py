@@ -6,8 +6,8 @@ from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 from ingestion.fetchers.fetch_mal import MALAnimeFetcher, MALMangaFetcher
 from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
 from ingestion.fetchers.fetch_manami import ManamiFetcher
-from ingestion.orchestration.logging_config import setup_stdout_logging
-from ingestion.seed_entries import SEED_ENTRIES
+from legacy.ingestion.logging_config import setup_stdout_logging
+from legacy.ingestion.seed_entries import SEED_ENTRIES
 
 logger = setup_stdout_logging()
 

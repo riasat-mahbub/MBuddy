@@ -9,8 +9,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from ingestion.seed_entries import SEED_ENTRIES
-from ingestion.parsers.test_parsers import run_parsers, DISCOVERY_DIR
+from legacy.ingestion.seed_entries import SEED_ENTRIES
+from legacy.ingestion.test_parsers import run_parsers, DISCOVERY_DIR
 
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "docs" / "cross_source_report.html"
 

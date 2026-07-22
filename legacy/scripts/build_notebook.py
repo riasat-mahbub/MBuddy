@@ -35,8 +35,8 @@ from collections import Counter, defaultdict
 
 sys.path.insert(0, "/home/riasat/Projects/MBuddy")
 
-from ingestion.seed_entries import SEED_ENTRIES
-from ingestion.parsers.test_parsers import run_parsers, DISCOVERY_DIR
+from legacy.ingestion.seed_entries import SEED_ENTRIES
+from legacy.ingestion.test_parsers import run_parsers, DISCOVERY_DIR
 
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots

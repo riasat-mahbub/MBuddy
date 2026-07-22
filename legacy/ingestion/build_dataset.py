@@ -1,4 +1,4 @@
-from ingestion.orchestration.dataset_seed import (
+from legacy.ingestion.dataset_seed import (
     seed_anilist,
     seed_anilist_async,
     seed_kitsu,
