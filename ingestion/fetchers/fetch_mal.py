@@ -29,46 +29,31 @@ class MALFetcherBase:
     name = "mal"
     rate_per_minute = 45
 
-    def __init__(self, client_id: str, medium: str, async_mode: bool = False):
+    def __init__(self, client_id: str, medium: str):
         self.medium = medium
-        self._async = async_mode
         self._url_part = medium
         self._fields = ANIME_FIELDS if medium == "anime" else MANGA_FIELDS
         headers = {"X-MAL-CLIENT-ID": client_id}
-        if async_mode:
-            self.client: httpx.AsyncClient | httpx.Client = httpx.AsyncClient(timeout=30.0, headers=headers)
-        else:
-            self.client = httpx.Client(timeout=30.0, headers=headers)
+        self.client = httpx.AsyncClient(timeout=30.0, headers=headers)
         self.rate_limiter = RateLimiter(self.rate_per_minute)
 
-    def fetch(self, source_id: int) -> dict | None:
+    async def fetch(self, source_id: int) -> dict | None:
         endpoint = f"{MAL_API}/{self._url_part}/{source_id}"
-        return retry_request(
+        return await retry_request(
             self.client, "GET", endpoint,
             rate_limiter=self.rate_limiter,
             params={"fields": self._fields},
         )
 
-    async def afetch(self, source_id: int) -> dict | None:
-        endpoint = f"{MAL_API}/{self._url_part}/{source_id}"
-        return await retry_request_async(
-            self.client, "GET", endpoint,
-            rate_limiter=self.rate_limiter,
-            params={"fields": self._fields},
-        )
-
-    def close(self):
-        self.client.close()
-
-    async def aclose(self):
+    async def close(self):
         await self.client.aclose()
 
 
 class MALAnimeFetcher(MALFetcherBase):
-    def __init__(self, client_id: str, async_mode: bool = False):
-        super().__init__(client_id, "anime", async_mode=async_mode)
+    def __init__(self, client_id: str):
+        super().__init__(client_id, "anime")
 
 
 class MALMangaFetcher(MALFetcherBase):
-    def __init__(self, client_id: str, async_mode: bool = False):
-        super().__init__(client_id, "manga", async_mode=async_mode)
+    def __init__(self, client_id: str):
+        super().__init__(client_id, "manga")

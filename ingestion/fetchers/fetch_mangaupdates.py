@@ -15,16 +15,12 @@ class MangaUpdatesFetcher:
     medium = "manga"
     rate_per_minute = 15
 
-    def __init__(self, async_mode: bool = False):
-        self._async = async_mode
-        if async_mode:
-            self.client: httpx.AsyncClient | httpx.Client = httpx.AsyncClient(timeout=30.0)
-        else:
-            self.client = httpx.Client(timeout=30.0)
+    def __init__(self):
+        self.client = httpx.AsyncClient(timeout=30.0)
         self.rate_limiter = RateLimiter(self.rate_per_minute)
 
-    def search(self, title: str) -> list[dict]:
-        data = retry_request(
+    async def search(self, title: str) -> list[dict]:
+        data = await retry_request(
             self.client, "POST", f"{MU_API}/series/search",
             rate_limiter=self.rate_limiter,
             json={"search": title, "page": 1, "perPage": 5},
@@ -38,29 +34,8 @@ class MangaUpdatesFetcher:
             return records
         return []
 
-    async def asearch(self, title: str) -> list[dict]:
-        data = await retry_request_async(
-            self.client, "POST", f"{MU_API}/series/search",
-            rate_limiter=self.rate_limiter,
-            json={"search": title, "page": 1, "perPage": 5},
-        )
-        if data and data.get("results"):
-            records = []
-            for r in data["results"]:
-                record = r.get("record", {})
-                if record.get("series_id"):
-                    records.append(record)
-            return records
-        return []
-
-    def fetch_by_id(self, series_id: int | str) -> dict | None:
-        return retry_request(
-            self.client, "GET", f"{MU_API}/series/{series_id}",
-            rate_limiter=self.rate_limiter,
-        )
-
-    async def afetch_by_id(self, series_id: int | str) -> dict | None:
-        return await retry_request_async(
+    async def fetch_by_id(self, series_id: int | str) -> dict | None:
+        return await retry_request(
             self.client, "GET", f"{MU_API}/series/{series_id}",
             rate_limiter=self.rate_limiter,
         )
@@ -92,8 +67,8 @@ class MangaUpdatesFetcher:
         )
         return None
 
-    def fetch_by_title(self, title: str) -> dict | None:
-        results = self.search(title)
+    async def fetch_by_title(self, title: str) -> dict | None:
+        results = await self.search(title)
         if not results:
             logger.info(f"No MangaUpdates results for '{title}'")
             return None
@@ -102,23 +77,8 @@ class MangaUpdatesFetcher:
             return None
         series_id = best.get("series_id")
         if series_id:
-            return self.fetch_by_id(series_id)
+            return await self.fetch_by_id(series_id)
         return None
 
-    async def afetch_by_title(self, title: str) -> dict | None:
-        results = await self.asearch(title)
-        if not results:
-            return None
-        best = self._best_match(title, results)
-        if best is None:
-            return None
-        series_id = best.get("series_id")
-        if series_id:
-            return await self.afetch_by_id(series_id)
-        return None
-
-    def close(self):
-        self.client.close()
-
-    async def aclose(self):
+    async def close(self):
         await self.client.aclose()

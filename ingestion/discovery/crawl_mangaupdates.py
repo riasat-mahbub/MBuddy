@@ -111,7 +111,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                             "type": mu_type,
                         }
 
-                        data = await retry_request_async(
+                        data = await retry_request(
                             client, "POST", f"{MU_API}/series/search",
                             rate_limiter=rate_limiter,
                             json=body,
