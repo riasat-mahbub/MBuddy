@@ -1,4 +1,10 @@
-from ingestion.base import SourceFetcher, logger
+import logging
+
+import httpx
+
+from ingestion.retry import RateLimiter, retry_request, retry_request_async
+
+logger = logging.getLogger(__name__)
 
 MAL_API = "https://api.myanimelist.net/v2"
 
@@ -19,47 +25,50 @@ ANIME_FIELDS = (
 )
 
 
-class MALFetcherBase(SourceFetcher):
+class MALFetcherBase:
     name = "mal"
     rate_per_minute = 45
-    FIELDS: str = ""
-    URL_PART: str = ""
 
-    def __init__(
-        self,
-        client_id: str,
-        data_dir: str = "data/discovery",
-        async_mode: bool = False,
-    ):
+    def __init__(self, client_id: str, medium: str, async_mode: bool = False):
+        self.medium = medium
+        self._async = async_mode
+        self._url_part = medium
+        self._fields = ANIME_FIELDS if medium == "anime" else MANGA_FIELDS
         headers = {"X-MAL-CLIENT-ID": client_id}
-        super().__init__(data_dir=data_dir, headers=headers, async_mode=async_mode)
+        if async_mode:
+            self.client: httpx.AsyncClient | httpx.Client = httpx.AsyncClient(timeout=30.0, headers=headers)
+        else:
+            self.client = httpx.Client(timeout=30.0, headers=headers)
+        self.rate_limiter = RateLimiter(self.rate_per_minute)
 
-    def fetch(self, slug: str, source_id: int) -> dict | None:
-        endpoint = f"{MAL_API}/{self.URL_PART}/{source_id}"
-        data = self._request("GET", endpoint, params={"fields": self.FIELDS})
-        if data:
-            self.save_raw(slug, data)
-            return data
-        logger.warning(f"No MAL data for {slug} (mal_id={source_id})")
-        return None
+    def fetch(self, source_id: int) -> dict | None:
+        endpoint = f"{MAL_API}/{self._url_part}/{source_id}"
+        return retry_request(
+            self.client, "GET", endpoint,
+            rate_limiter=self.rate_limiter,
+            params={"fields": self._fields},
+        )
 
-    async def afetch(self, slug: str, source_id: int) -> dict | None:
-        endpoint = f"{MAL_API}/{self.URL_PART}/{source_id}"
-        data = await self._arequest("GET", endpoint, params={"fields": self.FIELDS})
-        if data:
-            self.save_raw(slug, data)
-            return data
-        logger.warning(f"No MAL data for {slug} (mal_id={source_id})")
-        return None
+    async def afetch(self, source_id: int) -> dict | None:
+        endpoint = f"{MAL_API}/{self._url_part}/{source_id}"
+        return await retry_request_async(
+            self.client, "GET", endpoint,
+            rate_limiter=self.rate_limiter,
+            params={"fields": self._fields},
+        )
+
+    def close(self):
+        self.client.close()
+
+    async def aclose(self):
+        await self.client.aclose()
 
 
 class MALAnimeFetcher(MALFetcherBase):
-    medium = "anime"
-    FIELDS = ANIME_FIELDS
-    URL_PART = "anime"
+    def __init__(self, client_id: str, async_mode: bool = False):
+        super().__init__(client_id, "anime", async_mode=async_mode)
 
 
 class MALMangaFetcher(MALFetcherBase):
-    medium = "manga"
-    FIELDS = MANGA_FIELDS
-    URL_PART = "manga"
+    def __init__(self, client_id: str, async_mode: bool = False):
+        super().__init__(client_id, "manga", async_mode=async_mode)

@@ -1,10 +1,12 @@
+import json
+import logging
 import re
 from pathlib import Path
 from typing import Any
 
 import httpx
 
-from ingestion.base import logger
+logger = logging.getLogger(__name__)
 
 MANAMI_URL = "https://github.com/manami-project/anime-offline-database/releases/download/2026-27/anime-offline-database-minified.json"
 LOCAL_PATH = Path("data/full/anime/manami/anime-offline-database.json")
@@ -35,7 +37,6 @@ class ManamiFetcher:
         raw = resp.json()
         self.data = raw.get("data", [])
         with open(LOCAL_PATH, "w", encoding="utf-8") as f:
-            import json
             json.dump(raw, f, ensure_ascii=False, indent=2)
         logger.info(f"Downloaded {len(self.data)} entries to {LOCAL_PATH}")
         return self.data
@@ -43,7 +44,6 @@ class ManamiFetcher:
     def load_local(self) -> list[dict[str, Any]]:
         if not LOCAL_PATH.exists():
             return self.download()
-        import json
         with open(LOCAL_PATH, encoding="utf-8") as f:
             raw = json.load(f)
         self.data = raw.get("data", [])
