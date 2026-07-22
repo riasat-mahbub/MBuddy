@@ -1,8 +1,11 @@
+import asyncio
 import logging
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import httpx
 
 from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
@@ -36,9 +39,9 @@ for e in SEED_ENTRIES:
 KITSU_API = "https://kitsu.io/api/edge"
 
 
-def kitsu_search(fetcher, name, alt):
+async def kitsu_search(fetcher, name, alt):
     for attempt in [name] + alt:
-        r = fetcher.search(attempt)
+        r = await fetcher.search(attempt)
         if r and r.get("id"):
             attrs = r.get("attributes") or {}
             t = attrs.get("titles") or {}
@@ -46,9 +49,9 @@ def kitsu_search(fetcher, name, alt):
     return {}
 
 
-def kitsu_mappings(client, kid, media_path):
+async def kitsu_mappings(client, kid, media_path):
     url = f"{KITSU_API}/{media_path}/{kid}/mappings?include=item"
-    r = retry_request(client, "GET", url)
+    r = await retry_request(client, "GET", url)
     mal = anilist = None
     if r and r.get("data"):
         for m in r["data"]:
@@ -61,9 +64,9 @@ def kitsu_mappings(client, kid, media_path):
     return mal, anilist
 
 
-def mu_search(mu, name, alt):
+async def mu_search(mu, name, alt):
     for attempt in [name] + alt:
-        results = mu.search(attempt)
+        results = await mu.search(attempt)
         if results:
             r = results[0]
             sid = r.get("series_id")
@@ -72,10 +75,11 @@ def mu_search(mu, name, alt):
     return {}
 
 
-def main():
+async def main():
     kitsu_anime = KitsuAnimeFetcher()
     kitsu_manga = KitsuMangaFetcher()
     mu = MangaUpdatesFetcher()
+    client = httpx.AsyncClient(timeout=30.0)
 
     print("=" * 120)
     hdr = f"{'Slug':<22} {'Title':<28} {'Type':<6} {'Kitsu ID':<10} {'Kitsu Title':<35} {'MAL ID':<8} {'AniList ID':<10} {'MU ID':<14} {'MU Title':<25}"
@@ -87,10 +91,10 @@ def main():
         for mt in media_types:
             alt = ALT_TITLES.get(slug, [])
             kitsu = kitsu_anime if mt == "anime" else kitsu_manga
-            kr = kitsu_search(kitsu, name, alt)
+            kr = await kitsu_search(kitsu, name, alt)
             kid, kt = kr.get("id"), kr.get("title", "")
-            mal, anilist = kitsu_mappings(kitsu.client, kid, mt) if kid else (None, None)
-            mr = mu_search(mu, name, alt) if mt == "manga" else {}
+            mal, anilist = (await kitsu_mappings(client, kid, mt)) if kid else (None, None)
+            mr = await mu_search(mu, name, alt) if mt == "manga" else {}
             mid, mt2 = mr.get("series_id"), mr.get("title", "")
 
             results.append({
@@ -106,9 +110,10 @@ def main():
             row += f" {str(mid or '—'):<14} {(mt2 or '')[:24]:<25}"
             print(row)
 
-    kitsu_anime.close()
-    kitsu_manga.close()
-    mu.close()
+    await client.aclose()
+    await kitsu_anime.close()
+    await kitsu_manga.close()
+    await mu.close()
 
     print("=" * 120)
 
@@ -130,4 +135,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    asyncio.run(main())
