@@ -1,25 +1,17 @@
-"""Paginated AniList manga discovery crawl.
-
-Iterates the GraphQL Page endpoint (sort: ID) saving every full page
-response as JSON to data/full/manga/anilist/pages/page_N.json.
-
-The crawl IS the AniList fetch — every entry in each page response contains
-the full MANGA_QUERY field set, so no separate hydration step is needed.
-
-Usage:
-    import asyncio
-    from ingestion.discovery.crawl_anilist import crawl_anilist_manga
-
-    asyncio.run(crawl_anilist_manga(page_size=50, resume=True))
-"""
-
 import asyncio
-import json
 import logging
+import signal
 import time
-from pathlib import Path
 
 import httpx
+
+from ingestion.database import (
+    DB_PATH as DEFAULT_DB_PATH,
+    crawl_page_save,
+    crawl_state_load,
+    crawl_state_save,
+    get_db,
+)
 
 ANILIST_API = "https://graphql.anilist.co"
 
@@ -62,121 +54,119 @@ query ($page: Int, $perPage: Int) {
 """
 
 logger = logging.getLogger(__name__)
-
-AL_DIR = Path("data/full/manga/anilist/pages")
-PAGE_SIZE_EFFECTIVE = 50   # max AniList allows per page
-
-
-def _state_path() -> Path:
-    AL_DIR.mkdir(parents=True, exist_ok=True)
-    return AL_DIR / "_state.json"
+CRAWLER_ID = "anilist_manga"
+PAGE_SIZE_EFFECT = 50
+_shutdown = False
 
 
-def _load_state() -> dict:
-    sp = _state_path()
-    if sp.exists():
-        return json.loads(sp.read_text())
-    return {"page": 0, "finished": False}
-
-
-def _save_state(state: dict):
-    AL_DIR.mkdir(parents=True, exist_ok=True)
-    _state_path().write_text(json.dumps(state))
-
-
-def _page_path(page: int) -> Path:
-    return AL_DIR / f"page_{page:05d}.json"
+def _handle_sig(signum, frame):
+    global _shutdown
+    _shutdown = True
 
 
 async def crawl_anilist_manga(
     page_size: int = 50,
     resume: bool = True,
+    db_path: str | None = None,
 ) -> int:
-    """Crawl AniList paginated manga list.
+    global _shutdown
+    _shutdown = False
+    signal.signal(signal.SIGINT, _handle_sig)
+    signal.signal(signal.SIGTERM, _handle_sig)
 
-    Returns total number of media entries saved.
-    Uses a sliding-window rate limiter at 90 req/min.
-    Checkpoints after every successful page.
-    """
+    db = get_db(db_path or DEFAULT_DB_PATH)
     total_saved = 0
-    state = _load_state() if resume else {"page": 0, "finished": False}
 
-    if state["finished"]:
-        logger.info("Crawl already marked finished. Delete _state.json to re-run.")
-        return 0
+    try:
+        if resume:
+            saved_state = crawl_state_load(db, CRAWLER_ID)
+            state = saved_state or {"page": 0, "finished": False}
+            if saved_state:
+                logger.info("Resumed from page %s", state.get("page", 0))
+        else:
+            state = {"page": 0, "finished": False}
 
-    start_page = state.get("page", 0) + 1
-    request_times: list[float] = []
-    rate_lock = asyncio.Lock()
+        if state.get("finished"):
+            logger.info("Crawl already marked finished. Clear crawl_state to re-run.")
+            return 0
 
-    async def rate_limit():
-        async with rate_lock:
-            now = time.monotonic()
-            while request_times and request_times[0] < now - 60:
-                request_times.pop(0)
-            if len(request_times) >= 90:
-                wait = request_times[0] + 60 - now
-                if wait > 0:
-                    await asyncio.sleep(wait)
-            request_times.append(time.monotonic())
+        start_page = state.get("page", 0) + 1
+        request_times: list[float] = []
+        rate_lock = asyncio.Lock()
 
-    async with httpx.AsyncClient(timeout=30) as client:
-        page = start_page
+        async def rate_limit():
+            async with rate_lock:
+                now = time.monotonic()
+                while request_times and request_times[0] < now - 60:
+                    request_times.pop(0)
+                if len(request_times) >= 90:
+                    wait = request_times[0] + 60 - now
+                    if wait > 0:
+                        await asyncio.sleep(wait)
+                request_times.append(time.monotonic())
 
-        while True:
-            await rate_limit()
+        async with httpx.AsyncClient(timeout=30) as client:
+            page = start_page
 
-            size = min(page_size, PAGE_SIZE_EFFECTIVE)
-            payload = {
-                "query": MANGA_DISCOVERY_QUERY,
-                "variables": {"page": page, "perPage": size},
-            }
+            while True:
+                if _shutdown:
+                    logger.info("Shutdown requested, saving state at page %s", page)
+                    crawl_state_save(db, CRAWLER_ID, {"page": page - 1, "finished": False})
+                    break
 
-            for attempt in range(5):
-                resp = await client.post(ANILIST_API, json=payload)
-                if resp.status_code == 429:
-                    wait = int(resp.headers.get("Retry-After", "5"))
-                    logger.warning("429 [page %s] — sleeping %ss", page, wait)
-                    await asyncio.sleep(wait)
-                    continue
-                if resp.status_code in (502, 503, 504):
-                    wait = 10 * (attempt + 1)
-                    logger.warning("HTTP %s — sleeping %ds [attempt %d]",
-                                   resp.status_code, wait, attempt + 1)
-                    await asyncio.sleep(wait)
-                    continue
-                break
-            else:
-                logger.error("Page %s exhausted retries", page)
-                break
+                await rate_limit()
 
-            resp.raise_for_status()
-            data = resp.json()
+                size = min(page_size, PAGE_SIZE_EFFECT)
+                payload = {
+                    "query": MANGA_DISCOVERY_QUERY,
+                    "variables": {"page": page, "perPage": size},
+                }
 
-            page_info = data.get("data", {}).get("Page", {}).get("pageInfo", {})
-            media = data.get("data", {}).get("Page", {}).get("media") or []
+                for attempt in range(5):
+                    resp = await client.post(ANILIST_API, json=payload)
+                    if resp.status_code == 429:
+                        wait = int(resp.headers.get("Retry-After", "5"))
+                        logger.warning("429 [page %s] — sleeping %ss", page, wait)
+                        await asyncio.sleep(wait)
+                        continue
+                    if resp.status_code in (502, 503, 504):
+                        wait = 10 * (attempt + 1)
+                        logger.warning("HTTP %s — sleeping %ds [attempt %d]",
+                                       resp.status_code, wait, attempt + 1)
+                        await asyncio.sleep(wait)
+                        continue
+                    break
+                else:
+                    logger.error("Page %s exhausted retries", page)
+                    break
 
-            # Save raw page JSON
-            pp = _page_path(page)
-            pp.write_text(json.dumps(data, ensure_ascii=False, indent=2))
+                resp.raise_for_status()
+                data = resp.json()
 
-            count = len(media)
-            total_saved += count
-            has_next = page_info.get("hasNextPage")
-            logger.info(
-                "page %s: %s entries (total %s) [hasNext=%s]",
-                page, count, total_saved, has_next,
-            )
+                page_info = data.get("data", {}).get("Page", {}).get("pageInfo", {})
+                media = data.get("data", {}).get("Page", {}).get("media") or []
 
-            state["page"] = page
-            _save_state(state)
+                crawl_page_save(db, "anilist", "manga", page, data)
 
-            if not has_next:
-                state["finished"] = True
-                _save_state(state)
-                logger.info("AniList crawl complete: %s pages, %s entries.", page, total_saved)
-                break
+                count = len(media)
+                total_saved += count
+                has_next = page_info.get("hasNextPage")
+                logger.info(
+                    "page %s: %s entries (total %s) [hasNext=%s]",
+                    page, count, total_saved, has_next,
+                )
 
-            page += 1
+                state["page"] = page
+                crawl_state_save(db, CRAWLER_ID, state)
+
+                if not has_next:
+                    state["finished"] = True
+                    crawl_state_save(db, CRAWLER_ID, state)
+                    logger.info("AniList crawl complete: %s pages, %s entries.", page, total_saved)
+                    break
+
+                page += 1
+    finally:
+        db.close()
 
     return total_saved

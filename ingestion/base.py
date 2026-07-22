@@ -3,9 +3,18 @@ import json
 import time
 import logging
 from pathlib import Path
+from sqlite3 import Connection
 from typing import Any
 
 import httpx
+
+from ingestion.database import (
+    DB_PATH as DEFAULT_DB_PATH,
+    get_db,
+    raw_exists,
+    raw_load,
+    raw_save,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -21,12 +30,15 @@ class SourceFetcher:
         data_dir: str = "data/discovery",
         headers: dict[str, str] | None = None,
         async_mode: bool = False,
+        db_path: str | None = None,
     ):
         self.data_root = Path(data_dir)
         self.data_dir = self.data_root / self.medium / self.name
         self.data_dir.mkdir(parents=True, exist_ok=True)
         self._async = async_mode
         self._last_error: str | None = None
+        self._sqlite_path = db_path
+        self._db: Connection | None = None
         if async_mode:
             self.client: httpx.AsyncClient | httpx.Client = httpx.AsyncClient(
                 timeout=30.0, headers=headers or {}
@@ -35,6 +47,14 @@ class SourceFetcher:
         else:
             self.client = httpx.Client(timeout=30.0, headers=headers or {})
         self._request_times: list[float] = []
+
+    def _ensure_db(self) -> Connection:
+        if self._db is None:
+            if self._sqlite_path:
+                self._db = get_db(str(self._sqlite_path))
+            else:
+                self._db = get_db()
+        return self._db
 
     # ── rate limiting ──────────────────────────────────────────────────
 
@@ -240,20 +260,17 @@ class SourceFetcher:
     # ── IO helpers ─────────────────────────────────────────────────────
 
     def save_raw(self, slug: str, data: dict[str, Any]):
-        path = self.data_dir / f"{slug}.json"
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-        logger.info(f"Saved {path}")
+        db = self._ensure_db()
+        raw_save(db, self.name, self.medium, slug, data)
+        logger.info(f"Saved {self.name}/{self.medium}/{slug}")
 
     def load_raw(self, slug: str) -> dict[str, Any] | None:
-        path = self.data_dir / f"{slug}.json"
-        if not path.exists():
-            return None
-        with open(path, encoding="utf-8") as f:
-            return json.load(f)
+        db = self._ensure_db()
+        return raw_load(db, self.name, self.medium, slug)
 
     def exists(self, slug: str) -> bool:
-        return (self.data_dir / f"{slug}.json").exists()
+        db = self._ensure_db()
+        return raw_exists(db, self.name, self.medium, slug)
 
     # ── context managers ───────────────────────────────────────────────
 
@@ -262,12 +279,16 @@ class SourceFetcher:
 
     def __exit__(self, *args):
         self.client.close()
+        if self._db:
+            self._db.close()
 
     async def __aenter__(self):
         return self
 
     async def __aexit__(self, *args):
         await self.client.aclose()
+        if self._db:
+            self._db.close()
 
     # ── abstract interface ─────────────────────────────────────────────
 

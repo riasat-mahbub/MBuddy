@@ -22,14 +22,13 @@ MBuddy/
 │   │   └── test_parsers.py
 │   ├── base.py          # SourceFetcher base: sync/async, rate limiting,
 │   │                      # context managers, medium-based IO paths
-│   ├── fetch_*.py       # Per-source fetchers split by medium:
-│   │                      # AniListAnimeFetcher / AniListMangaFetcher
-│   │                      # KitsuAnimeFetcher / KitsuMangaFetcher (sub-fetch methods + batch helpers + full_fetch)
-│   │                      # MALAnimeFetcher / MALMangaFetcher (requires client_id)
-│   │                      # MangaUpdatesFetcher (manga-only)
-│   │                      # ManamiFetcher (anime-only single file, not SourceFetcher-based)
-│   ├── build_dataset.py # Bulk orchestration: async batch fetching, idempotent skip, CLI
-│   ├── dataset_seed.py  # CLI entry points: seed per-source per-medium, or seed_all
+│   ├── fetchers/        # Per-source HTTP fetchers split by medium
+│   │   ├── fetch_anilist.py / fetch_kitsu.py / fetch_mal.py
+│   │   ├── fetch_mangaupdates.py / fetch_manami.py
+│   ├── orchestration/   # Exportable seed/build functions (no CLI)
+│   │   ├── dataset_seed.py  # Per-source seed functions + seed_all
+│   │   ├── build_dataset.py # Convenience multi-source builder
+│   │   └── logging_config.py
 │   └── seed_entries.py  # SeedEntry dataclass + SEED_ENTRIES list (40 entries)
 ├── data/discovery/      # Raw JSON samples organized by medium then source
 │   ├── anime/
@@ -60,15 +59,15 @@ make down            # Stop services
 make migrate         # Run alembic migrations
 make api             # Start FastAPI dev server (uvicorn)
 
-# Ingestion
-python -m ingestion.dataset_seed anilist --medium manga          # Seed AniList manga
-python -m ingestion.dataset_seed kitsu --medium anime            # Seed Kitsu anime
-python -m ingestion.dataset_seed mal --medium manga --client-id KEY  # Seed MAL manga
-python -m ingestion.dataset_seed mangaupdates                    # Seed MangaUpdates
-python -m ingestion.dataset_seed manami                          # Download manami
-python -m ingestion.dataset_seed all --client-id KEY             # Seed all sources
-python -m ingestion.build_dataset --medium anime --sources anilist,kitsu,mal
-python -m ingestion.build_dataset --medium manga --sources anilist,kitsu,mal,mangaupdates
+# Ingestion (Python API — no CLI)
+python -c "
+from ingestion.orchestration.dataset_seed import seed_anilist
+seed_anilist('manga')
+"                                   # Seed AniList manga
+python -c "
+from ingestion.orchestration.build_dataset import build_medium
+build_medium('anime', ['anilist', 'kitsu'])
+"                                   # Build anime from multiple sources
 python -m ingestion.parsers.test_parsers                         # Test all parsers
 python scripts/generate_report.py                                # Generate cross-source report
 python scripts/resolve_v2.py                                     # Resolve entry cross-IDs
@@ -237,6 +236,9 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 ### Current Structure
 - 5 fetchers split by medium: AniList (anime/manga), Kitsu (anime/manga), MAL API v2 (anime/manga), MangaUpdates (manga), manami-project (anime)
 - 5 parsers with medium-specific logic: AniList, Kitsu, MAL, MangaUpdates, manami
+- Per-source seed functions in `orchestration/dataset_seed.py` (exportable, no CLI)
+- Multi-source convenience builder in `orchestration/build_dataset.py` (exportable, no CLI)
+- No `FetchOrchestrator` class — explicit fetch/parse/inspect pattern in notebook
 - Fetchers organized by medium: `data/discovery/anime/{source}/` and `data/discovery/manga/{source}/`
 - Seed entries saved without medium suffix in filename (medium is encoded by parent directory)
 - Field mapping matrix v2 with all sources
