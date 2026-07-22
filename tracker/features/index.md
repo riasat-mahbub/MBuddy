@@ -37,5 +37,6 @@
 | 033 | [Async-only pipeline + legacy isolation](033-async-only-pipeline-legacy-isolation.md) | CLOSED | refactor,pipeline,async |
 | 034 | [Progress bars + concurrent harvest for all sources](034-progress-bars-concurrent-harvest-for-all-sources.md) | CLOSED | progress-bar,concurrency,ui |
 | 035 | [Extraction layer — crawl_pages to canonical raw_data](035-extraction-layer-crawl-pages-to-canonical-raw-data.md) | CLOSED | extraction,pipeline,notebook,anilist,kitsu,mangaupdates,mal |
+| 036 | [Notebook pipeline flow cleanup](036-notebook-pipeline-flow-cleanup.md) | CLOSED | notebook,ux,refactor |
 
-**OPEN:** 25  **CLOSED:** 10  **Total:** 35
+**OPEN:** 25  **CLOSED:** 11  **Total:** 36
