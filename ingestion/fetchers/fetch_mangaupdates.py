@@ -3,7 +3,7 @@ import logging
 import httpx
 from rapidfuzz.fuzz import token_set_ratio
 
-from ingestion.retry import RateLimiter, retry_request, retry_request_async
+from ingestion.retry import RateLimiter, retry_request
 
 logger = logging.getLogger(__name__)
 

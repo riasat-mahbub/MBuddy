@@ -11,7 +11,7 @@ from ingestion.database import (
     crawl_state_save,
     get_db,
 )
-from ingestion.retry import RateLimiter, retry_request, retry_request_async
+from ingestion.retry import RateLimiter, retry_request
 
 logger = logging.getLogger(__name__)
 
