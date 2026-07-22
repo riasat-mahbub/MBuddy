@@ -1,5 +1,6 @@
 import logging
 import signal
+from typing import Any
 
 import httpx
 
@@ -202,6 +203,7 @@ class AniListFetcherBase:
         page_size: int = 50,
         resume: bool = True,
         db_path: str | None = None,
+        progress: Any = None,
     ) -> int:
         crawler_id = f"anilist_{self.medium}"
         _shutdown = False
@@ -232,6 +234,7 @@ class AniListFetcherBase:
             start_page = state.get("page", 0) + 1
             page = start_page
             page_size_effective = min(page_size, 50)
+            total_known = False
 
             while True:
                 if _shutdown:
@@ -256,11 +259,20 @@ class AniListFetcherBase:
                 page_info = data.get("data", {}).get("Page", {}).get("pageInfo", {})
                 media = data.get("data", {}).get("Page", {}).get("media") or []
 
+                if progress and not total_known:
+                    total = page_info.get("total")
+                    if total:
+                        progress.reset(total=total)
+                        total_known = True
+
                 crawl_page_save(db, "anilist", self.medium, page, data)
 
                 count = len(media)
                 total_saved += count
                 has_next = page_info.get("hasNextPage")
+
+                if progress:
+                    progress.update(count)
 
                 state["page"] = page
                 crawl_state_save(db, crawler_id, state)

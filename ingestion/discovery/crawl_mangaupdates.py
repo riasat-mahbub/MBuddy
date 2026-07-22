@@ -43,7 +43,7 @@ async def _fetch_total(client: httpx.AsyncClient, rate_limiter: RateLimiter, gen
     return r.json().get("total_hits")
 
 
-async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = None) -> dict:
+async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = None, progress=None, genre_progress=None) -> dict:
     global _shutdown
     _shutdown = False
     signal.signal(signal.SIGINT, _handle_sig)
@@ -70,6 +70,8 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
     try:
         async with httpx.AsyncClient(timeout=30) as client:
             genres = await _fetch_genres(client, rate_limiter)
+            if genre_progress:
+                genre_progress.reset(total=len(genres))
 
             genre_idx = state["genre_idx"]
 
@@ -82,6 +84,7 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                 genre_name = genre["genre"]
 
                 type_idx = state.get("type_idx", 0) if genre_idx == state["genre_idx"] else 0
+                genre_total_hits = 0
 
                 while type_idx < len(MU_TYPES):
                     if _shutdown:
@@ -93,6 +96,8 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                     if total_hits is None:
                         logger.debug("Skipping %s/%s — no results", genre_name, mu_type)
                         break
+
+                    genre_total_hits += total_hits
 
                     page = (state["page"]
                             if (genre_idx == state["genre_idx"] and type_idx == state.get("type_idx", 0))
@@ -131,6 +136,9 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
                         logger.info("%s/%s pg %s/%s: %s entries (total %s)",
                                     genre_name, mu_type, page, max_pages, count, total_saved)
 
+                        if progress:
+                            progress.update(count)
+
                         page += 1
                         state.update({"genre_idx": genre_idx, "type_idx": type_idx, "page": page})
                         crawl_state_save(db, CRAWLER_ID, state)
@@ -140,6 +148,9 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
 
                     if _shutdown:
                         break
+
+                if genre_progress:
+                    genre_progress.update(1)
 
                 if _shutdown:
                     break
