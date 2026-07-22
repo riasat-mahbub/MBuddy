@@ -38,5 +38,6 @@
 | 034 | [Progress bars + concurrent harvest for all sources](034-progress-bars-concurrent-harvest-for-all-sources.md) | CLOSED | progress-bar,concurrency,ui |
 | 035 | [Extraction layer — crawl_pages to canonical raw_data](035-extraction-layer-crawl-pages-to-canonical-raw-data.md) | CLOSED | extraction,pipeline,notebook,anilist,kitsu,mangaupdates,mal |
 | 036 | [Notebook pipeline flow cleanup](036-notebook-pipeline-flow-cleanup.md) | CLOSED | notebook,ux,refactor |
+| 037 | [Resume-aware pipeline — pre-flight status + skip-finished](037-resume-aware-pipeline-pre-flight-status-skip-finished.md) | CLOSED | resume,notebook,ux |
 
-**OPEN:** 25  **CLOSED:** 11  **Total:** 36
+**OPEN:** 25  **CLOSED:** 12  **Total:** 37
