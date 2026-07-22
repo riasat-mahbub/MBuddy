@@ -4,8 +4,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from ingestion.fetchers.fetch_kitsu import KitsuFetcher
+from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
 from ingestion.fetchers.fetch_mangaupdates import MangaUpdatesFetcher
+from ingestion.retry import retry_request
 from ingestion.seed_entries import SEED_ENTRIES
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s: %(message)s")
@@ -35,9 +36,9 @@ for e in SEED_ENTRIES:
 KITSU_API = "https://kitsu.io/api/edge"
 
 
-def kitsu_search(kitsu, name, alt, media_type):
+def kitsu_search(fetcher, name, alt):
     for attempt in [name] + alt:
-        r = kitsu.search(attempt, media_type)
+        r = fetcher.search(attempt)
         if r and r.get("id"):
             attrs = r.get("attributes") or {}
             t = attrs.get("titles") or {}
@@ -45,8 +46,9 @@ def kitsu_search(kitsu, name, alt, media_type):
     return {}
 
 
-def kitsu_mappings(kitsu, kid, media_type):
-    r = kitsu._request("GET", f"{KITSU_API}/{media_type}/{kid}/mappings?include=item")
+def kitsu_mappings(client, kid, media_path):
+    url = f"{KITSU_API}/{media_path}/{kid}/mappings?include=item"
+    r = retry_request(client, "GET", url)
     mal = anilist = None
     if r and r.get("data"):
         for m in r["data"]:
@@ -71,7 +73,8 @@ def mu_search(mu, name, alt):
 
 
 def main():
-    kitsu = KitsuFetcher()
+    kitsu_anime = KitsuAnimeFetcher()
+    kitsu_manga = KitsuMangaFetcher()
     mu = MangaUpdatesFetcher()
 
     print("=" * 120)
@@ -83,9 +86,10 @@ def main():
     for slug, name, media_types in SEARCH_TITLES:
         for mt in media_types:
             alt = ALT_TITLES.get(slug, [])
-            kr = kitsu_search(kitsu, name, alt, mt)
+            kitsu = kitsu_anime if mt == "anime" else kitsu_manga
+            kr = kitsu_search(kitsu, name, alt)
             kid, kt = kr.get("id"), kr.get("title", "")
-            mal, anilist = kitsu_mappings(kitsu, kid, mt) if kid else (None, None)
+            mal, anilist = kitsu_mappings(kitsu.client, kid, mt) if kid else (None, None)
             mr = mu_search(mu, name, alt) if mt == "manga" else {}
             mid, mt2 = mr.get("series_id"), mr.get("title", "")
 
@@ -101,6 +105,10 @@ def main():
             row += f" {str(mal or '—'):<8} {str(anilist or '—'):<10}"
             row += f" {str(mid or '—'):<14} {(mt2 or '')[:24]:<25}"
             print(row)
+
+    kitsu_anime.close()
+    kitsu_manga.close()
+    mu.close()
 
     print("=" * 120)
 

@@ -4,16 +4,18 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import httpx
+
 from ingestion.fetchers.fetch_anilist import AniListAnimeFetcher, AniListMangaFetcher
 from ingestion.fetchers.fetch_kitsu import KitsuAnimeFetcher, KitsuMangaFetcher
+from ingestion.retry import retry_request
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("resolve_v2")
 
-anilist_anime = AniListAnimeFetcher()
-anilist_manga = AniListMangaFetcher()
 kitsu_anime = KitsuAnimeFetcher()
 kitsu_manga = KitsuMangaFetcher()
+client = httpx.Client(timeout=30.0)
 
 targets = [
     ("Planetes", "planetes", "manga"),
@@ -40,18 +42,24 @@ query ($search: String, $type: MediaType) {
 }
 """
 
+ANILIST_API = "https://graphql.anilist.co"
+
+
+def _al_search(name, mt):
+    return retry_request(client, "POST", ANILIST_API, json={
+        "query": TITLE_QUERY,
+        "variables": {"search": name, "type": mt},
+    })
+
+
 print(f"{'Entry':<35} {'Medium':<8} {'AniList ID':<12} {'MAL ID':<10} {'Kitsu ID':<10} {'Title Match'}")
 print("=" * 90)
 
 for name, slug, medium in targets:
     mt = medium.upper()
-    al_fetcher = anilist_anime if medium == "anime" else anilist_manga
     k_fetcher = kitsu_anime if medium == "anime" else kitsu_manga
 
-    data = al_fetcher._request("POST", "https://graphql.anilist.co", json={
-        "query": TITLE_QUERY,
-        "variables": {"search": name, "type": mt},
-    })
+    data = _al_search(name, mt)
     anilist_id = None
     mal_id = None
     title_match = "?"
@@ -69,10 +77,7 @@ for name, slug, medium in targets:
         }
         alt = alt_names.get(name, name)
         if alt != name:
-            data = al_fetcher._request("POST", "https://graphql.anilist.co", json={
-                "query": TITLE_QUERY,
-                "variables": {"search": alt, "type": mt},
-            })
+            data = _al_search(alt, mt)
             if data and data.get("data", {}).get("Media"):
                 media = data["data"]["Media"]
                 anilist_id = media["id"]
@@ -95,3 +100,7 @@ for name, slug, medium in targets:
 
     match_flag = "✓" if (anilist_id and name.lower() in title_match.lower()[:50]) else "?"
     print(f"{slug} ({name:<20}):  {medium:<8} {str(anilist_id or '—'):<12} {str(mal_id or '—'):<10} {str(kitsu_id or '—'):<10} {title_match[:40]}")
+
+client.close()
+kitsu_anime.close()
+kitsu_manga.close()
