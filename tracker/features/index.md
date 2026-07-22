@@ -36,5 +36,6 @@
 | 032 | [Decouple fetchers from base class](032-decouple-fetchers-from-base-class.md) | CLOSED | refactor,fetchers,retry |
 | 033 | [Async-only pipeline + legacy isolation](033-async-only-pipeline-legacy-isolation.md) | CLOSED | refactor,pipeline,async |
 | 034 | [Progress bars + concurrent harvest for all sources](034-progress-bars-concurrent-harvest-for-all-sources.md) | CLOSED | progress-bar,concurrency,ui |
+| 035 | [Extraction layer — crawl_pages to canonical raw_data](035-extraction-layer-crawl-pages-to-canonical-raw-data.md) | CLOSED | extraction,pipeline,notebook,anilist,kitsu,mangaupdates,mal |
 
-**OPEN:** 25  **CLOSED:** 9  **Total:** 34
+**OPEN:** 25  **CLOSED:** 10  **Total:** 35
