@@ -17,21 +17,25 @@ MBuddy/
 │   └── schemas/         # Shared schema definitions
 ├── ingestion/           # Data ingestion & ETL pipeline
 │   ├── database.py      # SQLite-backed raw_data + crawl_state tables
-│   ├── retry.py         # RateLimiter + retry_request (sync/async) utilities
+│   ├── retry.py         # RateLimiter + retry_request (async-only, dispatch table)
 │   ├── parsers/         # Source-specific raw→canonical transformers
 │   │   ├── parse_anilist.py / parse_kitsu.py / parse_mal.py
-│   │   ├── parse_mangaupdates.py / parse_manami.py
-│   │   └── test_parsers.py
-│   ├── fetchers/        # Self-contained HTTP fetchers (no base class)
+│   │   └── parse_mangaupdates.py / parse_manami.py
+│   ├── fetchers/        # Self-contained async HTTP fetchers (no base class)
 │   │   ├── fetch_anilist.py / fetch_kitsu.py / fetch_mal.py
-│   │   ├── fetch_mangaupdates.py / fetch_manami.py
-│   ├── discovery/       # Discovery crawlers (bulk paginated)
-│   │   └── crawl_mangaupdates.py
-│   ├── orchestration/   # Exportable seed/build functions (no CLI)
-│   │   ├── dataset_seed.py  # Per-source seed functions + seed_all
-│   │   ├── build_dataset.py # Convenience multi-source builder
-│   │   └── logging_config.py
-│   └── seed_entries.py  # SeedEntry dataclass + SEED_ENTRIES list (40 entries)
+│   │   └── fetch_mangaupdates.py / fetch_manami.py
+│   └── discovery/       # Discovery crawlers (bulk paginated, async-only)
+│       └── crawl_mangaupdates.py
+├── legacy/              # Deprecated Phase 0 scripts (import via legacy.*)
+│   ├── ingestion/
+│   │   ├── dataset_seed.py    # Per-source seed functions (old sync pipeline)
+│   │   ├── build_dataset.py   # Multi-source builder
+│   │   ├── seed_entries.py    # SeedEntry dataclass + SEED_ENTRIES
+│   │   ├── test_parsers.py    # Parser validation matrix
+│   │   └── logging_config.py  # stdout logging helper
+│   └── scripts/
+│       ├── generate_report.py # Cross-source Plotly HTML report
+│       └── build_notebook.py  # Cross-source analysis notebook builder
 ├── data/
 │   ├── ingestion.db     # SQLite DB (raw_data, crawl_pages, crawl_state, ...)
 │   └── full/            # Large static datasets (manami full dump)
@@ -39,7 +43,7 @@ MBuddy/
 │   └── field_mapping_matrix.md
 ├── tracker/             # Project tracker (bugs/features/issues)
 │   └── scripts/tracker.py
-└── scripts/             # Utility scripts
+└── scripts/             # Utility scripts (use async-only ingestion API)
 ```
 
 ---
@@ -53,18 +57,31 @@ make down            # Stop services
 make migrate         # Run alembic migrations
 make api             # Start FastAPI dev server (uvicorn)
 
-# Ingestion (Python API — no CLI)
+# Ingestion (Python API — async-only, always use asyncio.run())
 python -c "
-from ingestion.orchestration.dataset_seed import seed_anilist
-seed_anilist('manga')
-"                                   # Seed AniList manga
+import asyncio
+from ingestion.fetchers.fetch_anilist import AniListMangaFetcher
+async def go():
+    f = AniListMangaFetcher()
+    data = await f.fetch_by_id(105398)
+    await f.close()
+    print(data['data']['Media']['title']['romaji'])
+asyncio.run(go())
+"                                   # Fetch single entry from AniList
 python -c "
-from ingestion.orchestration.build_dataset import build_medium
-build_medium('anime', ['anilist', 'kitsu'])
-"                                   # Build anime from multiple sources
-python -m ingestion.parsers.test_parsers                         # Test all parsers
-python scripts/generate_report.py                                # Generate cross-source report
+import asyncio
+from ingestion.discovery.crawl_mangaupdates import crawl_mangaupdates_sweep
+asyncio.run(crawl_mangaupdates_sweep())
+"                                   # Crawl all MangaUpdates entries
 python scripts/resolve_v2.py                                     # Resolve entry cross-IDs
+
+# Legacy (Phase 0 validation scripts, kept for reference)
+python -m legacy.ingestion.test_parsers                          # Test all parsers (filesystem-based)
+python legacy/scripts/generate_report.py                         # Generate cross-source report
+python -c "
+from legacy.ingestion.dataset_seed import seed_anilist
+seed_anilist('manga')
+"                                   # Legacy seed (sync, uses filesystem paths)
 
 # Database
 alembic revision --autogenerate -m "msg"   # Create migration
@@ -155,17 +172,19 @@ shared.*          # shared.genre, shared.tag (referenced by both)
 ## Ingestion Pipeline Patterns
 
 ### Retry Utilities (`ingestion/retry.py`)
-- `RateLimiter` class: per-source `rate_per_minute`, sync (`wait_if_needed`) + async (`await_if_needed`)
-- `retry_request()` / `retry_request_async()`: standalone functions wrapping httpx with 5-attempt backoff (429, 5xx, RequestError)
-- All constants named: `RATE_WINDOW`, `MAX_RETRIES`, `RETRYABLE_STATUSES`, `BACKOFF_429_DEFAULT`, `BACKOFF_5XX_BASE`, `BACKOFF_500`, `BACKOFF_REQUEST_ERROR_BASE`
+- `RateLimiter` class: per-source `rate_per_minute`, async-only (`wait()`) with asyncio.Lock
+- `retry_request()`: async function wrapping httpx.AsyncClient with 5-attempt backoff
+- Dispatch table `_RETRY_DELAY` maps status codes (429, 500, 502, 503, 504) to named delay functions (`_delay_429`, `_delay_5xx`)
+- All constants named: `RATE_WINDOW`, `MAX_RETRIES`, `BACKOFF_429_DEFAULT`, `BACKOFF_5XX_BASE`, `BACKOFF_500`, `BACKOFF_REQUEST_ERROR_BASE`
 
-### Fetcher Pattern (self-contained, no base class)
-Each fetcher owns its own `httpx.Client`/`AsyncClient` + composes `RateLimiter` from `retry.py`:
+### Fetcher Pattern (self-contained, async-only, no base class)
+Each fetcher owns its own `httpx.AsyncClient` + composes `RateLimiter` from `retry.py`:
+- **All methods are async** — no sync variants, no `async_mode` param
 - Pure data methods (`fetch_by_id`, `search_by_mal_id`, `full_fetch`, etc.) — no DB coupling
-- AniList/Kitsu: `crawl_all()` / `acrawl_all()` for paginated discovery (writes to `crawl_pages` + `crawl_state` via `database.py`)
-- Explicit `close()` / `aclose()` — no context manager protocol
-- `MangaUpdatesFetcher` stays in `discovery/` (real discovery queue pattern, uses `retry.py`)
-- No `data_dir` or `db_path` params — DB calls are handled by seed functions via `database.py` directly
+- AniList/Kitsu: `crawl_all()` for paginated discovery (writes to `crawl_pages` + `crawl_state` via `database.py`)
+- Explicit `close()` (async) — no context manager protocol
+- `ManamiFetcher`: static JSON dump, no network calls beyond initial `download()`
+- No `data_dir` or `db_path` params — DB calls are handled by callers
 
 ### Parser Contract (`ingestion/parsers/*.py`)
 Each parser: `raw_dict → canonical_dict` with these keys:
@@ -231,18 +250,23 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 | `issues/` | Unresolved concern / open ADR | Resolved / decided (ADR) |
 | `bugs/` | Unfixed defect | Fixed (add resolution + commit) |
 
-**Current Phase**: Phase 0 (Expanded Discovery) — **COMPLETED**. Moves to Phase 1 (Manga Foundation) next.
+**Current Phase**: Phase 0 (Expanded Discovery) — **COMPLETED**. Pipeline refactored to async-only, legacy files moved to `legacy/`. Ready for Phase 1 (Manga Foundation).
 
 ### Current Structure
-- 5 fetchers split by medium: AniList (anime/manga), Kitsu (anime/manga), MAL API v2 (anime/manga), MangaUpdates (manga), manami-project (anime)
+- 5 fetchers (async-only, no sync variants): AniList, Kitsu, MAL API v2, MangaUpdates, manami
 - 5 parsers with medium-specific logic: AniList, Kitsu, MAL, MangaUpdates, manami
-- Per-source seed functions in `orchestration/dataset_seed.py` (exportable, no CLI)
-- Multi-source convenience builder in `orchestration/build_dataset.py` (exportable, no CLI)
-- No `FetchOrchestrator` class — explicit fetch/parse/inspect pattern in notebook
-- Fetchers organized by medium with crawl_all on each class (writes to `crawl_pages` + `crawl_state` via `database.py`)
+- All pipeline code is async-only — use `asyncio.run()` for calling
+- Discovery crawlers: `crawl_all()` on AniList/Kitsu fetchers + `crawl_mangaupdates_sweep()` module-level function
 - Raw data stored in SQLite `raw_data` table (no filesystem IO)
+- Phase 0 seed/build/test validation moved to `legacy/ingestion/`
+- Phase 0 report scripts moved to `legacy/scripts/`
 - Field mapping matrix v2 with all sources
 - Entity resolution strategy validated with Kitsu `/mappings` + MAL API v2 `id` cross-refs
+
+### Refactoring Decisions (Jul 2026)
+- **Async-only pipeline**: Removed sync variants (`retry_request`, `wait_if_needed`, sync fetcher methods). All I/O is async. Simplifies code, allows concurrent requests in Phase 1.
+- **Dispatch table retry**: Replaced if-chain with `_RETRY_DELAY` dict mapping status codes to delay functions. Open/Closed principle — new status codes just add a dict entry.
+- **Legacy isolation**: Phase 0 seed/build/test validation moved to `legacy/` with updated import paths. Main `ingestion/` is clean for Phase 1.
 
 ---
 
@@ -251,8 +275,8 @@ Each parser: `raw_dict → canonical_dict` with these keys:
 | File | Purpose |
 |------|---------|
 | `docs/field_mapping_matrix.md` | Source→canonical field mapping |
-| `ingestion/seed_entries.py` | 40 seed entries with cross-referenced IDs |
-| `ingestion/parsers/test_parsers.py` | Runs all parsers, prints comparison matrix |
+| `legacy/ingestion/seed_entries.py` | 40 seed entries with cross-referenced IDs |
+| `legacy/ingestion/test_parsers.py` | Runs all parsers, prints comparison matrix |
 | `db/models/manga.py` | Manga schema (source of truth) |
 | `tracker/issues/006-adr-enrichment-quality-metrics.md` | Open ADR: how to measure enrichment quality |
 | `tracker/issues/007-adr-mangaupdates-fuzzy-matching-threshold.md` | Open ADR: MU match thresholds |

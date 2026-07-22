@@ -10,5 +10,8 @@
 | 006 | [ADR: Enrichment quality metrics](006-adr-enrichment-quality-metrics.md) | OPEN | adr,enrichment,quality |
 | 007 | [ADR: MangaUpdates fuzzy matching threshold](007-adr-mangaupdates-fuzzy-matching-threshold.md) | CLOSED | adr,entity-resolution,mangaupdates |
 | 008 | [Sample bias in 10 seed titles — add low-popularity entries in Phase 1](008-sample-bias-in-10-seed-titles-add-low-popularity-entries-in-phase-1.md) | OPEN | data-quality,methodology,phase-1 |
+| 009 | [ADR: Async-only pipeline](009-adr-async-only-pipeline.md) | CLOSED | adr,architecture |
+| 010 | [ADR: Retry dispatch table](010-adr-retry-dispatch-table.md) | CLOSED | adr,architecture,retry |
+| 011 | [ADR: Legacy isolation](011-adr-legacy-isolation.md) | CLOSED | adr,architecture,legacy |
 
-**OPEN:** 6  **CLOSED:** 2  **Total:** 8
+**OPEN:** 6  **CLOSED:** 5  **Total:** 11

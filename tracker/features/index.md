@@ -34,5 +34,6 @@
 | 030 | [Fetch pipeline: checkpointing, resume, notebook, stopgaps](030-fetch-pipeline-checkpointing-resume-notebook-stopgaps.md) | OPEN | checkpointing,resume,logging,notebook,mangaupdates |
 | 031 | [Manga discovery pipeline](031-manga-discovery-pipeline.md) | OPEN | discovery,manga,phase-1,anilist,kitsu,mangaupdates |
 | 032 | [Decouple fetchers from base class](032-decouple-fetchers-from-base-class.md) | CLOSED | refactor,fetchers,retry |
+| 033 | [Async-only pipeline + legacy isolation](033-async-only-pipeline-legacy-isolation.md) | CLOSED | refactor,pipeline,async |
 
-**OPEN:** 25  **CLOSED:** 7  **Total:** 32
+**OPEN:** 25  **CLOSED:** 8  **Total:** 33
