@@ -35,5 +35,6 @@
 | 031 | [Manga discovery pipeline](031-manga-discovery-pipeline.md) | OPEN | discovery,manga,phase-1,anilist,kitsu,mangaupdates |
 | 032 | [Decouple fetchers from base class](032-decouple-fetchers-from-base-class.md) | CLOSED | refactor,fetchers,retry |
 | 033 | [Async-only pipeline + legacy isolation](033-async-only-pipeline-legacy-isolation.md) | CLOSED | refactor,pipeline,async |
+| 034 | [Progress bars + concurrent harvest for all sources](034-progress-bars-concurrent-harvest-for-all-sources.md) | CLOSED | progress-bar,concurrency,ui |
 
-**OPEN:** 25  **CLOSED:** 8  **Total:** 33
+**OPEN:** 25  **CLOSED:** 9  **Total:** 34
