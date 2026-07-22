@@ -3,5 +3,6 @@
 | ID | Name | Status | Tags |
 |----|------|--------|------|
 | 001 | [Media-type guard on manami lookups](001-media-type-guard-on-manami-lookups.md) | OPEN | entity-resolution,mapping,manami |
+| 002 | [Discovery pipeline: syntax errors and naming typos in crawl/probe scripts](002-discovery-pipeline-syntax-errors-and-naming-typos-in-crawl-probe-scripts.md) | CLOSED | discovery,bug,typo |
 
-**OPEN:** 1  **CLOSED:** 0  **Total:** 1
+**OPEN:** 1  **CLOSED:** 1  **Total:** 2

@@ -71,14 +71,14 @@ async def probe() -> dict:
         r = await client.post(
             f"{MU_API}/series/search",
             json={"search": "", "page": 1, "perPage": 1},
-        })
+        )
         findings["tests"]["unfiltered_browse"] = "no (empty search rejected)" if r.status_code == 400 else "yes"
 
         # ── 5. Genre + type filter ──────────────────────────────────
         r = await client.post(
             f"{MU_API}/series/search",
             json={"search": "a", "page": 1, "perPage": 1, "genre": ["Action"], "type": "Manga"},
-        })
+        )
         findings["tests"]["genre_type_filter"] = "ok" if r.status_code == 200 else f"fail ({r.status_code})"
 
         # ── 6. Sort stability ───────────────────────────────────────

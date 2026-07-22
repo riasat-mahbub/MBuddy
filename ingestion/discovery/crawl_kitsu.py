@@ -52,7 +52,7 @@ def _page_path(offset: int) -> Path:
     return KT_DIR / f"page_{offset:06d}.json"
 
 
-async def krawl_kitsu_manga(
+async def crawl_kitsu_manga(
     limit: int = 20,
     resume: bool = True,
 ) -> int:
@@ -123,7 +123,7 @@ async def krawl_kitsu_manga(
             if total is None:
                 total = data.get("meta", {}).get("count", 0)
                 state["total"] = total
-                logger.info("Kitsuki total entries: %s", total)
+                logger.info("Kitsu total entries: %s", total)
 
             entries = data.get("data", [])
             count = len(entries)

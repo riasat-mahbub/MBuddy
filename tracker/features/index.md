@@ -32,5 +32,6 @@
 | 028 | [Enrichment→tag normalization pipeline](028-enrichment-tag-normalization-pipeline.md) | OPEN | enrichment,tag-first,phase-0.5,llm |
 | 029 | [Ingestion pipeline revamp](029-ingestion-pipeline-revamp.md) | CLOSED | ingestion,refactor |
 | 030 | [Fetch pipeline: checkpointing, resume, notebook, stopgaps](030-fetch-pipeline-checkpointing-resume-notebook-stopgaps.md) | OPEN | checkpointing,resume,logging,notebook,mangaupdates |
+| 031 | [Manga discovery pipeline](031-manga-discovery-pipeline.md) | OPEN | discovery,manga,phase-1,anilist,kitsu,mangaupdates |
 
-**OPEN:** 24  **CLOSED:** 6  **Total:** 30
+**OPEN:** 25  **CLOSED:** 6  **Total:** 31

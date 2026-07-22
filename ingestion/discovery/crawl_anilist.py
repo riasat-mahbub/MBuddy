@@ -126,7 +126,7 @@ async def crawl_anilist_manga(
         while True:
             await rate_limit()
 
-            size = min(page_size, PAGE_SIZE_REAL)
+            size = min(page_size, PAGE_SIZE_EFFECTIVE)
             payload = {
                 "query": MANGA_DISCOVERY_QUERY,
                 "variables": {"page": page, "perPage": size},
