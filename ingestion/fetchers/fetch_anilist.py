@@ -85,12 +85,12 @@ query ($id: Int, $idMal: Int, $search: String) {
 """
 
 MANGA_DISCOVERY_QUERY = """
-query ($page: Int, $perPage: Int) {
+query ($page: Int, $perPage: Int, $startDate_greater: FuzzyDateInt, $startDate_lesser: FuzzyDateInt) {
   Page(page: $page, perPage: $perPage) {
     pageInfo {
       total currentPage lastPage hasNextPage perPage
     }
-    media(type: MANGA, sort: ID) {
+    media(type: MANGA, sort: ID, startDate_greater: $startDate_greater, startDate_lesser: $startDate_lesser) {
       id
       idMal
       title { romaji english native }
@@ -123,12 +123,12 @@ query ($page: Int, $perPage: Int) {
 """
 
 ANIME_DISCOVERY_QUERY = """
-query ($page: Int, $perPage: Int) {
+query ($page: Int, $perPage: Int, $startDate_greater: FuzzyDateInt, $startDate_lesser: FuzzyDateInt) {
   Page(page: $page, perPage: $perPage) {
     pageInfo {
       total currentPage lastPage hasNextPage perPage
     }
-    media(type: ANIME, sort: ID) {
+    media(type: ANIME, sort: ID, startDate_greater: $startDate_greater, startDate_lesser: $startDate_lesser) {
       id
       idMal
       title { romaji english native }
@@ -198,6 +198,30 @@ class AniListFetcherBase:
     async def close(self):
         await self.client.aclose()
 
+    # Date range for monthly pagination (FuzzyDateInt: YYYYMMDD)
+    _START_YEAR = 1900
+    _END_YEAR = 2030
+
+    @staticmethod
+    def _ym_bounds(year: int, month: int) -> tuple[int, int]:
+        """Return (startDate_greater, startDate_lesser) for a month.
+
+        FuzzyDateInt format is YYYYMMDD, e.g. 20200400 = April 2020.
+        """
+        start = year * 10000 + month * 100
+        if month == 12:
+            end = (year + 1) * 10000 + 100  # January of next year
+        else:
+            end = year * 10000 + (month + 1) * 100
+        return start, end
+
+    @staticmethod
+    def _next_ym(year: int, month: int) -> tuple[int, int]:
+        """Advance to the next (year, month)."""
+        if month == 12:
+            return year + 1, 1
+        return year, month + 1
+
     async def crawl_all(
         self,
         page_size: int = 50,
@@ -205,6 +229,15 @@ class AniListFetcherBase:
         db_path: str | None = None,
         progress: Any = None,
     ) -> int:
+        """Discover all media via monthly date-based pagination.
+
+        AniList's ``Page`` query has a 5000-record ceiling. Monthly
+        slicing with ``startDate_greater`` / ``startDate_lesser`` keeps
+        each chunk well under 5000 entries (~800 max per month).
+
+        State format: ``{"year": int, "month": int, "page": int, "finished": bool}``.
+        Old page-based state auto-migrates.
+        """
         crawler_id = f"anilist_{self.medium}"
         _shutdown = False
 
@@ -219,32 +252,47 @@ class AniListFetcherBase:
         total_saved = 0
 
         try:
+            # ── resolve state ─────────────────────────────────
             if resume:
                 saved_state = crawl_state_load(db, crawler_id)
-                state = saved_state or {"page": 0, "finished": False}
                 if saved_state:
-                    logger.info("Resumed from page %s", state.get("page", 0))
+                    logger.info("Loaded saved state: %s", saved_state)
+                    # Migrate old page-based or year-only state to monthly
+                    if "month" not in saved_state:
+                        logger.info("Migrating from old state format — resetting to monthly crawl")
+                        saved_state = {"year": self._START_YEAR, "month": 1, "page": 1, "finished": False}
+                    state = saved_state
+                else:
+                    state = {"year": self._START_YEAR, "month": 1, "page": 1, "finished": False}
             else:
-                state = {"page": 0, "finished": False}
+                state = {"year": self._START_YEAR, "month": 1, "page": 1, "finished": False}
 
             if state.get("finished"):
                 logger.info("Crawl already marked finished.")
                 return 0
 
-            start_page = state.get("page", 0) + 1
-            page = start_page
+            year = state.get("year", self._START_YEAR)
+            month = state.get("month", 1)
+            page = state.get("page", 1)
             page_size_effective = min(page_size, 50)
-            total_known = False
 
-            while True:
+            # ── month × page loop ─────────────────────────────
+            while year <= self._END_YEAR:
                 if _shutdown:
-                    logger.info("Shutdown requested, saving state at page %s", page)
-                    crawl_state_save(db, crawler_id, {"page": page - 1, "finished": False})
+                    logger.info("Shutdown at %04d-%02d page %s", year, month, page)
+                    crawl_state_save(db, crawler_id, {"year": year, "month": month, "page": page, "finished": False})
                     break
+
+                start_val, end_val = self._ym_bounds(year, month)
 
                 payload = {
                     "query": self._discovery_query,
-                    "variables": {"page": page, "perPage": page_size_effective},
+                    "variables": {
+                        "page": page,
+                        "perPage": page_size_effective,
+                        "startDate_greater": start_val,
+                        "startDate_lesser": end_val,
+                    },
                 }
 
                 data = await retry_request(
@@ -253,36 +301,39 @@ class AniListFetcherBase:
                     json=payload,
                 )
                 if data is None:
-                    logger.error("Page %s exhausted retries", page)
+                    logger.error("%04d-%02d page %s exhausted retries", year, month, page)
                     break
 
                 page_info = data.get("data", {}).get("Page", {}).get("pageInfo", {})
                 media = data.get("data", {}).get("Page", {}).get("media") or []
 
-                if progress is not None and not total_known:
-                    total = page_info.get("total")
-                    if total:
-                        progress.reset(total=total)
-                        total_known = True
-
-                crawl_page_save(db, "anilist", self.medium, page, data)
+                # Compound page key for crawl_pages
+                page_key = year * 1000000 + month * 1000 + page
+                crawl_page_save(db, "anilist", self.medium, page_key, data)
 
                 count = len(media)
                 total_saved += count
-                has_next = page_info.get("hasNextPage")
+                has_next = page_info.get("hasNextPage", False)
 
                 if progress is not None:
                     progress.update(count)
 
-                state["page"] = page
+                if has_next and count > 0:
+                    page += 1
+                    crawl_state_save(db, crawler_id, {"year": year, "month": month, "page": page, "finished": False})
+                else:
+                    # Month exhausted — advance to next month
+                    logger.info("%04d-%02d: %s entries (total %s)", year, month, count, total_saved)
+                    year, month = self._next_ym(year, month)
+                    page = 1
+                    crawl_state_save(db, crawler_id, {"year": year, "month": month, "page": 1, "finished": False})
+
+            else:
+                # Loop completed without break — all months done
+                state = {"year": year, "month": month, "page": page, "finished": True}
                 crawl_state_save(db, crawler_id, state)
-
-                if not has_next:
-                    state["finished"] = True
-                    crawl_state_save(db, crawler_id, state)
-                    break
-
-                page += 1
+                logger.info("Crawl complete: all months %s-%02d through %s-%02d processed",
+                            self._START_YEAR, 1, self._END_YEAR, 12)
         finally:
             db.close()
 
