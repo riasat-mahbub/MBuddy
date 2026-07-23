@@ -40,4 +40,6 @@
 | 036 | [Notebook pipeline flow cleanup](036-notebook-pipeline-flow-cleanup.md) | CLOSED | notebook,ux,refactor |
 | 037 | [Resume-aware pipeline — pre-flight status + skip-finished](037-resume-aware-pipeline-pre-flight-status-skip-finished.md) | CLOSED | resume,notebook,ux |
 
-**OPEN:** 25  **CLOSED:** 12  **Total:** 37
+| 038 | [AniList pagination ceiling bypass + MU force recrawl](038-anilist-pagination-ceiling-bypass.md) | CLOSED | anilist,mangaupdates,pagination,discovery,phase-0.5 |
+
+**OPEN:** 25  **CLOSED:** 13  **Total:** 38
