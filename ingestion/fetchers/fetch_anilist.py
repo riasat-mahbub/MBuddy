@@ -167,7 +167,7 @@ query ($page: Int, $perPage: Int, $startDate_greater: FuzzyDateInt, $startDate_l
 
 class AniListFetcherBase:
     name = "anilist"
-    rate_per_minute = 90
+    rate_per_minute = 80
 
     def __init__(self, medium: str):
         self.medium = medium

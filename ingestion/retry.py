@@ -30,6 +30,8 @@ class RateLimiter:
                 if sleep > 0:
                     logger.info(f"Rate limit: sleeping {sleep:.1f}s")
                     await asyncio.sleep(sleep)
+                    # After sleep, trim again to clear dead timestamps
+                    self._times = [t for t in self._times if time.time() - t < RATE_WINDOW]
             self._times.append(time.time())
 
 
@@ -58,10 +60,10 @@ async def retry_request(
     rate_limiter: RateLimiter | None = None,
     **kwargs: Any,
 ) -> dict[str, Any] | None:
-    if rate_limiter:
-        await rate_limiter.wait()
-
     for attempt in range(MAX_RETRIES):
+        if rate_limiter:
+            await rate_limiter.wait()
+
         try:
             resp = await client.request(method, url, **kwargs)
             delay_fn = _RETRY_DELAY.get(resp.status_code)
