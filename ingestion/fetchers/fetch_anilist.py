@@ -259,7 +259,18 @@ class AniListFetcherBase:
                     logger.info("Loaded saved state: %s", saved_state)
                     # Migrate old page-based or year-only state to monthly
                     if "month" not in saved_state:
-                        logger.info("Migrating from old state format — resetting to monthly crawl")
+                        logger.warning(
+                            "=" * 60 + "\n"
+                            "Old page-based AniList crawl state detected. The old crawl used\n"
+                            "unfiltered pagination which capped at 5000 entries and may have\n"
+                            "gaps. The new monthly date-based approach re-crawls everything \n"
+                            "from %d-01 to ensure complete coverage.\n"
+                            "  Old state: %s\n"
+                            "  To accept this, just let it run.\n"
+                            "  To skip AniList entirely, set SOURCES without 'anilist'.\n"
+                            + "=" * 60,
+                            self._START_YEAR, saved_state,
+                        )
                         saved_state = {"year": self._START_YEAR, "month": 1, "page": 1, "finished": False}
                     state = saved_state
                 else:
