@@ -130,7 +130,7 @@ class KitsuFetcherBase:
         resume: bool = True,
         db_path: str | None = None,
         progress: Any = None,
-    ) -> int:
+    ) -> dict:
         crawler_id = f"kitsu_{self.medium}"
         _shutdown = False
 
@@ -154,7 +154,7 @@ class KitsuFetcherBase:
                 state = {"offset": 0, "total": None, "finished": False}
 
             if state.get("finished"):
-                return 0
+                return {"total_saved": 0, "already_finished": True}
 
             offset = state.get("offset", 0)
             total = state.get("total")
@@ -203,7 +203,7 @@ class KitsuFetcherBase:
         finally:
             db.close()
 
-        return total_saved
+        return {"total_saved": total_saved, "already_finished": False}
 
 
 class KitsuAnimeFetcher(KitsuFetcherBase):

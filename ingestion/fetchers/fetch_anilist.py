@@ -228,7 +228,7 @@ class AniListFetcherBase:
         resume: bool = True,
         db_path: str | None = None,
         progress: Any = None,
-    ) -> int:
+    ) -> dict:
         """Discover all media via monthly date-based pagination.
 
         AniList's ``Page`` query has a 5000-record ceiling. Monthly
@@ -280,7 +280,7 @@ class AniListFetcherBase:
 
             if state.get("finished"):
                 logger.info("Crawl already marked finished.")
-                return 0
+                return {"total_saved": 0, "already_finished": True}
 
             year = state.get("year", self._START_YEAR)
             month = state.get("month", 1)
@@ -348,7 +348,7 @@ class AniListFetcherBase:
         finally:
             db.close()
 
-        return total_saved
+        return {"total_saved": total_saved, "already_finished": False}
 
 
 class AniListAnimeFetcher(AniListFetcherBase):
