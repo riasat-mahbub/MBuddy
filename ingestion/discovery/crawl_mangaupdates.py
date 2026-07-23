@@ -43,7 +43,7 @@ async def _fetch_total(client: httpx.AsyncClient, rate_limiter: RateLimiter, gen
     return r.json().get("total_hits")
 
 
-async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = None, progress=None, genre_progress=None) -> dict:
+async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = None, progress=None, genre_progress=None, force: bool = False) -> dict:
     global _shutdown
     _shutdown = False
     signal.signal(signal.SIGINT, _handle_sig)
@@ -61,9 +61,13 @@ async def crawl_mangaupdates_sweep(resume: bool = True, db_path: str | None = No
     else:
         state = {"genre_idx": 0, "type_idx": 0, "page": 1, "page_num": 0, "finished": False}
 
-    if state.get("finished"):
-        logger.info("Sweep already finished. Clear crawl_state to re-run.")
+    if state.get("finished") and not force:
+        logger.info("Sweep already finished. Clear crawl_state to re-run or use force=True.")
         return {"total_saved": 0, "genres_processed": 0}
+
+    if force and state.get("finished"):
+        logger.info("Force mode: ignoring finished state, starting fresh sweep.")
+        state = {"genre_idx": 0, "type_idx": 0, "page": 1, "page_num": 0, "finished": False}
 
     total_saved = 0
     page_num = state.get("page_num", 0)
