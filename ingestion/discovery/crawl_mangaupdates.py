@@ -1,13 +1,16 @@
 """MangaUpdates exhaustive crawl via recursive letter-prefix enumeration.
 
 The MU API's ``/v1/series/search`` endpoint has a hard 10,000-result cap
-per query.  The ``letter`` request parameter does title-prefix filtering,
-so we can subdivide the catalog: probe a prefix, and if the result count
-hits the cap, recurse deeper (append a-z, 0-9) until every branch stays
-under 10k.  This exhaustively covers the full catalog.
+per query.  The ``letter`` request parameter acts as an alphabetical seek
+position into MU's title index.  We subdivide the catalog: probe a prefix,
+and if the result count hits the cap, recurse deeper (append a-z) until
+every branch stays under 10k.
 
-State is saved as a flat list of leaf prefixes after discovery, so the
-crawl phase is a simple index-based walk with per-row resume.
+Key API constraints discovered empirically:
+- ``letter`` with pure-letter multi-character values (aa..zz) works correctly
+- ``letter`` with any digit in a multi-character value (a0, 0a, 00) is silently
+  ignored by the API (returns top of index)
+- ``letter`` values longer than 3 characters always return HTTP 400
 """
 
 import logging
@@ -28,7 +31,9 @@ logger = logging.getLogger(__name__)
 MU_API = "https://api.mangaupdates.com/v1"
 
 # Single-character prefixes for recursive subdivision.
-_CHARS = "abcdefghijklmnopqrstuvwxyz0123456789"
+_CHARS = "abcdefghijklmnopqrstuvwxyz"
+_DIGITS = "0123456789"
+_MAX_LETTER_DEPTH = 3
 EFFECTIVE_PER_PAGE = 50
 CRAWLER_ID = "mangaupdates_sweep"
 _shutdown = False
@@ -61,43 +66,48 @@ async def _discover_prefixes(
     state: dict,
     db,
 ) -> list[tuple[str, int]]:
-    """Discover all crawlable leaf prefixes.
-
-    Recursively probes ``_CHARS`` until every branch returns
-    ``0 < total_hits < 10000``.  Checkpoints after every probe so
-    interruption loses at most one request.
-
-    Returns a sorted list of ``(prefix, total_hits)`` tuples.
-    """
     leaves: list[tuple[str, int]] = list(state.get("leaves", []))
-    stack: list[str] = list(state.get("stack", [c for c in reversed(_CHARS)]))
+    stack: list[str] = list(state.get("stack", []))
 
     if not stack and not leaves:
-        # Fresh start
-        stack = [c for c in reversed(_CHARS)]
+        stack = [c for c in reversed(_CHARS + _DIGITS)]
 
     while stack:
         if _shutdown:
             break
 
         prefix = stack.pop()
+        depth = len(prefix)
+
+        if depth > _MAX_LETTER_DEPTH:
+            continue
+
         hits = await _probe(client, rate_limiter, prefix)
 
         if hits <= 0:
             continue
 
+        has_digit = any(c in _DIGITS for c in prefix)
+        if has_digit and depth > 1:
+            if hits > 0:
+                leaves.append((prefix, hits))
+                logger.info("digit prefix %s (%d) — leaf", prefix, hits)
+            continue
+
         if hits >= 10000:
-            # Capped — push children (reversed for stable DFS order)
-            for c in reversed(_CHARS):
-                stack.append(prefix + c)
-            logger.info(
-                "subdividing %s (%d) — depth=%d, stack=%d",
-                prefix, hits, len(prefix), len(stack),
-            )
+            if depth >= _MAX_LETTER_DEPTH:
+                leaves.append((prefix, hits))
+                logger.info("depth-capped %s (%d) — leaf", prefix, hits)
+            else:
+                for c in reversed(_CHARS):
+                    stack.append(prefix + c)
+                logger.info(
+                    "subdividing %s (%d) — depth=%d, stack=%d",
+                    prefix, hits, depth, len(stack),
+                )
         else:
             leaves.append((prefix, hits))
 
-        # Snapshot state so we can resume the stack on interruption
         state["leaves"] = leaves
         state["stack"] = stack
         crawl_state_save(db, CRAWLER_ID, state)
@@ -229,6 +239,16 @@ async def crawl_mangaupdates_sweep(
             state = dict(default_state)
         elif saved_state:
             state = saved_state
+            # Detect corrupt state: marked finished but never crawled anything
+            if (state.get("finished")
+                    and state.get("total_unique", 0) == 0
+                    and state.get("leaf_idx", 0) == 0
+                    and state.get("phase") == "crawl"
+                    and state.get("leaves")):
+                logger.warning(
+                    "Corrupt finished state detected — resetting to discovery."
+                )
+                state = dict(default_state)
             logger.info(
                 "Resumed state: phase=%s leaf_idx=%s total_unique=%s",
                 state.get("phase"), state.get("leaf_idx"), state.get("total_unique"),
