@@ -23,6 +23,10 @@ class KitsuFetcherBase:
     name = "kitsu"
     rate_per_minute = 60
 
+    # Pagination: Kitsu uses proper JSON:API offset pagination
+    # (page[limit] + page[offset]) — NOT incremental-ID iteration.
+    # crawl_all() exhaustively covers the full catalog via meta.count.
+
     def __init__(self, medium: str):
         self.medium = medium
         self._media_path = medium
@@ -131,6 +135,18 @@ class KitsuFetcherBase:
         db_path: str | None = None,
         progress: Any = None,
     ) -> dict:
+        """Crawl all media via Kitsu's native offset-based pagination.
+
+        Kitsu's JSON:API ``/{medium}`` endpoint supports ``page[limit]``
+        and ``page[offset]`` parameters, returning ``meta.count`` with
+        the total number of entries.  This is **not** incremental-ID
+        iteration — the offset pagination exhaustively covers the full
+        catalog regardless of any ID gaps.
+
+        Each API response (a page) is saved to ``crawl_pages`` via
+        ``crawl_page_save()``.  State is checkpointed after every page
+        so the crawl can be interrupted and resumed safely.
+        """
         crawler_id = f"kitsu_{self.medium}"
         _shutdown = False
 

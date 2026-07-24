@@ -25,12 +25,23 @@ class RateLimiter:
         async with self._lock:
             now = time.time()
             self._times = [t for t in self._times if now - t < RATE_WINDOW]
-            if len(self._times) >= self.rate_per_minute:
+            if self._times:
+                # Enforce even spacing from the very first request.
+                # gap = window / rate, e.g. 60/80 = 0.75s between calls.
+                min_gap = RATE_WINDOW / self.rate_per_minute
+                next_slot = self._times[-1] + min_gap
+                if next_slot > now:
+                    sleep = next_slot - now
+                    logger.info("Rate limit: sleeping %.1fs", sleep)
+                    await asyncio.sleep(sleep)
+                    # Re-trim after sleep in case the window slid
+                    self._times = [t for t in self._times if time.time() - t < RATE_WINDOW]
+            elif len(self._times) >= self.rate_per_minute:
+                # Safety net: window completely full
                 sleep = self._times[0] + RATE_WINDOW - now
                 if sleep > 0:
-                    logger.info(f"Rate limit: sleeping {sleep:.1f}s")
+                    logger.info("Rate limit: window full, sleeping %.1fs", sleep)
                     await asyncio.sleep(sleep)
-                    # After sleep, trim again to clear dead timestamps
                     self._times = [t for t in self._times if time.time() - t < RATE_WINDOW]
             self._times.append(time.time())
 
