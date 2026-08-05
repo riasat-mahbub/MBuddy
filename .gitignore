@@ -7,5 +7,5 @@ build/
 .venv/
 venv/
 phase0-report.html
-*.db
-legacy/data/sample/manami/anime-offline-database.json
+data/
+legacy/data/
