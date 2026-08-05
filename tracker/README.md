@@ -6,5 +6,5 @@ Single source of truth for project state — bugs, features, and cross-cutting i
 |--------|------|--------|-------|
 | [bugs/](bugs/index.md) | 1 | 6 | 7 |
 | [features/](features/index.md) | 25 | 13 | 38 |
-| [issues/](issues/index.md) | 6 | 5 | 11 |
-| **Total** | **32** | **24** | **56** |
+| [issues/](issues/index.md) | 6 | 6 | 12 |
+| **Total** | **32** | **25** | **57** |

@@ -7,3 +7,4 @@ build/
 .venv/
 venv/
 phase0-report.html
+*.db

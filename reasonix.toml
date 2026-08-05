@@ -1,0 +1,2 @@
+[permissions]
+allow = ["Bash(python3 -c:*)", "Bash(cd /home/riasat/Projects/MBuddy && git add -A && git status --short)", "Bash(cd /home/riasat/Projects/MBuddy && git reset HEAD reasonix.toml && git status --short)"]

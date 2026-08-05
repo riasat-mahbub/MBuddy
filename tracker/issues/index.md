@@ -13,5 +13,6 @@
 | 009 | [ADR: Async-only pipeline](009-adr-async-only-pipeline.md) | CLOSED | adr,architecture |
 | 010 | [ADR: Retry dispatch table](010-adr-retry-dispatch-table.md) | CLOSED | adr,architecture,retry |
 | 011 | [ADR: Legacy isolation](011-adr-legacy-isolation.md) | CLOSED | adr,architecture,legacy |
+| 012 | [ADR: MU crawl strategy — letter-prefix index partitioning](012-adr-mu-crawl-strategy-letter-prefix-index-partitioning.md) | CLOSED | adr,mangaupdates,crawl |
 
-**OPEN:** 6  **CLOSED:** 5  **Total:** 11
+**OPEN:** 6  **CLOSED:** 6  **Total:** 12

@@ -338,9 +338,15 @@ async def crawl_mangaupdates_sweep(
                             f"MU ({prefix}, +{saved}, ∼{total_unique})"
                         )
 
-            state["finished"] = True
-            crawl_state_save(db, CRAWLER_ID, state)
-            logger.info("MU sweep complete: %s unique entries saved", total_unique)
+            if not _shutdown:
+                state["finished"] = True
+                crawl_state_save(db, CRAWLER_ID, state)
+                logger.info("MU sweep complete: %s unique entries saved", total_unique)
+            else:
+                logger.info(
+                    "MU sweep interrupted — %s unique entries saved so far "
+                    "(resume on next run)", total_unique
+                )
 
     finally:
         db.close()
